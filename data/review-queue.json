@@ -54576,13 +54576,19 @@
     },
     {
       "title": "Shoot the Box: Gun Game",
-      "status": "single",
+      "status": "matched",
       "appIds": {
-        "ios": 1512581755
+        "ios": 1512581755,
+        "android": "com.SixtyFiveProductions.ShootTheBox"
       },
       "developer": "Bruh Games Ltd",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d2/97/83/d297837b-9a6f-7c0e-bc02-0f2c7d0ee6c5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "searchResults": [],
+      "searchResults": [
+        {
+          "title": "Shoot the Box: Gun Game",
+          "appId": 1512581755
+        }
+      ],
       "addedAt": "2026-11-28T05:01:55.590Z"
     },
     {
@@ -54652,6 +54658,58 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/60/7f/d1/607fd1ec-7b6a-84d3-3dcc-f50ab37c9ae1/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-11-28T13:01:51.168Z"
+    },
+    {
+      "title": "당근신화",
+      "status": "matched",
+      "appIds": {
+        "android": "com.BoyhoodGames.CarroyMyth",
+        "ios": 6760818415
+      },
+      "developer": "Boyhoodgames",
+      "icon": "https://play-lh.googleusercontent.com/vAPhF0rpNDC4ZWO3978DVvlulLtr9DFcWztJK6NsmwoEvQFOIpxG5G2pUQREE9G17tl7ZlGilGFI8bNmMGlLAOE",
+      "searchResults": [
+        {
+          "title": "당근신화",
+          "appId": 6760818415
+        }
+      ],
+      "addedAt": "2026-11-28T21:02:14.952Z"
+    },
+    {
+      "title": "Yarn Sort Craze!",
+      "status": "single",
+      "appIds": {
+        "android": "puzzle.yarn.sort.craze"
+      },
+      "developer": "kiwilab",
+      "icon": "https://play-lh.googleusercontent.com/JbRTlZXakcfZFqT0dk6EbBs5O6HneROB_PbvIiXQrqtUY1CYiHAwBwjQpfw9i62xR9mOJal9li3QrPFQ9_Os5iQ",
+      "searchResults": [
+        {
+          "title": "Wool Craze - 3D 트레드 뜨개질 게임마스터",
+          "appId": 6744317674
+        },
+        {
+          "title": "털실 마스터 - 마법의 정렬 버스주차퍼즐게임",
+          "appId": 6743385713
+        },
+        {
+          "title": "Screw Tap Jam™ - 3D풀기 나사 퍼즐 게임",
+          "appId": 6670189511
+        }
+      ],
+      "addedAt": "2026-11-28T21:02:15.408Z"
+    },
+    {
+      "title": "我的後宮物語果然有問題",
+      "status": "single",
+      "appIds": {
+        "android": "com.card.jstwgp"
+      },
+      "developer": "SPIRIT FOX NETWORK TECHNOLOGY CO.,LIMITED",
+      "icon": "https://play-lh.googleusercontent.com/8xKKCW2f8MGBhBfAt4bEbiajXA_qZkF7fHQzrrTFc37AZpJW9_z8B4N-etoLAFy3A25luE2K-KI66xdRxNH-EA",
+      "searchResults": [],
+      "addedAt": "2026-11-28T21:02:15.828Z"
     }
   ],
   "approved": [

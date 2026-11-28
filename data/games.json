@@ -168298,14 +168298,16 @@
     },
     "Shoot the Box: Gun Game": {
       "appIds": {
-        "ios": 1512581755
+        "ios": 1512581755,
+        "android": "com.SixtyFiveProductions.ShootTheBox"
       },
       "aliases": [],
       "developer": "Bruh Games Ltd",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d2/97/83/d297837b-9a6f-7c0e-bc02-0f2c7d0ee6c5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "slug": "shoot-the-box-gun-game",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ko": "Shoot the Box: Gun Game",
@@ -168486,8 +168488,63 @@
       "names": {
         "zh-cn": "寻物消不停 - 疯狂的整理师游戏，找到隐藏的物品"
       }
+    },
+    "당근신화": {
+      "appIds": {
+        "android": "com.BoyhoodGames.CarroyMyth",
+        "ios": 6760818415
+      },
+      "aliases": [
+        "당근 신화"
+      ],
+      "developer": "Boyhoodgames",
+      "icon": "https://play-lh.googleusercontent.com/vAPhF0rpNDC4ZWO3978DVvlulLtr9DFcWztJK6NsmwoEvQFOIpxG5G2pUQREE9G17tl7ZlGilGFI8bNmMGlLAOE",
+      "slug": "당근신화",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "names": {
+        "ko": "당근 신화",
+        "en": "당근신화",
+        "ja": "당근신화"
+      }
+    },
+    "Yarn Sort Craze!": {
+      "appIds": {
+        "android": "puzzle.yarn.sort.craze"
+      },
+      "aliases": [],
+      "developer": "kiwilab",
+      "icon": "https://play-lh.googleusercontent.com/JbRTlZXakcfZFqT0dk6EbBs5O6HneROB_PbvIiXQrqtUY1CYiHAwBwjQpfw9i62xR9mOJal9li3QrPFQ9_Os5iQ",
+      "slug": "yarn-sort-craze",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Yarn Sort Craze!",
+        "en": "Yarn Sort Craze!",
+        "ja": "Yarn Sort Craze!",
+        "zh-tw": "Yarn Sort Craze!"
+      }
+    },
+    "我的後宮物語果然有問題": {
+      "appIds": {
+        "android": "com.card.jstwgp"
+      },
+      "aliases": [],
+      "developer": "SPIRIT FOX NETWORK TECHNOLOGY CO.,LIMITED",
+      "icon": "https://play-lh.googleusercontent.com/8xKKCW2f8MGBhBfAt4bEbiajXA_qZkF7fHQzrrTFc37AZpJW9_z8B4N-etoLAFy3A25luE2K-KI66xdRxNH-EA",
+      "slug": "",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "我的後宮物語果然有問題",
+        "zh-tw": "我的後宮物語果然有問題"
+      }
     }
   },
   "lastUpdated": "2026-11-29",
-  "totalGames": 9322
+  "totalGames": 9325
 }
