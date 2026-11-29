@@ -168627,8 +168627,50 @@
       "legacySlugs": [
         "cube-solver-큐브-맞추기-3x3-해법"
       ]
+    },
+    "마이 키캡 — 힐링 클리커": {
+      "appIds": {
+        "android": "com.playstrom.keycap"
+      },
+      "aliases": [],
+      "developer": "SayGames Ltd",
+      "icon": "https://play-lh.googleusercontent.com/5lCMnDVbSAa3J46w9bLts9nC6vJJ0M8M_gTjFG5IWzRzKXbp0n2vkHws4BxOdMmPQT4jor8R00M6ilQ6bahldw",
+      "slug": "my-keycap-asmr-clicker",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "마이 키캡 — 힐링 클리커",
+        "en": "My KeyCap — ASMR Clicker",
+        "ja": "マイキーキャップ — 癒しのクリッカーゲーム",
+        "zh-tw": "My KeyCap — ASMR Clicker"
+      },
+      "legacySlugs": [
+        "마이-키캡-힐링-클리커"
+      ]
+    },
+    "백칸원정대": {
+      "appIds": {
+        "ios": 6823549392
+      },
+      "aliases": [],
+      "developer": "Jelly Saurus Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/f9/2c/14f92c68-2339-12db-a148-f104ad8c31ed/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "road-to-100",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "백칸원정대",
+        "en": "Road to 100",
+        "ja": "百マス遠征隊",
+        "zh-tw": "百格遠征隊"
+      },
+      "legacySlugs": [
+        "백칸원정대"
+      ]
     }
   },
   "lastUpdated": "2026-11-29",
-  "totalGames": 9329
+  "totalGames": 9331
 }
