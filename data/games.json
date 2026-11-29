@@ -155604,6 +155604,7 @@
       "names": {
         "ko": "드래곤 나이트 키우기",
         "en": "Dragon Knight: Idle RPG",
+        "ja": "ドラゴンナイト育成：放置系RPG",
         "zh-tw": "龍騎士養成：放置型RPG"
       },
       "legacySlugs": [
@@ -168731,8 +168732,28 @@
       "names": {
         "en": "Sakura Arms ~Radiant Duels~"
       }
+    },
+    "ふえろチーズ！": {
+      "appIds": {
+        "android": "jp.co.noelith.game.cheese",
+        "ios": 6752629952
+      },
+      "aliases": [],
+      "developer": "Noelith,Inc.",
+      "icon": "https://play-lh.googleusercontent.com/O11RcgV3oKzHbxOweotaaxkDSku_FB7crenf-XJQ7WD2xs3pm1bfc5GQEwbaYdy0O5oaQFT4hPGCEKO-dRdv",
+      "slug": "",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "names": {
+        "ko": "ふえろチーズ！",
+        "en": "ふえろチーズ！",
+        "ja": "ふえろチーズ！",
+        "zh-tw": "ふえろチーズ！"
+      }
     }
   },
   "lastUpdated": "2026-11-30",
-  "totalGames": 9334
+  "totalGames": 9335
 }

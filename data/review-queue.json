@@ -54879,6 +54879,23 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/97/9b/ed979bb4-7281-32a8-98ba-6d9103c0b9a4/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-11-29T13:01:52.285Z"
+    },
+    {
+      "title": "ふえろチーズ！",
+      "status": "matched",
+      "appIds": {
+        "android": "jp.co.noelith.game.cheese",
+        "ios": 6752629952
+      },
+      "developer": "Noelith,Inc.",
+      "icon": "https://play-lh.googleusercontent.com/O11RcgV3oKzHbxOweotaaxkDSku_FB7crenf-XJQ7WD2xs3pm1bfc5GQEwbaYdy0O5oaQFT4hPGCEKO-dRdv",
+      "searchResults": [
+        {
+          "title": "ふえろチーズ！",
+          "appId": 6752629952
+        }
+      ],
+      "addedAt": "2026-11-29T21:01:48.394Z"
     }
   ],
   "approved": [
