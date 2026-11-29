@@ -167641,14 +167641,18 @@
     },
     "Cozy Repair: 수리 시뮬 & ASMR": {
       "appIds": {
-        "android": "com.fc.electronic.repair.shop.simulator"
+        "android": "com.fc.electronic.repair.shop.simulator",
+        "ios": 6832409156
       },
-      "aliases": [],
+      "aliases": [
+        "Cozy Repair"
+      ],
       "developer": "Think Different FC.",
       "icon": "https://play-lh.googleusercontent.com/2gQvTkOPfCINt7Cd9z-HCehT5qjAmQMtMxrKamWuVg3Ls0hcZ2sg8yCf1V7Mz1uEM78XOHhVC85CELg4rpOiCA",
       "slug": "cozy-repair",
       "platforms": [
-        "android"
+        "android",
+        "ios"
       ],
       "names": {
         "ko": "Cozy Repair: 수리 시뮬 & ASMR",
@@ -167657,7 +167661,8 @@
         "zh-tw": "舒適修理：療癒維修模擬 ASMR"
       },
       "legacySlugs": [
-        "cozy-repair-수리-시뮬-asmr"
+        "cozy-repair-수리-시뮬-asmr",
+        "cozy-repair-cone-limited"
       ]
     },
     "Tom Clancy’s The Division 2 – Spearfall Supply Drop": {
@@ -168692,8 +168697,27 @@
         "ko": "天生無靈根？我靠砍一刀橫推仙界",
         "zh-tw": "天生無靈根？我靠砍一刀橫推仙界"
       }
+    },
+    "Meowcappella: Cat Rhythm Game": {
+      "appIds": {
+        "ios": 6837889021
+      },
+      "aliases": [],
+      "developer": "Jingtong Hu",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/97/9b/ed979bb4-7281-32a8-98ba-6d9103c0b9a4/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "slug": "meowcappella-cat-rhythm-game",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Meowcappella: Cat Rhythm Game",
+        "en": "Meowcappella: Cat Rhythm Game",
+        "ja": "Meowcappella: Cat Rhythm Game",
+        "zh-cn": "喵卡贝拉-猫咪合唱音游",
+        "zh-tw": "Meowcappella: Cat Rhythm Game"
+      }
     }
   },
   "lastUpdated": "2026-11-29",
-  "totalGames": 9332
+  "totalGames": 9333
 }
