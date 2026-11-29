@@ -1,13 +1,17 @@
 {
-  "updatedAt": "2026-11-28T13:02:00.790Z",
+  "updatedAt": "2026-11-29T17:02:06.516Z",
   "period": "30days",
   "games": [
     {
       "slug": "pirate-legends-idle-rpg",
-      "views": 8
+      "views": 9
     },
     {
       "slug": "epic-seven-smilegate-holdings",
+      "views": 8
+    },
+    {
+      "slug": "cell-survivor-shoot-defense",
       "views": 7
     },
     {
@@ -27,7 +31,7 @@
       "views": 6
     },
     {
-      "slug": "cell-survivor-shoot-defense",
+      "slug": "tanghulu-master-mukbang-asmr",
       "views": 6
     },
     {
@@ -35,12 +39,20 @@
       "views": 6
     },
     {
-      "slug": "피망-포커-카지노-로얄-홀덤-7포커-바둑이",
+      "slug": "한게임-로얄홀덤",
       "views": 6
     },
     {
-      "slug": "한게임-로얄홀덤",
-      "views": 6
+      "slug": "3d-driving-class",
+      "views": 5
+    },
+    {
+      "slug": "barotrauma",
+      "views": 5
+    },
+    {
+      "slug": "hero-siege",
+      "views": 5
     },
     {
       "slug": "lordrush",
@@ -51,11 +63,7 @@
       "views": 5
     },
     {
-      "slug": "monster-hunter-outlanders",
-      "views": 5
-    },
-    {
-      "slug": "palworld",
+      "slug": "skate",
       "views": 5
     },
     {
@@ -63,19 +71,11 @@
       "views": 5
     },
     {
-      "slug": "tanghulu-master-mukbang-asmr",
-      "views": 5
-    },
-    {
       "slug": "블루-프로토콜-스타-레조넌스",
       "views": 5
     },
     {
-      "slug": "쿠키런-킹덤",
-      "views": 5
-    },
-    {
-      "slug": "탈출-게임-암스테르담",
+      "slug": "산너머-도원마을",
       "views": 5
     }
   ]

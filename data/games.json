@@ -168716,8 +168716,23 @@
         "zh-cn": "喵卡贝拉-猫咪合唱音游",
         "zh-tw": "Meowcappella: Cat Rhythm Game"
       }
+    },
+    "Sakura Arms ~Radiant Duels~": {
+      "appIds": {
+        "steam": "3446770"
+      },
+      "aliases": [],
+      "developer": "BakaFire Party",
+      "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3446770/d7f736d8c5cbf37368315db4f97cc296c4d23c84/capsule_231x87.jpg?t=1795967518",
+      "slug": "sakura-arms-radiant-duels",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Sakura Arms ~Radiant Duels~"
+      }
     }
   },
-  "lastUpdated": "2026-11-29",
-  "totalGames": 9333
+  "lastUpdated": "2026-11-30",
+  "totalGames": 9334
 }
