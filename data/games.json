@@ -165457,21 +165457,28 @@
     },
     "Happy Tidy Room": {
       "appIds": {
-        "android": "puzzle.happy.tidy.room"
+        "android": "puzzle.happy.tidy.room",
+        "ios": 6833767677
       },
-      "aliases": [],
+      "aliases": [
+        "Little Tidy Home"
+      ],
       "developer": "Lumos Play",
       "icon": "https://play-lh.googleusercontent.com/vQ7PcHMVm4P2z4syYTn942g-XJ4zKOtjnOtobKjKIhRbUhgL3MZ-xY7RKeA8izpQ-NVhzatj_HFUxLpNQ0fS",
       "slug": "happy-tidy-room",
       "platforms": [
-        "android"
+        "android",
+        "ios"
       ],
       "names": {
         "ko": "Happy Tidy Room",
         "en": "Happy Tidy Room",
         "ja": "Happy Tidy Room",
         "zh-tw": "Happy Tidy Room"
-      }
+      },
+      "legacySlugs": [
+        "little-tidy-home"
+      ]
     },
     "迷失": {
       "appIds": {
@@ -168669,8 +168676,24 @@
       "legacySlugs": [
         "백칸원정대"
       ]
+    },
+    "天生無靈根？我靠砍一刀橫推仙界": {
+      "appIds": {
+        "android": "com.fox.mjbgp"
+      },
+      "aliases": [],
+      "developer": "PLAY CAT NETWORK TECHNOLOGY CO., LIMITED",
+      "icon": "https://play-lh.googleusercontent.com/tEXEphlmk_-_Nv9JAUvnqQ4IM78F1RlRHFFDaFi7A9ii1JjvbJl128yCB1_D8BGx3CTxdponUV-0YlDNqZbNF6I",
+      "slug": "",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "天生無靈根？我靠砍一刀橫推仙界",
+        "zh-tw": "天生無靈根？我靠砍一刀橫推仙界"
+      }
     }
   },
   "lastUpdated": "2026-11-29",
-  "totalGames": 9331
+  "totalGames": 9332
 }
