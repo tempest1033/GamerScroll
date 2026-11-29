@@ -54710,6 +54710,96 @@
       "icon": "https://play-lh.googleusercontent.com/8xKKCW2f8MGBhBfAt4bEbiajXA_qZkF7fHQzrrTFc37AZpJW9_z8B4N-etoLAFy3A25luE2K-KI66xdRxNH-EA",
       "searchResults": [],
       "addedAt": "2026-11-28T21:02:15.828Z"
+    },
+    {
+      "title": "シノビNEXUS ―閃乱カグラ― (シノネク)",
+      "status": "matched",
+      "appIds": {
+        "ios_jp": 6569243522,
+        "android": "jp.hpgames.Nexus",
+        "ios": 6569243522
+      },
+      "developer": "HONEY PARADE GAMES Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/27/ff/eb27ff41-ea9d-17b9-03c3-c7ade2ac0811/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [
+        {
+          "title": "シノビNEXUS ―閃乱カグラ― (シノネク)",
+          "appId": 6569243522
+        }
+      ],
+      "addedAt": "2026-11-29T01:01:59.116Z"
+    },
+    {
+      "title": "버스 트래픽 잼: 루프 피버",
+      "status": "single",
+      "appIds": {
+        "android": "com.nimblemind.bus.traffic.games"
+      },
+      "developer": "NimbleMind Network Inc.",
+      "icon": "https://play-lh.googleusercontent.com/66Ki9_fTb9UfUuqsdgcEVfD8C5G4Hh5mfsRBceClnFLnTzkFvTxYfltIzZsYKn96ZkISO9eZafSBnwACzakltQ",
+      "searchResults": [
+        {
+          "title": "Car Jam - 주차의 달인 버스게임 트래픽 피버",
+          "appId": 6505095234
+        },
+        {
+          "title": "털실 마스터 - 마법의 정렬 버스주차퍼즐게임",
+          "appId": 6743385713
+        },
+        {
+          "title": "Car Jam Loop: 버스가주차 탈출 자동차  퍼즐",
+          "appId": 6783277968
+        }
+      ],
+      "addedAt": "2026-11-29T01:01:59.678Z"
+    },
+    {
+      "title": "Drop Solitaire - 카드 퍼즐",
+      "status": "single",
+      "appIds": {
+        "android": "com.nimblemind.drop.solitaire.jigsaw"
+      },
+      "developer": "NimbleMind Network Inc.",
+      "icon": "https://play-lh.googleusercontent.com/A01ufRE7ZOvV7X1VI739HQ2P_p-W8j-jRTJKo0ioSDOCfdu9eRHo0v7z5iEUza8Ajj1QXZtpmzTwd8hAZUXb",
+      "searchResults": [
+        {
+          "title": "Disney Solitaire 디즈니 솔리테어",
+          "appId": 6475757306
+        },
+        {
+          "title": "솔리테어 크루즈: 두뇌 트레이닝 용 퍼즐 카드 게임",
+          "appId": 1500251668
+        },
+        {
+          "title": "단어 솔리테어: 카드 퍼즐게임",
+          "appId": 6748950306
+        }
+      ],
+      "addedAt": "2026-11-29T01:02:00.298Z"
+    },
+    {
+      "title": "Cube Solver: 큐브 맞추기 & 3x3 해법",
+      "status": "single",
+      "appIds": {
+        "android": "com.jeffprod.cubesolver"
+      },
+      "developer": "LOLAGRE",
+      "icon": "https://play-lh.googleusercontent.com/LgVoi5xD9WDswkXhpBXd85Ad1SE_e98uH2LYvOC2e6ls5T4yusM23VRs4gJcqJo70dg7LkG03WvqvyNSjWXdkw",
+      "searchResults": [
+        {
+          "title": "큐브 맞추기, 큐브 솔버: 카메라로 찍으면 맞춰주는 앱",
+          "appId": 6764661183
+        },
+        {
+          "title": "Cubofix: 큐브 맞추기 & 타이머",
+          "appId": 6822341064
+        },
+        {
+          "title": "SpinCube: 큐브 맞추기 & 타이머",
+          "appId": 6801983902
+        }
+      ],
+      "addedAt": "2026-11-29T01:02:01.825Z"
     }
   ],
   "approved": [

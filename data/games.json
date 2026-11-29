@@ -168420,16 +168420,22 @@
     },
     "シノビNEXUS ―閃乱カグラ― (シノネク)": {
       "appIds": {
-        "ios_jp": 6569243522
+        "ios_jp": 6569243522,
+        "android": "jp.hpgames.Nexus",
+        "ios": 6569243522
       },
-      "aliases": [],
+      "aliases": [
+        "シノビNEXUS ー閃乱カグラー (シノネク)"
+      ],
       "developer": "HONEY PARADE GAMES Inc.",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/27/ff/eb27ff41-ea9d-17b9-03c3-c7ade2ac0811/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "slug": "シノビnexus-閃乱カグラ-シノネク",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
+        "ko": "シノビNEXUS ー閃乱カグラー (シノネク)",
         "ja": "シノビNEXUS ―閃乱カグラ― (シノネク)"
       }
     },
@@ -168543,8 +168549,86 @@
         "ko": "我的後宮物語果然有問題",
         "zh-tw": "我的後宮物語果然有問題"
       }
+    },
+    "武侠大明星-割草闯江湖": {
+      "appIds": {
+        "ios_cn": "6476966808"
+      },
+      "aliases": [],
+      "developer": "Hainan Dragon Egg Technology Co., Ltd.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/61/8e/43/618e43cb-f2f6-5b04-c7e4-8b6ac9815dba/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+      "slug": "武侠大明星-割草闯江湖",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-cn": "武侠大明星-割草闯江湖"
+      }
+    },
+    "버스 트래픽 잼: 루프 피버": {
+      "appIds": {
+        "android": "com.nimblemind.bus.traffic.games"
+      },
+      "aliases": [],
+      "developer": "NimbleMind Network Inc.",
+      "icon": "https://play-lh.googleusercontent.com/66Ki9_fTb9UfUuqsdgcEVfD8C5G4Hh5mfsRBceClnFLnTzkFvTxYfltIzZsYKn96ZkISO9eZafSBnwACzakltQ",
+      "slug": "bus-traffic-jam-loop-fever",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "버스 트래픽 잼: 루프 피버",
+        "en": "Bus Traffic Jam: Loop Fever",
+        "ja": "バス渋滞パズル：ループフィーバー",
+        "zh-tw": "巴士塞車：環線狂熱"
+      },
+      "legacySlugs": [
+        "버스-트래픽-잼-루프-피버"
+      ]
+    },
+    "Drop Solitaire - 카드 퍼즐": {
+      "appIds": {
+        "android": "com.nimblemind.drop.solitaire.jigsaw"
+      },
+      "aliases": [],
+      "developer": "NimbleMind Network Inc.",
+      "icon": "https://play-lh.googleusercontent.com/A01ufRE7ZOvV7X1VI739HQ2P_p-W8j-jRTJKo0ioSDOCfdu9eRHo0v7z5iEUza8Ajj1QXZtpmzTwd8hAZUXb",
+      "slug": "drop-solitaire-jigsaw-games",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Drop Solitaire - 카드 퍼즐",
+        "en": "Drop Solitaire - Jigsaw Games",
+        "ja": "Drop Solitaire - カードパズル",
+        "zh-tw": "Drop Solitaire - 休閒卡牌拼圖"
+      },
+      "legacySlugs": [
+        "drop-solitaire-카드-퍼즐"
+      ]
+    },
+    "Cube Solver: 큐브 맞추기 & 3x3 해법": {
+      "appIds": {
+        "android": "com.jeffprod.cubesolver"
+      },
+      "aliases": [],
+      "developer": "LOLAGRE",
+      "icon": "https://play-lh.googleusercontent.com/LgVoi5xD9WDswkXhpBXd85Ad1SE_e98uH2LYvOC2e6ls5T4yusM23VRs4gJcqJo70dg7LkG03WvqvyNSjWXdkw",
+      "slug": "cube-solver-lolagre",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Cube Solver: 큐브 맞추기 & 3x3 해법",
+        "en": "Cube Solver",
+        "ja": "Cube Solver: マジックキューブ 3x3 解法",
+        "zh-tw": "Cube Solver"
+      },
+      "legacySlugs": [
+        "cube-solver-큐브-맞추기-3x3-해법"
+      ]
     }
   },
   "lastUpdated": "2026-11-29",
-  "totalGames": 9325
+  "totalGames": 9329
 }
