@@ -18,6 +18,7 @@ module.exports = function createEditionRenderer(code) {
       layout.setCssFilename('/styles-core.css');
       layout.setCssAssetVersion(meta.cssVersion);
       layout.setRuntimeAssetVersion((meta.editions[code] && meta.editions[code].runtime) || 'v1');
+      layout.setSearchIndexVersion((meta.editions[code] && meta.editions[code].search) || '');
       return generateGamePage(game, meta);
     },
   };

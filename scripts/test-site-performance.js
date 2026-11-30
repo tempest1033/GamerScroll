@@ -34,7 +34,7 @@ async function main() {
     assets.set(`/styles-${name}.css`, result.outputFiles[0].text);
   }
   assets.set('/assets/layout-core.js', buildLayoutCoreBundle());
-  assets.set('/assets/layout-runtime.js', buildLayoutRuntimeBundle({ searchIndexVersion: 'test' }));
+  assets.set('/assets/layout-runtime.js', buildLayoutRuntimeBundle());
   assets.set('/service-worker.js', buildServiceWorker({ version: 'gamerscroll-perf-test', precache: [] }));
   const counts = new Map();
   const index = Object.entries(games).map(([name, data]) => ({ name, ...data }));

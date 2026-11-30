@@ -179,7 +179,7 @@ const searchBarHtml = (pagePath, alternateEditions) => `
 	  const RECENT_STORAGE_KEY = 'gamerscroll_recent_searches';
 	  const MAX_RECENT = 8;
 	  const SEARCH_INDEX_URL = '${searchIndexPath()}';
-	  const SEARCH_INDEX_CACHE_KEY = 'gamerscroll_search_index_v1';
+	  const SEARCH_INDEX_CACHE_KEY = 'gs_si_' + (document.documentElement.getAttribute('data-si') || 'v1');
 	  let gamesData = [];
 	  let gamesDataLoaded = false;
 	  let gamesDataPromise = null;
@@ -2708,16 +2708,16 @@ function buildLayoutCoreBundle() {
   return minifyRuntimeBundle(localizeHtml(`${unwrapScriptTag(lazyCardHydrationScript)}\n`), 'layout-core');
 }
 
+// The bundle carries no build data: its URL version changes only with its code or strings, so crawlers and browsers
+// keep the cached file across data deploys. The search index version reaches it through <html data-si>.
 function buildLayoutRuntimeBundle(options = {}) {
-  const searchIndexVersion = String(options.searchIndexVersion || globalSearchIndexVersion || 'v1');
-  const searchCacheKey = `gs_si_${searchIndexVersion}`;
   const scripts = [
     options.localPreview ? '' : navigationPrefetchScript,
     footerModalScript,
     options.localPreview ? '' : adLazyLoadScript,
     imageFallbackScript,
     fontAndEmojiScript,
-    options.localPreview ? '' : searchBarScript.replace(/gamerscroll_search_index_v1/g, searchCacheKey),
+    options.localPreview ? '' : searchBarScript,
     swipeScript,
     mobileScrollHideScript,
     mobileSidePanelScript,
@@ -2928,7 +2928,7 @@ function wrapWithLayout(content, options = {}) {
   const steamImageHost = (pageSource.match(/https:\/\/([a-z]+\.[a-z]+\.steamstatic\.com)\//) || [])[1];
 
   const html = `<!DOCTYPE html>
-<html lang="${currentEdition().htmlLang}">
+<html lang="${currentEdition().htmlLang}" data-si="${globalSearchIndexVersion || 'v1'}">
 <head>
   ${generateHead({ title, brand, description, keywords, canonical, pageData, articleSchema, articleSection: resolvedArticleSection, noindex, alternateEditions, breadcrumbs, softwareSchema, jsonLd, ogImage, ogImageWidth, ogImageHeight, cssFilename, cssFilenames: resolvedCssFiles, preloadImage: lcpPreloadImage, usesWsrv: /wsrv\.nl/.test(pageSource), steamImageHost })}
 </head>

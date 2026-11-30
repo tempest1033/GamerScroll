@@ -200,7 +200,7 @@ function buildEditions(ctx) {
     m.layout.setCssAssetVersion(ctx.cssVersion);
     if (searchVersion) m.layout.setSearchIndexVersion(searchVersion);
     const coreBundle = m.layout.buildLayoutCoreBundle();
-    const runtimeBundle = m.layout.buildLayoutRuntimeBundle({ searchIndexVersion: searchVersion });
+    const runtimeBundle = m.layout.buildLayoutRuntimeBundle();
     const assetVersion = md5(coreBundle + runtimeBundle).slice(0, 8);
     m.layout.setRuntimeAssetVersion(assetVersion);
     for (const baseDir of [path.join(ROOT, 'assets'), path.join(docsDir, 'assets')]) {

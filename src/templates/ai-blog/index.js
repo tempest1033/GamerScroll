@@ -165,7 +165,7 @@ function generateFooter(lang = 'en') {
   const sep = '<span class="site-footer-sep" aria-hidden="true">|</span>';
   return `
   <footer class="site-footer">
-    <span>© ${new Date().getFullYear()} AIScroll</span>${sep}<a href="${aboutHref(lang)}">${t.about}</a>${sep}<a href="${pathForLang('/privacy/', lang)}">${t.privacy}</a>
+    <span>© ${new Date().getFullYear()} AIScroll</span>${sep}<a href="${aboutHref(lang)}">${t.about}</a>${sep}<a href="${pathForLang('/privacy/', lang)}">${t.privacy}</a>${sep}<a href="https://gamerscroll.com/${lang === 'ko' ? 'ko/' : ''}">${lang === 'ko' ? '게이머스크롤' : 'GamerScroll'}</a>
   </footer>`;
 }
 
