@@ -34,7 +34,7 @@ body.page-home {
 /* 첫 화면: 제목은 한 줄로 가볍게, 기준일을 붙여 데이터가 바로 시작되게 한다 (2026-09-09). */
 .rk-home .rk-home-heading { display: block; padding: 12px 0 20px; margin: 0; }
 .rk-home .rk-home-hero-copy { width: 100%; }
-.rk-home .rk-home-heading h1 { font-size: 30px; font-weight: 650; letter-spacing: -.045em; line-height: 1.3; }
+.rk-home .rk-home-heading h1 { font-size: 30px; font-weight: 650; letter-spacing: -.045em; line-height: 1.25; }
 .rk-home .rk-home-heading h1 span { color: #86868b; }
 .rk-home .rk-home-heading p { margin-top: 8px; color: var(--text-muted); font-size: 13px; line-height: 1.65; }
 .rk-home .rk-home-heading p time { color: var(--text); font-weight: 500; font-variant-numeric: tabular-nums; }
@@ -173,7 +173,7 @@ body.page-home {
   .page-home > .search-container .search-btn { background: transparent; color: var(--text-muted); }
   .page-home .nav { background: #fff !important; border-bottom: 1px solid var(--border-subtle); }
   .rk-home .rk-home-heading { padding: 8px 0 20px; }
-  .rk-home .rk-home-heading h1 { font-size: 26px; line-height: 1.3; letter-spacing: -.045em; }
+  .rk-home .rk-home-heading h1 { font-size: 24px; line-height: 1.25; letter-spacing: -.045em; }
   .rk-home .rk-home-heading p { margin-top: 8px; font-size: 12px; }
   .rk-home .rk-market-heading { margin-bottom: 18px; gap: 12px; }
   .rk-home .rk-market-heading h2 { font-size: 24px; }

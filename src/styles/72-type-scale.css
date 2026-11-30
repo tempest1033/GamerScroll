@@ -5,12 +5,12 @@
    크기   11 caption(캡션·태그)   12 meta(보조·라벨)      13 ui(목록 보조·필·주석)
           14 body-sm(표·목록명)   15 body(설명문·소개)    17 article(기사 본문)
           18 card-title           20 list-title           24 h2(허브·상세 섹션)
-          26 h2-home/article      32 h1-detail·KPI 숫자   36 h1(허브)
+          26 h2-home/article      30 h1(허브)             32 h1-detail·KPI 숫자
    굵기   400 본문   500 라벨·목록명   600 제목·강조   700 h1·숫자·볼드
    ======================================================================== */
 :root {
   --fs-caption: 11px; --fs-meta: 12px; --fs-ui: 13px; --fs-body-sm: 14px; --fs-body: 15px; --fs-article: 17px;
-  --fs-card-title: 18px; --fs-list-title: 20px; --fs-h2: 24px; --fs-h2-lg: 26px; --fs-h1-detail: 32px; --fs-h1: 36px;
+  --fs-card-title: 18px; --fs-list-title: 20px; --fs-h2: 24px; --fs-h2-lg: 26px; --fs-h1: 30px; --fs-h1-detail: 32px;
   --fw-regular: 400; --fw-medium: 500; --fw-semibold: 600; --fw-bold: 700;
 }
 
@@ -21,8 +21,8 @@ body:not(.page-home) .site-container .rk h1,
 body.page-games .games-hub-intro h1,
 body.page-game #game .game-hero-title,
 body .site-container .blog-title { font-weight: var(--fw-bold); }
-/* 홈 h1: 30 → 32 (스케일 값) */
-.page-home .rk-home .rk-home-heading h1 { font-size: var(--fs-h1-detail); }
+/* 홈 h1: 허브 h1(30px)과 통일 */
+.page-home .rk-home .rk-home-heading h1 { font-size: var(--fs-h1); }
 /* 목록·표의 게임명: 550/650 → 500 */
 body .site-container .rk .rk-list .nm > a,
 body .site-container .rk .rk-list .nm > span:first-child,
@@ -102,7 +102,7 @@ body.page-reports .site-container .rk .rk-news-layout .rk-news-lead h2.t { font-
   body .site-container #steam .rk-steam-summary .v,
   body.page-game #game .rk-game > .rk-stats .rk-stat .v,
   body:not(.page-home) .site-container .rk .rk-stat .v { font-size: var(--fs-h2); }
-  .page-home .rk-home .rk-home-heading h1 { font-size: var(--fs-h2-lg); }
+  .page-home .rk-home .rk-home-heading h1 { font-size: var(--fs-h2); }
   .page-home .rk-home .rk-preview-title h2 { font-size: var(--fs-card-title); }
   .page-home .rk-home .rk-preview-kpis b { font-size: var(--fs-list-title); }
   body .site-container .rk .rk-grid2 .rk-card h2,

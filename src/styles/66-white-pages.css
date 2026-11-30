@@ -1,6 +1,6 @@
 /* 홈에서 확정한 화이트 테마를 순위·게임·리포트·본문에 확장한다. */
 body:not(.page-home) .rk { --rk-accent-bg: #f0f6ff; --rk-line: var(--line); --rk-up: var(--data-up); --rk-down: var(--accent); --rk-new: var(--data-new); }
-body:not(.page-home) .rk h1 { font-size: 36px; line-height: 1.25; font-weight: 650; letter-spacing: -.045em; }
+body:not(.page-home) .rk h1 { font-size: 30px; line-height: 1.25; font-weight: 650; letter-spacing: -.045em; }
 body:not(.page-home) .rk .rk-head { margin: 12px 0 28px; }
 body:not(.page-home) .rk .rk-subnav { gap: 26px; margin-top: 24px; }
 body:not(.page-home) .rk .rk-subnav a { font-size: 14px; font-weight: 500; color: var(--text-muted); }
@@ -78,7 +78,7 @@ body .site-container #steam .rk-list .num b { font-size: 13px; font-weight: 500;
   body .site-container #steam .rk-steam-game-card .s strong { font-size: 14px; }
 }
 .page-games .games-hub-intro { margin: 12px 0 36px; gap: 28px; }
-.page-games .games-hub-intro h1 { font-size: 36px; font-weight: 650; line-height: 1.25; }
+.page-games .games-hub-intro h1 { font-size: 30px; font-weight: 650; line-height: 1.25; letter-spacing: -.045em; }
 .page-games .games-hub-intro p { font-size: 13px; }
 .page-games .games-hub-section-title { font-size: 24px; font-weight: 600; letter-spacing: -.035em; margin-top: 36px; }
 .page-games .games-hub-popular-card,
@@ -169,7 +169,7 @@ body:not(.page-home) .rk .rk-gold { color: var(--text); font-weight: 700; }
   .site-container .article-layout { grid-template-columns: minmax(0, 780px) 300px; justify-content: space-between; }
 }
 @media (max-width: 768px) {
-  body:not(.page-home) .rk h1, .page-games .games-hub-intro h1 { font-size: 26px; }
+  body:not(.page-home) .rk h1, .page-games .games-hub-intro h1 { font-size: 24px; }
   /* 목록 개발사 줄의 신작·연속 1위 태그: 좁은 열에서 행 밖으로 밀리므로 모바일은 숨김 (변동 열의 NEW 표시가 같은 정보를 준다) */
   body:not(.page-home) .rk .rk-list .nm .dv .rk-tagnew, body:not(.page-home) .rk .rk-list .nm .dv .rk-streak { display: none; }
   body:not(.page-home) .rk .rk-head { margin: 8px 0 20px; }
