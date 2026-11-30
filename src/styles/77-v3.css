@@ -57,6 +57,24 @@ body .site-container .rk .rk-pills span.one { background: var(--rk-bg2); color: 
 .rk #rk-gc-kr:checked ~ .rk-gc-kr, .rk #rk-gc-jp:checked ~ .rk-gc-jp, .rk #rk-gc-us:checked ~ .rk-gc-us, .rk #rk-gc-cn:checked ~ .rk-gc-cn, .rk #rk-gc-tw:checked ~ .rk-gc-tw { display: block; }
 .rk #rk-gc-kr:checked ~ .rk-gc-tabs label[for="rk-gc-kr"], .rk #rk-gc-jp:checked ~ .rk-gc-tabs label[for="rk-gc-jp"], .rk #rk-gc-us:checked ~ .rk-gc-tabs label[for="rk-gc-us"], .rk #rk-gc-cn:checked ~ .rk-gc-tabs label[for="rk-gc-cn"], .rk #rk-gc-tw:checked ~ .rk-gc-tabs label[for="rk-gc-tw"] { border-color: var(--rk-text); box-shadow: inset 0 0 0 1px var(--rk-text); color: var(--rk-text); }
 .rk .rk-gc-input:focus-visible ~ .rk-gc-tabs { outline: 2px solid var(--rk-text); outline-offset: 2px; border-radius: 10px; }
+/* 지난 날짜 차트(/rankings/history/): 차트 선택 + 날짜 이동 */
+.rk .rk-history-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 16px; }
+.rk .rk-history-bar select, .rk .rk-history-bar input, .rk .rk-history-bar button { height: 40px; border: 1px solid var(--rk-line); border-radius: 10px; background: var(--rk-bg, #fff); color: var(--rk-text); font: inherit; font-size: 14px; }
+.rk .rk-history-bar select { flex: 1 1 220px; min-width: 0; padding: 0 10px; }
+.rk .rk-history-bar input { padding: 0 10px; }
+.rk .rk-history-bar button { width: 40px; font-size: 20px; line-height: 1; cursor: pointer; }
+.rk .rk-history-bar button:disabled { opacity: .35; cursor: default; }
+.rk .rk-history-days { display: flex; gap: 6px; }
+.rk .rk-history .rk-note:empty { display: none; }
+.rk .rk-sub a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+/* 게임 상세: 순위 추이 차트의 기간 전환(라디오 버튼). 나라 전환(.rk-gc) 앞에 놓여 두 선택이 함께 걸린다 */
+.rk .rk-gp-input { position: absolute; opacity: 0; pointer-events: none; }
+.rk .rk-gp-tabs { display: flex; justify-content: flex-end; gap: 6px; margin-bottom: 10px; }
+.rk .rk-gp-tabs label { padding: 5px 13px; border: 1px solid var(--rk-line); border-radius: 999px; font-size: 12px; font-weight: 600; color: var(--rk-muted); cursor: pointer; }
+.rk .rk-gp-panel { display: none; }
+.rk #rk-gp-90:checked ~ .rk-gp-90, .rk #rk-gp-90:checked ~ .rk-gc .rk-gp-90, .rk #rk-gp-365:checked ~ .rk-gp-365, .rk #rk-gp-365:checked ~ .rk-gc .rk-gp-365, .rk #rk-gp-all:checked ~ .rk-gp-all, .rk #rk-gp-all:checked ~ .rk-gc .rk-gp-all { display: block; }
+.rk #rk-gp-90:checked ~ .rk-gp-tabs label[for="rk-gp-90"], .rk #rk-gp-365:checked ~ .rk-gp-tabs label[for="rk-gp-365"], .rk #rk-gp-all:checked ~ .rk-gp-tabs label[for="rk-gp-all"] { border-color: var(--rk-text); background: var(--rk-text); color: var(--rk-bg, #fff); }
+.rk .rk-gp-input:focus-visible ~ .rk-gp-tabs { outline: 2px solid var(--rk-text); outline-offset: 2px; border-radius: 999px; }
 @media (max-width: 768px) {
   .rk .rk-gc-tabs { gap: 4px; }
   .rk .rk-gc-tabs label { flex-direction: column; justify-content: center; gap: 1px; height: 50px; padding: 0 2px; font-size: 11px; }

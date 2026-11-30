@@ -142,6 +142,7 @@ function buildEditions(ctx) {
   const steamPages = steamStats && rankStats ? require('./game-data').steamPageSlugs(rankStats.games, new Set(steamStats.recordApps(14))) : new Map();
   const allGamePages = rankStats ? require('./game-pages').gamePages(rankStats, { stats: steamStats }) : null;
   const indexableSlugs = allGamePages ? Object.fromEntries(i18n.EDITIONS.map((e) => [e.code, new Set(allGamePages.filter((p) => p.editions.includes(e.code)).map((p) => p.slug))])) : null;
+  if (rankStats) require('./rank-history-data').writeRankHistory(docsDir, rankStats, new Set((allGamePages || []).map((p) => p.slug)));
   const steamDate = steamStats ? lastDate(steamStats.days) : null;
   const homeDate = [rankDate, steamDate].filter(Boolean).sort().pop() || null;
 
@@ -269,6 +270,7 @@ function buildEditions(ctx) {
       if (plan.genres.has('all')) sub('genres', hub.renderGenre('all', home)); else removeStale('genres');
       for (const category of categories) sub(`genres/${category.id}`, hub.renderGenre(category.id, home));
       sub('global', hub.renderGlobal());
+      sub('history', hub.renderHistory(), null);
       sub('about', hub.renderAbout(), '0.5', null);
       if (plan.publisherHub) sub('publishers', hub.renderPublishers(home)); else removeStale('publishers');
       const pubs = hub.publisherPages(hub.publisherIndex(S, home));

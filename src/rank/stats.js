@@ -163,13 +163,19 @@ function loadRankStats(options = {}) {
   const builtMonthsFor = (country) => builtMonths.filter((mo) => { const ms = monthStats(mo, country); return ms && ms.list.length > 0; });
   const latestMonth = fullMonths[fullMonths.length - 1] || builtMonths[builtMonths.length - 1] || months[months.length - 1];
 
-  // ---------- 시간별 아카이브 (가장 최근 날) ----------
+  // ---------- 시간별 순위 (가장 최근 날) ----------
+  // 오늘·어제는 아직 CSV(snapshots/rankings)로만 있고 압축 아카이브는 며칠 뒤에 생긴다: CSV 가 있는 날은 CSV 에서 읽는다.
+  // 선 하나를 그리려면 수집 시각이 둘은 있어야 하므로, 그날 첫 수집만 있는 동안은 전날을 보여 준다.
   let hourly = null;
   try {
     const arch = require(path.join(ROOT, 'scripts', 'lib', 'snapshot-archive.js'));
-    const archDir = path.join(ROOT, 'snapshots', 'archive');
-    const archived = fs.readdirSync(archDir).filter((f) => f.endsWith('.json.br')).sort();
-    if (archived.length) { const date = archived[archived.length - 1].slice(0, 10); hourly = { date, data: arch.readDay(date) }; }
+    const csvDays = new Set(arch.listCsvDays());
+    const readHourly = (date) => (csvDays.has(date) ? arch.buildDay(date).archive : arch.readDay(date));
+    const times = (data) => Math.max(0, ...Object.values(data.lists).map((list) => list.times.length));
+    for (const date of [...new Set([...csvDays, ...arch.listArchivedDays()])].sort().reverse()) {
+      const data = readHourly(date);
+      if (times(data) >= 2) { hourly = { date, data }; break; }
+    }
   } catch {}
   function hourlyRanks(store, country, appId) {
     if (!hourly || !appId) return null;

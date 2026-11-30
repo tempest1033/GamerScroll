@@ -15,11 +15,11 @@ const idFor = (appIds, store, country) => appIds[`${store}_${country}`] || appId
 
 // The game's app on a country's chart: the country's own slot or the base ID; a game recorded only under another
 // country's slot (one app sold in several countries) is the app of those that charts here.
-function chartIdFor(S, appIds, store, country) {
+function chartIdFor(S, appIds, store, country, seriesOf = S.seriesOf) {
   const own = idFor(appIds, store, country);
   if (own) return own;
   const others = Object.entries(appIds).filter(([key]) => key.startsWith(`${store}_`)).map(([, id]) => id);
-  return others.find((id) => S.seriesOf(country, store, id).some((r) => r != null)) || null;
+  return others.find((id) => seriesOf(country, store, id).some((r) => r != null)) || null;
 }
 
 // {o, v}: first..last charted day only, so games with a short chart history stay tiny
@@ -31,15 +31,16 @@ function trim(series) {
   return { o: first, v: series.slice(first, end) };
 }
 
-// Daily grossing-rank series per country and store ({country: {store: {o, v}}}); {} without app IDs.
-function rankSeries(S, appIds) {
+// Daily rank series per country and store ({country: {store: {o, v}}}); {} without app IDs.
+// seriesOf: S.seriesOf (grossing chart, the default) or S.freeSeriesOf (free chart).
+function rankSeries(S, appIds, seriesOf = S.seriesOf) {
   const s = {};
   if (!appIds) return s;
   for (const country of Object.keys(S.COUNTRIES)) {
     for (const store of STORES) {
-      const id = chartIdFor(S, appIds, store, country);
+      const id = chartIdFor(S, appIds, store, country, seriesOf);
       if (!id) continue;
-      const series = trim(S.seriesOf(country, store, id));
+      const series = trim(seriesOf(country, store, id));
       if (series) (s[country] = s[country] || {})[store] = series;
     }
   }
@@ -58,7 +59,7 @@ function collectRankData(S, appIds) {
       if (hourly && hourly.some((x) => x.rank != null)) (h[country] = h[country] || {})[store] = hourly.map((x) => [x.time, x.rank]);
     }
   }
-  return { s: rankSeries(S, appIds), h };
+  return { s: rankSeries(S, appIds), f: rankSeries(S, appIds, S.freeSeriesOf), h };
 }
 
 const normalizeName = (name) => name.toLowerCase().trim().replace(/\s+/g, ' ');

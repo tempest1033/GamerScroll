@@ -46,7 +46,8 @@ async function fetchIosTopApps({ chart, country, num = 200 }) {
     const lookupUrl = `https://itunes.apple.com/lookup?id=${batch.join(',')}&country=${country}&entity=software`;
 
     const lookupRes = await fetch(lookupUrl);
-    if (!lookupRes.ok) continue;
+    // Ranks are positions in the returned list: a skipped batch would publish (and record) ranks 101-200 as 1-100.
+    if (!lookupRes.ok) throw new Error(`lookup ${lookupRes.status}`);
 
     const lookupData = await lookupRes.json();
     for (const r of (lookupData.results || [])) {

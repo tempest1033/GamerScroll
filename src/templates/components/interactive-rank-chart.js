@@ -2,8 +2,7 @@
 const { t } = require('../../i18n');
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 
-function initRankChart() {
-  const root = document.currentScript.previousElementSibling;
+function initRankChart(root) {
   const data = JSON.parse(root.querySelector('[type="application/json"]').textContent);
   const svg = root.querySelector('svg');
   const tip = root.querySelector('.rk-chart-tooltip');
@@ -94,9 +93,15 @@ function initRankChart() {
   }));
 }
 
-function interactiveRankChart(svg, labels, series, x, display) {
+// defer: the chart carries no script of its own; a container that renders many charts starts them all with one
+// deferredRankChartsScript() placed after them, so the chart code is in the page once instead of once per chart.
+function interactiveRankChart(svg, labels, series, x, display, defer = false) {
   const payload = JSON.stringify({ labels, display, series, x, text: { none: t('chart.no_record'), unit: t('chart.rank_unit') } }).replace(/</g, '\\u003c');
   const accessibleSvg = svg.replace('<svg ', '<svg tabindex="0" ');
-  return `<div class="rk-interactive-chart">${accessibleSvg}<div class="rk-chart-tooltip" role="status" aria-live="polite" hidden></div><div class="rk-chart-legend">${series.map((s, i) => `<button type="button" data-chart-series="${i}" aria-pressed="true"><i style="background:${esc(s.color)}"></i>${esc(s.name)}</button>`).join('')}</div><script type="application/json">${payload}</script></div><script>(${initRankChart.toString()})();</script>`;
+  return `<div class="rk-interactive-chart"${defer ? ' data-defer' : ''}>${accessibleSvg}<div class="rk-chart-tooltip" role="status" aria-live="polite" hidden></div><div class="rk-chart-legend">${series.map((s, i) => `<button type="button" data-chart-series="${i}" aria-pressed="true"><i style="background:${esc(s.color)}"></i>${esc(s.name)}</button>`).join('')}</div><script type="application/json">${payload}</script></div>${defer ? '' : `<script>(${initRankChart.toString()})(document.currentScript.previousElementSibling);</script>`}`;
 }
-module.exports = { interactiveRankChart };
+// Starts every deferred chart of the element this script is the last child of.
+function deferredRankChartsScript() {
+  return `<script>(function(init){document.currentScript.parentElement.querySelectorAll('.rk-interactive-chart[data-defer]').forEach(function(root){init(root)})})(${initRankChart.toString()});</script>`;
+}
+module.exports = { interactiveRankChart, deferredRankChartsScript };

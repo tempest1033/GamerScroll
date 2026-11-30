@@ -37,7 +37,7 @@ function gamePages(S, steam) {
       names[code] = S.displayName(g);
       titles[code] = gameTitle(names[code], g.platforms || []);
     }
-    const editions = indexableEditionCodes({ s }, steamDays, meta);
+    const editions = indexableEditionCodes({ s, f: rankSeries(S, g.appIds, S.freeSeriesOf) }, steamDays, meta);
     pages.push({ g, slug, editions, names, titles, s, steamDays, developer: g.developer || '', appIds: g.appIds });
   }
   i18n.setEdition(current);

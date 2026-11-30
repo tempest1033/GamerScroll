@@ -240,10 +240,23 @@ function saveDailyHistorySnapshot(date, cache) {
   if (existing?.bestRanks && !data.bestRanks) {
     data.bestRanks = existing.bestRanks;
   }
+  // 이월된 차트(chartStale)는 이전 실행의 목록이다: 이 날의 기록으로 쓰지 않고, 이 날 이미 기록한 것을 그대로 둔다.
+  delete data.chartStale;
+  const stale = Object.keys(cache.chartStale || {});
+  if (stale.length) {
+    data.rankings = JSON.parse(JSON.stringify(cache.rankings));
+    data.steam = { ...cache.steam };
+    for (const key of stale) {
+      const at = chartKeyPath(key);
+      if (at.steam) data.steam[at.steam] = existing?.steam?.[at.steam] || [];
+      else data.rankings[at.cat][at.country][at.store] = existing?.rankings?.[at.cat]?.[at.country]?.[at.store] || [];
+    }
+  }
 
   fs.writeFileSync(historyFile, JSON.stringify(data), 'utf8');
   console.log(`📁 일간 히스토리 저장: ${historyFile}`);
 }
+
 
 // CSV 스냅샷에서 일 최고순위 기반 rankings 배열 생성
 function getBestRankingsFromCSV(date, country, platform) {
@@ -375,6 +388,7 @@ const {
 } = require('./src/crawlers');
 
 const { loadPopularGames, savePopularGames, shouldFetchPopularGames } = require('./src/crawlers/analytics');
+const { STEAM_CHART_FIELDS, chartKeyPath, carryForwardEmptyCharts } = require('./src/crawlers/chart-carry');
 
 function stripBom(text) {
   if (!text) return '';
@@ -522,6 +536,7 @@ async function purgeCssInDocs(docsDir) {
 
 async function main() {
   let news, community, rankings, steam, youtube, chzzk;
+  let chartStale = {};
 
   // KST 시간 계산
   const now = new Date();
@@ -584,8 +599,9 @@ async function main() {
       chzzk = existingCache.chzzk;
     }
 
+    if (existingCache) chartStale = carryForwardEmptyCharts(rankings, steam, existingCache);
     // 캐시 저장 (출시 예정 게임 수집은 2026-09-09 /upcoming/ 폐기와 함께 제거)
-    const cache = { timestamp: new Date().toISOString(), news, community, rankings, steam, youtube, chzzk };
+    const cache = { timestamp: new Date().toISOString(), news, community, rankings, steam, youtube, chzzk, chartStale };
     fs.writeFileSync(CACHE_FILE, JSON.stringify(cache), 'utf8');
     console.log('\n💾 캐시 저장 완료');
 
@@ -629,7 +645,7 @@ async function main() {
     const iosCountries = ['kr', 'jp', 'us', 'cn', 'tw'];
     iosCountries.forEach(country => {
       const data = rankings?.grossing?.[country]?.ios || [];
-      if (data.length > 0) {
+      if (data.length > 0 && !chartStale[`ios_${country}_grossing`]) {
         const rows = data.map((app, i) => ({ rank: i + 1, id: app.id || app.appId || '', title: app.title }));
         appendCsv(`${rankingsDir}/${snapshotDate}_ios_${country}_grossing.csv`, rows);
       }
@@ -639,7 +655,7 @@ async function main() {
     const aosCountries = ['kr', 'jp', 'us', 'tw'];
     aosCountries.forEach(country => {
       const data = rankings?.grossing?.[country]?.android || [];
-      if (data.length > 0) {
+      if (data.length > 0 && !chartStale[`aos_${country}_grossing`]) {
         const rows = data.map((app, i) => ({ rank: i + 1, id: app.appId || '', title: app.title }));
         appendCsv(`${rankingsDir}/${snapshotDate}_aos_${country}_grossing.csv`, rows);
       }
@@ -648,7 +664,7 @@ async function main() {
     // iOS 인기 순위 (5개국)
     iosCountries.forEach(country => {
       const data = rankings?.free?.[country]?.ios || [];
-      if (data.length > 0) {
+      if (data.length > 0 && !chartStale[`ios_${country}_free`]) {
         const rows = data.map((app, i) => ({ rank: i + 1, id: app.id || app.appId || '', title: app.title }));
         appendCsv(`${rankingsDir}/${snapshotDate}_ios_${country}_free.csv`, rows);
       }
@@ -657,20 +673,20 @@ async function main() {
     // Android 인기 순위 (4개국, 중국 제외)
     aosCountries.forEach(country => {
       const data = rankings?.free?.[country]?.android || [];
-      if (data.length > 0) {
+      if (data.length > 0 && !chartStale[`aos_${country}_free`]) {
         const rows = data.map((app, i) => ({ rank: i + 1, id: app.appId || '', title: app.title }));
         appendCsv(`${rankingsDir}/${snapshotDate}_aos_${country}_free.csv`, rows);
       }
     });
 
     // Steam 동접
-    if (steam?.mostPlayed?.length > 0) {
+    if (steam?.mostPlayed?.length > 0 && !chartStale.steam_mostplayed) {
       const rows = steam.mostPlayed.map((g, i) => ({ rank: i + 1, id: g.appid || '', title: g.name }));
       appendCsv(`${steamDir}/${snapshotDate}_mostplayed.csv`, rows);
     }
 
     // Steam 판매
-    if (steam?.topSellers?.length > 0) {
+    if (steam?.topSellers?.length > 0 && !chartStale.steam_topsellers) {
       const rows = steam.topSellers.map((g, i) => ({ rank: i + 1, id: g.appid || '', title: g.name }));
       appendCsv(`${steamDir}/${snapshotDate}_topsellers.csv`, rows);
     }
@@ -701,9 +717,10 @@ async function main() {
         if (c !== 'cn') charts.push([`aos_${c}_${cat}`, rankings?.[cat]?.[c]?.android?.length || 0]);
       }
     }
-    const missing = charts.filter(([, n]) => n === 0).map(([k]) => k);
-    const short = charts.filter(([, n]) => n > 0 && n < 200).map(([k, n]) => `${k}=${n}`);
-    if (missing.length) console.log(`::warning::부분 수집 — 빈 순위 차트 ${missing.length}/${charts.length}개 (이번 시간 스냅샷 누락): ${missing.join(', ')}`);
+    for (const key of Object.keys(STEAM_CHART_FIELDS)) charts.push([key, steam?.[STEAM_CHART_FIELDS[key]]?.length || 0]);
+    const missing = charts.filter(([k, n]) => n === 0 || chartStale[k]).map(([k]) => k);
+    const short = charts.filter(([k, n]) => n > 0 && n < (k.startsWith('steam_') ? 100 : 200)).map(([k, n]) => `${k}=${n}`);
+    if (missing.length) console.log(`::warning::부분 수집 — 빈 순위 차트 ${missing.length}/${charts.length}개 (이번 시간 스냅샷 누락, 이전 목록 유지): ${missing.join(', ')}`);
     if (short.length) console.log(`::warning::200개 미만 차트: ${short.join(', ')}`);
     if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `missing=${missing.join(' ')}\n`);
     if (process.env.GITHUB_STEP_SUMMARY) {
@@ -1004,6 +1021,14 @@ async function main() {
       fs.rmSync(`${DOCS_DIR}/${dead}`, { recursive: true, force: true });
       console.log(`  🧹 docs/${dead} 잔재 제거 (옛 시안)`);
     }
+    // 폐기한 기사 섹션(위키·매거진·리포트, AIScroll 로 옮긴 tech)의 이미지와 옛 /tech/ 페이지: 어떤 페이지도 쓰지 않는데
+    // seed 로 2,700여 개가 남아 Cloudflare Pages 파일 수 한도(20,000)를 채우고 있었다.
+    for (const dead of ['tech', ...['tech', 'issue', 'wiki', 'hotpick', 'ranking', 'insight'].map((type) => `assets/images/${type}`)]) {
+      if (fs.existsSync(`${DOCS_DIR}/${dead}`)) {
+        fs.rmSync(`${DOCS_DIR}/${dead}`, { recursive: true, force: true });
+        console.log(`  🧹 docs/${dead} 잔재 제거 (폐기 섹션)`);
+      }
+    }
     if (fs.existsSync(`${DOCS_DIR}/upcoming`)) {
       fs.rmSync(`${DOCS_DIR}/upcoming`, { recursive: true, force: true });
       console.log('  🧹 docs/upcoming 잔재 제거 (출시 게임 폐기)');
@@ -1173,6 +1198,7 @@ async function main() {
   const robotsTxt = `# GamerScroll robots.txt
 User-agent: *
 Allow: /
+Disallow: /rankings-data/
 
 # Sitemap
 Sitemap: https://gamerscroll.com/sitemap.xml

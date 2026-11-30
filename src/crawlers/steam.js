@@ -35,7 +35,7 @@ async function fetchSteamDetails(axios, appids) {
   for (const appid of appids) {
     const entry = cache[appid];
     if (entry && entry.developer && entry.ts && now - entry.ts < STEAM_DETAILS_TTL_MS) {
-      detailsMap[appid] = { developer: entry.developer, img: entry.img || '' };
+      detailsMap[appid] = { developer: entry.developer, img: entry.img || '', thumb: entry.thumb || '' };
     } else {
       staleAppids.push(appid);
     }
@@ -56,7 +56,9 @@ async function fetchSteamDetails(axios, appids) {
         if (data) {
           detailsMap[appid] = {
             developer: data.developers?.[0] || data.publishers?.[0] || '',
-            img: data.header_image || ''
+            img: data.header_image || '',
+            // 231×87 캡슐: 순위 목록의 64px 썸네일용 (header 는 460×215)
+            thumb: data.capsule_image || ''
           };
           cache[appid] = { ...detailsMap[appid], ts: now };
         }
@@ -200,14 +202,14 @@ async function fetchSteamRankings(axios, cheerio) {
     const details = detailsMap[g.appid];
     g.developer = details?.developer || '';
     if (!g.img) {
-      g.img = details?.img || PLACEHOLDER_IMG;
+      g.img = details?.thumb || details?.img || PLACEHOLDER_IMG;
     }
   });
   topSellers.forEach(g => {
     const details = detailsMap[g.appid];
     g.developer = details?.developer || '';
     if (!g.img) {
-      g.img = details?.img || PLACEHOLDER_IMG;
+      g.img = details?.thumb || details?.img || PLACEHOLDER_IMG;
     }
   });
   console.log(`  Steam 상세 정보: ${Object.keys(detailsMap).length}개 로드`);

@@ -1,0 +1,29 @@
+name: Watchdog
+
+# 수집·배포가 멈췄는지 확인한다. build.yml 은 외부 Cloudflare Worker 가 dispatch 하므로, Worker 나 그 토큰이 죽으면
+# 실행 자체가 없어 실패 알림도 오지 않는다. Cloudflare 쪽 배포 실패도 build.yml 에서는 초록으로 남는다.
+# 이 워크플로가 실패하면 GitHub 가 메일로 알린다 (수신: 아래 cron 줄을 마지막으로 고친 계정).
+# GitHub schedule 은 이 저장소에서 하루 4~8회만 생성되지만, 확인 기준이 5~12시간이라 그 정도면 충분하다.
+
+on:
+  schedule:
+    - cron: '23 */3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Check collection, deploy and live site
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: node scripts/watchdog.mjs

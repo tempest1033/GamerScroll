@@ -179,6 +179,16 @@ function generateGamePage(game, meta = { days: [], hourlyDate: '' }, preview = {
     ? `<a class="game-platform-badge game-genre-badge" href="/rankings/genres/${encodeURIComponent(id)}/">${esc(genreLabel(id))}</a>`
     : `<span class="game-platform-badge game-genre-badge">${esc(genreLabel(id))}</span>`)).join('');
 
+  // Official store pages (game.storeUrls): one link per store; of an App Store's regional pages, the edition's own
+  // country, else the storefront-neutral one.
+  const storeUrls = Array.isArray(game.storeUrls) ? game.storeUrls : [];
+  const appStoreUrls = storeUrls.filter((u) => u.startsWith('https://apps.apple.com/'));
+  const storeLinks = [
+    [t('stats.app_store'), appStoreUrls.find((u) => u.includes(`/${edition.country}/app/`)) || appStoreUrls.find((u) => u.includes('.com/app/')) || appStoreUrls[0]],
+    [t('stats.google_play'), storeUrls.find((u) => u.startsWith('https://play.google.com/'))],
+    [t('layout.steam'), storeUrls.find((u) => u.startsWith('https://store.steampowered.com/'))],
+  ].filter(([, url]) => url).map(([label, url]) => `<a class="game-platform-badge game-store-link" href="${esc(url)}" target="_blank" rel="noopener">${esc(label)} ↗</a>`).join('');
+
   // 스팀 차트 섹션 생성 (type: 'ccu' 또는 'sales')
   function generateSteamChartSection(type) {
     if (!steamHistory || steamHistory.length === 0) {
@@ -347,6 +357,7 @@ function generateGamePage(game, meta = { days: [], hourlyDate: '' }, preview = {
               ${developer ? `<div class="game-hero-developer">${developerHtml}</div>` : ''}
               ${platforms.length > 0 ? `<div class="game-hero-platforms">${platformBadges}</div>` : ''}
               ${genreBadges ? `<div class="game-hero-platforms game-hero-genres" aria-label="${esc(t('genres.genre'))}">${genreBadges}</div>` : ''}
+              ${storeLinks ? `<div class="game-hero-platforms game-hero-stores">${storeLinks}</div>` : ''}
             </div>
             ${summary && summary.hero ? summary.hero : ''}
           </div>

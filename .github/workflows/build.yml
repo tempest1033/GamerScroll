@@ -148,15 +148,6 @@ jobs:
 
       # 번역 검사는 문구·템플릿 push 마다 i18n-check.yml 이 돈다 (배포를 막지 않던 중복 검사라 여기서는 뺐다).
 
-      - name: Download all images (wiki, tech, issue, insight, hotpick)
-        if: steps.due.outputs.deploy == 'true'
-        run: node scripts/download-images.js
-
-      - name: Compress oversized images (in-place, threshold-gated)
-        if: steps.due.outputs.deploy == 'true'
-        # PNG>=200KB / WebP>=300KB만 재압축, 더 작아질 때만 교체 — 실패해도 빌드 계속.
-        run: node scripts/compress-oversized-images.js || echo "::warning::image compression failed (non-fatal)"
-
       - name: Fetch revenue estimate bundle (forecast repo, service-exports branch)
         # 소유자의 명시적 OK 전까지 추정 기능은 공개하지 않는다.
         if: ${{ false }}
@@ -187,6 +178,7 @@ jobs:
         run: node scripts/sync-and-enrich.js
 
       - name: Generate report
+        id: report
         if: steps.due.outputs.deploy == 'true'
         # 수집은 위 단계가 끝냈다 — 여기서는 data-cache.json 으로 HTML만 만든다.
         env:
@@ -195,12 +187,14 @@ jobs:
         run: node generate-html-report.js --quick
 
       - name: Generate game pages
+        id: games
         if: steps.due.outputs.deploy == 'true'
         env:
           ADS_ENABLED: 'true'  # 광고 활성화
         run: node scripts/generate-game-pages.js
 
       - name: Bundle game page renderer for Pages Functions
+        id: ssr
         if: steps.due.outputs.deploy == 'true'
         # 게임 상세(/games/<slug>/)는 요청 시 Pages Function 이 렌더링한다. 위 단계가 docs/games-data/ 를 만들고,
         # 여기서 같은 템플릿을 functions/_lib/game-ssr.js 로 번들한다 (게시 단계가 functions/ 를 deploy 브랜치에 함께 올린다).
@@ -302,10 +296,14 @@ jobs:
 
       - name: Publish docs to deploy branch (single-commit, no history growth)
         # Cloudflare Pages(gamerscroll) production branch = deploy-gamerscroll (2026-07-28 전환 완료).
-        # 배포 단계에 들어간 실행(docs 시드 완료)이면 앞 단계 실패와 관계없이 발행한다. 취소·시간 초과로 끊긴 반쯤 만든 트리는 올리지 않는다.
-        if: ${{ !cancelled() && steps.seed.outcome == 'success' }}
+        # 페이지를 만드는 세 단계(보고서·게임 데이터·렌더러 번들)가 모두 끝난 실행만 발행한다 — 하나라도 실패하면 이전 배포
+        # 시드에 반쯤 덮어쓴 트리가 나간다. 그 밖의 단계 실패는 발행을 막지 않는다. 취소·시간 초과로 끊긴 트리도 올리지 않는다.
+        if: ${{ !cancelled() && steps.seed.outcome == 'success' && steps.report.outcome == 'success' && steps.games.outcome == 'success' && steps.ssr.outcome == 'success' }}
         run: |
           set -e
+          # 사이트에 실제로 올라간 빌드와 파일 수: 감시 워크플로(scripts/watchdog.mjs)가 https://gamerscroll.com/build.json 을 읽어
+          # Cloudflare 쪽 배포 실패(이 실행은 초록인데 사이트는 옛 상태)와 파일 수 한도 접근을 알린다.
+          echo "{\"sha\":\"${GITHUB_SHA}\",\"time\":\"$(date -u +%FT%TZ)\",\"files\":$(find docs -type f | wc -l)}" > docs/build.json
           rm -rf /tmp/deploy-gs
           mkdir -p /tmp/deploy-gs
           cp -a docs /tmp/deploy-gs/docs

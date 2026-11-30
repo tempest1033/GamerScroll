@@ -4,13 +4,14 @@
  * Game page rank summary card, rendered from the compact per-game rank data (docs/games-data/<slug>.json → `rank`).
  * Pure: no fs/path and no rank statistics, so it runs in Node and in the Cloudflare Workers runtime.
  *
- *   rank = { s: { <country>: { ios: {o, v}, android: {o, v} } }, h: { <country>: { ios: [[time, rank]], android: [...] } } }
+ *   rank = { s: { <country>: { ios: {o, v}, android: {o, v} } }, f: { same shape }, h: { <country>: { ios: [[time, rank]], android: [...] } } }
  *     s: daily revenue-chart rank series; v = ranks (null = not on chart) starting at day index o, trailing nulls trimmed
+ *     f: daily free-chart rank series, same shape
  *     h: ranks by collection time of the latest archived day
  *   meta = { days: ['YYYY-MM-DD', ...], hourlyDate }   (shared by every game, docs/games-data/_meta.json)
  */
 const { t: tt, formatDay, formatMonthDay, formatYearMonth, currentEdition } = require('../../i18n');
-const { interactiveRankChart } = require('../components/interactive-rank-chart');
+const { interactiveRankChart, deferredRankChartsScript } = require('../components/interactive-rank-chart');
 const { hourlyRankChart } = require('../components/hourly-rank-chart');
 
 const COUNTRIES = ['kr', 'jp', 'us', 'cn', 'tw'];
@@ -70,12 +71,17 @@ function summaryDays(rank, meta, home) {
 const INDEXABLE_RANK = 200;
 const INDEXABLE_WINDOW = 30;
 const STEAM_INDEXABLE_DAYS = 14;
+const FREE_INDEXABLE_DAYS = 14;
 
-// On the market's revenue chart (either store) on any of the last 30 chart days. rank needs only its daily series `s`.
+// On the market's revenue chart (either store) on any of the last 30 chart days, or on its free chart on 14 or more of
+// them: free charts turn over daily, and a game that passed through for a day has nothing to show on a page.
+// rank needs only its daily series `s` (revenue) and `f` (free).
 function chartsInMarket(rank, meta, home) {
   if (!rank) return false;
   const from = meta.days.length - INDEXABLE_WINDOW;
-  return Object.values(rank.s[home] || {}).some((e) => e.v.some((r, i) => r != null && r <= INDEXABLE_RANK && e.o + i >= from));
+  const recentDays = (e) => e.v.filter((r, i) => r != null && r <= INDEXABLE_RANK && e.o + i >= from).length;
+  return Object.values(rank.s[home] || {}).some((e) => recentDays(e) > 0)
+    || Object.values((rank.f || {})[home] || {}).some((e) => recentDays(e) >= FREE_INDEXABLE_DAYS);
 }
 
 // Whether a game's page is indexable in the edition whose home market is `home`: recently on that market's chart
@@ -125,18 +131,27 @@ function renderGameRankSummary(rank, meta, name, home) {
 
   const text = tt('game.sum_text', { name, date: formatDay(todayDate), c, p2: stores[baseStore], p3: cur != null ? tt('rank.current_rank_number', { cur }) : tt('rank.no_current_record'), p4: prev != null && cur != null ? ` ${tt('rank.previous_day_2', { p0: dirText(cur, prev) })}` : '', p5: stores[otherStore], p6: last(other) != null ? tt('rank.rank_number', { p0: last(other) }) : tt('rank.no_current_record'), p7: present.length ? tt('rank.30_day_average_all_time', { p0: fmt1(avg(last30)), allBest, bestDay: formatDay(bestDay), top1Days }) : tt('game.sum_no_history', { c }) });
 
-  // 90일 차트: 데스크톱(1040px)과 모바일(360px) 두 벌을 렌더하고 CSS(.rk-chart-dual)로 화면 폭에 따라 하나만 보인다.
+  // 순위 추이 차트: 데스크톱(1040px)과 모바일(360px) 두 벌을 렌더하고 CSS(.rk-chart-dual)로 화면 폭에 따라 하나만 보인다.
+  // 기간: 최근 90일(일별), 기록이 그보다 길면 전체, 1년을 넘으면 1년도. 긴 기간은 오늘부터 거꾸로 7일씩 묶어 그 주의
+  // 최고 순위를 찍는다 — 나라·화면 폭마다 일별 점을 1년치씩 넣으면 페이지가 수백 KB 늘어난다.
   const N = Math.min(90, L);
-  const win = days.slice(-N);
-  const buildRankChart = ({ W, H, L: left, fs, mobile = false, ios = kr, android = krA, label = c }) => {
-    const winMax = Math.max(5, ...nums([...ios.slice(-N), ...android.slice(-N)]));
+  const periods = [
+    { key: '90', n: N, step: 1, label: tt('rank.days_3', { period: 90 }) },
+    ...(L > 365 ? [{ key: '365', n: 365, step: 7, label: tt('rank.period_1y') }] : []),
+    ...(L > 90 ? [{ key: 'all', n: L, step: 7, label: tt('rank.period_all') }] : []),
+  ];
+  const buckets = (arr, p) => { const v = arr.slice(-p.n), out = []; for (let e = v.length; e > 0; e -= p.step) out.unshift(v.slice(Math.max(0, e - p.step), e)); return out; };
+  const buildRankChart = ({ W, H, L: left, fs, mobile = false, ios: iosAll = kr, android: androidAll = krA, label = c, p = periods[0], aria = tt('game.sum_chart_aria', { N: p.n, c: label }) }) => {
+    const ios = buckets(iosAll, p).map(min), android = buckets(androidAll, p).map(min);
+    const spans = buckets(days, p), win = spans.map(last);
+    const winMax = Math.max(5, ...nums([...ios, ...android]));
     const yMax = winMax <= 10 ? 10 : winMax <= 25 ? 25 : winMax <= 50 ? 50 : winMax <= 100 ? 100 : Math.ceil(winMax / 50) * 50;
     const R = 12, T = 12, B = 28;
     const x = (i) => left + (i / Math.max(win.length - 1, 1)) * (W - left - R);
     const yv = (r) => T + ((Math.min(r, yMax) - 1) / (yMax - 1)) * (H - T - B);
-    const poly = (arr, color, seriesIndex) => {
+    const poly = (values, color, seriesIndex) => {
       let d = '', open = false;
-      const values = arr.slice(-N), dots = [];
+      const dots = [];
       values.forEach((r, i) => {
         if (r == null || r > yMax) { open = false; return; }
         d += (open ? 'L' : 'M') + x(i).toFixed(1) + ' ' + yv(r).toFixed(1) + ' '; open = true;
@@ -148,21 +163,37 @@ function renderGameRankSummary(rank, meta, name, home) {
     const gridY = yTicks.map((r) => `<line x1="${left}" x2="${W - R}" y1="${yv(r)}" y2="${yv(r)}" stroke="var(--rk-line)"/><text x="${left - 6}" y="${yv(r) + 4}" font-size="${fs}" fill="var(--rk-dim)" text-anchor="end">${r}</text>`).join('');
     const ticks = [0, Math.floor(win.length / 3), Math.floor((2 * win.length) / 3), win.length - 1].map((i) => `<text x="${x(i)}" y="${H - 8}" font-size="${fs}" fill="var(--rk-dim)" text-anchor="middle">${formatMonthDay(win[i])}</text>`).join('');
     return interactiveRankChart(
-      `<svg class="rk-chartsvg${mobile ? ' rk-chartsvg-m' : ''}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${tt('game.sum_chart_aria', { N, c: label })}">${gridY}${ticks}${poly(ios, '#0071e3', 0)}${poly(android, '#159668', 1)}</svg>`,
+      `<svg class="rk-chartsvg${mobile ? ' rk-chartsvg-m' : ''}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${aria}">${gridY}${ticks}${poly(ios, '#0071e3', 0)}${poly(android, '#159668', 1)}</svg>`,
       win,
-      [{ name: stores.ios, color: '#0071e3', values: ios.slice(-N) }, { name: stores.android, color: '#159668', values: android.slice(-N) }],
+      [{ name: stores.ios, color: '#0071e3', values: ios }, { name: stores.android, color: '#159668', values: android }],
       win.map((_, i) => x(i)),
-      win.map(formatDay)
+      spans.map((span) => (span.length > 1 ? `${formatMonthDay(span[0])} – ${formatDay(last(span))}` : formatDay(span[0]))),
+      true
     );
   };
   // 나라 전환: 기록이 있는 나라마다 같은 차트를 미리 그려 두고 라디오 버튼(자바스크립트 없이)으로 바꿔 본다. 기준 나라가 맨 앞.
   const chartOf = (cc) => { const o = { ios: series(cc, 'ios'), android: series(cc, 'android'), label: tt(COUNTRY_KEYS[cc]) };
-    return `<div class="rk-chart-d">${buildRankChart({ W: 1040, H: 240, L: 36, fs: 11, ...o })}</div><div class="rk-chart-m">${buildRankChart({ W: 360, H: 220, L: 34, fs: 12, mobile: true, ...o })}</div>`; };
-  const chartCountries = [country, ...COUNTRIES.filter((cc) => cc !== country)].filter((cc) => nums([...series(cc, 'ios').slice(-N), ...series(cc, 'android').slice(-N)]).length);
+    const dual = (p) => `<div class="rk-chart-d">${buildRankChart({ W: 1040, H: 240, L: 36, fs: 11, ...o, p })}</div><div class="rk-chart-m">${buildRankChart({ W: 360, H: 220, L: 34, fs: 12, mobile: true, ...o, p })}</div>`;
+    return periods.length > 1 ? periods.map((p) => `<div class="rk-gp-panel rk-gp-${p.key}">${dual(p)}${p.step > 1 ? `<p class="rk-note">${tt('rank.weekly_best_note')}</p>` : ''}</div>`).join('') : dual(periods[0]); };
+  // 기간 전환도 라디오 버튼: 나라 전환(.rk-gc) 앞에 두어 두 선택이 함께 걸린다.
+  const periodTabs = periods.length > 1 ? `${periods.map((p, i) => `<input type="radio" name="rk-gp" id="rk-gp-${p.key}" class="rk-gp-input"${i === 0 ? ' checked' : ''}>`).join('')}<div class="rk-gp-tabs" role="group" aria-label="${tt('rank.period')}">${periods.map((p) => `<label for="rk-gp-${p.key}">${p.label}</label>`).join('')}</div>` : '';
+  const chartCountries = [country, ...COUNTRIES.filter((cc) => cc !== country)].filter((cc) => cc === country || nums([...series(cc, 'ios'), ...series(cc, 'android')]).length);
   const nowOf = (cc) => { const v = nums([last(series(cc, 'ios')), last(series(cc, 'android'))]); return v.length ? Math.min(...v) : null; };
   const chart = chartCountries.length > 1
     ? `<div class="rk-gc">${chartCountries.map((cc, i) => `<input type="radio" name="rk-gc" id="rk-gc-${cc}" class="rk-gc-input"${i === 0 ? ' checked' : ''}>`).join('')}<div class="rk-gc-tabs" role="group" aria-label="${tt('rank.country')}">${chartCountries.map((cc) => `<label for="rk-gc-${cc}"><span>${tt(COUNTRY_KEYS[cc])}</span><b>${nowOf(cc) == null ? '-' : nowOf(cc) + tt('chart.rank_unit')}</b></label>`).join('')}</div>${chartCountries.map((cc) => `<div class="rk-gc-panel rk-gc-${cc} rk-chart-dual">${chartOf(cc)}</div>`).join('')}</div>`
     : chartOf(country);
+
+  // 인기(무료) 차트 추이: 최근 90일, 기록이 있는 나라 하나(기준 나라 우선).
+  const freeOf = (cc, s) => expand(rank.f && rank.f[cc] && rank.f[cc][s], L);
+  const freeCountry = [country, ...COUNTRIES].find((cc) => nums([...freeOf(cc, 'ios').slice(-N), ...freeOf(cc, 'android').slice(-N)]).length);
+  const freeCard = (() => {
+    if (!freeCountry) return '';
+    const title = tt('rank.free_trend', { N });
+    const o = { ios: freeOf(freeCountry, 'ios'), android: freeOf(freeCountry, 'android'), label: tt(COUNTRY_KEYS[freeCountry]) };
+    o.aria = `${title} · ${o.label}`;
+    const now = min([last(o.ios), last(o.android)]);
+    return `<div class="rk-card rk-game-free"><h2>${title} <small>${o.label}${now == null ? '' : ` · ${tt('rank.current_rank_number', { cur: now })}`}</small></h2><div class="rk-chart rk-chart-dual"><div class="rk-chart-d">${buildRankChart({ W: 1040, H: 240, L: 36, fs: 11, ...o })}</div><div class="rk-chart-m">${buildRankChart({ W: 360, H: 220, L: 34, fs: 12, mobile: true, ...o })}</div>${deferredRankChartsScript()}</div></div>`;
+  })();
 
   // 시간대별
   const hourOf = (store) => ((rank.h && rank.h[country] && rank.h[country][store]) || []).map(([time, r]) => ({ time, rank: r }));
@@ -217,8 +248,9 @@ function renderGameRankSummary(rank, meta, name, home) {
 </div>`;
 
   const html = `<div class="rk rk-game">
-<div class="rk-card rk-game-trend"><h2>${tt('rank.ranking_trend_last_days', { N })} <small>${tt('game.sum_revenue', { c })}</small></h2><div class="rk-chart rk-chart-dual">${nums([...base.slice(-N), ...other.slice(-N)]).length ? chart : tt('game.sum_none', { c })}</div></div>
+<div class="rk-card rk-game-trend"><h2>${periods.length > 1 ? tt('rank.ranking_trend') : tt('rank.ranking_trend_last_days', { N })} <small>${tt('game.sum_revenue', { c })}</small></h2><div class="rk-chart rk-chart-dual">${present.length || nums(other).length ? `${periodTabs}${chart}${deferredRankChartsScript()}` : tt('game.sum_none', { c })}</div></div>
 ${stats}
+${freeCard}
 ${hourCard}
 ${comparisonCard}
 ${countryCard}

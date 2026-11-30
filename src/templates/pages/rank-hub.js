@@ -15,6 +15,7 @@ const { loadRankStats, COUNTRIES, STORES, util } = require('../../rank/stats');
 const { publisherMark } = require('../components/publisher-mark');
 const { analysisSlug } = require('../../build/analysis-pages');
 const { createSlug } = require('../../build/game-data');
+const { chartKey } = require('../../build/rank-history-data');
 const { datasetNode, datasetStores } = require('../helpers/site-schema');
 
 const siteBaseUrl = 'https://gamerscroll.com';
@@ -177,7 +178,7 @@ const storeCols = (S, C, country, chart, opts, stores) => {
 
 // dataset: { country, description, dateModified? } of the data the page shows (Dataset JSON-LD named after the page,
 // src/templates/helpers/site-schema.js), or null.
-function shell(S, { body, title, brand = true, description, canonical, crumbs, keywords, dataset = null }) {
+function shell(S, { body, title, brand = true, description, canonical, crumbs, keywords, dataset = null, noindex = false }) {
   const content = `
     <section class="section active" id="rankings">
       ${generateHomeAdPairSlot(AD_SLOTS.PCHome001, AD_SLOTS.Mobile001)}
@@ -186,13 +187,15 @@ function shell(S, { body, title, brand = true, description, canonical, crumbs, k
     </section>`;
   return wrapWithLayout(content, {
     currentPage: 'rankings',
-    title, brand, description, keywords, canonical,
+    title, brand, description, keywords, canonical, noindex,
     breadcrumbs: [{ name: tt('about.home'), url: `${siteBaseUrl}/` }, { name: tt('rank.mobile_rankings'), url: `${siteBaseUrl}/rankings/` }, ...(crumbs || [])].filter((c, i, a) => a.findIndex((d) => d.url === c.url) === i),
     jsonLd: dataset ? [datasetNode({ name: title, url: pageUrl(canonical), ...dataset }, S)] : null,
   });
 }
 // The edition's absolute URL of a page given by its unprefixed canonical (https://gamerscroll.com/<path>).
 const pageUrl = (canonical) => { const i18n = require('../../i18n'); return i18n.absoluteUrl(i18n.currentEdition().code, new URL(canonical).pathname); };
+// Under a chart's H1: the day its data is from, and the same chart on the day before (/rankings/history/).
+const updatedLine = (S, country, store, chart) => `<span class="rk-sub">${tt('rank.updated_on', { date: `<time datetime="${esc(S.today.date)}">${esc(formatDay(S.today.date))}</time>` })} · <a href="/rankings/history/?chart=${chartKey(country, store, chart)}&amp;date=${S.yday.date}">${tt('rank.history_link')}</a></span>`;
 
 // ---------- 1. 실시간 순위 (국가별) ----------
 function renderRankingsHub(country = homeCountry(), chart = 'grossing') {
@@ -231,6 +234,7 @@ function renderRankingsHub(country = homeCountry(), chart = 'grossing') {
   const lead = `${tt('rank.app_store_1_2_3', { cname, chartName, p2: top3[0] || '-', p3: top3[1] || '-', p4: top3[2] || '-', p5: hasAnd && and[0] ? `${tt('genres.google_play_1', { p0: S.nameOf('android', and[0]) })}` : '', p6: tsText(today.ts) })}`;
   const cols = storeCols(S, C, country, chart, { podium: true, linkStoreHeaders: true }, stores);
   const currentHref = countryHref(country, chart);
+  const updated = updatedLine(S, country, stores[0], chart);
   const storeLinks = `<div class="rk-toolbar rk-store-bar"><div class="rk-tabs rk-store-links" role="navigation" aria-label="${tt('rank.store_chart_nav')}">${['grossing', 'free'].flatMap((ch) => stores.filter((s) => ((ch === 'free' ? today.rowsFree : today.rows)[country][s] || []).length > 0).map((s) => { const href = canonicalStoreHref(country, s, ch); const active = href === currentHref; return `<a${active ? ' class="active" aria-current="page"' : ''} href="${href}">${tt(ch === 'free' ? 'rank.store_tab_free' : 'rank.store_tab_grossing', { store: STORES[s] })}</a>`; })).join('')}</div></div>`;
 
   if (isFree) {
@@ -239,7 +243,7 @@ function renderRankingsHub(country = homeCountry(), chart = 'grossing') {
     const related = (href, html) => (built(href) ? `<a href="${href}">${html}</a>` : '');
     const links = `<div class="rk-card"><h2>${tt('rank.related_rankings')}</h2><div class="rk-links"><a href="${countryHref(country)}">${tt('rank.revenue_rankings', { cname })} <span>${tt('rank.app_store_and_google_play')}</span></a>${related('/rankings/genres/subculture/', `${tt('rank.subculture_game_rankings')} <span>${tt('rank.collectible_anime_style_and_anime')}</span>`)}${related(`/rankings/monthly/${S.latestMonth}/`, `${tt('rank.monthly_revenue_rankings', { latestMonth: formatYearMonth(S.latestMonth) })} <span>${tt('rank.combined_ranking_based_on_the')}</span>`)}</div></div>`;
     // 화면 h1은 '모바일'을 뺀다 — 상단 탭이 이미 '모바일'이라 중복 (2026-09-09). <title>·메타·키워드는 검색 유입용으로 유지.
-    const body = `<div class="rk-head"><h1>${tt('rank.game_popularity_rankings', { cname })}</h1></div>
+    const body = `<div class="rk-head"><h1>${tt('rank.game_popularity_rankings', { cname })}</h1>${updated}</div>
 ${subnav(S, 'free')}
 <div class="rk-toolbar">${countryTabs(country, 'free')}</div>
 ${storeLinks}
@@ -260,7 +264,7 @@ ${links}`;
   // The stores the page's charts come from: China has no Google Play chart.
   const twoStores = stores.includes('android');
   const where = tt(`rank.where_${country}`);
-  const body = `<div class="rk-head"><h1>${country === homeCountry() ? tt('rank.game_revenue_rankings_4') : `${tt('rank.game_revenue_rankings_3', { where })}`}</h1></div>
+  const body = `<div class="rk-head"><h1>${country === homeCountry() ? tt('rank.game_revenue_rankings_4') : `${tt('rank.game_revenue_rankings_3', { where })}`}</h1>${updated}</div>
 ${subnav(S, 'rank')}
 <div class="rk-toolbar">${countryTabs(country)}</div>
 ${storeLinks}
@@ -356,7 +360,7 @@ function renderStoreChart(country, store, chart = 'grossing') {
   const description = tt(isFree ? 'rank.store_desc_free' : 'rank.store_desc_grossing', { country: shortCountry, store: storeName, n1: top3[0] || '-', n2: top3[1] || '-', n3: top3[2] || '-', date: dateText });
   const keywords = tt(isFree ? 'rank.store_keywords_free' : 'rank.store_keywords_grossing', { country: shortCountry, store: storeName });
   const canonical = `${siteBaseUrl}${canonicalStoreHref(country, store, chart)}`;
-  const body = `<div class="rk-head"><h1>${h1}</h1><span class="rk-sub">${tt('rank.updated_on', { date: `<time datetime="${esc(today.date)}">${esc(dateText)}</time>` })}</span></div>
+  const body = `<div class="rk-head"><h1>${h1}</h1>${updatedLine(S, country, store, chart)}</div>
 ${subnav(S, isFree ? 'free' : 'rank')}
 ${summary}
 <div class="rk-toolbar">${siblingCountryTabs}</div>
@@ -381,6 +385,96 @@ ${bottomNav}`;
 }
 
 // ---------- 2. 월간 통합 ----------
+// ---------- 1c. 지난 날짜 차트 (/rankings/history/?chart=<country>_<store>_<chart>&date=YYYY-MM-DD) ----------
+// One page for every chart and day: the browser reads the day's file (docs/rankings-data/, src/build/rank-history-data.js).
+// noindex: what it shows depends on the query, and each day is a near-copy of the chart pages.
+function initRankHistory() {
+  const root = document.currentScript.previousElementSibling;
+  const cfg = JSON.parse(root.querySelector('[type="application/json"]').textContent);
+  const select = root.querySelector('select'), input = root.querySelector('input'), list = root.querySelector('ol');
+  const heading = root.querySelector('h2'), status = root.querySelector('[role="status"]');
+  const steps = [...root.querySelectorAll('[data-step]')];
+  const prefix = location.pathname.replace(/\/rankings\/history\/.*$/, '');
+  const query = new URLSearchParams(location.search);
+  const dayText = new Intl.DateTimeFormat(document.documentElement.lang, { dateStyle: 'long', timeZone: 'UTC' });
+  // The latest chart day on or before the asked one (a day without a collection has no file), else the first.
+  const dayAt = (value) => cfg.dates.reduce((found, d) => (d <= value ? d : found), cfg.dates[0]);
+  let chart = cfg.charts[query.get('chart')] ? query.get('chart') : cfg.chart;
+  let date = dayAt(query.get('date') || cfg.dates[cfg.dates.length - 1]);
+  let turn = 0;
+  const files = new Map();
+  const file = (name) => {
+    if (!files.has(name)) files.set(name, fetch(`/rankings-data/${name}.json`).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }));
+    return files.get(name);
+  };
+  // A day's lists index into the apps of its month.
+  const load = (d) => Promise.all([file(d), file(`apps-${d.slice(0, 7)}`)]).then(([day, apps]) => ({ lists: day.lists, apps }));
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  const draw = (day, before) => {
+    const prev = new Map();
+    if (before) (before.lists[chart] || []).forEach((i, n) => { if (i >= 0) prev.set(before.apps[i][0], n + 1); });
+    list.replaceChildren(...(day.lists[chart] || []).map((i, n) => {
+      if (i < 0) return null;
+      const [id, title, developer, icon, slug] = day.apps[i];
+      const rank = n + 1;
+      const li = el('li');
+      const img = el('img');
+      if (icon) img.src = icon;
+      img.alt = ''; img.width = 56; img.height = 56; img.loading = 'lazy'; img.decoding = 'async';
+      const name = el(slug ? 'a' : 'span', '', title);
+      if (slug) name.href = `${prefix}/games/${encodeURI(slug)}/`;
+      const nm = el('div', 'nm');
+      nm.append(name, el('span', 'dv', developer));
+      const rt = el('div', 'rt');
+      if (before && id) {
+        const p = prev.get(id);
+        rt.append(p == null ? el('span', 'rk-chg new', 'NEW') : p > rank ? el('span', 'rk-chg up', `▲${p - rank}`) : p < rank ? el('span', 'rk-chg down', `▼${rank - p}`) : el('span', 'rk-chg same', '='));
+      }
+      li.append(el('span', `rk-rk${rank <= 3 ? ' top' : ''}`, rank), img, nm, rt);
+      return li;
+    }).filter(Boolean));
+  };
+  const show = () => {
+    const at = cfg.dates.indexOf(date), mine = ++turn;
+    select.value = chart; input.value = date;
+    steps.forEach((b) => { const to = at + Number(b.dataset.step); b.disabled = to < 0 || to >= cfg.dates.length; });
+    heading.textContent = `${cfg.charts[chart]} — ${dayText.format(new Date(date))}`;
+    history.replaceState(null, '', `?chart=${chart}&date=${date}`);
+    Promise.all([load(date), at > 0 ? load(cfg.dates[at - 1]) : null]).then(([day, before]) => {
+      if (mine !== turn) return;
+      draw(day, before);
+      status.textContent = (day.lists[chart] || []).length ? '' : cfg.text.none;
+    }, () => {
+      if (mine !== turn) return;
+      list.replaceChildren();
+      status.textContent = cfg.text.failed;
+    });
+  };
+  select.addEventListener('change', () => { chart = select.value; show(); });
+  input.addEventListener('change', () => { if (input.value) { date = dayAt(input.value); show(); } });
+  steps.forEach((b) => b.addEventListener('click', () => { date = cfg.dates[cfg.dates.indexOf(date) + Number(b.dataset.step)]; show(); }));
+  show();
+}
+function renderHistory() {
+  const S = loadRankStats();
+  const specs = storeChartSpecs(S);
+  const label = (sp) => tt(sp.chart === 'free' ? 'rank.store_h1_free' : 'rank.store_h1_grossing', { country: tt(`rank.short_${sp.country}`), store: STORES[sp.store] });
+  const home = specs.find((sp) => sp.country === homeCountry() && sp.chart === 'grossing') || specs[0];
+  const dates = S.days.map((d) => d.date);
+  const config = {
+    charts: Object.fromEntries(specs.map((sp) => [chartKey(sp.country, sp.store, sp.chart), label(sp)])),
+    chart: chartKey(home.country, home.store, home.chart),
+    dates,
+    text: { none: tt('rank.history_none'), failed: tt('rank.history_failed') },
+  };
+  const options = orderedCountries().flatMap((c) => specs.filter((sp) => sp.country === c)).map((sp) => `<option value="${chartKey(sp.country, sp.store, sp.chart)}">${esc(label(sp))}</option>`).join('');
+  const body = `<div class="rk-head"><h1>${tt('rank.history_title')}</h1><span class="rk-sub">${tt('rank.history_desc')}</span></div>
+${subnav(S, '')}
+<div class="rk-card rk-history"><div class="rk-history-bar"><select aria-label="${tt('rank.store_chart_nav')}">${options}</select><span class="rk-history-days"><button type="button" data-step="-1" aria-label="${tt('rank.history_prev')}">‹</button><input type="date" min="${dates[0]}" max="${dates[dates.length - 1]}" aria-label="${tt('rank.date')}"><button type="button" data-step="1" aria-label="${tt('rank.history_next')}">›</button></span></div><h2></h2><p class="rk-note" role="status" aria-live="polite"></p><ol class="rk-list"></ol><script type="application/json">${JSON.stringify(config).replace(/</g, '\\u003c')}</script></div><script>(${initRankHistory.toString()})();</script>`;
+  const canonical = `${siteBaseUrl}/rankings/history/`;
+  return shell(S, { body, title: tt('rank.history_title'), description: tt('rank.history_desc'), canonical, crumbs: [{ name: tt('rank.history_title'), url: canonical }], noindex: true });
+}
+
 function renderMonthly(month, country = 'kr') {
   const S = loadRankStats();
   const C = makeCtx(S);
@@ -765,4 +859,4 @@ function renderGameRankSummary(gameInfo, slug) {
   return require('../helpers/game-rank-summary').renderGameRankSummary(rank, summaryMeta(S), gameInfo.key || gameInfo.name || slug, homeCountry());
 }
 
-module.exports = { metricsHref, renderTrending, renderRankingsHub, renderStoreChart, storeChartSpecs, storeChartHref, STORE_SLUGS, CHART_SLUGS, renderGenre: (id, country = 'kr') => require('./genres').renderGenre(id, country), marketPages, marketAvailability, renderMonthly, renderGlobal, renderRecords, renderPublishers, renderPublisher, renderAbout, renderGameRankSummary, publisherIndex, publisherPages, countryHref, homeCountry, orderedCountries, makeCtx, storeList, subnav, HSCROLL_SCRIPT, chg, sparkline, trendColor };
+module.exports = { renderHistory, metricsHref, renderTrending, renderRankingsHub, renderStoreChart, storeChartSpecs, storeChartHref, STORE_SLUGS, CHART_SLUGS, renderGenre: (id, country = 'kr') => require('./genres').renderGenre(id, country), marketPages, marketAvailability, renderMonthly, renderGlobal, renderRecords, renderPublishers, renderPublisher, renderAbout, renderGameRankSummary, publisherIndex, publisherPages, countryHref, homeCountry, orderedCountries, makeCtx, storeList, subnav, HSCROLL_SCRIPT, chg, sparkline, trendColor };

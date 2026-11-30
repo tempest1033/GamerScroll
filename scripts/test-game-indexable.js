@@ -1,6 +1,6 @@
 'use strict';
 
-/** A game page is indexable in an edition while the game was on that edition's market chart (TOP 200) within the last 30 chart days, or has 14+ days in Steam's concurrent-player TOP 100 (isIndexableGame). Run: node scripts/test-game-indexable.js */
+/** A game page is indexable in an edition while the game was on that edition's market revenue chart (TOP 200) within the last 30 chart days, on its free chart on 14+ of them, or has 14+ days in Steam's concurrent-player TOP 100 (isIndexableGame). Run: node scripts/test-game-indexable.js */
 const assert = require('node:assert/strict');
 const { isIndexableGame, indexableEditionCodes, INDEXABLE_RANK, INDEXABLE_WINDOW, STEAM_INDEXABLE_DAYS } = require('../src/templates/helpers/game-rank-summary');
 
@@ -16,6 +16,11 @@ assert.equal(isIndexableGame(rankWith(90, 1), 0, meta, 'jp'), false, 'another ma
 assert.equal(isIndexableGame(null, STEAM_INDEXABLE_DAYS, meta, 'us'), true, 'no mobile rank data but a Steam record');
 assert.equal(isIndexableGame(null, STEAM_INDEXABLE_DAYS - 1, meta, 'us'), false, 'a few days on a Steam list is not enough');
 assert.equal(isIndexableGame(null, 0, meta, 'us'), false, 'neither');
+// n chart days on Korea's App Store free chart, ending today
+const freeWith = (n) => ({ s: {}, f: { kr: { ios: { o: 200 - n, v: Array(n).fill(50) } } } });
+assert.equal(isIndexableGame(freeWith(14), 0, meta, 'kr'), true, 'two weeks on the market\'s free chart');
+assert.equal(isIndexableGame(freeWith(13), 0, meta, 'kr'), false, 'a free-chart game that only passed through');
+assert.equal(isIndexableGame(freeWith(60), 0, meta, 'jp'), false, 'another market\'s free chart');
 
 const jpOnly = { s: { jp: { ios: { o: 199, v: [1] } } } };
 assert.deepEqual(indexableEditionCodes(jpOnly, 0, meta), ['ja'], 'a Japan-only game: its own edition only, not the English one');
