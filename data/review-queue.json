@@ -54900,13 +54900,19 @@
     },
     {
       "title": "삼국지 전기판",
-      "status": "single",
+      "status": "matched",
       "appIds": {
-        "ios": 6757842125
+        "ios": 6757842125,
+        "android": "com.qookkagames.sgzzqb.gp.kr"
       },
       "developer": "Qookka Entertainment Limited",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/93/b1/5493b136-ceba-ee54-46b4-fdf92c935719/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "searchResults": [],
+      "searchResults": [
+        {
+          "title": "삼국지 전기판",
+          "appId": 6757842125
+        }
+      ],
       "addedAt": "2026-11-30T06:27:34.711Z"
     },
     {
@@ -54963,6 +54969,17 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/68/fb/a3/68fba312-766f-cd12-5179-88bd09642209/AppIcon-1x_U007emarketing-0-7-85-220-0.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-11-30T13:01:54.750Z"
+    },
+    {
+      "title": "탈출 게임 garden",
+      "status": "single",
+      "appIds": {
+        "ios": 6450245662
+      },
+      "developer": "izumiArtisan",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/ef/0c/3bef0cf6-9fea-61f2-e61f-e374f53841a0/AppIcon-1x_U007emarketing-0-8-85-220-0.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-11-30T16:40:35.515Z"
     }
   ],
   "approved": [

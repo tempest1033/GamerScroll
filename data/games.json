@@ -17741,7 +17741,7 @@
     },
     "Mahjong Soul": {
       "appIds": {
-        "steam": "1329410",
+        "steam": "2739990",
         "ios_us": "1464872167"
       },
       "aliases": [
@@ -113999,7 +113999,8 @@
     },
     "Haven – 탈출 게임": {
       "appIds": {
-        "android": "com.izumiartisan.haven"
+        "android": "com.izumiartisan.haven",
+        "ios": 6755372227
       },
       "aliases": [
         "脱出ゲーム Haven"
@@ -114008,7 +114009,8 @@
       "icon": "https://play-lh.googleusercontent.com/gL_n8vwr3QKIvdquW8pni5-Er_mLF0dQFXzx_Hp3c31EMQn7kx5WbO5Pm5PLPj1U9_SefMbT2CHAcZtJG6uOKw",
       "slug": "haven-escape-room-game",
       "platforms": [
-        "android"
+        "android",
+        "ios"
       ],
       "names": {
         "ko": "Haven – 탈출 게임",
@@ -168774,14 +168776,16 @@
     },
     "삼국지 전기판": {
       "appIds": {
-        "ios": 6757842125
+        "ios": 6757842125,
+        "android": "com.qookkagames.sgzzqb.gp.kr"
       },
       "aliases": [],
       "developer": "Qookka Entertainment Limited",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/93/b1/5493b136-ceba-ee54-46b4-fdf92c935719/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "slug": "삼국지-전기판",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ko": "삼국지 전기판"
@@ -168825,16 +168829,19 @@
     },
     "三國志·戰棋版": {
       "appIds": {
-        "ios_tw": 6444007263
+        "ios_tw": 6444007263,
+        "android": "com.sialiagames.sgzzqb.gp.tw"
       },
       "aliases": [],
       "developer": "Sialia Games Inc.",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/87/36/3187369d-aaa6-8f72-2802-ea9d69e40e0a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "slug": "三國志戰棋版",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
+        "ko": "三國志·戰棋版",
         "zh-tw": "三國志·戰棋版"
       }
     },
@@ -168978,8 +168985,105 @@
       "names": {
         "en": "Sakura Arms ~Radiant Duels~ Characters \"Another\" Form"
       }
+    },
+    "MY HERO ULTRA RUMBLE Mobile": {
+      "appIds": {
+        "ios_us": 6761742181
+      },
+      "aliases": [],
+      "developer": "Bandai Namco Entertainment Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/54/d6/68/54d668d7-22bc-5a98-35d3-87270b459e2c/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/512x512bb.jpg",
+      "slug": "my-hero-ultra-rumble-mobile",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "en": "MY HERO ULTRA RUMBLE Mobile"
+      }
+    },
+    "僕のヒーローアカデミア ULTRA RUMBLE モバイル": {
+      "appIds": {
+        "ios_jp": 6761741781
+      },
+      "aliases": [],
+      "developer": "Bandai Namco Entertainment Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/35/f5/0c35f529-2220-0fb7-16ed-9fa4bfdf6cb3/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/512x512bb.jpg",
+      "slug": "僕のヒーローアカデミア-ultra-rumble-モバイル",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ja": "僕のヒーローアカデミア ULTRA RUMBLE モバイル"
+      }
+    },
+    "クイズアクションRPG ウィズジェネレーション": {
+      "appIds": {
+        "ios_jp": 6761871323
+      },
+      "aliases": [],
+      "developer": "COLOPL, Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/85/ca/2e85cabf-9586-71ac-4f24-a1cc55522ea6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "クイズアクションrpg-ウィズジェネレーション",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ja": "クイズアクションRPG ウィズジェネレーション"
+      }
+    },
+    "ボロ剣勇者": {
+      "appIds": {
+        "ios_jp": 6807299850
+      },
+      "aliases": [],
+      "developer": "Medusa Media Limited",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/67/74/f0/6774f023-b7c3-5790-f245-1a33809b7a0a/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "slug": "ボロ剣勇者",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ja": "ボロ剣勇者"
+      }
+    },
+    "猫猫冲呀 - 节奏音乐跑酷游戏": {
+      "appIds": {
+        "ios_cn": 6762940210
+      },
+      "aliases": [],
+      "developer": "Boom Labs Technology Limited",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/86/94/b1/8694b1b4-a9dc-da11-0125-794184d7c2cf/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "猫猫冲呀-节奏音乐跑酷游戏",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-cn": "猫猫冲呀 - 节奏音乐跑酷游戏"
+      }
+    },
+    "탈출 게임 garden": {
+      "appIds": {
+        "ios": 6450245662
+      },
+      "aliases": [],
+      "developer": "izumiArtisan",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/ef/0c/3bef0cf6-9fea-61f2-e61f-e374f53841a0/AppIcon-1x_U007emarketing-0-8-85-220-0.png/512x512bb.jpg",
+      "slug": "garden-room-escape-game",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "탈출 게임 garden",
+        "en": "garden - room escape game -",
+        "ja": "脱出ゲーム garden",
+        "zh-cn": "密室逃脱 : garden",
+        "zh-tw": "密室逃脫 : garden"
+      },
+      "legacySlugs": [
+        "탈출-게임-garden"
+      ]
     }
   },
-  "lastUpdated": "2026-11-30",
-  "totalGames": 9348
+  "lastUpdated": "2026-12-01",
+  "totalGames": 9354
 }
