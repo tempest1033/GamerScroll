@@ -168771,8 +168771,89 @@
       "names": {
         "en": "Orion Blue"
       }
+    },
+    "삼국지 전기판": {
+      "appIds": {
+        "ios": 6757842125
+      },
+      "aliases": [],
+      "developer": "Qookka Entertainment Limited",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/93/b1/5493b136-ceba-ee54-46b4-fdf92c935719/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "삼국지-전기판",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "삼국지 전기판"
+      }
+    },
+    "三國志 戦棋版": {
+      "appIds": {
+        "ios_jp": 6757841977
+      },
+      "aliases": [],
+      "developer": "Qookka Entertainment Limited",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/82/b6/49/82b649c9-0ace-436c-65c7-da7351327e77/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "三國志-戦棋版",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ja": "三國志 戦棋版"
+      }
+    },
+    "Shoobox: 아늑하게 모으고 교환하기": {
+      "appIds": {
+        "ios": 6741170343
+      },
+      "aliases": [],
+      "developer": "Shoobox",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/58/f9/a358f93a-5b12-3363-f96d-f54c149e5f97/AppIcon-release-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "slug": "shoobox-cozy-collect-trade",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Shoobox: 아늑하게 모으고 교환하기",
+        "en": "Shoobox: Cozy Collect & Trade",
+        "ja": "Shoobox: ドット絵コレクション",
+        "zh-tw": "Shoobox: Cozy Collect & Trade"
+      },
+      "legacySlugs": [
+        "shoobox-아늑하게-모으고-교환하기"
+      ]
+    },
+    "三國志·戰棋版": {
+      "appIds": {
+        "ios_tw": 6444007263
+      },
+      "aliases": [],
+      "developer": "Sialia Games Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/87/36/3187369d-aaa6-8f72-2802-ea9d69e40e0a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "三國志戰棋版",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-tw": "三國志·戰棋版"
+      }
+    },
+    "Am I Nima": {
+      "appIds": {
+        "steam": "3224600"
+      },
+      "aliases": [],
+      "developer": "HO! Games",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/f915f0c7efe298a1939f38ff832dbadf7750a496/capsule_231x87.jpg?t=1795801195",
+      "slug": "am-i-nima",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Am I Nima"
+      }
     }
   },
   "lastUpdated": "2026-11-30",
-  "totalGames": 9336
+  "totalGames": 9341
 }

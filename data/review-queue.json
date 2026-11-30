@@ -54897,6 +54897,28 @@
         }
       ],
       "addedAt": "2026-11-29T21:01:48.394Z"
+    },
+    {
+      "title": "삼국지 전기판",
+      "status": "single",
+      "appIds": {
+        "ios": 6757842125
+      },
+      "developer": "Qookka Entertainment Limited",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/93/b1/5493b136-ceba-ee54-46b4-fdf92c935719/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-11-30T06:27:34.711Z"
+    },
+    {
+      "title": "Shoobox: 아늑하게 모으고 교환하기",
+      "status": "single",
+      "appIds": {
+        "ios": 6741170343
+      },
+      "developer": "Shoobox",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/58/f9/a358f93a-5b12-3363-f96d-f54c149e5f97/AppIcon-release-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-11-30T06:27:36.070Z"
     }
   ],
   "approved": [
