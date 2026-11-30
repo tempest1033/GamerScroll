@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T17:02:06.516Z",
+  "updatedAt": "2026-11-30T17:20:42.167Z",
   "period": "30days",
   "games": [
     {
@@ -11,6 +11,10 @@
       "views": 8
     },
     {
+      "slug": "stylish-room-decorating-games",
+      "views": 8
+    },
+    {
       "slug": "cell-survivor-shoot-defense",
       "views": 7
     },
@@ -19,7 +23,7 @@
       "views": 7
     },
     {
-      "slug": "stylish-room-decorating-games",
+      "slug": "한게임-로얄홀덤",
       "views": 7
     },
     {
@@ -31,15 +35,15 @@
       "views": 6
     },
     {
+      "slug": "lordrush",
+      "views": 6
+    },
+    {
       "slug": "tanghulu-master-mukbang-asmr",
       "views": 6
     },
     {
       "slug": "카오스-제로-나이트메어",
-      "views": 6
-    },
-    {
-      "slug": "한게임-로얄홀덤",
       "views": 6
     },
     {
@@ -51,11 +55,15 @@
       "views": 5
     },
     {
+      "slug": "go-go-pogo-cat",
+      "views": 5
+    },
+    {
       "slug": "hero-siege",
       "views": 5
     },
     {
-      "slug": "lordrush",
+      "slug": "match-factory",
       "views": 5
     },
     {
@@ -68,14 +76,6 @@
     },
     {
       "slug": "snipers-duel",
-      "views": 5
-    },
-    {
-      "slug": "블루-프로토콜-스타-레조넌스",
-      "views": 5
-    },
-    {
-      "slug": "산너머-도원마을",
       "views": 5
     }
   ]
