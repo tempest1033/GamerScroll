@@ -54919,6 +54919,50 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/58/f9/a358f93a-5b12-3363-f96d-f54c149e5f97/AppIcon-release-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-11-30T06:27:36.070Z"
+    },
+    {
+      "title": "오도짜세! 돌격 상륙장갑차",
+      "status": "single",
+      "appIds": {
+        "ios": 6829262345
+      },
+      "developer": "Sungki Bae",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/9d/3a/c29d3a6d-77f2-15ed-2a97-1a90aa2d269e/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-11-30T13:01:53.376Z"
+    },
+    {
+      "title": "마이 리틀 가디스: 방치형 미소녀 키우기 RPG",
+      "status": "single",
+      "appIds": {
+        "ios": 6762611733
+      },
+      "developer": "Pi Games",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/67/3f/61/673f61a7-a102-bf8c-2acb-6da9e5fc5b71/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-11-30T13:01:53.622Z"
+    },
+    {
+      "title": "후크 도장 - 인형뽑기 고리 연습",
+      "status": "single",
+      "appIds": {
+        "ios": 6835847825
+      },
+      "developer": "shuya fukai",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/30/7d/a6307dea-6f3e-4aa0-0c04-74941036b911/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-11-30T13:01:53.987Z"
+    },
+    {
+      "title": "탈출 게임 Rime",
+      "status": "single",
+      "appIds": {
+        "ios": 1397147638
+      },
+      "developer": "izumiArtisan",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/68/fb/a3/68fba312-766f-cd12-5179-88bd09642209/AppIcon-1x_U007emarketing-0-7-85-220-0.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-11-30T13:01:54.750Z"
     }
   ],
   "approved": [

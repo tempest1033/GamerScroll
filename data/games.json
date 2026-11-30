@@ -17741,7 +17741,7 @@
     },
     "Mahjong Soul": {
       "appIds": {
-        "steam": "2739990",
+        "steam": "1329410",
         "ios_us": "1464872167"
       },
       "aliases": [
@@ -168867,8 +168867,119 @@
       "names": {
         "en": "Farmer's Diary"
       }
+    },
+    "오도짜세! 돌격 상륙장갑차": {
+      "appIds": {
+        "ios": 6829262345
+      },
+      "aliases": [],
+      "developer": "Sungki Bae",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/9d/3a/c29d3a6d-77f2-15ed-2a97-1a90aa2d269e/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+      "slug": "오도짜세-돌격-상륙장갑차",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "오도짜세! 돌격 상륙장갑차",
+        "en": "오도짜세! 돌격 상륙장갑차",
+        "ja": "오도짜세! 돌격 상륙장갑차",
+        "zh-tw": "오도짜세! 돌격 상륙장갑차"
+      }
+    },
+    "마이 리틀 가디스: 방치형 미소녀 키우기 RPG": {
+      "appIds": {
+        "ios": 6762611733
+      },
+      "aliases": [],
+      "developer": "Pi Games",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/67/3f/61/673f61a7-a102-bf8c-2acb-6da9e5fc5b71/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "my-little-goddess-idle-rpg",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "마이 리틀 가디스: 방치형 미소녀 키우기 RPG",
+        "en": "My Little Goddess: Idle RPG",
+        "ja": "マイリトルゴッデス：美少女放置育成RPG",
+        "zh-tw": "My Little Goddess：美少女放置養成RPG"
+      },
+      "legacySlugs": [
+        "마이-리틀-가디스-방치형-미소녀-키우기-rpg"
+      ]
+    },
+    "후크 도장 - 인형뽑기 고리 연습": {
+      "appIds": {
+        "ios": 6835847825
+      },
+      "aliases": [],
+      "developer": "shuya fukai",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/30/7d/a6307dea-6f3e-4aa0-0c04-74941036b911/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "slug": "hook-dojo-claw-machine-tips",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "후크 도장 - 인형뽑기 고리 연습",
+        "en": "Hook Dojo: Claw Machine Tips",
+        "ja": "フック道場 - クレーンゲーム練習シミュレーター",
+        "zh-tw": "掛勾道場 - 夾娃娃練習"
+      },
+      "legacySlugs": [
+        "후크-도장-인형뽑기-고리-연습"
+      ]
+    },
+    "超能下蛋鸭": {
+      "appIds": {
+        "ios_cn": 6811738622
+      },
+      "aliases": [],
+      "developer": "BAI XIANG NETWORK TECHNOLOGY (SHANGHAI) CO., LTD",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/34/bb/8d34bbd4-8269-ade5-3b04-30fc9717fa5a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "超能下蛋鸭",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-cn": "超能下蛋鸭"
+      }
+    },
+    "탈출 게임 Rime": {
+      "appIds": {
+        "ios": 1397147638
+      },
+      "aliases": [],
+      "developer": "izumiArtisan",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/68/fb/a3/68fba312-766f-cd12-5179-88bd09642209/AppIcon-1x_U007emarketing-0-7-85-220-0.png/512x512bb.jpg",
+      "slug": "rime-room-escape-game",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "탈출 게임 Rime",
+        "en": "Rime - room escape game -",
+        "ja": "脱出ゲーム Rime",
+        "zh-tw": "密室逃脫 : Rime"
+      },
+      "legacySlugs": [
+        "탈출-게임-rime"
+      ]
+    },
+    "Sakura Arms ~Radiant Duels~ Characters \"Another\" Form": {
+      "appIds": {
+        "steam": "3543160"
+      },
+      "aliases": [],
+      "developer": "BakaFire Party",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3543160/3e64d10f3be2ba1e800c4debed1d16cfa26db606/capsule_231x87.jpg?t=1795964413",
+      "slug": "sakura-arms-radiant-duels-characters-another-form",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Sakura Arms ~Radiant Duels~ Characters \"Another\" Form"
+      }
     }
   },
   "lastUpdated": "2026-11-30",
-  "totalGames": 9342
+  "totalGames": 9348
 }
