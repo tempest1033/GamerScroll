@@ -134,11 +134,7 @@ function buildEditions(ctx) {
   // link name only these, so crawlers are not sent to thousands of noindex pages. The other game pages stay reachable through the hub search.
   // Steam: apps with a record page (pageApps) whose game record names them are shown on that game's page (steamPageSlugs).
   const steamPages = steamStats && rankStats ? require('./game-data').steamPageSlugs(rankStats.games, new Set(steamStats.pageApps(14))) : new Map();
-  const allGamePages = rankStats ? (() => {
-    const { loadLatestSteam, steamLists } = require('./game-data');
-    const lists = steamLists(loadLatestSteam(path.join(__dirname, '..', '..', 'history')));
-    return require('./game-pages').gamePages(rankStats, { lists, pages: steamPages, stats: steamStats });
-  })() : null;
+  const allGamePages = rankStats ? require('./game-pages').gamePages(rankStats, { stats: steamStats }) : null;
   const indexableSlugs = allGamePages ? Object.fromEntries(i18n.EDITIONS.map((e) => [e.code, new Set(allGamePages.filter((p) => p.editions.includes(e.code)).map((p) => p.slug))])) : null;
   const steamDate = steamStats ? lastDate(steamStats.days) : null;
   const homeDate = [rankDate, steamDate].filter(Boolean).sort().pop() || null;
@@ -236,7 +232,7 @@ function buildEditions(ctx) {
     const notFoundHtml = attempt('404', () => m.notFound.generate404Page());
     if (notFoundHtml) write('404.html', notFoundHtml);
     const aboutHtml = attempt('about', () => m.about.renderAboutPage());
-    if (aboutHtml) write('about/index.html', aboutHtml);
+    if (aboutHtml) write('about/index.html', aboutHtml, '0.5');
     const privacyHtml = attempt('privacy', () => m.privacy.renderPrivacyPage());
     if (privacyHtml) write('privacy/index.html', privacyHtml);
 
@@ -244,7 +240,7 @@ function buildEditions(ctx) {
     if (rankingsHtml && rankStats) attempt('rank hub', () => {
       const S = rankStats;
       const hub = m.rankHub;
-      // The sitemap lists the rankings hubs, genre and monthly pages; publisher pages and rankings/about stay out of it.
+      // The sitemap lists the rankings hubs, genre, monthly, records and methodology pages; publisher pages stay out of it.
       const sub = (rel, html, priority = '0.7', lastmod = rankDate) => write(`rankings/${rel}/index.html`, html, priority, lastmod);
       // Every country has its own /rankings/<cc>/ (kr included); the home country's page canonicalizes to /rankings/,
       // and single-store non-home countries (cn on non-zh-cn) canonicalize to their dedicated App Store chart page.
@@ -267,7 +263,7 @@ function buildEditions(ctx) {
       if (plan.genres.has('all')) sub('genres', hub.renderGenre('all', home)); else removeStale('genres');
       for (const category of categories) sub(`genres/${category.id}`, hub.renderGenre(category.id, home));
       sub('global', hub.renderGlobal());
-      sub('about', hub.renderAbout(), null);
+      sub('about', hub.renderAbout(), '0.5', null);
       if (plan.publisherHub) sub('publishers', hub.renderPublishers(home)); else removeStale('publishers');
       const pubs = hub.publisherPages(hub.publisherIndex(S, home));
       for (const p of pubs) sub(`publishers/${p.slug}`, hub.renderPublisher(p, home), null);
@@ -275,6 +271,8 @@ function buildEditions(ctx) {
       removeOrphanDirs(path.join(outDir, 'rankings', 'genres'), new Set(categories.map((c) => c.id)), () => true, `${edition.code}/rankings/genres`);
       removeOrphanDirs(path.join(outDir, 'rankings', 'monthly'), plan.monthly, (name) => /^\d{4}-\d{2}$/.test(name), `${edition.code}/rankings/monthly`);
       if (plan.records) sub('records', hub.renderRecords(home)); else removeStale('records');
+      for (const year of plan.recordYears) sub(`records/${year}`, hub.renderRecords(home, year), undefined, lastDate(S.days.filter((d) => d.date.startsWith(`${year}-`))));
+      removeOrphanDirs(path.join(outDir, 'rankings', 'records'), plan.recordYears, (name) => /^\d{4}$/.test(name), `${edition.code}/rankings/records`);
       for (const mo of plan.monthly) {
         const html = hub.renderMonthly(mo, home);
         if (html) sub(`monthly/${mo}`, html, undefined, lastDate(S.daysIn(mo)));
@@ -370,21 +368,19 @@ function writeSitemapIndex(docsDir) {
 }
 
 // Game detail URLs of every edition, with reciprocal hreflang alternates, split into sitemap-games-<code>-<n>.xml files (< 50,000 URLs each).
-// slugsByEdition: { <code>: [slug, ...] } the edition's priority games (chartsInMarket), the URLs listed;
-// indexableByEdition: { <code>: [slug, ...] } every indexable game page (isIndexableGame, a superset): the hreflang set of a URL is
-// the editions whose page of the slug is indexable, the same set the page itself names.
+// slugsByEdition: { <code>: [slug, ...] } the edition's indexable game pages (isIndexableGame): the URLs listed, and the hreflang
+// set of a URL is the editions whose page of the slug is indexable, the same set the page itself names.
 // lastmodBySlug: { <slug>: 'YYYY-MM-DD' } date of each game's latest data (no entry → no <lastmod>).
 const SITEMAP_MAX_URLS = 45000;
-function writeGameSitemaps(docsDir, slugsByEdition, lastmodBySlug, indexableByEdition = slugsByEdition) {
+function writeGameSitemaps(docsDir, slugsByEdition, lastmodBySlug) {
   for (const f of fs.readdirSync(docsDir)) if (/^sitemap-games-[\w-]+\.xml$/.test(f)) fs.unlinkSync(path.join(docsDir, f));
   const xmlEscape = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
   const pathOf = (slug) => `/games/${encodeURIComponent(slug)}/`;
   const toSets = (byEdition) => Object.fromEntries(Object.entries(byEdition).map(([code, slugs]) => [code, new Set(slugs)]));
-  const listed = toSets(slugsByEdition);
-  const indexable = toSets(indexableByEdition);
+  const indexable = toSets(slugsByEdition);
   const names = [];
   for (const edition of i18n.EDITIONS) {
-    const slugs = [...(listed[edition.code] || [])].sort();
+    const slugs = [...(indexable[edition.code] || [])].sort();
     for (let part = 0; part * SITEMAP_MAX_URLS < slugs.length; part++) {
       const entries = slugs.slice(part * SITEMAP_MAX_URLS, (part + 1) * SITEMAP_MAX_URLS).map((slug) => {
         const p = pathOf(slug);

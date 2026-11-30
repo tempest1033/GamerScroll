@@ -1,34 +1,25 @@
 'use strict';
 
-/** A game page is indexable in an edition with 30+ chart days in that edition's market, while on that market's chart, or on Steam (isIndexableGame); the sitemap lists only the market's recent TOP 100 (chartsInMarket). Run: node scripts/test-game-indexable.js */
+/** A game page is indexable in an edition while the game was on that edition's market chart (TOP 200) within the last 30 chart days, or has 14+ days in Steam's concurrent-player TOP 100 (isIndexableGame). Run: node scripts/test-game-indexable.js */
 const assert = require('node:assert/strict');
-const { isIndexableGame, chartsInMarket, INDEXABLE_DAYS, PRIORITY_RANK, PRIORITY_DAYS } = require('../src/templates/helpers/game-rank-summary');
+const { isIndexableGame, indexableEditionCodes, INDEXABLE_RANK, INDEXABLE_WINDOW, STEAM_INDEXABLE_DAYS } = require('../src/templates/helpers/game-rank-summary');
 
-const meta = { days: Array.from({ length: 100 }, (_, i) => `d${i}`) };
-// n chart days in Korea, ending `gap` days before the latest day
-const rankWithDays = (n, gap = 1) => ({ s: { kr: { ios: { o: 100 - gap - n, v: Array(n).fill(1) } } } });
+const meta = { days: Array.from({ length: 200 }, (_, i) => `d${i}`) };
 // n chart days at `rank` in Korea's App Store chart, ending `gap` days before the latest day
-const rankWith = (n, rank, gap = 0) => ({ s: { kr: { ios: { o: 100 - gap - n, v: Array(n).fill(rank) } } } });
+const rankWith = (n, rank, gap = 0) => ({ s: { kr: { ios: { o: 200 - gap - n, v: Array(n).fill(rank) } } } });
 
-assert.equal(isIndexableGame(rankWithDays(INDEXABLE_DAYS), false, meta, 'kr'), true, '30 days of history in the market');
-assert.equal(isIndexableGame(rankWithDays(INDEXABLE_DAYS - 1), false, meta, 'kr'), false, 'short history, off the chart');
-assert.equal(isIndexableGame(rankWithDays(3, 0), false, meta, 'kr'), true, 'short history but on the market chart now');
-assert.equal(isIndexableGame(rankWithDays(90, 0), false, meta, 'jp'), false, 'another market\'s game stays out of this edition');
-assert.equal(isIndexableGame(rankWithDays(3), true, meta, 'jp'), true, 'on Steam: every edition');
-assert.equal(isIndexableGame(null, true, meta, 'us'), true, 'no mobile rank data but on Steam');
-assert.equal(isIndexableGame(null, false, meta, 'us'), false, 'neither');
-assert.equal(isIndexableGame(rankWith(350, 150, 40), false, meta, 'kr'), true, 'a long-charting game stays indexable off the TOP 100');
+assert.equal(isIndexableGame(rankWith(1, INDEXABLE_RANK), 0, meta, 'kr'), true, 'last on the market chart today');
+assert.equal(isIndexableGame(rankWith(1, 1, INDEXABLE_WINDOW - 1), 0, meta, 'kr'), true, 'on the chart on the oldest day of the window: days off the chart do not drop the page');
+assert.equal(isIndexableGame(rankWith(60, 1, INDEXABLE_WINDOW), 0, meta, 'kr'), false, 'off the chart for the whole window');
+assert.equal(isIndexableGame(rankWith(190, INDEXABLE_RANK + 1), 0, meta, 'kr'), false, 'below the chart depth the site shows');
+assert.equal(isIndexableGame(rankWith(90, 1), 0, meta, 'jp'), false, 'another market\'s game stays out of this edition');
+assert.equal(isIndexableGame(null, STEAM_INDEXABLE_DAYS, meta, 'us'), true, 'no mobile rank data but a Steam record');
+assert.equal(isIndexableGame(null, STEAM_INDEXABLE_DAYS - 1, meta, 'us'), false, 'a few days on a Steam list is not enough');
+assert.equal(isIndexableGame(null, 0, meta, 'us'), false, 'neither');
 
-const { indexableEditionCodes } = require('../src/templates/helpers/game-rank-summary');
-const jpOnly = { s: { jp: { ios: { o: 99, v: [1] } } } };
-assert.deepEqual(indexableEditionCodes(jpOnly, false, meta), ['en', 'ja'], 'a Japan-only game: its own edition plus the English one (the x-default)');
-assert.deepEqual(indexableEditionCodes(rankWithDays(3, 0), false, meta), ['en', 'ko'], 'a Korea-only game');
-assert.deepEqual(indexableEditionCodes(null, true, meta), ['en', 'ja', 'zh-cn', 'ko', 'zh-tw'], 'a Steam game: every edition');
-assert.deepEqual(indexableEditionCodes(rankWithDays(INDEXABLE_DAYS - 1), false, meta), [], 'indexable nowhere: not in English either');
-
-assert.equal(chartsInMarket(rankWith(1, PRIORITY_RANK), meta, 'kr'), true, 'in the market TOP 100 today');
-assert.equal(chartsInMarket(rankWith(1, PRIORITY_RANK, PRIORITY_DAYS - 1), meta, 'kr'), true, 'in the TOP 100 on the oldest day of the window');
-assert.equal(chartsInMarket(rankWith(60, 1, PRIORITY_DAYS), meta, 'kr'), false, 'not in the TOP 100 in the last 14 days');
-assert.equal(chartsInMarket(rankWith(90, PRIORITY_RANK + 1), meta, 'kr'), false, 'on the chart every day, below the TOP 100');
-assert.equal(chartsInMarket(rankWith(90, 1), meta, 'jp') || chartsInMarket(null, meta, 'kr'), false, 'another market or no rank data');
+const jpOnly = { s: { jp: { ios: { o: 199, v: [1] } } } };
+assert.deepEqual(indexableEditionCodes(jpOnly, 0, meta), ['ja'], 'a Japan-only game: its own edition only, not the English one');
+assert.deepEqual(indexableEditionCodes(rankWith(3, 1), 0, meta), ['ko'], 'a Korea-only game');
+assert.deepEqual(indexableEditionCodes(null, STEAM_INDEXABLE_DAYS, meta), ['en', 'ja', 'zh-cn', 'ko', 'zh-tw'], 'a Steam game: every edition');
+assert.deepEqual(indexableEditionCodes(rankWith(60, 1, INDEXABLE_WINDOW), 0, meta), [], 'indexable nowhere');
 console.log('ok - isIndexableGame');

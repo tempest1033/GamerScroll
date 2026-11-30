@@ -18,7 +18,6 @@ const i18n = require('../src/i18n');
 const { loadRankStats, util: { pubKey } } = require('../src/rank/stats');
 const { loadGenres } = require('../src/rank/genres');
 const { gameLastmod, collectRankData, summaryMeta, idFor, createSlug, steamLists, steamMatch, chartingNow, steamIdOf, steamPageSlugs } = require('../src/build/game-data');
-const { chartsInMarket } = require('../src/templates/helpers/game-rank-summary');
 const { publisherIndex } = require('../src/templates/pages/rank-hub');
 const { loadSteamStats } = require('../src/rank/steam-stats');
 const { steamRecord } = require('../src/templates/helpers/steam-game');
@@ -93,7 +92,7 @@ const HANGUL = /[\uAC00-\uD7A3]/;
 const genres = loadGenres();
 // The game pages (src/build/game-pages.js): per page its slug (a duplicate slug's page belongs to the first game, as in the loop
 // below), its names, the editions where it is indexable and its regional versions.
-const pages = new Map(gamePages(S, { lists: steamChartLists, pages: steamPages, stats: steamStats }).map((p) => [p.g, p]));
+const pages = new Map(gamePages(S, { stats: steamStats }).map((p) => [p.g, p]));
 const pageSlugs = new Map([...pages].map(([g, p]) => [g, p.slug]));
 const byDeveloper = new Map();
 for (const g of pageSlugs.keys()) {
@@ -205,14 +204,11 @@ const analysisPages = readAnalysisPages();
 // ---------- 게임별 데이터 ----------
 fs.mkdirSync(dataDir, { recursive: true });
 const written = new Set();
-const dataHash = crypto.createHash('md5');
 const searchIndex = [];
 const indexable = Object.fromEntries(i18n.EDITIONS.map((e) => [e.code, []]));
-const listed = Object.fromEntries(i18n.EDITIONS.map((e) => [e.code, []]));
 const badgeDirs = Object.fromEntries(i18n.EDITIONS.map((e) => [e.code, path.join(docsDir, e.prefix ? e.prefix.slice(1) : '', 'badge')]));
 const badgeSvgs = Object.fromEntries(i18n.EDITIONS.map((e) => [e.code, new Map()]));
 for (const dir of Object.values(badgeDirs)) fs.mkdirSync(dir, { recursive: true });
-const steamHubSlugs = require('../src/templates/pages/steam-hub').steamHubGameSlugs();
 const lastmodBySlug = {};
 let rankedCount = 0, steamCount = 0, revenueCount = 0;
 const revenueBySlug = new Map();
@@ -283,6 +279,7 @@ for (const g of S.games) {
     ranked,
     steam,
     steamHistory: steamId ? (steamHistoryById.get(String(steamId)) || []) : [],
+    ...(steamId ? { steamDays: steamStats.daysOnChart(steamId) } : {}),
     ...(steamId && steamPages.get(steamId) === slug ? { steamRecord: steamRecord(steamStats, steamId) } : {}),
     rank,
     related: relatedOf(g),
@@ -307,18 +304,15 @@ for (const g of S.games) {
   const json = stringifyGameData(data, heavy);
   const file = path.join(dataDir, `${slug}.json`);
   if (!fs.existsSync(file) || fs.readFileSync(file, 'utf8') !== json) fs.writeFileSync(file, json, 'utf8');
-  dataHash.update(slug).update(json);
   written.add(slug);
   if (ranked) rankedCount++;
   if (steam) steamCount++;
 
-  // Indexable per edition (indexableEditionCodes). The sitemap lists, of those, the market's recent revenue TOP 100 games and the games the /steam/ hub links.
-  const editionsIndexable = indexableEditions(g);
-  for (const code of editionsIndexable) {
+  // Indexable per edition (indexableEditionCodes); the sitemaps list exactly these.
+  for (const code of indexableEditions(g)) {
     indexable[code].push(slug);
     badgeSvgs[code].set(slug, renderGameBadge(data, meta, code).svg);
   }
-  for (const e of i18n.EDITIONS) if (editionsIndexable.includes(e.code) && (chartsInMarket(rank, meta, e.country) || steamHubSlugs.has(slug))) listed[e.code].push(slug);
   // 사이트맵 <lastmod>: 이 게임 데이터의 최신 일자 (마지막 차트 등장일 · 오늘 시간대 순위 · 스팀 이력)
   const dataDates = [
     ...(rank ? Object.values(rank.s).flatMap((stores) => Object.values(stores).map((e) => meta.days[e.o + e.v.length - 1])) : []),
@@ -368,7 +362,8 @@ for (const e of i18n.EDITIONS) {
 let editions = {};
 try { editions = JSON.parse(fs.readFileSync(path.join(dataDir, '_editions.json'), 'utf8')); } catch { /* 첫 빌드: 자산 버전은 기본값 */ }
 const cssVersion = computeCssAssetVersion(docsDir);
-const version = dataHash.update(JSON.stringify([meta, editions, cssVersion])).digest('hex').slice(0, 10);
+// Version of what every game page shares; a page's own data is hashed per request (functions/_lib/game-route.js pageVersion).
+const version = md5(JSON.stringify([meta, editions, cssVersion])).slice(0, 10);
 fs.writeFileSync(path.join(dataDir, '_meta.json'), JSON.stringify({ version, ...meta, cssVersion, editions }), 'utf8');
 
 // ---------- 옛 정적 상세 페이지 정리 (허브 index.html 과 검색 인덱스는 유지) ----------
@@ -393,7 +388,7 @@ for (const edition of i18n.EDITIONS) {
 }
 
 // ---------- 사이트맵 ----------
-const sitemapNames = writeGameSitemaps(docsDir, listed, lastmodBySlug, indexable);
+const sitemapNames = writeGameSitemaps(docsDir, indexable, lastmodBySlug);
 writeSitemapIndex(docsDir);
 
 i18n.setEdition('ko');
@@ -411,6 +406,6 @@ if (serviceExports) {
 }
 console.log(`🧹 옛 정적 상세 디렉토리 ${removedDirs}개 제거`);
 console.log(`🔑 검색 인덱스 버전: ${searchIndexVersion}, 데이터 버전: ${version}`);
-console.log(`📍 게임 사이트맵: ${i18n.EDITIONS.map((e) => `${e.code} ${listed[e.code].length}/${indexable[e.code].length} (사이트맵/색인 허용)`).join(' · ')} → ${sitemapNames.length}개 파일`);
+console.log(`📍 게임 사이트맵: ${i18n.EDITIONS.map((e) => `${e.code} ${indexable[e.code].length}`).join(' · ')} → ${sitemapNames.length}개 파일`);
 console.log(`🏷️ 정적 배지: ${badgeCount}개 → docs/[<edition>/]badge/`);
 console.log(`📦 docs 파일 수: ${countFiles(docsDir)} (Cloudflare Pages Free 한도 20,000)`);

@@ -55,7 +55,7 @@ const game = {
   name: 'Coin Master', slug: 'coin-master', platforms: ['ios', 'android'], developer: 'Moon Active', icon: 'https://example.com/i.png',
   genres: ['casual-puzzle', 'rpg'], links: { ko: { p: 'moon-active', g: ['casual-puzzle'] } },
   storeUrls: ['https://apps.apple.com/app/id406889139', 'https://play.google.com/store/apps/details?id=com.moonactive.coinmaster'],
-  steam: { rank: 3 }, steamHistory: [], rank: null,
+  steam: { rank: 3 }, steamDays: 30, steamHistory: [], rank: null,
 };
 const meta = { days: ['2026-11-24', '2026-11-25'], hourlyDate: '' };
 

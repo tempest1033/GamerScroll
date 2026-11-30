@@ -35,16 +35,6 @@ const steamHref = (id) => {
 };
 const monthlyRows = (ST) => ST.monthlyTop(ST.latestMonth, 10);
 const peakRows = (ST) => ST.allTimePeaks(10);
-// Game pages the hub links (its two charts and two record tables): every edition's game sitemap lists them.
-function steamHubGameSlugs() {
-  const ST = loadSteamStats();
-  const { targets: byApp } = steamTargets();
-  const ids = [...ST.today.mp, ...ST.today.sellers, ...monthlyRows(ST), ...peakRows(ST)].map((r) => String(r.appid));
-  return new Set(ids.flatMap((id) => {
-    const e = byApp[id];
-    return !e ? [] : typeof e === 'string' ? [e] : Object.values(e).filter(Boolean);
-  }));
-}
 const nameLink = (href, name) => (href ? `<a data-name href="${href}">${esc(name)}</a>` : `<span data-name>${esc(name)}</span>`);
 
 // 동접자 스파크라인 (값이 클수록 위)
@@ -244,4 +234,4 @@ ${renderSteamRecord(d)}`;
 // /steam/<appid>/ pages to build: record apps without a game page
 function steamGameIds() { return steamTargets().built; }
 
-module.exports = { renderSteamHub, renderSteamMostPlayed, renderSteamGame, steamGameIds, steamHref, steamTargets, steamHubGameSlugs };
+module.exports = { renderSteamHub, renderSteamMostPlayed, renderSteamGame, steamGameIds, steamHref, steamTargets };

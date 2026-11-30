@@ -44,7 +44,7 @@ function expand(entry, length) {
   return out;
 }
 
-const INDEXABLE_DAYS = 30;
+const HOME_CHART_DAYS = 30;
 
 // Chart days of a country's base chart: App Store only for China, otherwise the store with more days.
 function countryDays(rank, c, length) {
@@ -55,48 +55,43 @@ function countryDays(rank, c, length) {
 
 // The edition's home country while it has a substantial chart history; otherwise the country with the most chart days.
 function pickCountry(rank, home, length) {
-  if (countryDays(rank, home, length) >= INDEXABLE_DAYS) return home;
+  if (countryDays(rank, home, length) >= HOME_CHART_DAYS) return home;
   let best = home, bestCount = countryDays(rank, home, length);
   for (const c of COUNTRIES) { const n = countryDays(rank, c, length); if (n > bestCount) { best = c; bestCount = n; } }
   return best;
 }
 
-// Chart days of the base chart (the page is indexable from 30 days on).
+// Chart days of the base chart.
 function summaryDays(rank, meta, home) {
   return rank ? countryDays(rank, pickCountry(rank, home, meta.days.length), meta.days.length) : 0;
 }
 
-// Whether a game's page is indexable in the edition whose home market is `home`: 30+ chart days in that market, on that
-// market's revenue chart in the latest data, or on Steam (`onSteam`: on a Steam list or carrying a Steam record; Steam charts
-// have no market). An edition offers search engines only the games its own market knows: the same page in a language whose
-// market never charted the game is a thin copy, and thousands of those kept Google from crawling any game page. The
-// English edition is the exception (indexableEditionCodes).
-// rank needs only its daily series `s`.
-function isIndexableGame(rank, onSteam, meta, home) {
-  if (onSteam) return true;
-  if (!rank) return false;
-  const length = meta.days.length;
-  const onChartNow = Object.values(rank.s[home] || {}).some((e) => e.o + e.v.length === length);
-  return onChartNow || countryDays(rank, home, length) >= INDEXABLE_DAYS;
-}
+// 200 is the depth of the charts the site shows: every row of an edition's own chart links its game page.
+const INDEXABLE_RANK = 200;
+const INDEXABLE_WINDOW = 30;
+const STEAM_INDEXABLE_DAYS = 14;
 
-// Editions (codes) where a game's page is indexable: each edition by its own market's rule (isIndexableGame), and the
-// English edition, the global default and the x-default, whenever any edition indexes the game.
-function indexableEditionCodes(rank, onSteam, meta) {
-  const { EDITIONS } = require('../../i18n');
-  const own = EDITIONS.filter((e) => isIndexableGame(rank, onSteam, meta, e.country)).map((e) => e.code);
-  return own.length ? EDITIONS.filter((e) => e.code === 'en' || own.includes(e.code)).map((e) => e.code) : own;
-}
-
-const PRIORITY_RANK = 100;
-const PRIORITY_DAYS = 14;
-
-// The edition's priority games, the only game URLs of its sitemap (about 140-210 per market): in its own market's revenue
-// TOP 100 (either store) on any of the last 14 chart days. It decides sitemap listing only, never indexability.
+// On the market's revenue chart (either store) on any of the last 30 chart days. rank needs only its daily series `s`.
 function chartsInMarket(rank, meta, home) {
   if (!rank) return false;
-  const from = meta.days.length - PRIORITY_DAYS;
-  return Object.values(rank.s[home] || {}).some((e) => e.v.some((r, i) => r != null && r <= PRIORITY_RANK && e.o + i >= from));
+  const from = meta.days.length - INDEXABLE_WINDOW;
+  return Object.values(rank.s[home] || {}).some((e) => e.v.some((r, i) => r != null && r <= INDEXABLE_RANK && e.o + i >= from));
+}
+
+// Whether a game's page is indexable in the edition whose home market is `home`: recently on that market's chart
+// (chartsInMarket), or `steamDays` (days in Steam's concurrent-player TOP 100; Steam charts have no market) of 14 or more.
+// An edition offers search engines only the games its own market knows: the same page in a language whose market never
+// charted the game is a thin copy, and thousands of those kept Google from crawling any game page. Both conditions hold
+// for weeks once met, so a page does not flip between index and noindex from one day's chart to the next.
+// Sitemaps, the games hub list and in-page game links name exactly these pages.
+function isIndexableGame(rank, steamDays, meta, home) {
+  return steamDays >= STEAM_INDEXABLE_DAYS || chartsInMarket(rank, meta, home);
+}
+
+// Editions (codes) where a game's page is indexable, each by its own market's rule (isIndexableGame).
+function indexableEditionCodes(rank, steamDays, meta) {
+  const { EDITIONS } = require('../../i18n');
+  return EDITIONS.filter((e) => isIndexableGame(rank, steamDays, meta, e.country)).map((e) => e.code);
 }
 
 function renderGameRankSummary(rank, meta, name, home) {
@@ -235,4 +230,4 @@ ${countryCard}
   return { html, text, cur, baseStore, days: present.length, hero };
 }
 
-module.exports = { COUNTRY_KEYS, STORE_KEYS, renderGameRankSummary, summaryDays, isIndexableGame, indexableEditionCodes, chartsInMarket, pickCountry, expand, INDEXABLE_DAYS, PRIORITY_RANK, PRIORITY_DAYS };
+module.exports = { COUNTRY_KEYS, STORE_KEYS, renderGameRankSummary, summaryDays, isIndexableGame, indexableEditionCodes, chartsInMarket, pickCountry, expand, INDEXABLE_RANK, INDEXABLE_WINDOW, STEAM_INDEXABLE_DAYS };

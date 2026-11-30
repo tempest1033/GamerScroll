@@ -23,14 +23,14 @@ test('the sitemap index lists the Korean edition first, each edition\'s pages be
   assert.doesNotMatch(fs.readFileSync(path.join(dir, 'sitemap.xml'), 'utf8'), /analysis/);
 });
 
-test('game sitemaps list an edition\'s priority games with the hreflang set of every edition where the page is indexable', () => {
+test('game sitemaps list every indexable game page of an edition with the hreflang set of the editions that index it', () => {
   const dir = tmp();
-  // 'a' charts in Korea; 'b' is indexable in ko (a Steam record) but no priority game; 'a' is also indexable in en.
-  writeGameSitemaps(dir, { ko: ['a'], en: [] }, { a: '2026-11-24', b: '2026-11-24' }, { ko: ['a', 'b'], en: ['a', 'b'] });
-  assert.deepEqual(fs.readdirSync(dir).sort(), ['sitemap-games-ko-1.xml']);
+  // 'a' is indexable in ko and en; 'b' only in ko.
+  writeGameSitemaps(dir, { ko: ['a', 'b'], en: ['a'] }, { a: '2026-11-24', b: '2026-11-24' });
+  assert.deepEqual(fs.readdirSync(dir).sort(), ['sitemap-games-en-1.xml', 'sitemap-games-ko-1.xml']);
   const xml = fs.readFileSync(path.join(dir, 'sitemap-games-ko-1.xml'), 'utf8');
-  assert.deepEqual([...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]), ['https://gamerscroll.com/ko/games/a/']);
-  assert.deepEqual([...xml.matchAll(/hreflang="([^"]+)" href="([^"]+)"/g)].map((m) => `${m[1]} ${m[2]}`), ['en https://gamerscroll.com/games/a/', 'ko https://gamerscroll.com/ko/games/a/', 'x-default https://gamerscroll.com/games/a/']);
+  assert.deepEqual([...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]), ['https://gamerscroll.com/ko/games/a/', 'https://gamerscroll.com/ko/games/b/']);
+  assert.deepEqual([...xml.matchAll(/hreflang="([^"]+)" href="([^"]+)"/g)].map((m) => `${m[1]} ${m[2]}`), ['en https://gamerscroll.com/games/a/', 'ko https://gamerscroll.com/ko/games/a/', 'x-default https://gamerscroll.com/games/a/', 'ko https://gamerscroll.com/ko/games/b/']);
 });
 
 test('/rankings/subculture/ moved to /rankings/genres/subculture/ (or the edition\'s nearest built parent)', () => {
@@ -125,7 +125,7 @@ test('the game page carries the Steam record and stays indexable with it; relate
   const days = ['2026-11-23', '2026-11-24'];
   const steamRecord = { id: '730', name: 'Counter-Strike 2', img: '', developer: 'Valve', date: days[1], firstDay: days[0], totalDays: 2, cur: 1500000, prev: 1400000, rank: 1, sell: 3, price: '', discount: '', first: days[0], onChart: 2, peak: { ccu: 1500000, date: days[1] }, avg30: 1450000, n30: 2, series: [1400000, 1500000], dates: days, monthly: [{ mo: '2026-11', avg: 1450000, max: 1500000, rank: 1, bestRank: 1, sell: 3, n: 2 }] };
   const related = { g: [{ s: 'kr-only', k: 'KR only', x: ['ko'] }], e: { ko: { k: 'rank', n: [[0, 'ios', 3]], d: [] }, en: { k: 'rank', n: [[0, 'ios', 3]], d: [] } } };
-  const game = { name: 'Counter-Strike 2', slug: 'counter-strike-2', platforms: ['steam'], names: {}, steamRecord, related };
+  const game = { name: 'Counter-Strike 2', slug: 'counter-strike-2', platforms: ['steam'], names: {}, steamRecord, steamDays: 300, related };
   const meta = { days, hourlyDate: '' };
   i18n.setEdition('ko');
   try {
@@ -151,12 +151,11 @@ test('the edition selector of a game page sends crawlers only to editions where 
     const links = [...html.matchAll(/<a href="([^"]+)" data-edition-link data-edition="([^"]+)"([^>]*)>/g)];
     assert.ok(links.length >= 5);
     for (const [, href, code, rest] of links) {
-      // Korea's edition and the English one (the global default) index this Korea-only game; the others do not.
-      assert.equal(href, ['ko', 'en'].includes(code) ? i18n.editionPath(code, '/games/kr-game/') : i18n.editionPath(code, '/games/'), code);
+      // Only Korea's edition indexes this Korea-only game.
+      assert.equal(href, code === 'ko' ? i18n.editionPath(code, '/games/kr-game/') : i18n.editionPath(code, '/games/'), code);
       assert.doesNotMatch(rest, /data-path/, 'a visitor\'s click still opens the same game in that edition');
     }
     assert.match(html, /<link rel="alternate" hreflang="ko" href="https:\/\/gamerscroll\.com\/ko\/games\/kr-game\/"/);
-    assert.match(html, /<link rel="alternate" hreflang="x-default" href="https:\/\/gamerscroll\.com\/games\/kr-game\/"/);
-    assert.doesNotMatch(html, /<link rel="alternate" hreflang="ja"/);
+    assert.doesNotMatch(html, /<link rel="alternate" hreflang="(?:x-default|en|ja)"/);
   } finally { i18n.setEdition('en'); }
 });

@@ -66,6 +66,7 @@ const CS2 = {
   icon: null,
   ranked: false,
   steam: { currentPlayers: 569705, rank: 1, salesRank: 27 },
+  steamDays: 300,
   steamHistory: [{ date: '2026-11-26', ccuRank: 1, ccu: 569705, salesRank: 27 }],
   rank: null,
 };
@@ -192,9 +193,11 @@ test('badge URLs use edition paths with no query parameters and no /badge Pages 
 });
 
 test('embed section appears only on currently ranked indexable pages, uses edition badge paths, and sets preview width and height', () => {
-  // 1. Ranked mobile game on en and ja
-  const enBadge = rankBadge.renderGameBadge(FGO_JP, META, 'en');
-  const enBody = bodyOf(inEdition('en', () => generateGamePage(FGO_JP, META)));
+  // 1. Ranked mobile game on en and ja. The English edition indexes a game its own market charts: here one that entered
+  // the US TOP 100 today, whose headline market stays Japan (the longer history).
+  const fgoEn = { ...FGO_JP, rank: { ...FGO_JP.rank, s: { ...FGO_JP.rank.s, us: { ios: { o: 39, v: [90] } } } } };
+  const enBadge = rankBadge.renderGameBadge(fgoEn, META, 'en');
+  const enBody = bodyOf(inEdition('en', () => generateGamePage(fgoEn, META)));
   assert.ok(enBody.includes('game-embed-badge'), 'en ranked page includes embed section');
   assert.ok(enBody.includes('Embed this badge'), 'en heading');
   const chartIdx = enBody.indexOf('rk-game-trend');

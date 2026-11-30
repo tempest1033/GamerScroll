@@ -469,11 +469,18 @@ ${subnav(S, 'global')}
 }
 
 // ---------- 4. 역대 기록 ----------
-function renderRecords(country = 'kr') {
+// Completed years with records in the market. The running year is /rankings/records/; each completed year keeps its
+// own /rankings/records/<year>/, so a year's records stay published after the calendar moves on.
+function pastRecordYears(S, country) {
+  const current = S.today.date.slice(0, 4);
+  const { annualRecords } = require('../../rank/annual-records');
+  return [...new Set(S.days.map((d) => d.date.slice(0, 4)))].filter((y) => y < current && annualRecords(S.days, country, 'ios', y).all.length > 0).sort();
+}
+function renderRecords(country = 'kr', pastYear = null) {
   const S = loadRankStats();
   const C = makeCtx(S);
   const { today } = S;
-  const year = today.date.slice(0, 4);
+  const year = pastYear || today.date.slice(0, 4);
   const { annualRecords } = require('../../rank/annual-records');
   const { all, crown, days } = annualRecords(S.days, country, 'ios', year);
   const cname = COUNTRIES[country];
@@ -493,21 +500,27 @@ function renderRecords(country = 'kr') {
   const longest = all.slice().sort((x, y) => y.bestStreak - x.bestStreak)[0];
   const rec = (label, a, val) => (a ? C.tick(label, a.row, 'ios', val) : '');
   const ticker = `<div class="rk-ticker">${rec(tt('rank.most_days_at_1'), ones[0], `<span class="rk-chg same">${tt('rank.days_4', { p0: ones[0] ? ones[0].ones : 0 })}</span>`)}${rec(tt('rank.longest_1_streak'), longest, `<span class="rk-chg same">${tt('rank.days_4', { p0: longest ? longest.bestStreak : 0 })}</span>`)}${rec(tt('rank.most_cumulative_points'), pts[0], `<span class="rk-chg same">${pts[0] ? pts[0].pts.toLocaleString(require('../../i18n').currentEdition().intl) : ''}</span>`)}</div>`;
-  const lead = `${tt('rank.mobile_game_revenue_ranking_records', { year, cname, p2: formatDay(days[0]?.date || `${year}-01-01`), date: formatDay(today.date), length: days.length })}`;
+  const lead = `${tt('rank.mobile_game_revenue_ranking_records', { year, cname, p2: formatDay(days[0]?.date || `${year}-01-01`), date: formatDay(days[days.length - 1]?.date || today.date), length: days.length })}`;
+  const current = today.date.slice(0, 4);
+  const yearHref = (y) => (y === current ? '/rankings/records/' : `/rankings/records/${y}/`);
+  const years = [...pastRecordYears(S, country), current];
+  const yearNav = years.length > 1 ? `<p class="rk-note">${years.map((y) => (y === year ? `<b>${y}</b>` : `<a href="${yearHref(y)}">${y}</a>`)).join(' · ')}</p>` : '';
   const body = `<div class="rk-head"><h1>${tt('rank.game_revenue_ranking_annual_records', { year })}</h1></div>
 ${subnav(S, 'records')}
+${yearNav}
 <div class="rk-grid2">${onesT}${ptsT}</div>
 <div class="rk-grid2">${top10Tables}</div>
 ${crownT}
 ${debutsT}`;
-  const canonical = `${siteBaseUrl}/rankings/records/`;
+  const hubUrl = `${siteBaseUrl}/rankings/records/`;
+  const canonical = `${siteBaseUrl}${yearHref(year)}`;
   return shell(S, {
     body,
     title: `${tt('rank.mobile_game_annual_records_days', { year })}`,
     description: lead,
     keywords: tt('rank.mobile_game_annual_records_longest'),
     canonical,
-    crumbs: [{ name: tt('layout.annual_records'), url: canonical }],
+    crumbs: [{ name: tt('layout.annual_records'), url: hubUrl }, ...(canonical === hubUrl ? [] : [{ name: year, url: canonical }])],
     dataset: { country, description: tt('rank.dataset_records', { country: cname, stores: datasetStores(S, country) }) },
   });
 }
@@ -528,6 +541,7 @@ function marketPages(S, country) {
     publishers: new Set(publisherPages(pubList).map((p) => p.slug)),
     monthly: new Set(S.builtMonthsFor(country)),
     records: require('../../rank/annual-records').annualRecords(S.days, country, 'ios', year).all.length > 0,
+    recordYears: new Set(pastRecordYears(S, country)),
   };
 }
 // i18n page-availability predicate over the plans { <edition code>: marketPages } (shared with the Pages middleware).

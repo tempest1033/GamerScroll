@@ -5,8 +5,10 @@ import { createRenderer, BUNDLE_VERSION, WARMUP } from './game-ssr.js';
 import { loadGameRedirects } from './game-redirects.js';
 
 const PREFIX = { en: '', ja: '/ja', 'zh-cn': '/zh-cn', ko: '/ko', 'zh-tw': '/zh-tw' };
-// The data version only changes with a build (hourly); the cached page is keyed by it.
 const HTML_CACHE_CONTROL = 'public, max-age=300, s-maxage=1800, stale-while-revalidate=600';
+// A rendered page is keyed by everything it is made from (pageVersion), so a stored copy never goes stale; the shared
+// meta names the latest chart day, so no copy is reused beyond a day.
+const STORED_CACHE_CONTROL = 'public, max-age=300, s-maxage=86400';
 const META_TTL_MS = 30 * 1000;
 // Cloudflare bundles functions/ with esbuild's keepNames, which wraps every named function in __name(fn, "name").
 // The templates embed some functions into the page as inline scripts via Function#toString (chart interaction, etc.),
@@ -49,6 +51,12 @@ async function loadMeta(env, url) {
   return value;
 }
 
+async function pageVersion(bytes, meta) {
+  const digest = new Uint8Array(await crypto.subtle.digest('SHA-1', bytes));
+  const hex = Array.from(digest.subarray(0, 8), (b) => b.toString(16).padStart(2, '0')).join('');
+  return `${hex}.${meta.version}.${BUNDLE_VERSION}`;
+}
+
 // The edition's static 404 page (docs/<prefix>/404.html, served by Pages at the extension-less path) with a real 404 status.
 async function notFound(env, url, code, method) {
   const headers = { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'public, max-age=60', 'X-Robots-Tag': 'noindex' };
@@ -87,18 +95,26 @@ export async function handleGameRequest(context, code) {
   const meta = await loadMeta(env, url);
   if (!meta) return new Response('Game data unavailable', { status: 503, headers: { 'Cache-Control': 'no-store' } });
 
-  const cache = caches.default;
-  const cacheKey = new Request(`${url.origin}${url.pathname}?v=${meta.version}.${BUNDLE_VERSION}`, { method: 'GET' });
-  const cached = await cache.match(cacheKey);
-  if (cached) {
-    const hit = new Response(request.method === 'HEAD' ? null : cached.body, cached);
-    hit.headers.set('X-GS-Cache', 'HIT');
-    return hit;
-  }
-
   const data = await assetResponse(env, url, `/games-data/${encodeURIComponent(slug)}.json`);
   if (!data) return notFound(env, url, code, request.method);
   const bytes = new Uint8Array(await data.arrayBuffer());
+
+  // The page is a function of this game's data file, the shared meta and the render bundle: a game whose data did not
+  // change keeps its cached page and its ETag across deploys, and a crawler's revalidation costs no render.
+  const etag = `W/"${await pageVersion(bytes, meta)}"`;
+  if ((request.headers.get('if-none-match') || '').split(',').some((tag) => tag.trim() === etag)) {
+    return new Response(null, { status: 304, headers: { ETag: etag, 'Cache-Control': HTML_CACHE_CONTROL } });
+  }
+
+  const cache = caches.default;
+  const cacheKey = new Request(`${url.origin}${url.pathname}?v=${etag.slice(3, -1)}`, { method: 'GET' });
+  const cached = await cache.match(cacheKey);
+  if (cached) {
+    const hit = new Response(request.method === 'HEAD' ? null : cached.body, cached);
+    hit.headers.set('Cache-Control', HTML_CACHE_CONTROL);
+    hit.headers.set('X-GS-Cache', 'HIT');
+    return hit;
+  }
 
   let html;
   try {
@@ -109,9 +125,10 @@ export async function handleGameRequest(context, code) {
   } catch (error) {
     return new Response('Render failed', { status: 500, headers: { 'Cache-Control': 'no-store' } });
   }
-  const response = new Response(html, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': HTML_CACHE_CONTROL, 'Content-Language': code } });
-  if (context.waitUntil) context.waitUntil(cache.put(cacheKey, response.clone())); else await cache.put(cacheKey, response.clone());
-  const miss = new Response(request.method === 'HEAD' ? null : html, response);
+  const stored = new Response(html, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': STORED_CACHE_CONTROL, 'Content-Language': code, ETag: etag } });
+  if (context.waitUntil) context.waitUntil(cache.put(cacheKey, stored.clone())); else await cache.put(cacheKey, stored.clone());
+  const miss = new Response(request.method === 'HEAD' ? null : html, stored);
+  miss.headers.set('Cache-Control', HTML_CACHE_CONTROL);
   miss.headers.set('X-GS-Cache', 'MISS');
   return miss;
 }

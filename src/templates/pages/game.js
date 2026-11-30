@@ -143,7 +143,7 @@ function generateGamePage(game, meta = { days: [], hourlyDate: '' }, preview = {
   if (preview.active === 'analysis' && !analysisPage) return null;
   // Indexable editions: the sitemaps, games hub and game links follow the same rule (src/build/game-pages.js): the page's own
   // (indexableEditionCodes) less those where a same-name twin with a longer chart history is indexed instead (regional x).
-  const indexableEditions = indexableEditionCodes(rank, Boolean(game.steam || game.steamRecord), meta).filter((code) => !(game.regional && game.regional[code] && game.regional[code].x));
+  const indexableEditions = indexableEditionCodes(rank, game.steamDays || 0, meta).filter((code) => !(game.regional && game.regional[code] && game.regional[code].x));
   const indexable = indexableEditions.includes(edition.code);
   const canonicalUrl = `${siteBaseUrl}${href(analysisPage ? `/analysis/${encodeURIComponent(slug)}/` : `/games/${encodeURIComponent(slug)}/`)}`;
   const embedBadgeHtml = indexable && !analysisPage ? renderEmbedBadge({ slug, pageName, canonicalUrl, game, meta, edition }) : '';

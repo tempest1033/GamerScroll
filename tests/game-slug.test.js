@@ -152,14 +152,52 @@ test('data keyed by a retired slug still resolves to the game', () => {
   i18n.setEdition('en');
 });
 
-test('a retired slug 301s to the current game URL in the same edition; an unknown slug is a 404', async () => {
+// functions/_lib/game-route.js bundled with a stub renderer (the page body is the game's `body` field).
+async function buildGameRoute() {
   const stub = { name: 'game-ssr-stub', setup(build) {
     build.onResolve({ filter: /game-ssr\.js$/ }, () => ({ path: 'stub', namespace: 'stub' }));
-    build.onLoad({ filter: /.*/, namespace: 'stub' }, () => ({ contents: 'export const createRenderer = () => ({ render: () => "<head></head>page", parse: (b) => JSON.parse(new TextDecoder().decode(b)) }); export const BUNDLE_VERSION = "t"; export const WARMUP = { game: {}, meta: {} };' }));
+    build.onLoad({ filter: /.*/, namespace: 'stub' }, () => ({ contents: 'export const createRenderer = () => ({ render: (game) => "<head></head>" + (game.body || "page"), parse: (b) => JSON.parse(new TextDecoder().decode(b)) }); export const BUNDLE_VERSION = "t"; export const WARMUP = { game: {}, meta: {} };' }));
   } };
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'gs-route-'));
   const outfile = path.join(dir, 'game-route.mjs');
   await esbuild.build({ entryPoints: [path.join(__dirname, '..', 'functions/_lib/game-route.js')], bundle: true, format: 'esm', platform: 'neutral', plugins: [stub], outfile, logLevel: 'silent' });
+  return { dir, outfile };
+}
+
+test('a game page keeps its cached copy and ETag while its own data is unchanged, and answers a revalidation with 304', async () => {
+  const { dir, outfile } = await buildGameRoute();
+  const { handleGameRequest } = await import(`${pathToFileURL(outfile).href}?isolate=cache`);
+  const stored = new Map();
+  globalThis.caches = { default: { match: async (req) => { const hit = stored.get(req.url); return hit && hit.clone(); }, put: async (req, res) => { stored.set(req.url, res); } } };
+  const assets = { '/games-data/_meta.json': '{"version":"m1"}', '/games-data/_redirects.json': '{}', '/games-data/a.json': '{"slug":"a","body":"one"}' };
+  const ASSETS = { fetch: async (req) => { const body = assets[new URL(req.url).pathname]; return body ? new Response(body) : new Response('missing', { status: 404 }); } };
+  const visit = (headers = {}) => handleGameRequest({ request: new Request('https://gamerscroll.com/games/a/', { headers: { host: 'gamerscroll.com', ...headers } }), env: { ASSETS }, next: async () => new Response('next', { status: 599 }) }, 'en');
+
+  const first = await visit();
+  assert.equal(first.headers.get('x-gs-cache'), 'MISS');
+  const etag = first.headers.get('etag');
+  assert.match(etag, /^W\/"/);
+  // Another game's data changes with a deploy: this page's copy survives it.
+  assets['/games-data/b.json'] = '{"slug":"b","body":"new"}';
+  const second = await visit();
+  assert.equal(second.headers.get('x-gs-cache'), 'HIT');
+  assert.equal(second.headers.get('etag'), etag);
+  assert.equal(second.headers.get('cache-control'), first.headers.get('cache-control'), 'the stored copy\'s lifetime is not what visitors are told');
+  const revalidated = await visit({ 'if-none-match': etag });
+  assert.equal(revalidated.status, 304);
+  assert.equal(await revalidated.text(), '');
+  // The game's own data changes: a new page under a new ETag.
+  assets['/games-data/a.json'] = '{"slug":"a","body":"two"}';
+  const changed = await visit({ 'if-none-match': etag });
+  assert.equal(changed.status, 200);
+  assert.equal(changed.headers.get('x-gs-cache'), 'MISS');
+  assert.notEqual(changed.headers.get('etag'), etag);
+  assert.match(await changed.text(), /two$/);
+  fs.rmSync(dir, { recursive: true, force: true });
+});
+
+test('a retired slug 301s to the current game URL in the same edition; an unknown slug is a 404', async () => {
+  const { dir, outfile } = await buildGameRoute();
   const { handleGameRequest } = await import(pathToFileURL(outfile).href);
   // As on Cloudflare Pages right after a deploy: the retired slug's data file is still served from the previous
   // deployment, and a page rendered from it sits in the Cache API. The redirect must win over both.

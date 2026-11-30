@@ -120,7 +120,7 @@ test('pages whose shortened titles meet are told apart although their full names
 });
 
 const meta = { days: ['2026-11-24', '2026-11-25'], hourlyDate: '' };
-const fgo = (slug, regional) => ({ name: 'Fate/Grand Order', slug, platforms: ['ios', 'android'], developer: 'D', steam: { rank: 3 }, steamHistory: [], rank: null, regional });
+const fgo = (slug, regional) => ({ name: 'Fate/Grand Order', slug, platforms: ['ios', 'android'], developer: 'D', steam: { rank: 3 }, steamDays: 30, steamHistory: [], rank: null, regional });
 
 test('pages alike in market, stores and developer: the one with the longer chart history is indexed without a label, the other is noindex', () => {
   const sniper = (slug, s, android) => page(slug, s, 'Sparks Info', { name: 'Hunting Sniper', appIds: { android, ios: slug } });
@@ -181,7 +181,7 @@ function editionTitles() {
   const { gameTitle, regionalName } = require('../src/templates/pages/game');
   const S = loadRankStats();
   const stats = loadSteamStats();
-  const pages = gamePages(S, { lists: gd.steamLists(gd.loadLatestSteam(path.join(__dirname, '..', 'history'))), pages: gd.steamPageSlugs(S.games, new Set(stats.pageApps(14))), stats });
+  const pages = gamePages(S, { stats });
   return Object.fromEntries(CODES.map((c) => [c, inEdition(c, () => pages.filter((p) => p.editions.includes(c)).map((p) => {
     const q = p.regional && p.regional[c] && p.regional[c].q;
     const name = q ? regionalName(p.names[c], q) : p.names[c];

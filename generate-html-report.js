@@ -998,6 +998,13 @@ async function main() {
       fs.rmSync(`${DOCS_DIR}/rss.xml`, { force: true });
       console.log('  🧹 docs/rss.xml 잔재 제거 (RSS 폐기)');
     }
+    // 옛 기사 시안(/preview-article, /preview-top3, /preview/*): 어떤 빌드도 만들지 않는데 seed 로 남아 색인 가능한 200 으로 열렸다
+    for (const dead of ['preview', 'preview-article.html', 'preview-top3.html']) {
+      if (fs.existsSync(`${DOCS_DIR}/${dead}`)) {
+        fs.rmSync(`${DOCS_DIR}/${dead}`, { recursive: true, force: true });
+        console.log(`  🧹 docs/${dead} 잔재 제거 (옛 시안)`);
+      }
+    }
     if (fs.existsSync(`${DOCS_DIR}/upcoming`)) {
       fs.rmSync(`${DOCS_DIR}/upcoming`, { recursive: true, force: true });
       console.log('  🧹 docs/upcoming 잔재 제거 (출시 게임 폐기)');
@@ -1173,6 +1180,38 @@ Sitemap: https://gamerscroll.com/sitemap.xml
 `;
   fs.writeFileSync(`${DOCS_DIR}/robots.txt`, robotsTxt, 'utf8');
   console.log('🤖 robots.txt 생성 완료');
+
+  // llms.txt: AI 검색·에이전트용 사이트 안내 (https://llmstxt.org 형식)
+  const llmsTxt = `# GamerScroll
+
+> Free daily rank history for mobile and PC game charts. GamerScroll records the App Store and Google Play top-grossing and top-free game charts (top 200) for the United States, Korea, Japan, Taiwan and China (App Store only), and Steam's top 100 by concurrent players and by sales, every day, and keeps the history. Available in English, Korean, Japanese, Simplified Chinese and Traditional Chinese. No account needed.
+
+Ranks are recorded chart positions. Revenue and download figures for top mobile games are estimates (beta), shown as ranges, not official figures.
+
+## Charts
+- [Top-grossing mobile games today](https://gamerscroll.com/rankings/): App Store and Google Play revenue charts, top 200
+- [Top free mobile games today](https://gamerscroll.com/rankings/free/): free download charts, top 200
+- [Global combined ranking](https://gamerscroll.com/rankings/global/): one ranking across the tracked countries
+- [Rankings by genre](https://gamerscroll.com/rankings/genres/): RPG, strategy, casual, subculture and more
+- [Trending games](https://gamerscroll.com/trending/): biggest weekly climbers, new top-10 entries
+- [Steam charts](https://gamerscroll.com/steam/): most-played and top-selling PC games
+
+## Records
+- [Annual records](https://gamerscroll.com/rankings/records/): days at #1, longest streaks, monthly top 3
+- [Publisher ranking](https://gamerscroll.com/rankings/publishers/): publishers by games in the top 200
+- [Game database](https://gamerscroll.com/games/): a rank-history page for every tracked game
+
+## About the data
+- [How rankings are collected and calculated](https://gamerscroll.com/rankings/about/)
+- [About GamerScroll](https://gamerscroll.com/about/)
+
+## Editions
+- [한국어](https://gamerscroll.com/ko/)
+- [日本語](https://gamerscroll.com/ja/)
+- [简体中文](https://gamerscroll.com/zh-cn/)
+- [繁體中文](https://gamerscroll.com/zh-tw/)
+`;
+  fs.writeFileSync(`${DOCS_DIR}/llms.txt`, llmsTxt, 'utf8');
 
   // 레거시 /tech/* 301은 functions/_middleware.js가 단일 소스 (2026-08-02 전환).
   // 과거 gen-gs-redirects.js가 만들던 docs/_redirects는 CF Pages 동적 룰 상한으로
