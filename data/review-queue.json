@@ -54997,6 +54997,47 @@
         }
       ],
       "addedAt": "2026-11-30T18:04:02.628Z"
+    },
+    {
+      "title": "Mahjong Pop",
+      "status": "single",
+      "appIds": {
+        "android": "com.jc.mahjongpop"
+      },
+      "developer": "JC Puzzle Games Studio",
+      "icon": "https://play-lh.googleusercontent.com/T0zPRnPyU4M3M_U1KE4tfaO8-D4REBFg2Qd894-Ees2aqp9J0sTZU_IlOnKHpbROZn05O16pXGLYPTJra3HaIQ",
+      "searchResults": [
+        {
+          "title": "Mahjong Solitaire 2027",
+          "appId": 6752898694
+        },
+        {
+          "title": "Mad Mahjong - Solitaire Pop",
+          "appId": 1526774918
+        },
+        {
+          "title": "푸시마작 - 최고에 뇌훈련위한 추천게임",
+          "appId": 1003080640
+        }
+      ],
+      "addedAt": "2026-11-30T18:29:22.251Z"
+    },
+    {
+      "title": "Cheese Run: Hill Escape Runner",
+      "status": "matched",
+      "appIds": {
+        "android": "com.cheeserun",
+        "ios": 6837705456
+      },
+      "developer": "Mobtive",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYdr8Er_Brao8Ary2CzTwSj4IRNkZPnEewtMvXJr8gKCKuDIEoQDVpRvimaY16ffHI-3JUTeP48C0dW9adkBtCYxnwcvsE",
+      "searchResults": [
+        {
+          "title": "Cheese Run チーズラン：坂道ころころ逃走ゲーム",
+          "appId": 6837705456
+        }
+      ],
+      "addedAt": "2026-11-30T18:29:22.558Z"
     }
   ],
   "approved": [

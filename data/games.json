@@ -166938,21 +166938,29 @@
     },
     "Cheese Run: Hill Escape": {
       "appIds": {
-        "ios": 6837705456
+        "ios": 6837705456,
+        "android": "com.cheeserun"
       },
-      "aliases": [],
+      "aliases": [
+        "Cheese Run: Hill Escape Runner",
+        "Cheese Run チーズラン：坂道ころころ逃走ゲーム"
+      ],
       "developer": "Mustafa Bugra Sozeri",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3c/65/ff/3c65ff29-beed-0c35-d16f-a63c6009f77f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
       "slug": "cheese-run-hill-escape",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ko": "Cheese Run: Hill Escape",
         "en": "Cheese Run: Hill Escape",
         "ja": "チーズラン：坂道ころころ逃走ゲーム",
         "zh-tw": "Cheese Run: Hill Escape"
-      }
+      },
+      "legacySlugs": [
+        "cheese-run-hill-escape-runner"
+      ]
     },
     "SHRED A BILLION": {
       "appIds": {
@@ -169102,8 +169110,26 @@
         "ja": "Pure Crime: ギャングのオープンワールドRP",
         "zh-tw": "Pure Crime: Gangster City RP"
       }
+    },
+    "Mahjong Pop": {
+      "appIds": {
+        "android": "com.jc.mahjongpop"
+      },
+      "aliases": [],
+      "developer": "JC Puzzle Games Studio",
+      "icon": "https://play-lh.googleusercontent.com/T0zPRnPyU4M3M_U1KE4tfaO8-D4REBFg2Qd894-Ees2aqp9J0sTZU_IlOnKHpbROZn05O16pXGLYPTJra3HaIQ",
+      "slug": "mahjong-pop",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Mahjong Pop",
+        "en": "Mahjong Pop",
+        "ja": "Mahjong Pop",
+        "zh-tw": "Mahjong Pop"
+      }
     }
   },
   "lastUpdated": "2026-12-01",
-  "totalGames": 9355
+  "totalGames": 9356
 }
