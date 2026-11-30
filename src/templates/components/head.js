@@ -12,13 +12,11 @@ const { lazyImageLoaderScript } = require('../../build/lazy-images');
 const { fitSentences, width, MAX_TITLE_WIDTH } = require('../helpers/fit-description');
 const siteSchema = require('../helpers/site-schema');
 
-// Inline-script test for a metrics page (/analysis/ of any edition), the only place a rewarded ad may gate content.
+// Inline-script test for a metrics page (/analysis/ of any edition), the only place a rewarded gate is allowed.
 // A regex, not a quoted path: localizeHtml prefixes quoted site paths with the edition.
-// Elsewhere the head switches Google's two rewarded gates off before adsbygoogle.js loads: the Offerwall through
-// controlledMessagingFunction (called before MessageTypeEnum exists, hence the wait), and the auto rewarded gate through
-// pushed page-level settings (rewarded:false; a client named on the script tag cannot carry it).
-// Metrics pages name the client on the script tag instead: under pushed settings the Offerwall never requests its
-// rewarded ad, so its popup never opens.
+// Elsewhere the head suppresses the Offerwall via controlledMessagingFunction (called before MessageTypeEnum exists,
+// hence the wait) and pushes rewarded:false in page-level settings (disabling Auto ads format 9).
+// Metrics pages keep data-ad-client on the script tag instead, leaving Auto ads and Offerwall settings to AdSense.
 const METRICS_PATH_TEST = `/^\\/(?:(?:${i18n.EDITIONS.map((e) => e.prefix.slice(1)).filter(Boolean).join('|')})\\/)?analysis\\//.test(location.pathname)`;
 
 function generateHead(options = {}) {
