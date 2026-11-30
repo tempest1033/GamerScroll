@@ -38,13 +38,14 @@ const datasetStores = (S, country) => ((S.today.rows[country] || {}).android || 
 const withoutBrand = (title) => title.replace(new RegExp(`\\s*\\|\\s*${i18n.t('head.gamerscroll').replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s*$`), '');
 
 // Dataset of a ranking page (S: src/rank/stats.js loadRankStats()): exactly the data the page shows. description names its
-// charts and that they are collected and updated daily (rank.dataset_* messages); spatialCoverage is the page's market;
-// dateModified is the page's last data day. No start date, and as the site states no license, no license.
+// charts and that they are collected and updated daily (rank.dataset_* messages); spatialCoverage is the page's market
+// as a named location (Text, per Google Dataset structured data spec); dateModified is the page's last data day.
+// No start date, and as the site states no license, no license.
 function datasetNode({ name, url, description, country, dateModified = null }, S) {
   return {
     '@context': 'https://schema.org', '@type': 'Dataset', name: withoutBrand(name), description, url,
     creator: organizationRef(), publisher: { '@id': organizationId() },
-    spatialCoverage: [{ '@type': 'Country', name: S.COUNTRIES[country] }],
+    spatialCoverage: S.COUNTRIES[country],
     measurementTechnique: i18n.t('rank.dataset_measurement'),
     dateModified: dateModified || S.today.date,
     isAccessibleForFree: true,

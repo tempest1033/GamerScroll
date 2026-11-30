@@ -9,7 +9,7 @@ const { t, formatDay, formatYearMonth, currentEdition, editionHasPage } = requir
  */
 const { wrapWithLayout, AD_SLOTS, generateHomeAdPairSlot } = require('../layout');
 const { loadSteamStats } = require('../../rank/steam-stats');
-const { steamRecord, renderSteamRecord, steamLead, steamPills, steamStoreLink, esc, fmt, avg, pct } = require('../helpers/steam-game');
+const { steamRecord, renderSteamRecord, steamLead, steamPills, steamStoreLink, isSmallSteamCapsule, esc, fmt, avg, pct } = require('../helpers/steam-game');
 
 const siteBaseUrl = 'https://gamerscroll.com';
 const pctChg = (p) => (p == null ? '<span class="rk-chg new">NEW</span>' : `<span class="rk-chg ${p >= 0 ? 'up' : 'down'}">${p >= 0 ? '▲' : '▼'}${Math.abs(p).toFixed(0)}%</span>`);
@@ -59,9 +59,9 @@ function spark(vals, { w = 72, h = 22, color } = {}) {
   return `<svg class="rk-spark" viewBox="0 0 ${w} ${h}" aria-hidden="true"><path d="${d}" fill="none" stroke="${c}" stroke-width="1.4" stroke-linejoin="round"/></svg>`;
 }
 const subnav = (active) => { const item = (id, href, label, cls = '') => `<a class="${[active === id ? 'active' : '', cls].filter(Boolean).join(' ')}"${active === id ? ' aria-current="page"' : ''} href="${href}">${label}</a>`; return `<nav class="rk-subnav" aria-label="${t('steam.steam_ranking_types')}">${item('overview', '/steam/', t('steam.nav_overview'))}${item('most-played', '/steam/most-played/', t('steam.nav_most_played'))}${item('sell', '/steam/#sell', t('steam.sales_2'))}${item('monthly', '/steam/#monthly', t('rank.monthly'))}${item('records', '/steam/#records', t('steam.all_time_records'))}${item('about', '/rankings/about/', t('steam.methodology'), 'right')}</nav>`; };
-const appCell = (m) => `<div class="rk-app cap"><img src="${esc(m.img)}" alt="" loading="lazy" decoding="async"><div><div class="t">${nameLink(steamHref(m.appid), m.name)}</div><div class="d" data-name>${esc(m.developer)}</div></div></div>`;
+const appCell = (m) => `<div class="rk-app cap"><img src="${esc(m.img)}" alt="" width="64" height="24" loading="lazy" decoding="async"><div><div class="t">${nameLink(steamHref(m.appid), m.name)}</div><div class="d" data-name>${esc(m.developer)}</div></div></div>`;
 
-function shell(ST, { body, title, brand = true, description, canonical, crumbs, keywords }) {
+function shell(ST, { body, title, brand = true, description, canonical, crumbs, keywords, ogImage = '' }) {
   const content = `
     <section class="section active" id="steam">
       ${generateHomeAdPairSlot(AD_SLOTS.PCHome001, AD_SLOTS.Mobile001)}
@@ -71,7 +71,7 @@ function shell(ST, { body, title, brand = true, description, canonical, crumbs, 
   return wrapWithLayout(content, {
     currentPage: 'steam',
     pageScripts: `<script>(function(){function sync(){if(location.hash==='#sell'){const tab=document.getElementById('rk-st-ios');if(tab)tab.checked=true;}else if(location.hash==='#rk-list'){const tab=document.getElementById('rk-st-and');if(tab)tab.checked=true;}}window.addEventListener('hashchange',sync);sync();})();</script>`,
-    title, brand, description, keywords, canonical,
+    title, brand, description, keywords, canonical, ogImage,
     breadcrumbs: [{ name: t('about.home'), url: `${siteBaseUrl}/` }, { name: t('layout.steam'), url: `${siteBaseUrl}/steam/` }, ...(crumbs || [])].filter((c, i, a) => a.findIndex((d) => d.url === c.url) === i),
   });
 }
@@ -101,8 +101,8 @@ ${gameSummary(t('steam.biggest_7_day_increase'), up && up.r, up ? `▲${up.p.toF
 ${gameSummary(t('steam.recent_new_entry'), fresh, fresh ? `${t('steam.players', { p0: fmt(fresh.ccu) })}` : '-', fresh ? `${t('steam.now', { rank: fresh.rank })}` : t('steam.no_new_entries_in_the'))}</div>`;
 
   const VISIBLE = 20;
-  const mpRows = T.mp.map((r, i) => { const m = ST.info(r.appid); const p = pct(r.ccu, ST.ccuOf(wk, r.appid)); const pr = ST.rankOf(Y, r.appid); return `<li${i >= VISIBLE ? ' class="ext"' : ''}><span class="rk-rk ${i < 3 ? 'top' : ''}">${r.rank}</span><img src="${esc(m.img)}" alt="" loading="lazy" decoding="async"><div class="nm">${nameLink(steamHref(r.appid), m.name)}<span class="dv" data-name>${esc(m.developer)}</span></div><div class="num"><b>${fmt(r.ccu)}</b><i>${t('steam.rank', { p0: pr == null ? 'NEW' : pr === r.rank ? '=' : pr > r.rank ? `▲${pr - r.rank}` : `▼${r.rank - pr}` })}</i></div><div class="pct">${pctChg(p)}</div>${spark(ST.series(r.appid).slice(-30))}</li>`; }).join('');
-  const sellRows = T.sellers.map((r, i) => { const m = ST.info(r.appid); const pr = ST.sellOf(Y, r.appid); return `<li${i >= VISIBLE ? ' class="ext"' : ''}><span class="rk-rk ${i < 3 ? 'top' : ''}">${r.rank}</span><img src="${esc(m.img)}" alt="" loading="lazy" decoding="async"><div class="nm">${nameLink(steamHref(r.appid), m.name)}<span class="dv" data-name>${esc(m.developer)}</span></div><div class="rk-price">${r.discount ? `<span class="rk-disc">${esc(r.discount)}</span>` : ''}<span>${esc(r.price || '')}</span></div><div class="rt">${rankChg(r.rank, pr)}</div></li>`; }).join('');
+  const mpRows = T.mp.map((r, i) => { const m = ST.info(r.appid); const p = pct(r.ccu, ST.ccuOf(wk, r.appid)); const pr = ST.rankOf(Y, r.appid); return `<li${i >= VISIBLE ? ' class="ext"' : ''}><span class="rk-rk ${i < 3 ? 'top' : ''}">${r.rank}</span><img src="${esc(m.img)}" alt="" width="64" height="28" loading="lazy" decoding="async"><div class="nm">${nameLink(steamHref(r.appid), m.name)}<span class="dv" data-name>${esc(m.developer)}</span></div><div class="num"><b>${fmt(r.ccu)}</b><i>${t('steam.rank', { p0: pr == null ? 'NEW' : pr === r.rank ? '=' : pr > r.rank ? `▲${pr - r.rank}` : `▼${r.rank - pr}` })}</i></div><div class="pct">${pctChg(p)}</div>${spark(ST.series(r.appid).slice(-30))}</li>`; }).join('');
+  const sellRows = T.sellers.map((r, i) => { const m = ST.info(r.appid); const pr = ST.sellOf(Y, r.appid); return `<li${i >= VISIBLE ? ' class="ext"' : ''}><span class="rk-rk ${i < 3 ? 'top' : ''}">${r.rank}</span><img src="${esc(m.img)}" alt="" width="64" height="28" loading="lazy" decoding="async"><div class="nm">${nameLink(steamHref(r.appid), m.name)}<span class="dv" data-name>${esc(m.developer)}</span></div><div class="rk-price">${r.discount ? `<span class="rk-disc">${esc(r.discount)}</span>` : ''}<span>${esc(r.price || '')}</span></div><div class="rt">${rankChg(r.rank, pr)}</div></li>`; }).join('');
   const col = (id, s, title, sub, rows, n, href = '') => `<div class="rk-col ${s}"${s === 'ios' ? ' id="sell"' : ''}><div class="rk-colh"><h2>${href ? `<a href="${href}">${title}</a>` : title}</h2><small>${sub}</small></div><input type="checkbox" id="${id}" class="rk-more-toggle rk-control" aria-label="${t('steam.show_full_ranking', { title })}"><ol class="rk-list steam${s === 'ios' ? ' sell' : ''}">${rows}</ol>${n > VISIBLE ? expandLabel(id, n, VISIBLE) : ''}</div>`;
   const cols = `<input type="radio" name="rk-store" id="rk-st-and" class="rk-control" checked><input type="radio" name="rk-store" id="rk-st-ios" class="rk-control"><div class="rk-storeseg"><label for="rk-st-and">${t('steam.concurrent_2')}</label><label for="rk-st-ios">${t('steam.sales_2')}</label></div>
 <div class="rk-cols" id="rk-list">${col('rk-more-ccu', 'and', t('steam.concurrent_player_rankings'), t('steam.players_at_collection_time_vs'), mpRows, T.mp.length, '/steam/most-played/')}${col('rk-more-sell', 'ios', t('steam.sales_rankings'), t('steam.korea_store_price_discount_rate'), sellRows, T.sellers.length)}</div>`;
@@ -176,7 +176,7 @@ ${gameSummary(t('steam.recent_new_entry'), fresh, fresh ? `${t('steam.players', 
     const m = ST.info(r.appid);
     const p = pct(r.ccu, ST.ccuOf(wk, r.appid));
     const pr = ST.rankOf(Y, r.appid);
-    return `<li${i < 3 ? ` class="rk-pod rk-pod${i + 1}"` : ''}><span class="rk-rk ${i < 3 ? 'top' : ''}">${r.rank}</span><img src="${esc(m.img)}" alt="" loading="lazy" decoding="async"><div class="nm">${nameLink(steamHref(r.appid), m.name)}<span class="dv" data-name>${esc(m.developer)}</span></div><div class="num"><b>${fmt(r.ccu)}</b><i>${t('steam.rank', { p0: pr == null ? 'NEW' : pr === r.rank ? '=' : pr > r.rank ? `▲${pr - r.rank}` : `▼${r.rank - pr}` })}</i></div><div class="pct">${pctChg(p)}</div>${spark(ST.series(r.appid).slice(-30))}</li>`;
+    return `<li${i < 3 ? ` class="rk-pod rk-pod${i + 1}"` : ''}><span class="rk-rk ${i < 3 ? 'top' : ''}">${r.rank}</span><img src="${esc(m.img)}" alt="" width="64" height="28" loading="lazy" decoding="async"><div class="nm">${nameLink(steamHref(r.appid), m.name)}<span class="dv" data-name>${esc(m.developer)}</span></div><div class="num"><b>${fmt(r.ccu)}</b><i>${t('steam.rank', { p0: pr == null ? 'NEW' : pr === r.rank ? '=' : pr > r.rank ? `▲${pr - r.rank}` : `▼${r.rank - pr}` })}</i></div><div class="pct">${pctChg(p)}</div>${spark(ST.series(r.appid).slice(-30))}</li>`;
   }).join('');
   const list = `<div class="rk-cols single" id="rk-list"><div class="rk-col and"><div class="rk-colh"><h2>${t('steam.concurrent_player_rankings')}</h2><small>${t('steam.players_at_collection_time_vs')}</small></div><ol class="rk-list steam rk-pods">${mpRows}</ol></div></div>`;
 
@@ -225,7 +225,7 @@ ${bottomNav}`;
 function renderSteamGame(appid) {
   const d = steamRecord(loadSteamStats(), appid);
   const body = `<div class="rk-crumb"><a href="/steam/">${t('layout.steam')}</a><span>›</span><span data-name>${esc(d.name)}</span></div>
-<div class="rk-hero"><img src="${esc(d.img)}" alt="" fetchpriority="high"><div><h1 data-name>${esc(d.name)}</h1><div class="meta"><b data-name>${esc(d.developer)}</b><span>·</span><span>Steam</span>${d.first ? `<span>·</span><span>${t('steam.first_recorded', { first: formatDay(d.first) })}</span>` : ''}</div>${steamPills(d)}</div><div class="actions">${steamStoreLink(d)}</div></div>
+<div class="rk-hero"><img src="${esc(d.img)}" alt="" width="184" height="70" fetchpriority="high"><div><h1 data-name>${esc(d.name)}</h1><div class="meta"><b data-name>${esc(d.developer)}</b><span>·</span><span>Steam</span>${d.first ? `<span>·</span><span>${t('steam.first_recorded', { first: formatDay(d.first) })}</span>` : ''}</div>${steamPills(d)}</div><div class="actions">${steamStoreLink(d)}</div></div>
 ${renderSteamRecord(d)}`;
   const canonical = `${siteBaseUrl}/steam/${d.id}/`;
   const title = require('../helpers/fit-description').fitTitle(d.name, (name) => ['steam.steam_concurrent_players_and_sales', 'game.seo_title_steam_short'].map((k) => t(k, { name })));
@@ -236,6 +236,7 @@ ${renderSteamRecord(d)}`;
     description: steamLead(d),
     keywords: `${t('steam.concurrent_players_steam_ranking_concurrent', { name: d.name, name2: d.name, name3: d.name, name4: d.name })}`,
     canonical,
+    ogImage: typeof d.img === 'string' && /^https?:\/\//.test(d.img) && !isSmallSteamCapsule(d.img) ? d.img : '',
     crumbs: [{ name: d.name, url: canonical }],
   });
 }

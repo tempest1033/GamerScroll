@@ -152,6 +152,7 @@ function renderCssLinks(cssFiles, assetDir = null, html = '') {
   <noscript>${link}</noscript>`;
   });
   if (inlined) links.push(deferredCssLoaderScript);
+  else if (files.length > 1) links.push(`<script data-css-loader>document.documentElement.classList.remove('deferred-css-pending');</script>`);
   return links.join('\n  ');
 }
 

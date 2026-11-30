@@ -14,7 +14,7 @@ const { describeGame, trimDescription, cleanDescription } = require('../helpers/
 const { renderGameRankSummary, summaryDays, indexableEditionCodes, COUNTRY_KEYS, STORE_KEYS } = require('../helpers/game-rank-summary');
 const { fitSentences, fitTitle, nameAlone, width, MAX_WIDTH } = require('../helpers/fit-description');
 const { renderRevenueSection } = require('../components/revenue-section');
-const { renderSteamRecord, steamPills, steamStoreLink } = require('../helpers/steam-game');
+const { renderSteamRecord, steamPills, steamStoreLink, isSmallSteamCapsule } = require('../helpers/steam-game');
 const { renderGameBadge, embedSnippets } = require('../helpers/rank-badge');
 
 const siteBaseUrl = 'https://gamerscroll.com';
@@ -31,7 +31,7 @@ const jsonForScript = (value) => JSON.stringify(value).replace(/</g, '\\u003c').
 // 본문 중간 광고 1개 (관련 게임 위, 지표 분석 탭의 패널 아래). extraClass: 지표 분석은 ga-ad.
 function renderInPageAd(extraClass = '') {
   const pcAd = renderDesktopOnlyHomeAd(AD_SLOTS.ResponsivePC001);
-  const mobileAd = generateHomeAdPairSlot(null, AD_SLOTS.Mobile001, { mobileOnly: true });
+  const mobileAd = generateHomeAdPairSlot(null, AD_SLOTS.RectanglePC001, { mobileOnly: true, inPage: true });
   return pcAd || mobileAd ? `<div class="gs-ad-inpage grid-full${extraClass ? ` ${extraClass}` : ''}">${pcAd}${mobileAd}</div>` : '';
 }
 
@@ -52,7 +52,7 @@ function renderRelated(related, code, developer) {
     const o = related.g[index];
     const rankText = rank ? `${t(store === 'ios' ? 'stats.app_store' : 'stats.google_play')} ${t('rank.rank_number', { p0: rank })}` : '';
     const linked = o.x.includes(code);
-    return `<li><${linked ? `a class="rk-rel-item" href="/games/${encodeURIComponent(o.s)}/"` : 'span class="rk-rel-item"'}><span class="rk-rel-ic">${o.i ? `<img src="${esc(resizeIcon(o.i))}" alt="" loading="lazy" decoding="async" data-img-fallback="hide">` : ''}</span><span class="rk-rel-tx"><span class="t" data-name>${esc((o.n && o.n[code]) || o.k)}</span>${o.d ? `<span class="d" data-name>${esc(o.d)}</span>` : ''}</span>${rankText ? `<span class="rk-rel-rank">${rankText}</span>` : ''}</${linked ? 'a' : 'span'}></li>`;
+    return `<li><${linked ? `a class="rk-rel-item" href="/games/${encodeURIComponent(o.s)}/"` : 'span class="rk-rel-item"'}><span class="rk-rel-ic">${o.i ? `<img src="${esc(resizeIcon(o.i))}" alt="" width="40" height="40" loading="lazy" decoding="async" data-img-fallback="hide">` : ''}</span><span class="rk-rel-tx"><span class="t" data-name>${esc((o.n && o.n[code]) || o.k)}</span>${o.d ? `<span class="d" data-name>${esc(o.d)}</span>` : ''}</span>${rankText ? `<span class="rk-rel-rank">${rankText}</span>` : ''}</${linked ? 'a' : 'span'}></li>`;
   };
   const near = mine.n && mine.n.length
     ? `<div class="rk-card rk-rel-near"><h2>${t(mine.k === 'genre' ? 'game.related_genre_title' : 'game.related_rank_title')}</h2><ul class="rk-rel-list rk-rel-cols" style="--rk-rel-rows:${Math.ceil(mine.n.length / 2)}">${mine.n.map(row).join('')}</ul></div>`
@@ -491,6 +491,20 @@ function generateGamePage(game, meta = { days: [], hourlyDate: '' }, preview = {
   const operatingSystems = [...new Set(platforms.map(p => osMap[p]).filter(Boolean))];
   const operatingSystem = operatingSystems.length > 0 ? operatingSystems.join(', ') : null;
 
+  // 게임별 OG 이미지: iOS/Android 아이콘은 512px로 정규화하고, 최소 규격 미달 Steam 소형 캡슐은 기본 OG로 폴백한다.
+  const ogMeta = (() => {
+    if (typeof icon !== 'string' || !/^https?:\/\//.test(icon) || isSmallSteamCapsule(icon)) {
+      return { ogImage: '', ogImageWidth: null, ogImageHeight: null };
+    }
+    if (icon.includes('mzstatic.com/')) {
+      return { ogImage: icon.replace(/\/\d+x\d+bb\.[a-z]+/i, '/512x512bb.jpg'), ogImageWidth: 512, ogImageHeight: 512 };
+    }
+    if (icon.includes('googleusercontent.com/')) {
+      return { ogImage: `${icon.split('=')[0]}=s512`, ogImageWidth: 512, ogImageHeight: 512 };
+    }
+    return { ogImage: icon, ogImageWidth: null, ogImageHeight: null };
+  })();
+
   const html = wrapWithLayout(content, {
     currentPage: 'game',
     title: seoTitle,
@@ -501,13 +515,14 @@ function generateGamePage(game, meta = { days: [], hourlyDate: '' }, preview = {
     pageScripts,
     noindex: previewEnabled || !indexable,
     alternateEditions: indexableEditions,
+    ...ogMeta,
     breadcrumbs: [
       { name: t('game.home'), url: `${siteBaseUrl}${href('/')}` },
       { name: t('game.games_db'), url: `${siteBaseUrl}${href('/games/')}` },
       { name: plainName, url: canonicalUrl }
     ],
     // noindex 페이지는 스키마 생략. genre: 히어로에 보이는 장르, sameAs: 공식 스토어 페이지 (game.storeUrls)
-    softwareSchema: indexable ? { name: pageName, description: cleanDescription(seoDescription, overview, t('game.desc_join')), url: canonicalUrl, image: icon || null, operatingSystem, genre: genreIds.map(genreLabel), sameAs: Array.isArray(game.storeUrls) ? game.storeUrls : [] } : null
+    softwareSchema: indexable ? { name: pageName, description: cleanDescription(seoDescription, overview, t('game.desc_join')), url: canonicalUrl, image: ogMeta.ogImage || icon || null, ...(developer ? { author: developer } : {}), operatingSystem, genre: genreIds.map(genreLabel), sameAs: Array.isArray(game.storeUrls) ? game.storeUrls : [] } : null
   });
   // The revenue section (no links, images or names to post-process; its charts and tables render in the browser) joins
   // after the layout's whole-page passes, which would otherwise rescan it within the Workers CPU budget.

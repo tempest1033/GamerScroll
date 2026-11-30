@@ -25,11 +25,14 @@ export const loadGameRedirects = assetMap('/games-data/_redirects.json');
 // Steam app ID → slug of the game page that carries its Steam record (docs/games-data/_steam.json, src/build/editions.js).
 export const loadSteamPages = assetMap('/games-data/_steam.json');
 
-// Slug of a game detail path (/games/<slug>[/]), NFC-decoded; null for the hub, files under /games/ and malformed encodings.
+// Slug of a game detail path (/games/<slug>[/]), NFC-decoded; null for the hub, files under /games/, internal names and malformed encodings.
 export function gameSlugOf(barePath) {
   const match = /^\/games\/([^/]+)\/?$/.exec(barePath);
   if (!match || match[1].includes('.')) return null;
-  try { return decodeURIComponent(match[1]).normalize('NFC'); } catch { return null; }
+  try {
+    const slug = decodeURIComponent(match[1]).normalize('NFC');
+    return slug.startsWith('_') ? null : slug;
+  } catch { return null; }
 }
 
 // App ID of a Steam record path (/steam/<appid>[/]); null for the hub and anything else.

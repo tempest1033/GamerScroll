@@ -119,11 +119,12 @@ function renderDesktopOnlyHomeAd(slotId, opts) {
  * Mobile: 300x250, Desktop: 숨김
  * 2026-09-09: 320×100 → 300×250 (재고가 가장 많은 규격). 함께 바꿀 곳: 05-ads.css .ad-card-mobile-top, layout.js normalizeAdVisualSize.
  */
-function renderMobileOnlyHomeAd(slotId) {
+function renderMobileOnlyHomeAd(slotId, opts) {
   if (!ADS_ENABLED || !slotId) return '';
   const styleId = `ad-home-mo-${++adStyleCounter}`;
   const cardClass = `${styleId}-card`;
-  return `<div class="ad-card ad-card-mobile-top ${cardClass}">
+  const cardType = opts && opts.inPage ? 'ad-card-mobile-inpage' : 'ad-card-mobile-top';
+  return `<div class="ad-card ${cardType} ${cardClass}">
   <style>
     .${cardClass} { display:flex !important; width:100% !important; max-width:300px !important; height:250px !important; min-height:250px !important; max-height:250px !important; align-items:center; justify-content:center; margin-left:auto !important; margin-right:auto !important; overflow:hidden; }
     .${styleId}, .${cardClass} > .${styleId}, .${cardClass} > .${styleId} > div, .${cardClass} > .${styleId} iframe { display:block !important; width:100% !important; max-width:300px !important; height:250px !important; min-height:250px !important; max-height:250px !important; margin:0 auto; }

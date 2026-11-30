@@ -456,6 +456,27 @@ body .page-container > .ad-card-responsive-home + .ad-card-mobile-top + .article
   margin: 0 !important;
 }
 
+/* 본문 중간 가로 배너 (게임 상세 · 지표 분석 허브 · 게임별 지표 분석 공통) */
+.gs-ad-inpage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+}
+
+.gs-ad-inpage .ad-card {
+  margin: 0 auto;
+}
+
+.gs-ad-inpage.gs-ad-collapsed {
+  display: none !important;
+  margin: 0 !important;
+}
+
+.ad-card-mobile-inpage:has(ins[data-ad-status="unfilled"]) ins.adsbygoogle {
+  visibility: hidden;
+}
+
 /* 빈 광고 컨테이너 숨김 (Grid 레이아웃에서 gap 영향 방지) */
 .mobile-only-ad:empty {
   display: none;

@@ -86,17 +86,24 @@ async function hop(url, { country, ua, cookie } = {}) {
   return [r.status, r.headers.get("location"), r.headers.get("cache-control")];
 }
 const W = "https://www.gamerscroll.com";
-await t("retired slug, Googlebot: one 301", async () => assert.deepEqual(await hop(G + OLD, { country: "KR", ua: "Googlebot/2.1" }), [301, "https://gamerscroll.com/games/monopoly-go/", null]));
-await t("retired slug, US visitor: one 301", async () => assert.deepEqual(await hop(G + OLD + "?x=1", { country: "US" }), [301, "https://gamerscroll.com/games/monopoly-go/?x=1", null]));
+await t("retired slug, Googlebot: one 301", async () => assert.deepEqual(await hop(G + OLD, { country: "KR", ua: "Googlebot/2.1" }), [301, "https://gamerscroll.com/games/monopoly-go/", "private, no-store"]));
+await t("retired slug, US visitor: one 301", async () => assert.deepEqual(await hop(G + OLD + "?x=1", { country: "US" }), [301, "https://gamerscroll.com/games/monopoly-go/?x=1", "private, no-store"]));
 await t("retired slug, KR visitor: one 302 to the Korean page under its current slug", async () => assert.deepEqual(await hop(G + OLD, { country: "KR" }), [302, "https://gamerscroll.com/ko/games/monopoly-go/", "private, no-store"]));
 await t("retired slug, Yeti: one permanent 301 to the Korean page", async () => assert.deepEqual(await hop(G + OLD, { ua: "Mozilla/5.0 (compatible; Yeti/1.1; +https://naver.me/spd)" }), [301, "https://gamerscroll.com/ko/games/monopoly-go/", "private, no-store"]));
 await t("current slug, Yeti: one permanent 301 to the Korean page (Naver indexes the Korean URL, not the English one)", async () => assert.deepEqual(await hop(G + "/games/monopoly-go/", { ua: "Mozilla/5.0 (compatible; Yeti/1.1; +https://naver.me/spd)" }), [301, "/ko/games/monopoly-go/", "private, no-store"]));
 await t("retired slug under an edition prefix: one 301 within that edition", async () => assert.deepEqual(await hop(G + "/ja" + OLD, { country: "KR" }), [301, "https://gamerscroll.com/ja/games/monopoly-go/", null]));
-await t("www + retired slug, Googlebot: one 301 to the bare host and current slug", async () => assert.deepEqual(await hop(W + OLD, { ua: "Googlebot/2.1" }), [301, "https://gamerscroll.com/games/monopoly-go/", null]));
+await t("www + retired slug, Googlebot: one 301 to the bare host and current slug", async () => assert.deepEqual(await hop(W + OLD, { ua: "Googlebot/2.1" }), [301, "https://gamerscroll.com/games/monopoly-go/", "private, no-store"]));
 await t("www + edition prefix + retired slug: one 301", async () => assert.deepEqual(await hop(W + "/ko" + OLD), [301, "https://gamerscroll.com/ko/games/monopoly-go/", null]));
 await t("www + retired slug, JP visitor: one 302 to the Japanese page", async () => assert.deepEqual(await hop(W + OLD, { country: "JP" }), [302, "https://gamerscroll.com/ja/games/monopoly-go/", "private, no-store"]));
 await t("www + current slug, KR visitor: one 302", async () => assert.deepEqual(await hop(W + "/games/monopoly-go/", { country: "KR" }), [302, "https://gamerscroll.com/ko/games/monopoly-go/", "private, no-store"]));
 await t("current slug on the bare host is untouched", async () => { assert.deepEqual(await hop(G + "/games/monopoly-go/", { country: "US" }), [200, null, null]); assert.deepEqual(await hop(G + "/ko/games/monopoly-go/", { country: "KR" }), [200, null, null]); });
+await t("slashless game URL normalizes in one hop (301 canonical / 302 regional)", async () => {
+  assert.deepEqual(await hop(G + "/games/monopoly-go", { country: "US" }), [301, "https://gamerscroll.com/games/monopoly-go/", "private, no-store"]);
+  assert.deepEqual(await hop(G + "/games/monopoly-go?x=1", { country: "KR", ua: "Googlebot/2.1" }), [301, "https://gamerscroll.com/games/monopoly-go/?x=1", "private, no-store"]);
+  assert.deepEqual(await hop(G + "/games/monopoly-go", { country: "KR" }), [302, "https://gamerscroll.com/ko/games/monopoly-go/", "private, no-store"]);
+  assert.deepEqual(await hop(G + "/games/monopoly-go", { ua: "Mozilla/5.0 (compatible; Yeti/1.1; +https://naver.me/spd)" }), [301, "https://gamerscroll.com/ko/games/monopoly-go/", "private, no-store"]);
+  assert.deepEqual(await hop(G + "/ko/games/monopoly-go", { country: "KR" }), [301, "https://gamerscroll.com/ko/games/monopoly-go/", null]);
+});
 await t("www + ranking article: one 301 to the successor on the bare host", async () => {
   assert.deepEqual(await hop(W + "/ja/magazine/ranking/steam-april-2026/", { ua: "Googlebot/2.1" }), [301, "https://gamerscroll.com/ja/steam/", null]);
   assert.deepEqual(await hop(W + "/magazine/ranking/steam-april-2026", { country: "KR" }), [301, "https://gamerscroll.com/ko/steam/", null]);
@@ -108,7 +115,7 @@ await t("www + removed section: 410 without a host hop; www + trends: one 301", 
 });
 await t("www + ordinary page: one 301 to the bare host, query kept", async () => assert.deepEqual(await hop(W + "/ja/steam/?a=1"), [301, "https://gamerscroll.com/ja/steam/?a=1", null]));
 // Steam record pages of apps with a game page: one hop to /games/<slug>/ (the page that now shows the record).
-await t("Steam page with a game page, Googlebot: one 301 to the game page", async () => assert.deepEqual(await hop(G + "/steam/730/", { country: "KR", ua: "Googlebot/2.1" }), [301, "https://gamerscroll.com/games/counter-strike-2/", null]));
+await t("Steam page with a game page, Googlebot: one 301 to the game page", async () => assert.deepEqual(await hop(G + "/steam/730/", { country: "KR", ua: "Googlebot/2.1" }), [301, "https://gamerscroll.com/games/counter-strike-2/", "private, no-store"]));
 await t("Steam page with a game page, KR visitor: one 302 to the Korean game page", async () => assert.deepEqual(await hop(G + "/steam/730/?a=1", { country: "KR" }), [302, "https://gamerscroll.com/ko/games/counter-strike-2/?a=1", "private, no-store"]));
 await t("Steam page under an edition prefix and on www: one 301 within that edition", async () => {
   assert.deepEqual(await hop(G + "/ja/steam/1973710/", { country: "KR" }), [301, "https://gamerscroll.com/ja/games/%ED%97%A4%EB%B8%90-%EB%B2%88%EC%A6%88-%EB%A0%88%EB%93%9C/", null]);
@@ -123,7 +130,7 @@ await t("Steam page whose own page is a noindex twin on ko redirects ko to the e
   assert.deepEqual(await hop(G + "/ko/steam/271590/", { ua: "Googlebot/2.1" }), [301, "https://gamerscroll.com/ko/games/grand-theft-auto-v-enhanced/", null]);
   assert.deepEqual(await hop(G + "/steam/271590/", { country: "KR" }), [302, "https://gamerscroll.com/ko/games/grand-theft-auto-v-enhanced/", "private, no-store"]);
   assert.deepEqual(await hop(G + "/steam/271590/", { ua: "Mozilla/5.0 (compatible; Yeti/1.1; +https://naver.me/spd)" }), [301, "https://gamerscroll.com/ko/games/grand-theft-auto-v-enhanced/", "private, no-store"]);
-  assert.deepEqual(await hop(G + "/steam/271590/", { country: "KR", ua: "Googlebot/2.1" }), [301, "https://gamerscroll.com/games/grand-theft-auto-v-legacy/", null]);
+  assert.deepEqual(await hop(G + "/steam/271590/", { country: "KR", ua: "Googlebot/2.1" }), [301, "https://gamerscroll.com/games/grand-theft-auto-v-legacy/", "private, no-store"]);
   assert.deepEqual(await hop(G + "/ja/steam/271590/", { country: "KR" }), [301, "https://gamerscroll.com/ja/games/grand-theft-auto-v-legacy/", null]);
 });
 await t("Steam pages without a game page and the Steam hub are untouched", async () => {
@@ -181,7 +188,7 @@ await t("redirect map unreadable: game URLs get 503 no-store, not a host or edit
     assert.deepEqual(await ask(G + "/zh-tw/steam/730", { ua: "Googlebot/2.1" }), unavailable, "edition Steam record URL");
     assert.deepEqual((await ask(G + "/ko/steam/", { country: "KR" })).slice(0, 2), [200, null], "the Steam hub is not a record page");
     up = true;
-    assert.deepEqual(await ask(W + OLD, { ua: "Googlebot/2.1" }), [301, "https://gamerscroll.com/games/monopoly-go/", null, null], "read again on the next request");
+    assert.deepEqual(await ask(W + OLD, { ua: "Googlebot/2.1" }), [301, "https://gamerscroll.com/games/monopoly-go/", "private, no-store", null], "read again on the next request");
     assert.deepEqual(await ask(G + "/zh-tw/steam/730", { ua: "Googlebot/2.1" }), [301, "https://gamerscroll.com/zh-tw/games/counter-strike-2/", null, null], "Steam map read again");
   } finally { rmSync(dir, { recursive: true, force: true }); }
 });
@@ -203,6 +210,21 @@ await t("Yeti /ko/steam/ pass", async () => pass(await call(G + "/ko/steam/", { 
 await t("Yeti robots/sitemap pass", async () => { for (const p of ["/robots.txt", "/sitemap.xml"]) pass(await call(G + p, { ua: YETI })); });
 await t("Yeti /magazine/x/ 410", async () => assert.equal((await call(G + "/magazine/x/", { ua: YETI })).status, 410));
 await t("Googlebot KR /steam/ pass", async () => pass(await call(G + "/steam/", { country: "KR", ua: "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" })));
+await t("Google and AI search crawlers from KR pass without 302", async () => {
+  for (const ua of [
+    "Mozilla/5.0 (compatible; Google-InspectionTool/1.0)",
+    "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36 (compatible; GoogleOther)",
+    "AdsBot-Google (+http://www.google.com/adsbot.html)",
+    "Mediapartners-Google",
+    "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; OAI-SearchBot/1.0; +https://openai.com/searchbot",
+    "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; GPTBot/1.0; +https://openai.com/gptbot",
+    "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; PerplexityBot/1.0; +https://perplexity.ai/perplexitybot",
+    "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ClaudeBot/1.0; +claudebot@anthropic.com",
+  ]) {
+    pass(await call(G + "/", { country: "KR", ua }));
+    pass(await call(G + "/games/monopoly-go/", { country: "KR", ua }));
+  }
+});
 await t("Bingbot KR /steam/ pass", async () => pass(await call(G + "/steam/", { country: "KR", ua: "Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)" })));
 await t("www -> bare 301", async () => { const r = await call("https://www.gamerscroll.com/rankings/?a=1"); assert.equal(r.status, 301); assert.equal(r.headers.get("location"), "https://gamerscroll.com/rankings/?a=1"); });
 await t("gs middleware leaves aiscroll host alone", async () => { const r = await call("https://aiscroll.io/", { country: "KR" }); assert.equal(r.status, 200); });

@@ -32,11 +32,13 @@ function generateHead(options = {}) {
     articleSchema = null,  // Article JSON-LD (리포트 페이지용)
     articleSection = '',  // article:section OG 메타 (카테고리별 다르게 설정)
     breadcrumbs = null,  // BreadcrumbList JSON-LD [{name, url}]
-    softwareSchema = null,  // SoftwareApplication JSON-LD (게임 페이지용) {name, description, url, image, operatingSystem, genre, sameAs, aggregateRating}
+    softwareSchema = null,  // SoftwareApplication JSON-LD (게임 페이지용) {name, description, url, image, author, operatingSystem, genre, sameAs, aggregateRating}
     jsonLd = null,  // 그 밖의 JSON-LD 노드 배열 (소개 페이지 Organization·Person, 순위 페이지 Dataset)
     noindex = false,  // 검색엔진 인덱싱 제외 (thin content용)
     alternateEditions = null,  // hreflang에 올릴 에디션 코드 (null = 페이지가 있는 모든 에디션). 일부 에디션만 색인되는 페이지용
     ogImage = '',
+    ogImageWidth = null,
+    ogImageHeight = null,
     preloadImage = null,  // LCP 이미지 preload {src, srcset, sizes} 또는 URL 문자열
     cssFilename = '/styles-core.css',  // 기본 CSS 파일명 (하위 호환)
     cssFilenames = null,  // 다중 CSS 파일명
@@ -109,11 +111,13 @@ function generateHead(options = {}) {
   const alternateLink = editionMode && !noindex
     ? [...i18n.EDITIONS.filter((e) => hasAlternate(e.code)).map((e) => `<link rel="alternate" hreflang="${e.hreflang}" href="${i18n.absoluteUrl(e.code, i18n.alternatePath(e.code, pagePath, edition.code))}">`), ...(hasAlternate('en') ? [`<link rel="alternate" hreflang="x-default" href="${i18n.absoluteUrl('en', i18n.alternatePath('en', pagePath, edition.code))}">`] : [])].join('\n  ')
     : '';
-  const resolvedOgImage = escapeHtmlAttr(
-    (typeof ogImage === 'string' && ogImage) ||
+  const DEFAULT_OG_IMAGE = 'https://gamerscroll.com/og-image.png';
+  const rawOgImage = (typeof ogImage === 'string' && ogImage) ||
     (articleSchema && typeof articleSchema.image === 'string' && articleSchema.image) ||
-    'https://gamerscroll.com/og-image.png'
-  );
+    DEFAULT_OG_IMAGE;
+  const resolvedOgImage = escapeHtmlAttr(rawOgImage);
+  const resolvedOgImageWidth = ogImageWidth ?? ((rawOgImage === DEFAULT_OG_IMAGE || Boolean(articleSchema && articleSchema.image)) ? 1200 : null);
+  const resolvedOgImageHeight = ogImageHeight ?? ((rawOgImage === DEFAULT_OG_IMAGE || Boolean(articleSchema && articleSchema.image)) ? 630 : null);
   const safeImageAlt = safeTitle;
   const resolvedCssFiles = (() => {
     const files = Array.isArray(cssFilenames) && cssFilenames.length > 0
@@ -201,6 +205,11 @@ function generateHead(options = {}) {
   </script>` : '';
 
   // SoftwareApplication JSON-LD 생성 (게임 페이지용)
+  const softwareAuthor = softwareSchema && softwareSchema.author
+    ? (typeof softwareSchema.author === 'string'
+      ? { '@type': 'Organization', name: softwareSchema.author }
+      : softwareSchema.author)
+    : null;
   const softwareJsonLd = softwareSchema ? `
   <script type="application/ld+json">
   {
@@ -209,7 +218,8 @@ function generateHead(options = {}) {
     "name": ${jsonString(softwareSchema.name)},
     "description": ${jsonString(softwareSchema.description)},
     "applicationCategory": "GameApplication"${softwareSchema.url ? `,
-    "url": ${jsonString(softwareSchema.url)}` : ''}${softwareSchema.operatingSystem ? `,
+    "url": ${jsonString(softwareSchema.url)}` : ''}${softwareAuthor ? `,
+    "author": ${jsonValue(softwareAuthor)}` : ''}${softwareSchema.operatingSystem ? `,
     "operatingSystem": ${jsonString(softwareSchema.operatingSystem)}` : ''}${softwareSchema.genre && softwareSchema.genre.length ? `,
     "genre": ${jsonValue(softwareSchema.genre)}` : ''}${softwareSchema.image ? `,
     "image": ${jsonString(softwareSchema.image)}` : ''}${softwareSchema.sameAs && softwareSchema.sameAs.length ? `,
@@ -334,9 +344,9 @@ function generateHead(options = {}) {
   <meta property="og:type" content="${articleSchema ? 'article' : 'website'}">
   <meta property="og:title" content="${safeTitle}">
   <meta property="og:description" content="${safeDescription}">
-  <meta property="og:image" content="${resolvedOgImage}">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
+  <meta property="og:image" content="${resolvedOgImage}">${resolvedOgImageWidth ? `
+  <meta property="og:image:width" content="${resolvedOgImageWidth}">` : ''}${resolvedOgImageHeight ? `
+  <meta property="og:image:height" content="${resolvedOgImageHeight}">` : ''}
   <meta property="og:image:alt" content="${safeImageAlt}">
   <meta property="og:url" content="${safeCanonical}">
   <meta property="og:site_name" content="${t('head.gamerscroll')}">

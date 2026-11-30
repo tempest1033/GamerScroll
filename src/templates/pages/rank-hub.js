@@ -50,8 +50,8 @@ function makeCtx(S) {
   // A record without a slug has its page under the generated one (scripts/generate-game-pages.js).
   const hrefOf = (g) => { const slug = g && (g.slug || createSlug(g.key, g.appIds)); return slug && i18n.editionHasPage(i18n.currentEdition().code, `/games/${slug}/`) ? `/games/${slug}/` : null; };
   const nameLink = (s, r, cls = '') => { const g = S.gameOf(s, r); const name = esc(S.nameOf(s, r)); const href = hrefOf(g); return href ? `<a class="${cls}" data-name href="${href}">${name}</a>` : `<span class="${cls}" data-name>${name}</span>`; };
-  const appCell = (r, s, extra = '') => { const g = S.gameOf(s, r); return `<div class="rk-app"><img src="${esc(iconOf(r, g))}" alt="" loading="lazy" decoding="async"><div><div class="t">${nameLink(s, r)}${extra}</div><div class="d" data-name>${esc(r.developer || (g && g.developer) || '')}</div></div></div>`; };
-  const tick = (label, r, s, val, g) => (r ? `<a href="${hrefOf(g || S.gameOf(s, r)) || '#rk-list'}"><span class="tl">${label}</span><img src="${esc(iconOf(r, g || S.gameOf(s, r)))}" alt="" loading="lazy"><span class="tn" data-name>${esc(S.nameOf(s, r))}</span>${val}</a>` : `<a><span class="tl">${label}</span><span class="tn dim">-</span></a>`);
+  const appCell = (r, s, extra = '') => { const g = S.gameOf(s, r); return `<div class="rk-app"><img src="${esc(iconOf(r, g))}" alt="" width="44" height="44" loading="lazy" decoding="async"><div><div class="t">${nameLink(s, r)}${extra}</div><div class="d" data-name>${esc(r.developer || (g && g.developer) || '')}</div></div></div>`; };
+  const tick = (label, r, s, val, g) => (r ? `<a href="${hrefOf(g || S.gameOf(s, r)) || '#rk-list'}"><span class="tl">${label}</span><img src="${esc(iconOf(r, g || S.gameOf(s, r)))}" alt="" width="22" height="22" loading="lazy" decoding="async"><span class="tn" data-name>${esc(S.nameOf(s, r))}</span>${val}</a>` : `<a><span class="tl">${label}</span><span class="tn dim">-</span></a>`);
   return { iconOf, hrefOf, nameLink, appCell, tick };
 }
 
@@ -158,7 +158,7 @@ function storeList(S, C, country, s, chart = 'grossing', { filter = null, limit 
     const name = preview ? `<button type="button" data-name data-rk-preview="${esc(key)}"${defaultKey != null && key === defaultKey ? ' data-rk-default' : ''} aria-controls="rk-home-preview" aria-pressed="false">${esc(S.nameOf(s, r))}</button>` : C.nameLink(s, r);
     const displayRank = withinCategory ? categoryIndex + 1 : rank;
     // Preview rows only switch the home panel; the panel carries the links. The chevron marks the selected row.
-    return `<li${podium && displayRank <= 3 ? ` class="rk-pod rk-pod${displayRank}"` : ''}><span class="rk-rk ${displayRank <= 3 ? 'top' : ''}">${displayRank}</span><img src="${esc(C.iconOf(r, g))}" alt="" loading="lazy" decoding="async"><div class="nm">${name}<span class="dv">${withinCategory ? `<span class="rk-genre-overall">${tt('rank.overall_2', { rank })}</span> · ` : ''}<span data-name>${esc(r.developer || (g && g.developer) || '')}</span>${extra}</span></div><div class="rt">${chg(rank, prev)}</div>${sparkline(week, { color: trendColor(week) })}${preview ? '<span class="rk-chev" aria-hidden="true">›</span>' : ''}</li>`;
+    return `<li${podium && displayRank <= 3 ? ` class="rk-pod rk-pod${displayRank}"` : ''}><span class="rk-rk ${displayRank <= 3 ? 'top' : ''}">${displayRank}</span><img src="${esc(C.iconOf(r, g))}" alt="" width="56" height="56" loading="lazy" decoding="async"><div class="nm">${name}<span class="dv">${withinCategory ? `<span class="rk-genre-overall">${tt('rank.overall_2', { rank })}</span> · ` : ''}<span data-name>${esc(r.developer || (g && g.developer) || '')}</span>${extra}</span></div><div class="rt">${chg(rank, prev)}</div>${sparkline(week, { color: trendColor(week) })}${preview ? '<span class="rk-chev" aria-hidden="true">›</span>' : ''}</li>`;
   };
   return `<ol class="rk-list${podium ? ' rk-pods' : ''}${listClass ? ` ${esc(listClass)}` : ''}">${items.map(li).join('') || tt('rank.no_matching_games')}</ol>`;
 }
@@ -215,7 +215,7 @@ function renderRankingsHub(country = homeCountry(), chart = 'grossing') {
   const mv = stores.map((s) => ({ s, m: S.movers(country, s, chart) }));
   const pickMv = (kind, score) => mv.map(({ s, m }) => ({ s, x: m[kind][0] })).filter((o) => o.x).sort((a, b) => score(b.x) - score(a.x))[0];
   const hlCard = (label, o, val) => { if (!o) return ''; const g = S.gameOf(o.s, o.x.r); const href = C.hrefOf(g); const tag = href ? 'a' : 'div';
-    return `<${tag} class="rk-hl-card"${href ? ` href="${href}"` : ''}><img src="${esc(C.iconOf(o.x.r, g))}" alt="" loading="lazy" decoding="async"><div class="tx"><span class="lb">${label} · ${STORES[o.s]}</span><span class="nm" data-name>${esc(S.nameOf(o.s, o.x.r))}</span></div><div class="vl">${val(o.x)}</div></${tag}>`; };
+    return `<${tag} class="rk-hl-card"${href ? ` href="${href}"` : ''}><img src="${esc(C.iconOf(o.x.r, g))}" alt="" width="40" height="40" loading="lazy" decoding="async"><div class="tx"><span class="lb">${label} · ${STORES[o.s]}</span><span class="nm" data-name>${esc(S.nameOf(o.s, o.x.r))}</span></div><div class="vl">${val(o.x)}</div></${tag}>`; };
   const upO = pickMv('up', (x) => x.prev - x.rank), frO = pickMv('fresh', (x) => -x.rank), rcO = isFree ? null : pickMv('record', (x) => -x.rank);
   // 항상 3장(같은 크기): 급등 · 신규 진입 · 역대 최고가 없으면 급락, 스토어별 1위 순으로 채운다
   const dnO = pickMv('down', (x) => x.rank - x.prev);
@@ -316,7 +316,7 @@ function renderStoreChart(country, store, chart = 'grossing') {
     const g = S.gameOf(store, x.r);
     const href = C.hrefOf(g);
     const tag = href ? 'a' : 'div';
-    return `<${tag} class="rk-hl-card"${href ? ` href="${href}"` : ''}><img src="${esc(C.iconOf(x.r, g))}" alt="" loading="lazy" decoding="async"><div class="tx"><span class="lb">${label} · ${storeName}</span><span class="nm" data-name>${esc(S.nameOf(store, x.r))}</span></div><div class="vl">${val(x)}</div></${tag}>`;
+    return `<${tag} class="rk-hl-card"${href ? ` href="${href}"` : ''}><img src="${esc(C.iconOf(x.r, g))}" alt="" width="40" height="40" loading="lazy" decoding="async"><div class="tx"><span class="lb">${label} · ${storeName}</span><span class="nm" data-name>${esc(S.nameOf(store, x.r))}</span></div><div class="vl">${val(x)}</div></${tag}>`;
   };
   const oneCard = top ? hlCard(tt('trend.rank_one'), { r: top, rank: 1 }, () => (streak > 1 ? `<b>${tt('rank.days_9', { p0: streak })}</b>` : '<b>1</b>')) : '';
   const highlights = [
@@ -402,7 +402,7 @@ function renderMonthly(month, country = 'kr') {
 
   const monthList = `<ol class="rk-list wide rk-pods">${cur.list.slice(0, 100).map((a) => {
     const p = prevRank.get(a.key); const trend = S.monthlyAvg(country, a.row.appId, a.store); const g = a.game;
-    return `<li${a.rank <= 3 ? ` class="rk-pod rk-pod${a.rank}"` : ''}><span class="rk-rk ${a.rank <= 3 ? 'top' : ''}">${a.rank}</span><img src="${esc(C.iconOf(a.row, g))}" alt="" loading="lazy" decoding="async"><div class="nm">${C.nameLink(a.store, a.row)}<span class="dv"><span data-name>${esc(a.row.developer || (g && g.developer) || '')}</span>${a.ones ? `<span class="rk-streak">${tt('rank.1_for_days', { ones: a.ones })}</span>` : ''}</span></div><span class="num"><b>${fmt1(avg(a.android))}</b><i>${tt('genres.google_play_average')}</i></span><span class="num"><b>${fmt1(avg(a.ios))}</b><i>${tt('genres.app_store_average')}</i></span><div class="rt">${chg(a.rank, p)}<span class="sub">${p ? `${tt('rank.prev_month_3', { p })}` : tt('rank.new')}</span></div>${sparkline(trend, { cap: 200, color: trendColor(trend) })}</li>`;
+    return `<li${a.rank <= 3 ? ` class="rk-pod rk-pod${a.rank}"` : ''}><span class="rk-rk ${a.rank <= 3 ? 'top' : ''}">${a.rank}</span><img src="${esc(C.iconOf(a.row, g))}" alt="" width="56" height="56" loading="lazy" decoding="async"><div class="nm">${C.nameLink(a.store, a.row)}<span class="dv"><span data-name>${esc(a.row.developer || (g && g.developer) || '')}</span>${a.ones ? `<span class="rk-streak">${tt('rank.1_for_days', { ones: a.ones })}</span>` : ''}</span></div><span class="num"><b>${fmt1(avg(a.android))}</b><i>${tt('genres.google_play_average')}</i></span><span class="num"><b>${fmt1(avg(a.ios))}</b><i>${tt('genres.app_store_average')}</i></span><div class="rt">${chg(a.rank, p)}<span class="sub">${p ? `${tt('rank.prev_month_3', { p })}` : tt('rank.new')}</span></div>${sparkline(trend, { cap: 200, color: trendColor(trend) })}</li>`;
   }).join('')}</ol>`;
 
   const pub = new Map();
@@ -540,7 +540,7 @@ function renderPublishers(country = 'kr') {
   const list = publisherIndex(S, country);
   const cname = COUNTRIES[country];
   const paged = publisherPageSet(list);
-  const rows = list.slice(0, 100).map((p) => `<tr><td class="rk-rank ${p.rank <= 3 ? 'top' : ''}">${p.rank}</td><td>${paged.has(p.slug) ? `<a class="rk-pubname" data-name href="/rankings/publishers/${encodeURIComponent(p.slug)}/">${esc(p.name)}</a>` : `<span class="rk-pubname" data-name>${esc(p.name)}</span>`}<div class="rk-pubicons">${p.gameList.slice(0, 4).map((e) => `<img src="${esc(C.iconOf(e.row, e.g))}" data-name alt="${esc(S.nameOf(e.store, e.row))}" title="${esc(S.nameOf(e.store, e.row))}" loading="lazy">`).join('')}</div></td><td class="c"><b>${p.games.size}</b></td><td class="c">${tt('rank.best_rank_number', { best: p.best })}</td><td class="c">${p.top10 || '-'}</td><td class="r"><b>${p.pts.toLocaleString(require('../../i18n').currentEdition().intl)}</b></td></tr>`).join('');
+  const rows = list.slice(0, 100).map((p) => `<tr><td class="rk-rank ${p.rank <= 3 ? 'top' : ''}">${p.rank}</td><td>${paged.has(p.slug) ? `<a class="rk-pubname" data-name href="/rankings/publishers/${encodeURIComponent(p.slug)}/">${esc(p.name)}</a>` : `<span class="rk-pubname" data-name>${esc(p.name)}</span>`}<div class="rk-pubicons">${p.gameList.slice(0, 4).map((e) => `<img src="${esc(C.iconOf(e.row, e.g))}" data-name alt="${esc(S.nameOf(e.store, e.row))}" title="${esc(S.nameOf(e.store, e.row))}" width="24" height="24" loading="lazy" decoding="async">`).join('')}</div></td><td class="c"><b>${p.games.size}</b></td><td class="c">${tt('rank.best_rank_number', { best: p.best })}</td><td class="c">${p.top10 || '-'}</td><td class="r"><b>${p.pts.toLocaleString(require('../../i18n').currentEdition().intl)}</b></td></tr>`).join('');
   const lead = `${tt('rank.ranking_of_games_in_the', { cname, p1: list[0] ? `${tt('rank.games_2', { name: list[0].name, size: list[0].games.size })}` : '-', p2: list[1] ? list[1].name : '-', p3: list[2] ? list[2].name : '-', p4: tsText(today.ts) })}`;
   const body = `<div class="rk-head"><h1>${tt('rank.game_publisher_rankings')}</h1></div>
 ${subnav(S, 'pub')}
@@ -630,7 +630,7 @@ function renderTrending(view = homeCountry()) {
     return from - (i + 1) >= 10 ? { ...entry(c, s, r, i + 1), from } : null;
   }).filter(Boolean))).sort((a, b) => (b.from - b.rank) - (a.from - a.rank))).slice(0, 5);
   const gainTag = (x) => (x.from >= OUT ? '<span class="rk-chg new">NEW</span>' : `<span class="rk-chg up">▲${x.from - x.rank}</span>`);
-  const riserCards = risers.length ? `<div class="rk-tr-rise">${risers.map((x, i) => `${linkOpen(x, 'rk-tr-card')}<span class="top"><img src="${iconOf(x)}" alt="" loading="lazy" decoding="async"><span class="no${i === 0 ? ' first' : ''}">${i + 1}</span></span><span class="nm" data-name>${nameOf(x)}</span><span class="dv">${where(x)}</span>${area(S.seriesOf(x.c, x.s, x.r.appId).slice(-14), 56)}<span class="v"><b>${rankText(x.from)} → ${rankText(x.rank)}</b>${gainTag(x)}</span>${linkClose(x)}`).join('')}</div>` : none;
+  const riserCards = risers.length ? `<div class="rk-tr-rise">${risers.map((x, i) => `${linkOpen(x, 'rk-tr-card')}<span class="top"><img src="${iconOf(x)}" alt="" width="56" height="56" loading="lazy" decoding="async"><span class="no${i === 0 ? ' first' : ''}">${i + 1}</span></span><span class="nm" data-name>${nameOf(x)}</span><span class="dv">${where(x)}</span>${area(S.seriesOf(x.c, x.s, x.r.appId).slice(-14), 56)}<span class="v"><b>${rankText(x.from)} → ${rankText(x.rank)}</b>${gainTag(x)}</span>${linkClose(x)}`).join('')}</div>` : none;
 
   // TOP 10 변화 (나라 보기에서만): 오늘 TOP 10 한 줄, 새로 들어온 게임 강조, 밀려난 게임
   let top10Sec = '', enteredAll = [];
@@ -641,8 +641,8 @@ function renderTrending(view = homeCountry()) {
       const outs = rowsOf(week, c, s).slice(0, 10).filter((r) => r && r.appId).map((r, i) => ({ ...entry(c, s, r, rankOf(today, c, s, r.appId)), from: i + 1 })).filter((x) => x.rank == null || x.rank > 10);
       now.filter((x) => x.from == null || x.from > 10).forEach((x) => enteredAll.push(x));
       const cell = (x) => { const inn = x.from == null || x.from > 10;
-        return `${linkOpen(x, `rk-tr-t${inn ? ' in' : ''}`)}${inn ? `<span class="tag">${tt('trend.entered')}</span>` : ''}<span class="no">${x.rank}</span><img src="${iconOf(x)}" alt="" loading="lazy" decoding="async"><span class="nm" data-name>${nameOf(x)}</span>${chg(x.rank, x.from)}${linkClose(x)}`; };
-      const out = outs.length ? `<div class="rk-tr-outs"><span class="l">${tt('trend.left')}</span>${outs.map((x) => `${linkOpen(x, 'o')}<img src="${iconOf(x)}" alt="" loading="lazy" decoding="async"><span data-name>${nameOf(x)}</span><span class="rk-chg down">${x.from} → ${x.rank == null ? tt('trend.out') : x.rank}</span>${linkClose(x)}`).join('')}</div>` : '';
+        return `${linkOpen(x, `rk-tr-t${inn ? ' in' : ''}`)}${inn ? `<span class="tag">${tt('trend.entered')}</span>` : ''}<span class="no">${x.rank}</span><img src="${iconOf(x)}" alt="" width="52" height="52" loading="lazy" decoding="async"><span class="nm" data-name>${nameOf(x)}</span>${chg(x.rank, x.from)}${linkClose(x)}`; };
+      const out = outs.length ? `<div class="rk-tr-outs"><span class="l">${tt('trend.left')}</span>${outs.map((x) => `${linkOpen(x, 'o')}<img src="${iconOf(x)}" alt="" width="26" height="26" loading="lazy" decoding="async"><span data-name>${nameOf(x)}</span><span class="rk-chg down">${x.from} → ${x.rank == null ? tt('trend.out') : x.rank}</span>${linkClose(x)}`).join('')}</div>` : '';
       return `<div class="rk-tr-panel rk-tr-p-${s}"><div class="rk-tr-t10">${now.map(cell).join('')}</div>${out}</div>`;
     };
     const panels = stores.map(panel).join('');
@@ -670,10 +670,10 @@ function renderTrending(view = homeCountry()) {
 
   // 신작: 첫 진입 45일 이내
   const debuts = uniq(countries.flatMap((c) => storesOf(c).flatMap((s) => S.debutRows(c, s).map((x) => ({ ...x, ...entry(c, s, x.r, x.cur) }))))).sort((a, b) => a.cur - b.cur).slice(0, 8);
-  const debutCards = debuts.length ? `<div class="rk-tr-new">${debuts.map((x) => `${linkOpen(x, 'rk-tr-nc')}<img src="${iconOf(x)}" alt="" loading="lazy" decoding="async"><span class="tx"><span class="nm" data-name>${nameOf(x)}</span><span class="dv">${where(x)}</span></span><span class="d"><b>${rankText(x.cur)}</b><i>${tt('home.day', { age: x.age })}</i></span>${linkClose(x)}`).join('')}</div>` : none;
+  const debutCards = debuts.length ? `<div class="rk-tr-new">${debuts.map((x) => `${linkOpen(x, 'rk-tr-nc')}<img src="${iconOf(x)}" alt="" width="48" height="48" loading="lazy" decoding="async"><span class="tx"><span class="nm" data-name>${nameOf(x)}</span><span class="dv">${where(x)}</span></span><span class="d"><b>${rankText(x.cur)}</b><i>${tt('home.day', { age: x.age })}</i></span>${linkClose(x)}`).join('')}</div>` : none;
 
   // 요약 카드 4장
-  const kpi = (l, v, x, nm) => `<div class="rk-tr-kpi"><span class="l">${l}</span><b>${v}</b>${x ? `<span class="g"><img src="${esc(x.icon)}" alt="" loading="lazy" decoding="async"><span data-name>${nm}</span></span>` : ''}</div>`;
+  const kpi = (l, v, x, nm) => `<div class="rk-tr-kpi"><span class="l">${l}</span><b>${v}</b>${x ? `<span class="g"><img src="${esc(x.icon)}" alt="" width="24" height="24" loading="lazy" decoding="async"><span data-name>${nm}</span></span>` : ''}</div>`;
   const pick = (x) => (x ? { icon: C.iconOf(x.r, x.g) } : null);
   const kpis = `<div class="rk-tr-kpis">${kpi(tt('trend.kpi_top'), risers[0] ? (risers[0].from >= OUT ? 'NEW' : `▲${risers[0].from - risers[0].rank}`) : '-', pick(risers[0]), risers[0] ? nameOf(risers[0]) : '')}${
     isGlobal ? kpi(tt('home.biggest_gains'), tt('trend.count', { n: risers.length }), pick(risers[1]), risers[1] ? nameOf(risers[1]) : '') : kpi(tt('trend.kpi_in'), tt('trend.count', { n: enteredAll.length }), pick(enteredAll[0]), enteredAll[0] ? nameOf(enteredAll[0]) : '')}${

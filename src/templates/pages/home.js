@@ -68,7 +68,7 @@ function rankChart(series, dates, { w = 560, h = 230, ranked = true, mobile = fa
 function previewHtml(e) {
   const unit = e.ranked ? tt('chart.rank_unit') : tt('home.players');
   const arrow = ' <span aria-hidden="true">→</span>';
-  const title = `<img src="${esc(e.icon)}" alt=""><div><h2 data-name>${esc(e.name)}</h2><p data-name>${esc(e.developer)}</p></div>`;
+  const title = `<img src="${esc(e.icon)}" alt="" width="58" height="58"><div><h2 data-name>${esc(e.name)}</h2><p data-name>${esc(e.developer)}</p></div>`;
   const off = (text, hint) => `<span class="rk-btn rk-btn-off"${hint ? ` title="${esc(hint)}"` : ''}>${text}</span>`;
   const actions = !e.href
     ? `<a class="rk-btn" href="${esc(e.list)}">${tt('home.revenue_top_200', { p0: esc(e.country) })}${arrow}</a>${off(tt('home.no_detail_records'))}`
@@ -117,7 +117,7 @@ function renderHome() {
 
   // ---------- 1. 플랫폼별 1위 4칸 ----------
   // 스팀 동접은 하루 한 번 수집한 순간 값이라 수집 시각이 다른 날끼리 증감을 비교하지 않는다.
-  const kpi = (label, href, icon, name, sub) => `<a class="rk-kpi" href="${href}"><span class="k">${label}</span><span class="g"><img src="${esc(icon)}" alt="" loading="lazy" decoding="async"><b data-name>${esc(name)}</b></span><span class="s">${sub}</span></a>`;
+  const kpi = (label, href, icon, name, sub) => `<a class="rk-kpi" href="${href}"><span class="k">${label}</span><span class="g"><img src="${esc(icon)}" alt="" width="48" height="48" loading="lazy" decoding="async"><b data-name>${esc(name)}</b></span><span class="s">${sub}</span></a>`;
   const storeKpi = (s) => {
     const r = today.rows[country][s][0];
     if (!r) return '';
@@ -168,7 +168,7 @@ function renderHome() {
       const series = ST.series(m.appid).slice(-30);
       const ccu = ST.ccuOf(T, m.appid);
       previews[key] = { name: m.name, icon: m.img, developer: m.developer || '', label: tt('home.steam_concurrent_players_2'), value: ccu, change: ccu == null ? tt('home.outside_concurrent_top_100') : '', series, d: 's', ranked: false, href: steamHref(m.appid) || '/steam/', steam: true, ...summary(series, false) };
-      return `<li><span class="rk-rk ${r.rank <= 3 ? 'top' : ''}">${r.rank}</span><img src="${esc(m.img)}" alt="" loading="lazy" decoding="async"><div class="nm"><button type="button" data-name data-rk-preview="${key}" aria-controls="rk-home-preview" aria-pressed="false">${esc(m.name)}</button><span class="dv" data-name>${esc(m.developer)}</span></div><div class="rt">${rt}</div>${spark}<span class="rk-chev" aria-hidden="true">›</span></li>`;
+      return `<li><span class="rk-rk ${r.rank <= 3 ? 'top' : ''}">${r.rank}</span><img src="${esc(m.img)}" alt="" width="40" height="40" loading="lazy" decoding="async"><div class="nm"><button type="button" data-name data-rk-preview="${key}" aria-controls="rk-home-preview" aria-pressed="false">${esc(m.name)}</button><span class="dv" data-name>${esc(m.developer)}</span></div><div class="rt">${rt}</div>${spark}<span class="rk-chev" aria-hidden="true">›</span></li>`;
     };
     const ccu = T.mp.slice(0, 10).map((r) => li(r, ST.info(r.appid), `${chg(r.rank, ST.rankOf(Y, r.appid))}<span class="sub">${tt('home.concurrent', { p0: fmt(r.ccu) })}</span>`, sparkUp(ST.series(r.appid).slice(-30), { w: 72, h: 22, color: 'var(--rk-text2)' }))).join('');
     const sell = T.sellers.slice(0, 10).map((r) => li(r, ST.info(r.appid), `${chg(r.rank, ST.sellOf(Y, r.appid))}<span class="sub">${esc(r.price || '')}${r.discount ? ` · ${esc(r.discount)}` : ''}</span>`, '<span class="rk-spark"></span>')).join('');
@@ -286,13 +286,13 @@ ${Object.keys(HOME_COUNTRIES).map((c, i) => `<input type="radio" name="rk-hc" id
 </script>`;
 
   // ---------- 4. 오늘의 변동: 급상승 · 급하락 · 신규·재진입 ----------
-  const miniRow = (x, val, i) => `<a class="mrow" href="${rowHref(x)}"><span class="i">${i + 1}</span><img src="${esc(C.iconOf(x.r, x.g))}" alt="" loading="lazy"><span class="n" data-name>${esc(rowName(x))}</span><span class="r">${tt('home.mini_row_rank', { p0: stores.length > 1 ? `<em>${x.s === 'android' ? tt('home.google') : tt('home.app')}</em>` : '', rank: x.rank })}</span>${val}</a>`;
+  const miniRow = (x, val, i) => `<a class="mrow" href="${rowHref(x)}"><span class="i">${i + 1}</span><img src="${esc(C.iconOf(x.r, x.g))}" alt="" width="28" height="28" loading="lazy" decoding="async"><span class="n" data-name>${esc(rowName(x))}</span><span class="r">${tt('home.mini_row_rank', { p0: stores.length > 1 ? `<em>${x.s === 'android' ? tt('home.google') : tt('home.app')}</em>` : '', rank: x.rank })}</span>${val}</a>`;
   const moverCard = (title, list, val) => `<div class="rk-hcard"><h3>${title}</h3>${list.slice(0, 5).map((x, i) => miniRow(x, val(x), i)).join('') || tt('home.no_matching_games')}</div>`;
   const isFirstEver = (x) => S.gameFirstSeen(country, x.s, x.r) === today.date;
   const moversSec = `<section class="rk-section"><h2>${tt('home.today_s_movers')} <small>${tt('home.korea_revenue_moved_ranks_vs', { MOVE, country: COUNTRIES[country] })}</small></h2><div class="rk-hmovers three">${moverCard(tt('home.biggest_gains'), up, (x) => `<span class="rk-chg up">▲${x.prev - x.rank}</span>`)}${moverCard(tt('home.biggest_drops'), down, (x) => `<span class="rk-chg down">▼${x.rank - x.prev}</span>`)}${moverCard(tt('home.new_re_entry'), fresh, (x) => `<span class="rk-chg new">${isFirstEver(x) ? 'NEW' : tt('home.re_entry')}</span>`)}</div></section>`;
 
   // ---------- 5. 주간 상승세 TOP 10 ----------
-  const flowRow = (x, i) => `<li><span class="rk-rk">${i + 1}</span><img src="${esc(C.iconOf(x.r, x.g))}" alt="" loading="lazy" decoding="async"><div class="nm"><a data-name href="${rowHref(x)}">${esc(rowName(x))}</a><span class="dv">${tt('home.today', { p0: storeLabel(x.s), rank: x.rank })}</span></div><div class="rt"><b>${tt('home.rank_change', { p0: Math.round(x.from), p1: Math.round(x.to) })}</b></div>${sparkline(x.series, { color: 'var(--rk-up)', cap: 201 })}</li>`;
+  const flowRow = (x, i) => `<li><span class="rk-rk">${i + 1}</span><img src="${esc(C.iconOf(x.r, x.g))}" alt="" width="40" height="40" loading="lazy" decoding="async"><div class="nm"><a data-name href="${rowHref(x)}">${esc(rowName(x))}</a><span class="dv">${tt('home.today', { p0: storeLabel(x.s), rank: x.rank })}</span></div><div class="rt"><b>${tt('home.rank_change', { p0: Math.round(x.from), p1: Math.round(x.to) })}</b></div>${sparkline(x.series, { color: 'var(--rk-up)', cap: 201 })}</li>`;
   const flowSec = flow.length ? `<section class="rk-section"><h2>${tt('home.weekly_risers_top', { length: flow.length })} <small>${tt('home.korea_revenue_vs_1_week', { country: COUNTRIES[country] })}</small></h2><ol class="rk-list rk-flow">${flow.map(flowRow).join('')}</ol></section>` : '';
 
   // ---------- 6. 월간 순위 분석: 월간 TOP 3 포디움 · 스팀 월간 5 · 최근 진입 5 ----------
@@ -302,9 +302,9 @@ ${Object.keys(HOME_COUNTRIES).map((c, i) => `<input type="radio" name="rk-hc" id
   const built = (path) => editionHasPage(currentEdition().code, path);
   const latestMonthPage = [...S.builtMonths].reverse().map((mo) => `/rankings/monthly/${mo}/`).find(built) || null;
   const genresHub = built('/rankings/genres/') ? '/rankings/genres/' : null;
-  const podium = ms ? `<div class="rk-podium">${ms.list.slice(0, 3).map((a, i) => `<a class="p${i + 1}" href="${C.hrefOf(a.game) || latestMonthPage || '/rankings/'}"><img src="${esc(C.iconOf(a.row, a.game))}" alt="" loading="lazy"><b>${i + 1}</b><span class="n" data-name>${esc(S.nameOf(a.store, a.row))}</span><span class="s">${tt('home.avg_rank', { p0: a.score.toFixed(1) })}</span></a>`).join('')}</div>` : '';
+  const podium = ms ? `<div class="rk-podium">${ms.list.slice(0, 3).map((a, i) => `<a class="p${i + 1}" href="${C.hrefOf(a.game) || latestMonthPage || '/rankings/'}"><img src="${esc(C.iconOf(a.row, a.game))}" alt="" width="44" height="44" loading="lazy" decoding="async"><b>${i + 1}</b><span class="n" data-name>${esc(S.nameOf(a.store, a.row))}</span><span class="s">${tt('home.avg_rank', { p0: a.score.toFixed(1) })}</span></a>`).join('')}</div>` : '';
   // 스팀 월간 동접 TOP 5: 이 줄에서만 볼 수 있는 스팀 월간 데이터 (2026-09-09, 이전엔 '이달의 상승 게임' — 주요 순위 변동과 성격이 겹쳐 교체)
-  const steamMonthRows = ST ? ST.monthlyTop(ST.latestMonth, 5).map((a) => { const m = ST.info(a.appid); return `<tr>${rankCell(a.rank)}<td><div class="rk-app cap"><img src="${esc(m.img)}" alt="" loading="lazy" decoding="async"><div><div class="t">${steamHref(m.appid) ? `<a data-name href="${steamHref(m.appid)}">${esc(m.name)}</a>` : `<span data-name>${esc(m.name)}</span>`}</div><div class="d" data-name>${esc(m.developer)}</div></div></div></td><td class="v">${fmt(a.avg)}<small>${tt('home.monthly_avg_concurrent_players')}</small></td></tr>`; }).join('') : '';
+  const steamMonthRows = ST ? ST.monthlyTop(ST.latestMonth, 5).map((a) => { const m = ST.info(a.appid); return `<tr>${rankCell(a.rank)}<td><div class="rk-app cap"><img src="${esc(m.img)}" alt="" width="28" height="28" loading="lazy" decoding="async"><div><div class="t">${steamHref(m.appid) ? `<a data-name href="${steamHref(m.appid)}">${esc(m.name)}</a>` : `<span data-name>${esc(m.name)}</span>`}</div><div class="d" data-name>${esc(m.developer)}</div></div></div></td><td class="v">${fmt(a.avg)}<small>${tt('home.monthly_avg_concurrent_players')}</small></td></tr>`; }).join('') : '';
   const steamMonthSub = tt('home.daily_average');
   const debuts = S.debutRows(country, 'ios').slice(0, 5).map((x) => `<tr>${rankCell(x.cur)}<td>${C.appCell(x.r, 'ios')}</td><td class="v">${tt('home.day', { age: x.age })}<small>${tt('home.best', { best: x.best })}</small></td></tr>`).join('');
   const mini = (title, sub, rows, href, label) => `<div class="rk-card"><h2>${title} <small>${sub}</small></h2><table class="rk-table"><tbody>${rows || EMPTY}</tbody></table><div class="rk-note">${listLink(href, label)}</div></div>`;

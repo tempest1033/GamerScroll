@@ -81,6 +81,19 @@ const hreflangs = (html) => [...html.matchAll(/<link rel="alternate" hreflang="(
           if (!/name="robots" content="noindex/.test(first.body)) {
             const pagePath = `/games/${encodeURIComponent(slug)}/`;
             assert.equal(metaOf(first.body, /<link rel="canonical" href="([^"]+)"/), absoluteUrl(code, pagePath), 'self canonical');
+            const ogImg = metaOf(first.body, /<meta property="og:image" content="([^"]+)"/);
+            if (kind === 'ascii') {
+              assert.equal(ogImg, 'https://gamerscroll.com/og-image.png', `small Steam capsule falls back to default og:image (${ogImg})`);
+              assert.equal(metaOf(first.body, /<meta property="og:image:width" content="([^"]+)"/), '1200', 'fallback og:image:width');
+              assert.equal(metaOf(first.body, /<meta property="og:image:height" content="([^"]+)"/), '630', 'fallback og:image:height');
+            } else {
+              assert.ok(ogImg && ogImg !== 'https://gamerscroll.com/og-image.png', `per-game og:image (${ogImg})`);
+            }
+            const ldBlocks = [...first.body.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1]));
+            const sw = ldBlocks.find((d) => d['@type'] === 'SoftwareApplication');
+            assert.ok(sw, 'SoftwareApplication JSON-LD');
+            assert.equal(sw.author && sw.author['@type'], 'Organization', 'SoftwareApplication.author.@type');
+            assert.ok(sw.author && sw.author.name, 'SoftwareApplication.author.name');
             // hreflang names the editions that index this game (its own among them), x-default with the English one.
             const links = hreflangs(first.body);
             const listed = EDITIONS.filter((e) => links.some(([lang]) => lang === e.hreflang));
@@ -113,7 +126,12 @@ const hreflangs = (html) => [...html.matchAll(/<link rel="alternate" hreflang="(
       const res = await request(`/ko/games/${encodeURIComponent(SLUGS.hangul).toLowerCase()}/`);
       assert.equal(res.status, 200);
     });
-    await check('no trailing slash', async () => assert.equal((await request(`/games/${SLUGS.ascii}`)).status, 200));
+    await check('no trailing slash redirects 301 to canonical', async () => {
+      const res = await request(`/games/${SLUGS.ascii}`);
+      assert.equal(res.status, 301);
+      assert.equal(res.headers['cache-control'], 'private, no-store');
+      assert.equal(new URL(res.headers.location, 'https://gamerscroll.com').pathname, `/games/${SLUGS.ascii}/`);
+    });
     await check('HEAD', async () => { const res = await request(`/games/${SLUGS.ascii}/`, { method: 'HEAD' }); assert.equal(res.status, 200); assert.equal(res.body, ''); });
     await check('other hosts fall through (AIScroll shares functions/)', async () => assert.equal((await request(`/games/${SLUGS.ascii}/`, { host: 'aiscroll.io' })).status, 404));
   } finally {

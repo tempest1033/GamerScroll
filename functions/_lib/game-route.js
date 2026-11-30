@@ -82,6 +82,7 @@ export async function handleGameRequest(context, code) {
   if (!redirects) return new Response('Game data unavailable', { status: 503, headers: { 'Cache-Control': 'no-store', 'Retry-After': '60' } });
   const moved = Object.prototype.hasOwnProperty.call(redirects, slug) ? redirects[slug] : null;
   if (moved) return new Response(null, { status: 301, headers: { Location: `${PREFIX[code]}/games/${encodeURIComponent(moved)}/${url.search}`, 'Cache-Control': 'public, max-age=3600' } });
+  if (!url.pathname.endsWith('/')) return new Response(null, { status: 301, headers: { Location: `${PREFIX[code]}/games/${encodeURIComponent(slug)}/${url.search}`, 'Cache-Control': 'public, max-age=3600' } });
 
   const meta = await loadMeta(env, url);
   if (!meta) return new Response('Game data unavailable', { status: 503, headers: { 'Cache-Control': 'no-store' } });

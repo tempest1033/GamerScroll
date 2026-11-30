@@ -25,7 +25,7 @@
    함께 접는다. 화면 안이거나 지나친 뒤라면 본문이 튀지 않게 상단 광고처럼 예약 자리를 유지한다. */
 .gs-ad-inpage { display: flex; flex-direction: column; align-items: center; min-width: 0; }
 .gs-ad-inpage .ad-card { margin: 0 auto; }
-.page-game #game .game-page-grid > .gs-ad-inpage.gs-ad-collapsed { display: none; }
+.gs-ad-inpage.gs-ad-collapsed { display: none !important; }
 .rk.rk-related { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 16px; }
 .rk.rk-related.rk-related-single { grid-template-columns: minmax(0, 1fr); }
 /* 간격은 게임 상세 그리드 간격 하나만 쓴다 (게임 상세 .rk-card 의 위 여백·안쪽 여백, 제목 양끝 정렬을 이 카드에서만 끈다) */

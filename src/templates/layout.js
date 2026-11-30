@@ -2059,9 +2059,6 @@ const adLazyLoadScript = `
 <script>
 ${adRequestBootstrap}
 (function() {
-  var ads = document.querySelectorAll('.adsbygoogle');
-  if (!ads.length) return;
-
   var isHiddenAd = window.__gsAdRequests.isHidden;
 
   // Phase B: cleanup registry — observers/listeners released on pagehide.
@@ -2080,7 +2077,7 @@ ${adRequestBootstrap}
 
   function getAdVisualWrapper(ad) {
     return ad && ad.closest
-      ? ad.closest('.ad-card-responsive-home, .ad-card-responsive-top, .ad-card-mobile-top, .blog-in-article-ad')
+      ? ad.closest('.ad-card-responsive-home, .ad-card-responsive-top, .ad-card-mobile-top, .ad-card-mobile-inpage, .blog-in-article-ad')
       : null;
   }
 
@@ -2212,7 +2209,7 @@ ${adRequestBootstrap}
     var iframeHeight = Math.round(iframe.getBoundingClientRect().height || iframe.offsetHeight || 0);
     if (!iframeHeight) return;
 
-    var isMobileTopAd = wrap.classList.contains('ad-card-mobile-top');
+    var isMobileTopAd = wrap.classList.contains('ad-card-mobile-top') || wrap.classList.contains('ad-card-mobile-inpage');
     var isTopAd = isMobileTopAd || wrap.classList.contains('ad-card-responsive-home') || wrap.classList.contains('ad-card-responsive-top');
     if (isTopAd && !isMobileTopAd) centerTopAdCreative(ad, wrap, iframe);
     // 상단 광고 예약 높이: PC 970×250(빌보드) · 모바일 300×250 — ads.js·05-ads.css와 같은 값 (2026-09-09, 이전 90/100)
@@ -2321,14 +2318,6 @@ ${adRequestBootstrap}
     return window.__gsAdRequests.push(ad);
   }
 
-  // push() cannot target a slot — it consumes the FIRST unprocessed <ins> in
-  // DOM order, hidden or not, so hidden slots (other breakpoint's units)
-  // starve visible ones of their pushes. Remove hidden <ins> nodes up front.
-  ads = window.__gsAdRequests.visibleAds(ads);
-  if (!ads.length) return;
-  for (var a = 0; a < ads.length; a++) { observeAdVisualSize(ads[a]); }
-
-  var viewportH = window.innerHeight || document.documentElement.clientHeight || 0;
   // BTF ads are observed so the initial viewport does not pay for every slot at once.
   var btfObserver = null;
   if ('IntersectionObserver' in window) {
@@ -2351,18 +2340,34 @@ ${adRequestBootstrap}
       setTimeout(function() { if (!pushAd(ad)) retryLater(); }, 400 * tries);
     })();
   }
-  for (var j = 0; j < ads.length; j++) {
-    // First slot + slots within the first screen (+25% slack) request
-    // immediately; the rest wait on the observer's 2000px look-ahead.
-    var rect = ads[j].getBoundingClientRect ? ads[j].getBoundingClientRect() : null;
-    if (j === 0 || (rect && rect.top < viewportH * 1.25 && rect.width > 0)) {
-      pushOrWatch(ads[j]);
-    } else if (btfObserver) {
-      btfObserver.observe(ads[j]);
-    } else {
-      pushOrWatch(ads[j]);
+  function initAds(scope) {
+    var root = scope && scope.querySelectorAll ? scope : document;
+    var raw = root.querySelectorAll('ins.adsbygoogle[data-ad-slot]');
+    if (!raw.length) return;
+    // push() cannot target a slot — it consumes the FIRST unprocessed <ins> in
+    // DOM order, hidden or not, so hidden manual slots (other breakpoint's units)
+    // starve visible ones of their pushes. visibleAds scopes cleanup to publisher-owned
+    // .ad-card slots so Google-injected side rails and fullscreen ads stay untouched.
+    var visible = window.__gsAdRequests.visibleAds(raw);
+    if (!visible.length) return;
+    var viewportH = window.innerHeight || document.documentElement.clientHeight || 0;
+    for (var a = 0; a < visible.length; a++) { observeAdVisualSize(visible[a]); }
+    for (var j = 0; j < visible.length; j++) {
+      if (visible[j].getAttribute('data-gs-ad-pushed') === '1') continue;
+      // First slot on initial scan + slots within the first screen (+25% slack) request
+      // immediately; the rest wait on the observer's 2000px look-ahead.
+      var rect = visible[j].getBoundingClientRect ? visible[j].getBoundingClientRect() : null;
+      if ((root === document && j === 0) || (rect && rect.top < viewportH * 1.25 && rect.width > 0)) {
+        pushOrWatch(visible[j]);
+      } else if (btfObserver) {
+        btfObserver.observe(visible[j]);
+      } else {
+        pushOrWatch(visible[j]);
+      }
     }
   }
+  window.__gsInitAds = initAds;
+  initAds(document);
 })();
 </script>`;
 
@@ -2861,7 +2866,9 @@ function wrapWithLayout(content, options = {}) {
     bodyClass = '',  // 추가 body 클래스 (예: 'category-detail')
     loadApexCharts = false,
     loadTwitterWidget = false,
-    ogImage = ''
+    ogImage = '',
+    ogImageWidth = null,
+    ogImageHeight = null
   } = options;
 
   // 실제 사용할 counts (페이지별 > 글로벌 순으로 폴백)
@@ -2923,7 +2930,7 @@ function wrapWithLayout(content, options = {}) {
   const html = `<!DOCTYPE html>
 <html lang="${currentEdition().htmlLang}">
 <head>
-  ${generateHead({ title, brand, description, keywords, canonical, pageData, articleSchema, articleSection: resolvedArticleSection, noindex, alternateEditions, breadcrumbs, softwareSchema, jsonLd, ogImage, cssFilename, cssFilenames: resolvedCssFiles, preloadImage: lcpPreloadImage, usesWsrv: /wsrv\.nl/.test(pageSource), steamImageHost })}
+  ${generateHead({ title, brand, description, keywords, canonical, pageData, articleSchema, articleSection: resolvedArticleSection, noindex, alternateEditions, breadcrumbs, softwareSchema, jsonLd, ogImage, ogImageWidth, ogImageHeight, cssFilename, cssFilenames: resolvedCssFiles, preloadImage: lcpPreloadImage, usesWsrv: /wsrv\.nl/.test(pageSource), steamImageHost })}
 </head>
 <body class="${currentPage ? `page-${currentPage}` : ''}${bodyClass ? ` ${bodyClass}` : ''}${!ADS_ENABLED ? ' ads-disabled' : ''}">
   <script>try{if(sessionStorage.getItem('gs-search-hidden')==='1'){document.body.classList.add('search-hidden');sessionStorage.removeItem('gs-search-hidden');}}catch(e){}</script>
@@ -3002,7 +3009,7 @@ function generateMidAdPairSlot(pcSlotId, mobileSlotId) {
 
 function generateHomeAdPairSlot(pcSlotId, mobileSlotId, options = {}) {
   if (options.mobileOnly) {
-    return renderMobileOnlyHomeAd(mobileSlotId || pcSlotId);
+    return renderMobileOnlyHomeAd(mobileSlotId || pcSlotId, options);
   }
   return renderHomeAdPair(pcSlotId, mobileSlotId, options);
 }

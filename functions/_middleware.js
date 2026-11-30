@@ -92,7 +92,7 @@ const GS_LOCALE_EXCLUDED_PREFIXES = [];
 // Googlebot/Bingbot and all other bots are deliberately absent: they keep 200 on root URLs.
 const GS_SEARCH_ENGINE_LOCALE = { yeti: "ko", naverbot: "ko", daumoa: "ko", baiduspider: "zh-cn", sogou: "zh-cn", "360spider": "zh-cn" };
 const GS_SEARCH_ENGINE_RE = new RegExp(`(?:^|[^a-z])(${Object.keys(GS_SEARCH_ENGINE_LOCALE).join("|")})`);
-const BOT_UA_RE = /(?:^|[^a-z])(?:googlebot|bingbot|baiduspider|duckduckbot|yandexbot|naverbot|yeti|facebookexternalhit|twitterbot|whatsapp|slackbot|applebot|petalbot|sogou|seznambot|ahrefsbot|semrushbot|mj12bot|crawler|spider|scrapy|wget|curl)/;
+const BOT_UA_RE = /(?:^|[^a-z])(?:googlebot|google-inspectiontool|googleother|adsbot-google|mediapartners-google|apis-google|storebot-google|google-extended|google-read-aloud|feedfetcher-google|bingbot|bingpreview|adidxbot|baiduspider|duckduckbot|yandexbot|naverbot|yeti|oai-searchbot|gptbot|chatgpt-user|perplexitybot|perplexity-user|claudebot|claude-searchbot|claude-web|claude-user|anthropic-ai|amazonbot|meta-externalagent|facebookexternalhit|twitterbot|whatsapp|slackbot|applebot|petalbot|sogou|seznambot|ahrefsbot|semrushbot|mj12bot|crawler|spider|scrapy|wget|curl)/;
 
 function gsLocalePrefixOf(path) {
   return GS_LOCALE_PREFIXES.find((p) => path === "/" + p || path.startsWith("/" + p + "/")) || null;
@@ -165,9 +165,9 @@ function gsEditionChoice(request, url, country) {
   };
 }
 
-// A game page asked for on the www host or by a retired slug: one redirect that settles host, edition and slug together,
-// instead of a hop for each. 302 when the visitor's edition is part of it (per visitor, never cached; 301 for a regional
-// search engine), otherwise 301.
+// A game page asked for on the www host, without a trailing slash, or by a retired slug: one redirect that settles host,
+// edition, slash and slug together, instead of a hop for each. 302 when the visitor's edition is part of it (per visitor,
+// never cached; 301 for a regional search engine), otherwise 301.
 async function gameRedirect(context, url, path, www, country) {
   const prefix = gsLocalePrefixOf(path);
   const slug = gameSlugOf(prefix ? path.slice(prefix.length + 1) : path);
@@ -177,7 +177,7 @@ async function gameRedirect(context, url, path, www, country) {
   const redirects = context.env && context.env.ASSETS ? await loadGameRedirects(context.env, url) : {};
   if (!redirects) return new Response("Game data unavailable", { status: 503, headers: { "Cache-Control": "no-store", "Retry-After": "60" } });
   const moved = Object.prototype.hasOwnProperty.call(redirects, slug) ? redirects[slug] : null;
-  if (!www && !moved) return null;
+  if (!www && !moved && path.endsWith("/")) return null;
   return gamePageRedirect(context, url, prefix, moved || slug, country);
 }
 
@@ -199,12 +199,13 @@ async function steamRedirect(context, url, path, country) {
 }
 
 // Redirect to /games/<slug>/ on the bare host, in the URL's edition (prefix) or, for an unprefixed URL, the visitor's.
-// 302 when the visitor's edition is part of it (per visitor, never cached; 301 for a regional search engine), otherwise 301.
+// Unprefixed redirects depend on visitor country/cookie/UA so they must never be shared-cached; explicit edition
+// prefixes resolve deterministically and remain cacheable.
 function gamePageRedirect(context, url, prefix, slug, country, choice = prefix ? null : gsEditionChoice(context.request, url, country)) {
   const page = `/games/${encodeURIComponent(slug)}/${url.search}`;
   const local = Boolean(choice && choice.locale !== "en");
   const headers = new Headers({ Location: `https://gamerscroll.com${local ? "/" + choice.locale : prefix ? "/" + prefix : ""}${page}` });
-  if (local) headers.set("Cache-Control", "private, no-store");
+  if (!prefix) headers.set("Cache-Control", "private, no-store");
   if (choice && choice.cookie) headers.append("Set-Cookie", choice.cookie);
   return new Response(null, { status: local && !choice.permanent ? 302 : 301, headers });
 }
