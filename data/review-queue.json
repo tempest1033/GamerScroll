@@ -54980,6 +54980,23 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/ef/0c/3bef0cf6-9fea-61f2-e61f-e374f53841a0/AppIcon-1x_U007emarketing-0-8-85-220-0.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-11-30T16:40:35.515Z"
+    },
+    {
+      "title": "Pure Crime: Gangster City RP",
+      "status": "matched",
+      "appIds": {
+        "android": "com.miniclip.crime1",
+        "ios": 6642710674
+      },
+      "developer": "Miniclip.com",
+      "icon": "https://play-lh.googleusercontent.com/6MTnbcD6qdNUBKhjc4AbM-jACIchXRUTEVtzh1nOicSe8xJuZVST-nxaFRFQKs7-pD6ribzV-WVwga_y7LEF",
+      "searchResults": [
+        {
+          "title": "Pure Crime: Gangster City RP",
+          "appId": 6642710674
+        }
+      ],
+      "addedAt": "2026-11-30T18:04:02.628Z"
     }
   ],
   "approved": [

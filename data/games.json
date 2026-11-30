@@ -169082,8 +169082,28 @@
       "legacySlugs": [
         "탈출-게임-garden"
       ]
+    },
+    "Pure Crime: Gangster City RP": {
+      "appIds": {
+        "android": "com.miniclip.crime1",
+        "ios": 6642710674
+      },
+      "aliases": [],
+      "developer": "Miniclip.com",
+      "icon": "https://play-lh.googleusercontent.com/6MTnbcD6qdNUBKhjc4AbM-jACIchXRUTEVtzh1nOicSe8xJuZVST-nxaFRFQKs7-pD6ribzV-WVwga_y7LEF",
+      "slug": "pure-crime-gangster-city-rp",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "names": {
+        "ko": "Pure Crime: Gangster City RP",
+        "en": "Pure Crime: Gangster City RP",
+        "ja": "Pure Crime: ギャングのオープンワールドRP",
+        "zh-tw": "Pure Crime: Gangster City RP"
+      }
     }
   },
   "lastUpdated": "2026-12-01",
-  "totalGames": 9354
+  "totalGames": 9355
 }
