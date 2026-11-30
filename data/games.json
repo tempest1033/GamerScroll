@@ -169128,8 +169128,57 @@
         "ja": "Mahjong Pop",
         "zh-tw": "Mahjong Pop"
       }
+    },
+    "모리멘스 Morimens": {
+      "appIds": {
+        "android": "com.qookkagames.z1.gp.hk"
+      },
+      "aliases": [],
+      "developer": "QOOKKA GAMES",
+      "icon": "https://play-lh.googleusercontent.com/CilZORvEe7Z1eqUZGa6-_hZYx3iESp-goKkhEGphCqA_8SiX23to1-mv99DDevlfkd72GMx57bBDc4wpkxkY",
+      "slug": "morimens-qookka-games",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "모리멘스 Morimens",
+        "en": "Morimens"
+      },
+      "legacySlugs": [
+        "모리멘스-morimens"
+      ]
+    },
+    "ロールコール": {
+      "appIds": {
+        "ios_jp": 6792681102
+      },
+      "aliases": [],
+      "developer": "FANTAG, K.K.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/93/80/be9380c2-1501-324d-58e2-f3bc63661bb0/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "slug": "ロールコール",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ja": "ロールコール"
+      }
+    },
+    "プロ野球マネジメント〜敏腕スカウト編〜": {
+      "appIds": {
+        "ios_jp": 6834022196
+      },
+      "aliases": [],
+      "developer": "RYO YASUI",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/42/3f/08/423f082c-95e4-9d26-e152-faeab46d78bc/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "プロ野球マネジメント敏腕スカウト編",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ja": "プロ野球マネジメント〜敏腕スカウト編〜"
+      }
     }
   },
   "lastUpdated": "2026-12-01",
-  "totalGames": 9356
+  "totalGames": 9359
 }
