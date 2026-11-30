@@ -110,7 +110,7 @@ module.exports = {
   "rev.legend_fan50": "50%範圍",
   "rev.legend_fan_median": "預測排名中位數",
   "rev.legend_history": "近期實際排名",
-  "rev.p_out": "第{days}天（{date}）位於暢銷榜前200名之外的可能性：{p}",
+  "rev.p_out": "第{days}天（{date}）位於營收排行榜前200名之外的可能性：{p}",
   "rev.p_out_low": "低",
   "rev.p_out_possible": "有可能",
   "rev.p_out_likely": "高",

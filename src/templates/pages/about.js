@@ -18,6 +18,7 @@ function renderAboutPage() {
 <div class="rk-card"><h2>${t('about.what_it_covers')}</h2><div class="rk-faq">
 <p>${t('about.gamerscroll_records_and_analyzes_game')}</p>
 <p><a href="/games/">${t('layout.game_db')}</a>${t('about.collects_the_ranking_trend_and')}</p>
+<p><a href="/analysis/">${t('nav.metrics')}</a>${t('about.metrics_covers')}</p>
 </div></div>
 <div class="rk-card"><h2>${t('about.who_makes_it')}</h2><div class="rk-faq">
 <p>${t('about.gamerscroll_is_built_and_run')} <b>${OPERATOR_NAME()}</b>${t('about.a_pen_name_the_same')} <a href="https://aiscroll.io/ko/" rel="noopener" target="_blank">${t('about.aiscroll')}</a>${t('about.there_is_no_separate_editorial')}</p>
@@ -25,6 +26,7 @@ function renderAboutPage() {
 </div></div>
 <div class="rk-card"><h2>${t('about.how_the_data_is_made')}</h2><div class="rk-faq">
 <p>${t('about.we_collect_the_public_store')}</p>
+<p>${t('about.how_estimates_work')}</p>
 <p>${t('about.the_collection_scope_schedule_and')} <a href="/rankings/about/">${t('about.how_the_ranking_data_is')}</a>${t('about.documented_in_suffix')}</p>
 </div></div>
 <div class="rk-card"><h2>${t('about.what_this_site_does_not')}</h2><div class="rk-faq">
