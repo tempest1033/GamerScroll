@@ -39,15 +39,12 @@ const SCRIPT = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js';
 for (const edition of i18n.EDITIONS) {
   i18n.setEdition(edition.code);
   const head = i18n.localizeHtml(generateHead({}));
-  // A rewarded ad may gate content on metrics pages only. Elsewhere the pushed settings switch it off; a metrics page
-  // pushes none and names the client on the script tag, the form under which the Offerwall popup opens.
+  // Auto ads rewarded format (9) is switched off on every page so Content Pause never clips /analysis/ content,
+  // while side rails and the Funding Choices Offerwall popup remain active on metrics pages only.
   const loader = [...head.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m => m[1]).find(code => code.includes('enable_page_level_ads'));
   assert.ok(loader, `${edition.code}: head carries the AdSense loader`);
-  for (const path of ['/', '/ko/', '/rankings/', '/ja/games/some-game/', '/games/analysis/', '/ko/ko/analysis/', '/analysis']) {
-    assert.deepEqual(loaded(loader, path), { settings: [{ google_ad_client: CLIENT, enable_page_level_ads: true, rewarded: false }], scripts: [{ src: SCRIPT }] }, `${edition.code}: ${path} switches rewarded ads off`);
-  }
-  for (const path of ['/analysis/', '/ko/analysis/', '/zh-cn/analysis/some-game/']) {
-    assert.deepEqual(loaded(loader, path), { scripts: [{ src: SCRIPT, 'data-ad-client': CLIENT }] }, `${edition.code}: ${path} leaves rewarded ads to Google`);
+  for (const path of ['/', '/ko/', '/rankings/', '/ja/games/some-game/', '/games/analysis/', '/ko/ko/analysis/', '/analysis', '/analysis/', '/ko/analysis/', '/zh-cn/analysis/some-game/']) {
+    assert.deepEqual(loaded(loader, path), { settings: [{ google_ad_client: CLIENT, enable_page_level_ads: true, rewarded: false }], scripts: [{ src: SCRIPT }] }, `${edition.code}: ${path} switches Auto ads rewarded off`);
   }
   const guard = [...head.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m => m[1]).find(code => code.includes('controlledMessagingFunction'));
   assert.ok(guard, `${edition.code}: head carries the Offerwall guard`);

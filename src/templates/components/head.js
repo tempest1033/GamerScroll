@@ -12,11 +12,11 @@ const { lazyImageLoaderScript } = require('../../build/lazy-images');
 const { fitSentences, width, MAX_TITLE_WIDTH } = require('../helpers/fit-description');
 const siteSchema = require('../helpers/site-schema');
 
-// Inline-script test for a metrics page (/analysis/ of any edition), the only place a rewarded gate is allowed.
+// Inline-script test for a metrics page (/analysis/ of any edition), the only place the Offerwall popup is allowed.
 // A regex, not a quoted path: localizeHtml prefixes quoted site paths with the edition.
 // Elsewhere the head suppresses the Offerwall via controlledMessagingFunction (called before MessageTypeEnum exists,
-// hence the wait) and pushes rewarded:false in page-level settings (disabling Auto ads format 9).
-// Metrics pages keep data-ad-client on the script tag instead, leaving Auto ads and Offerwall settings to AdSense.
+// hence the wait). Every page pushes rewarded:false in page-level settings so Auto ads format 9 (the bottom
+// "Continue reading" / Content Pause gate) never fires, while side rails and Offerwall rewarded requests (origin "fc") stay active.
 const METRICS_PATH_TEST = `/^\\/(?:(?:${i18n.EDITIONS.map((e) => e.prefix.slice(1)).filter(Boolean).join('|')})\\/)?analysis\\//.test(location.pathname)`;
 
 function generateHead(options = {}) {
@@ -312,7 +312,7 @@ function generateHead(options = {}) {
 	      if (types && types.OFFERWALL) message.proceed(false, [types.OFFERWALL]); else if (++tries > 100) message.proceed(true); else setTimeout(decide, 50); })(); }; })();</script>
 	  <script>(function () { if (location.hostname !== 'gamerscroll.com') return; var client = 'ca-pub-9477874183990825';
 	    var s = document.createElement('script'); s.async = true; s.crossOrigin = 'anonymous'; s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js';
-	    if (${METRICS_PATH_TEST}) s.setAttribute('data-ad-client', client); else (window.adsbygoogle = window.adsbygoogle || []).push({ google_ad_client: client, enable_page_level_ads: true, rewarded: false });
+	    (window.adsbygoogle = window.adsbygoogle || []).push({ google_ad_client: client, enable_page_level_ads: true, rewarded: false });
 	    document.head.appendChild(s); })();</script>` : ''}
 	  <!-- LCP 이미지 preload: 광고 스크립트 preload 보다 앞 (본문 이미지 우선), 본문 <img>와 동일 URL로 dedupe -->${(() => {
 	    const opt = preloadImage && typeof preloadImage === 'object'
