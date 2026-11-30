@@ -998,12 +998,11 @@ async function main() {
       fs.rmSync(`${DOCS_DIR}/rss.xml`, { force: true });
       console.log('  🧹 docs/rss.xml 잔재 제거 (RSS 폐기)');
     }
-    // 옛 기사 시안(/preview-article, /preview-top3, /preview/*): 어떤 빌드도 만들지 않는데 seed 로 남아 색인 가능한 200 으로 열렸다
-    for (const dead of ['preview', 'preview-article.html', 'preview-top3.html']) {
-      if (fs.existsSync(`${DOCS_DIR}/${dead}`)) {
-        fs.rmSync(`${DOCS_DIR}/${dead}`, { recursive: true, force: true });
-        console.log(`  🧹 docs/${dead} 잔재 제거 (옛 시안)`);
-      }
+    // 옛 기사 시안(/preview/*, /preview-article, /preview-article-en, /preview-top3 …): 어떤 빌드도 docs 최상위에 preview* 를
+    // 만들지 않는데 seed 로 남아 색인 가능한 200 으로 열렸다
+    for (const dead of fs.readdirSync(DOCS_DIR).filter((name) => name.startsWith('preview'))) {
+      fs.rmSync(`${DOCS_DIR}/${dead}`, { recursive: true, force: true });
+      console.log(`  🧹 docs/${dead} 잔재 제거 (옛 시안)`);
     }
     if (fs.existsSync(`${DOCS_DIR}/upcoming`)) {
       fs.rmSync(`${DOCS_DIR}/upcoming`, { recursive: true, force: true });

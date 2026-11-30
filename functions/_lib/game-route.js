@@ -100,14 +100,9 @@ export async function handleGameRequest(context, code) {
   const bytes = new Uint8Array(await data.arrayBuffer());
 
   // The page is a function of this game's data file, the shared meta and the render bundle: a game whose data did not
-  // change keeps its cached page and its ETag across deploys, and a crawler's revalidation costs no render.
-  const etag = `W/"${await pageVersion(bytes, meta)}"`;
-  if ((request.headers.get('if-none-match') || '').split(',').some((tag) => tag.trim() === etag)) {
-    return new Response(null, { status: 304, headers: { ETag: etag, 'Cache-Control': HTML_CACHE_CONTROL } });
-  }
-
+  // change keeps its cached page across deploys. No ETag: Cloudflare Pages drops it from HTML responses.
   const cache = caches.default;
-  const cacheKey = new Request(`${url.origin}${url.pathname}?v=${etag.slice(3, -1)}`, { method: 'GET' });
+  const cacheKey = new Request(`${url.origin}${url.pathname}?v=${await pageVersion(bytes, meta)}`, { method: 'GET' });
   const cached = await cache.match(cacheKey);
   if (cached) {
     const hit = new Response(request.method === 'HEAD' ? null : cached.body, cached);
@@ -125,7 +120,7 @@ export async function handleGameRequest(context, code) {
   } catch (error) {
     return new Response('Render failed', { status: 500, headers: { 'Cache-Control': 'no-store' } });
   }
-  const stored = new Response(html, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': STORED_CACHE_CONTROL, 'Content-Language': code, ETag: etag } });
+  const stored = new Response(html, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': STORED_CACHE_CONTROL, 'Content-Language': code } });
   if (context.waitUntil) context.waitUntil(cache.put(cacheKey, stored.clone())); else await cache.put(cacheKey, stored.clone());
   const miss = new Response(request.method === 'HEAD' ? null : html, stored);
   miss.headers.set('Cache-Control', HTML_CACHE_CONTROL);

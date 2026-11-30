@@ -164,34 +164,27 @@ async function buildGameRoute() {
   return { dir, outfile };
 }
 
-test('a game page keeps its cached copy and ETag while its own data is unchanged, and answers a revalidation with 304', async () => {
+test('a game page keeps its cached copy while its own data is unchanged, and is rendered again when it changes', async () => {
   const { dir, outfile } = await buildGameRoute();
   const { handleGameRequest } = await import(`${pathToFileURL(outfile).href}?isolate=cache`);
   const stored = new Map();
   globalThis.caches = { default: { match: async (req) => { const hit = stored.get(req.url); return hit && hit.clone(); }, put: async (req, res) => { stored.set(req.url, res); } } };
   const assets = { '/games-data/_meta.json': '{"version":"m1"}', '/games-data/_redirects.json': '{}', '/games-data/a.json': '{"slug":"a","body":"one"}' };
   const ASSETS = { fetch: async (req) => { const body = assets[new URL(req.url).pathname]; return body ? new Response(body) : new Response('missing', { status: 404 }); } };
-  const visit = (headers = {}) => handleGameRequest({ request: new Request('https://gamerscroll.com/games/a/', { headers: { host: 'gamerscroll.com', ...headers } }), env: { ASSETS }, next: async () => new Response('next', { status: 599 }) }, 'en');
+  const visit = () => handleGameRequest({ request: new Request('https://gamerscroll.com/games/a/', { headers: { host: 'gamerscroll.com' } }), env: { ASSETS }, next: async () => new Response('next', { status: 599 }) }, 'en');
 
   const first = await visit();
   assert.equal(first.headers.get('x-gs-cache'), 'MISS');
-  const etag = first.headers.get('etag');
-  assert.match(etag, /^W\/"/);
   // Another game's data changes with a deploy: this page's copy survives it.
   assets['/games-data/b.json'] = '{"slug":"b","body":"new"}';
   const second = await visit();
   assert.equal(second.headers.get('x-gs-cache'), 'HIT');
-  assert.equal(second.headers.get('etag'), etag);
   assert.equal(second.headers.get('cache-control'), first.headers.get('cache-control'), 'the stored copy\'s lifetime is not what visitors are told');
-  const revalidated = await visit({ 'if-none-match': etag });
-  assert.equal(revalidated.status, 304);
-  assert.equal(await revalidated.text(), '');
-  // The game's own data changes: a new page under a new ETag.
+  assert.match(await second.text(), /one$/);
+  // The game's own data changes: a new page.
   assets['/games-data/a.json'] = '{"slug":"a","body":"two"}';
-  const changed = await visit({ 'if-none-match': etag });
-  assert.equal(changed.status, 200);
+  const changed = await visit();
   assert.equal(changed.headers.get('x-gs-cache'), 'MISS');
-  assert.notEqual(changed.headers.get('etag'), etag);
   assert.match(await changed.text(), /two$/);
   fs.rmSync(dir, { recursive: true, force: true });
 });
