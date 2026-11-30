@@ -38,9 +38,9 @@ body { background: var(--bg); color: var(--text); }
 
 /* 본문 폭 */
 .site-container { max-width: var(--site-max-width); margin: 0 auto; padding: 40px var(--site-gutter) 80px; }
-/* 1280~1659px 분석 페이지: 970px 상단 배너(내부 978px)를 유지하면서 양쪽 사이드레일 여백을 확보한다. */
+/* 1280~1659px: 970px 상단 배너(내부 978px)와 양쪽 사이드레일 여백을 전 페이지에서 동일하게 확보한다. */
 @media (min-width: 1280px) and (max-width: 1659px) {
-  body.page-analysis {
+  :root {
     --site-max-width: 1010px;
     --site-gutter: 16px;
   }

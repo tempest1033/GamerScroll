@@ -165,7 +165,7 @@ body.page-home {
 }
 @media (max-width: 768px) {
   .page-home .site-container,
-  .page-home.search-hidden .site-container { padding: 120px 20px 60px !important; }
+  .page-home.search-hidden .site-container { padding: 120px 14px 60px !important; }
   .page-home > .search-container { background: #fff !important; border-bottom: 0 !important; }
   .page-home > .search-container .search-box { background: var(--bg-secondary) !important; border: 0; border-radius: 12px; }
   .page-home > .search-container .search-input { color: var(--text); }
