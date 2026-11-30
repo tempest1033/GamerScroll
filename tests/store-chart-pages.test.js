@@ -104,7 +104,7 @@ test('every edition renders all 18 store-chart pages and /steam/most-played/ wit
           assert.equal(datasets[0].url, i18n.absoluteUrl(edition.code, expectedCanonPath));
           assert.equal(datasets[0].dateModified, S.today.date);
           assert.equal('license' in datasets[0], false);
-          assert.deepEqual(datasets[0].spatialCoverage, [{ '@type': 'Country', name: S.COUNTRIES[spec.country] }]);
+          assert.equal(datasets[0].spatialCoverage, S.COUNTRIES[spec.country]);
         } else {
           assert.equal(datasets.length, 0);
         }

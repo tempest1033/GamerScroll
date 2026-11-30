@@ -115,7 +115,7 @@ test('each ranking page\'s Dataset describes the charts and market it shows, col
         assert.equal(dataset.url, i18n.absoluteUrl(edition.code, p), where);
         assert.doesNotMatch(dataset.name, new RegExp(`\\|\\s*${i18n.t('head.gamerscroll')}`), `${where}: title without the site name`);
         assert.equal(dataset.creator['@id'], `${i18n.absoluteUrl(edition.code, '/')}#organization`);
-        assert.deepEqual(dataset.spatialCoverage, [{ '@type': 'Country', name: S.COUNTRIES[country] }], `${where}: the page's market only`);
+        assert.equal(dataset.spatialCoverage, S.COUNTRIES[country], `${where}: the page's market only`);
         const text = dataset.description;
         assert.ok(text.length >= 50 && text.length <= 5000, `${where}: ${text.length} characters`);
         assert.ok(text.includes(S.COUNTRIES[country]) && text.includes(i18n.t('stats.app_store')), where);

@@ -14,7 +14,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const docs = path.join(root, 'docs');
 const dataDir = path.join(docs, 'games-data');
 const PREFIX = { en: '', ja: '/ja', 'zh-cn': '/zh-cn', ko: '/ko', 'zh-tw': '/zh-tw' };
-const AD_SLOTS = { pc: '1795150514', mobile: '5825162341' }; // layout.js AD_SLOTS.ResponsivePC001 · Mobile001
+const AD_SLOTS = { pc: '1795150514', mobile: '1104244740' }; // layout.js AD_SLOTS.ResponsivePC001 · RectanglePC001
 
 const outDir = fs.mkdtempSync(path.join(os.tmpdir(), 'gs-related-'));
 const outfile = path.join(outDir, 'game-route.mjs');
@@ -53,7 +53,7 @@ function checkBanner($, label) {
   const css = card.find('style').text();
   assert.match(css, /width:970px;[^}]*height:250px/, `${label}: PC banner requests 970×250`);
   assert.match(css, /height:250px; min-height:250px; max-height:250px/, `${label}: PC banner reserves 250px`);
-  assert.equal(banner.find(`.ad-card-mobile-top ins.adsbygoogle[data-ad-slot="${AD_SLOTS.mobile}"]`).length, 1, `${label}: mobile 300×250 ins`);
+  assert.equal(banner.find(`.ad-card-mobile-inpage ins.adsbygoogle[data-ad-slot="${AD_SLOTS.mobile}"]`).length, 1, `${label}: mobile 300×250 ins`);
   const prev = banner.prev();
   assert.ok(prev.is('.home-card.grid-full') && prev.find('.rk-game .rk-grid2').length, `${label}: banner directly follows the analysis card`);
   assert.ok(!prev.is('.ad-card') && !banner.prevAll('.ad-card').length, `${label}: not adjacent to the top ad`);

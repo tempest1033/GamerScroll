@@ -36,6 +36,12 @@ function loadTemplates() {
   };
 }
 
+// Page directories left in the seeded output that this build no longer produces.
+function retiredPageDirs(parentDir, built) {
+  if (!fs.existsSync(parentDir)) return [];
+  return fs.readdirSync(parentDir, { withFileTypes: true }).filter((entry) => entry.isDirectory() && !built.has(entry.name)).map((entry) => entry.name);
+}
+
 function removeOrphanDirs(parentDir, keep, match, label) {
   if (!fs.existsSync(parentDir)) return;
   for (const entry of fs.readdirSync(parentDir, { withFileTypes: true })) {
@@ -267,7 +273,15 @@ function buildEditions(ctx) {
       if (plan.publisherHub) sub('publishers', hub.renderPublishers(home)); else removeStale('publishers');
       const pubs = hub.publisherPages(hub.publisherIndex(S, home));
       for (const p of pubs) sub(`publishers/${p.slug}`, hub.renderPublisher(p, home), null);
-      removeOrphanDirs(path.join(outDir, 'rankings', 'publishers'), new Set(pubs.map((p) => p.slug)), () => true, `${edition.code}/rankings/publishers`);
+      // A publisher that left the list keeps its URL as a redirect page to the nearest built parent (the localized tree is
+      // static, so no 301 can be issued for it): the page is seeded back from the previous deploy and rewritten here until
+      // the publisher returns. Without it every publisher that drops out of the TOP 200 turns into a 404.
+      for (const slug of retiredPageDirs(path.join(outDir, 'rankings', 'publishers'), new Set(pubs.map((p) => p.slug)))) {
+        const target = marketPlan.nearestBuilt(plan, `/rankings/publishers/${slug}/`);
+        const localized = i18n.editionPath(edition.code, target);
+        const label = i18n.t('rank.game_publisher_rankings');
+        write(`rankings/publishers/${slug}/index.html`, `<!DOCTYPE html><html lang="${edition.htmlLang}"><head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><meta http-equiv="refresh" content="0; url=${localized}"><link rel="canonical" href="${i18n.absoluteUrl(edition.code, target)}"><title>${label}</title></head><body><p><a href="${localized}">${label}</a></p></body></html>`);
+      }
       removeOrphanDirs(path.join(outDir, 'rankings', 'genres'), new Set(categories.map((c) => c.id)), () => true, `${edition.code}/rankings/genres`);
       removeOrphanDirs(path.join(outDir, 'rankings', 'monthly'), plan.monthly, (name) => /^\d{4}-\d{2}$/.test(name), `${edition.code}/rankings/monthly`);
       if (plan.records) sub('records', hub.renderRecords(home)); else removeStale('records');
@@ -398,4 +412,4 @@ function writeGameSitemaps(docsDir, slugsByEdition, lastmodBySlug) {
   return names;
 }
 
-module.exports = { buildEditions, writeSitemaps, writeSitemapIndex, writeGameSitemaps, writeEditionSearchIndex, loadTemplates };
+module.exports = { buildEditions, writeSitemaps, writeSitemapIndex, writeGameSitemaps, writeEditionSearchIndex, loadTemplates, retiredPageDirs };

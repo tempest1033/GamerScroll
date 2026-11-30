@@ -76,17 +76,17 @@ function pages(edition) {
 test('English titles and H1s use the searched wording', () => inEdition('en', () => {
   const S = loadRankStats();
   const p = pages(i18n.EDITIONS.find((e) => e.code === 'en'));
-  assert.equal(titleOf(p.home), 'Top-Grossing Mobile Games & Steam Charts, Updated Daily | GamerScroll');
+  assert.equal(titleOf(p.home), 'Top-Grossing Mobile Games & Steam Charts | GamerScroll');
   assert.equal(h1Of(p.home), 'Top-Grossing Mobile Games & Most-Played Steam Games Today');
-  assert.equal(titleOf(p.rankings), branded('Top-Grossing Mobile Games Today — iOS & Google Play TOP 200'));
+  assert.equal(titleOf(p.rankings), branded('Top-Grossing Mobile Games (iOS & Google Play)'));
   assert.equal(h1Of(p.rankings), 'Top-Grossing Mobile Games Today');
   assert.equal(titleOf(p.country), branded('Top-Grossing Mobile Games in Korea Today: iOS & Google Play'));
   assert.equal(h1Of(p.country), 'Top-Grossing Mobile Games in Korea Today');
-  assert.equal(titleOf(p.monthly), branded(`Top-Grossing Mobile Games of ${i18n.formatYearMonth(S.latestMonth)}: Monthly Ranking`));
-  assert.equal(titleOf(p.steam), branded('Steam Charts: Live Player Counts, Top Sellers & Records'));
+  assert.equal(titleOf(p.monthly), branded(`Top-Grossing Mobile Games of ${i18n.formatYearMonth(S.latestMonth)}`));
+  assert.equal(titleOf(p.steam), branded('Steam Charts: Live Player Counts & Top Sellers'));
   assert.equal(h1Of(p.steam), 'Steam Charts & Game Rankings');
   assert.equal(titleOf(p.genres), branded('Top-Grossing Mobile Games by Genre Today'));
-  assert.equal(titleOf(p.genre), branded('Top-Grossing RPG Mobile Games Today'));
+  assert.equal(titleOf(p.genre), branded('Top-Grossing RPG Mobile Games'));
   assert.equal(h1Of(p.genre), 'Top-Grossing RPG Mobile Games Today');
 }));
 
@@ -95,7 +95,7 @@ test('the English subculture genre reads "Anime Gacha Games" without doubling "g
   assert.equal(loadGenres().categories.find((c) => c.id === 'subculture').label, 'Anime Gacha Games');
   const { renderGenre, genreIdsWithData } = require('../src/templates/pages/genres');
   if (!genreIdsWithData('us').includes('subculture')) return;
-  assert.equal(titleOf(renderGenre('subculture', 'us')), branded('Top-Grossing Anime Gacha Mobile Games Today'));
+  assert.equal(titleOf(renderGenre('subculture', 'us')), branded('Top-Grossing Anime Gacha Mobile Games'));
 }));
 
 test('game page titles name the grossing rank history or the Steam player count', () => inEdition('en', () => {

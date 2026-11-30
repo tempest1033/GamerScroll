@@ -33,6 +33,15 @@ test('game sitemaps list every indexable game page of an edition with the hrefla
   assert.deepEqual([...xml.matchAll(/hreflang="([^"]+)" href="([^"]+)"/g)].map((m) => `${m[1]} ${m[2]}`), ['en https://gamerscroll.com/games/a/', 'ko https://gamerscroll.com/ko/games/a/', 'x-default https://gamerscroll.com/games/a/', 'ko https://gamerscroll.com/ko/games/b/']);
 });
 
+test('a publisher page that the build no longer produces is found in the seeded output, to be replaced by a redirect page', () => {
+  const { retiredPageDirs } = require('../src/build/editions');
+  const dir = tmp();
+  for (const slug of ['still-here', 'dropped-out']) fs.mkdirSync(path.join(dir, slug));
+  fs.writeFileSync(path.join(dir, 'index.html'), 'hub');
+  assert.deepEqual(retiredPageDirs(dir, new Set(['still-here', 'new-entry'])), ['dropped-out']);
+  assert.deepEqual(retiredPageDirs(path.join(dir, 'missing'), new Set()), []);
+});
+
 test('/rankings/subculture/ moved to /rankings/genres/subculture/ (or the edition\'s nearest built parent)', () => {
   const plan = (genres) => ({ genres: ['all', ...genres], publisherHub: true, publishers: [], monthly: ['2026-10'], records: true });
   const plans = { en: plan(['subculture']), ja: plan(['subculture']), 'zh-cn': plan([]), ko: plan(['subculture']), 'zh-tw': plan(['rpg']) };
