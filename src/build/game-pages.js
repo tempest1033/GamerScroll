@@ -10,6 +10,7 @@
 const i18n = require('../i18n');
 const { createSlug, rankSeries, summaryMeta, steamIdOf, steamPageSlugs } = require('./game-data');
 const { regionalVersions } = require('./regional-versions');
+const { STEAM_INDEXABLE_DAYS } = require('../templates/helpers/game-rank-summary');
 
 const steamTargetCache = new WeakMap();
 
@@ -74,8 +75,8 @@ const steamSlugFor = (entry, code) => (typeof entry === 'string' ? entry : entry
 function cachedSteamTargets(S, steamStats) {
   let entry = steamTargetCache.get(S);
   if (!entry || entry.steamStats !== steamStats) {
-    const pageIds = new Set(steamStats.pageApps(14));
-    const merged = steamPageSlugs(S.games, pageIds);
+    const pageIds = new Set(steamStats.pageApps(STEAM_INDEXABLE_DAYS));
+    const merged = steamPageSlugs(S.games, new Set(steamStats.recordApps(STEAM_INDEXABLE_DAYS)));
     const pages = gamePages(S, { stats: steamStats });
     entry = { steamStats, merged, built: [...pageIds].filter((id) => !merged.has(id)), targets: steamPageTargets(merged, pages) };
     steamTargetCache.set(S, entry);

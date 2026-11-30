@@ -13,6 +13,15 @@ const STORES = ['ios', 'android'];
 
 const idFor = (appIds, store, country) => appIds[`${store}_${country}`] || appIds[store];
 
+// The game's app on a country's chart: the country's own slot or the base ID; a game recorded only under another
+// country's slot (one app sold in several countries) is the app of those that charts here.
+function chartIdFor(S, appIds, store, country) {
+  const own = idFor(appIds, store, country);
+  if (own) return own;
+  const others = Object.entries(appIds).filter(([key]) => key.startsWith(`${store}_`)).map(([, id]) => id);
+  return others.find((id) => S.seriesOf(country, store, id).some((r) => r != null)) || null;
+}
+
 // {o, v}: first..last charted day only, so games with a short chart history stay tiny
 function trim(series) {
   const first = series.findIndex((x) => x != null);
@@ -28,7 +37,7 @@ function rankSeries(S, appIds) {
   if (!appIds) return s;
   for (const country of Object.keys(S.COUNTRIES)) {
     for (const store of STORES) {
-      const id = idFor(appIds, store, country);
+      const id = chartIdFor(S, appIds, store, country);
       if (!id) continue;
       const series = trim(S.seriesOf(country, store, id));
       if (series) (s[country] = s[country] || {})[store] = series;
@@ -43,7 +52,7 @@ function collectRankData(S, appIds) {
   const h = {};
   for (const country of Object.keys(S.COUNTRIES)) {
     for (const store of STORES) {
-      const id = idFor(appIds, store, country);
+      const id = chartIdFor(S, appIds, store, country);
       if (!id) continue;
       const hourly = S.hourlyRanks(store, country, id);
       if (hourly && hourly.some((x) => x.rank != null)) (h[country] = h[country] || {})[store] = hourly.map((x) => [x.time, x.rank]);

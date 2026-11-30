@@ -111,6 +111,11 @@ test('the Steam hub links only built Steam pages or the game pages that replaced
     { slug: 'cs2', editions: ['en', 'ja', 'zh-cn', 'ko', 'zh-tw'] },
   ], ['en', 'ja', 'zh-cn', 'ko', 'zh-tw']);
   assert.deepEqual(synthetic, { 271590: { _: 'gta-legacy', ko: 'gta-enhanced' }, 730: 'cs2' });
+  // An app moves to a game page only where that page is served as an indexable page: otherwise its /steam/<id>/ URL
+  // would have neither a redirect target nor a page of its own.
+  const { steamSlugFor } = require('../src/build/game-pages');
+  for (const [id, entry] of Object.entries(targets)) assert.ok(steamSlugFor(entry, 'en'), `Steam app ${id} has a game page to move to`);
+  assert.ok(Object.keys(targets).every((id) => !built.includes(id)), 'a moved app has no page of its own');
   i18n.setEdition('ko');
   try {
     assert.equal(steamHub.steamHref('271590'), '/games/grand-theft-auto-v-enhanced/', 'ko links GTA V Legacy to the indexable Enhanced page');

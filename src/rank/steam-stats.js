@@ -72,9 +72,12 @@ function loadSteamStats(options = {}) {
     for (const [k, n] of cnt) if (n >= minDays) ids.add(k);
     return [...ids].filter((id) => meta.has(id));
   };
+  // 게임 페이지로 합치는 앱: 동접 TOP 100 에 minDays 일 이상 있었던 앱만 (그 게임 페이지가 색인되는 조건과 같다).
+  // 오늘 차트에만 잠깐 오른 앱은 합치지 않고 /steam/<id>/ 로 남는다.
+  const recordApps = (minDays) => pageApps(minDays).filter((id) => daysOnChart(id) >= minDays);
   const sumToday = (d) => d.mp.reduce((a, r) => a + (r.ccu || 0), 0);
 
-  cached = { days, today, yday, months, latestMonth, daysIn, info, ccuOf, rankOf, sellOf, series, rankSeries, sellSeries, firstSeen, daysOnChart, streakAtOne, peak, monthlyTop, allTimePeaks, pageApps, sumToday };
+  cached = { recordApps, days, today, yday, months, latestMonth, daysIn, info, ccuOf, rankOf, sellOf, series, rankSeries, sellSeries, firstSeen, daysOnChart, streakAtOne, peak, monthlyTop, allTimePeaks, pageApps, sumToday };
   return cached;
 }
 

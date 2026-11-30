@@ -138,8 +138,8 @@ function buildEditions(ctx) {
   const rankDate = rankStats ? lastDate(rankStats.days) : null;
   // Game pages indexable per edition (src/build/game-pages.js, the game pages' own list): the games hub A-Z list and every in-page game
   // link name only these, so crawlers are not sent to thousands of noindex pages. The other game pages stay reachable through the hub search.
-  // Steam: apps with a record page (pageApps) whose game record names them are shown on that game's page (steamPageSlugs).
-  const steamPages = steamStats && rankStats ? require('./game-data').steamPageSlugs(rankStats.games, new Set(steamStats.pageApps(14))) : new Map();
+  // Steam: apps with a lasting record (recordApps) whose game record names them are shown on that game's page (steamPageSlugs).
+  const steamPages = steamStats && rankStats ? require('./game-data').steamPageSlugs(rankStats.games, new Set(steamStats.recordApps(14))) : new Map();
   const allGamePages = rankStats ? require('./game-pages').gamePages(rankStats, { stats: steamStats }) : null;
   const indexableSlugs = allGamePages ? Object.fromEntries(i18n.EDITIONS.map((e) => [e.code, new Set(allGamePages.filter((p) => p.editions.includes(e.code)).map((p) => p.slug))])) : null;
   const steamDate = steamStats ? lastDate(steamStats.days) : null;

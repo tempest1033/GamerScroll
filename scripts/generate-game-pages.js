@@ -68,7 +68,7 @@ for (const file of historyFiles) {
 const steamChartLists = steamLists(latestSteam);
 // Steam record pages (/steam/<appid>/) of apps a game record names move to that game's page (src/build/game-data.js steamPageSlugs).
 const steamStats = loadSteamStats();
-const steamPages = steamPageSlugs(S.games, new Set(steamStats.pageApps(14)));
+const steamPages = steamPageSlugs(S.games, new Set(steamStats.recordApps(14)));
 
 // ---------- 차트 아이콘 (games.json 에 icon 이 없는 게임용) ----------
 const chartIcon = new Map();
@@ -209,6 +209,7 @@ const indexable = Object.fromEntries(i18n.EDITIONS.map((e) => [e.code, []]));
 const badgeDirs = Object.fromEntries(i18n.EDITIONS.map((e) => [e.code, path.join(docsDir, e.prefix ? e.prefix.slice(1) : '', 'badge')]));
 const badgeSvgs = Object.fromEntries(i18n.EDITIONS.map((e) => [e.code, new Map()]));
 for (const dir of Object.values(badgeDirs)) fs.mkdirSync(dir, { recursive: true });
+const publishedBadges = Object.fromEntries(i18n.EDITIONS.map((e) => [e.code, new Set(fs.readdirSync(badgeDirs[e.code]).filter((f) => f.endsWith('.svg')).map((f) => f.slice(0, -4)))]));
 const lastmodBySlug = {};
 let rankedCount = 0, steamCount = 0, revenueCount = 0;
 const revenueBySlug = new Map();
@@ -309,9 +310,11 @@ for (const g of S.games) {
   if (steam) steamCount++;
 
   // Indexable per edition (indexableEditionCodes); the sitemaps list exactly these.
-  for (const code of indexableEditions(g)) {
-    indexable[code].push(slug);
-    badgeSvgs[code].set(slug, renderGameBadge(data, meta, code).svg);
+  for (const code of indexableEditions(g)) indexable[code].push(slug);
+  // A badge is offered as embed code on indexable pages; once published it is kept up to date for as long as the game
+  // has a page, so a site that embedded it never gets a broken image.
+  for (const e of i18n.EDITIONS) {
+    if (indexable[e.code].at(-1) === slug || publishedBadges[e.code].has(slug)) badgeSvgs[e.code].set(slug, renderGameBadge(data, meta, e.code).svg);
   }
   // 사이트맵 <lastmod>: 이 게임 데이터의 최신 일자 (마지막 차트 등장일 · 오늘 시간대 순위 · 스팀 이력)
   const dataDates = [
