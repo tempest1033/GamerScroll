@@ -40,6 +40,9 @@ const editionSelectorStyle = `
     .gs-lang-menu a:hover, .gs-lang-menu a:focus-visible { background: var(--bg); }
     .gs-lang-menu a[aria-current="true"] { font-weight: 700; color: var(--primary); }
     .gs-lang-mobile { display: none; }
+    /* 헤더가 좁아지는 폭(header.js 1120px)에서는 나라 이름 대신 코드(US·KR)를 보여 검색창 자리를 남긴다. */
+    .gs-lang:not(.gs-lang-mobile) .gs-lang-code { display: none; }
+    @media (max-width: 1120px) { .gs-lang:not(.gs-lang-mobile) .gs-lang-label { display: none; } .gs-lang:not(.gs-lang-mobile) .gs-lang-code { display: inline; } }
     @media (max-width: 768px) { .gs-lang-mobile { display: block; position: relative; flex: 0 0 auto; } .gs-lang-mobile .gs-lang-btn { height: 34px; padding: 0 8px; gap: 4px; background: transparent; } .gs-lang-mobile .gs-lang-code { font-size: 13px; line-height: 1; } }`;
 
 // editions: the editions where this page is indexable (layout alternateEditions). The link of another edition then names its
@@ -48,7 +51,9 @@ function renderEditionSelector({ path = '/', variant = '', editions = null } = {
   const current = currentEdition();
   const items = EDITIONS.map((e) => `<li><a href="${RAW_LINK_MARK}${editionPath(e.code, selectorPath(e.code, path, editions))}" data-edition-link data-edition="${e.code}"${selectorPath(e.code, path) !== stripEditionPrefix(path) ? ` data-path="${selectorPath(e.code, path)}"` : ''} data-prefix="${e.prefix}" lang="${e.htmlLang}" hreflang="${e.hreflang}"${e.code === current.code ? ' aria-current="true"' : ''}>${FLAGS[e.flag]}<span data-name>${e.label}</span></a></li>`).join('');
   // Mobile variant: compact flag + short country code (US/JP/CN/KR/TW); full labels stay in the dropdown.
-  const currentText = variant === 'mobile' ? `<span class="gs-lang-code">${current.flag.toUpperCase()}</span>` : `<span class="gs-lang-label" data-name>${current.label}</span>`;
+  // The desktop button carries both and shows the code where the header is narrow.
+  const code = `<span class="gs-lang-code">${current.flag.toUpperCase()}</span>`;
+  const currentText = variant === 'mobile' ? code : `<span class="gs-lang-label" data-name>${current.label}</span>${code}`;
   return `<div class="gs-lang${variant ? ` gs-lang-${variant}` : ''}" data-edition-selector>
     <button type="button" class="gs-lang-btn" data-edition-toggle aria-haspopup="true" aria-expanded="false" aria-label="${t('header.country_edition')}"><span data-edition-current="${current.code}" style="display:inline-flex;align-items:center;gap:${variant === 'mobile' ? 4 : 6}px">${FLAGS[current.flag]}${currentText}</span>${CHEVRON}</button>
     <ul class="gs-lang-menu" data-edition-menu hidden>${items}</ul>

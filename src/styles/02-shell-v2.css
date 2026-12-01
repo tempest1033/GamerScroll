@@ -27,8 +27,12 @@
   --data-new: #b45309;
   --data-new-bg: #fff4e0;
   --data-discount: #166534;
+  /* 스토어 색: 차트 선·범례 점에만 쓴다 */
+  --store-ios: #0071e3;
+  --store-aos: #159668;
   /* 오버라이드 CSS(65~71)가 공유하는 선·칩 색 (2026-09-09 토큰화) */
   --line: #e5e5e9;
+  --line-strong: #d2d2d7;
   --chip-bg: #e8e8ed;
   --gs-header-bg: rgba(255,255,255,.92);
   --glass-bg: rgba(255,255,255,.92);

@@ -103,10 +103,10 @@ const canonicalOf = (html) => ((html.match(/<link\b[^>]*rel="canonical"[^>]*>/) 
             if (edition.country === 'cn') assert.equal(await page.locator('.rk-cols .rk-col').count(), 1, 'cn: App Store only');
           }
           if (pagePath === '/') {
-            const first = await page.locator('.rk-hcountry label').first().innerText();
+            const first = await page.locator('.hm-pills label').first().innerText();
             assert.equal(first.trim(), messages[COUNTRY_NAME_KEY[edition.country]], 'home card country');
-            assert.ok(await page.locator(`#hc-${edition.country}`).isChecked(), 'home country radio checked');
-            if (edition.country === 'cn') assert.ok(await page.locator('#ht-ios').isChecked(), 'cn defaults to App Store');
+            assert.ok(await page.locator(`#hmc-${edition.country}`).isChecked(), 'home country radio checked');
+            if (edition.country === 'cn') assert.ok(await page.locator('#hms-ios').isChecked(), 'cn defaults to App Store');
           }
 
           // English edition (and the ja/zh editions, which carry en text for now): no Hangul outside [data-name] (game and publisher names)

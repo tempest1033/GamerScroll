@@ -45,13 +45,11 @@ body .site-container .rk .rk-more-toggle:checked ~ .gs-list-expand { display: fl
 body .site-container .rk .rk-cols,
 body .site-container .rk .rk-grid2,
 body .site-container .rk .rk-grid3,
-body .site-container .rk .rk-hmovers,
 body .site-container .rk .rk-feat {
   gap: var(--layout-gap);
 }
 body .site-container .rk .rk-cols,
 body .site-container .rk .rk-grid2,
-body .site-container .rk .rk-hmovers,
 body .site-container .rk .rk-feat {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
@@ -63,7 +61,6 @@ body .site-container .rk .rk-hmonth {
 .site-container .rk .rk-cards { gap: var(--layout-card-gap); }
 .site-container .rk .rk-col,
 .site-container .rk .rk-card,
-.site-container .rk .rk-hcard,
 .site-container .rk .rk-cardl,
 .site-container .rk .rk-replist { min-width: 0; }
 body .site-container .rk .rk-section { margin-top: var(--layout-section-gap); }
@@ -92,8 +89,7 @@ body .site-container .rk .rk-card { margin-top: var(--layout-section-gap); }
 }
 .site-container .rk .rk-section > h2 > .more { margin-left: auto; }
 .site-container .rk .rk-cards,
-.site-container .rk .rk-hmonth,
-.site-container .rk .rk-hmovers { margin-top: 0; }
+.site-container .rk .rk-hmonth { margin-top: 0; }
 .site-container .rk .rk-cardl .b { padding: 16px 0; }
 .site-container .rk .rk-colh { align-items: baseline; gap: 12px; }
 .site-container .rk .rk-colh small { text-align: right; }
@@ -114,8 +110,7 @@ body .site-container .rk .rk-card > h2 small { max-width: 100%; overflow-wrap: b
   body .site-container .rk .rk-table th,
   body .site-container .rk .rk-table td { padding-left: 6px; padding-right: 6px; }
 }
-.site-container .rk .rk-more,
-.site-container .rk .rk-hmore { text-align: left; padding: 20px 0 0; }
+.site-container .rk .rk-more { text-align: left; padding: 20px 0 0; }
 
 /* 홈: 모든 두 열의 경계와 주요 제목 시작선을 맞춘다. */
 .rk .rk-genre-filters { margin: 24px 0; display: grid; gap: 12px; }
@@ -152,10 +147,6 @@ body .site-container .rk .rk-pubtable .rk-pubname { overflow-wrap: break-word; w
   body .site-container .rk .rk-pubtable td:last-child { width: 64px; padding-right: 8px; }
   body .site-container .rk .rk-pubicons { flex-wrap: wrap; }
 }
-.site-container .rk-home .rk-workspace {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  column-gap: var(--layout-gap);
-}
 .site-container .rk-home .rk-month-section {
   padding: 0;
   margin-left: 0;
@@ -178,19 +169,10 @@ body .site-container .rk .rk-pubtable .rk-pubname { overflow-wrap: break-word; w
 .site-container .rk-home .rk-hmonth .rk-card > h2 { font-size: 18px; padding-bottom: 20px; }
 .site-container .rk-home .rk-hmonth .rk-note { margin-top: auto; padding-top: 20px; }
 .site-container .rk-home .rk-hmonth .rk-podium { flex: 1; align-items: start; margin: 0; padding: 0; }
-.site-container .rk-home .rk-section-footer { padding-top: 20px; text-align: left; font-size: 12px; line-height: 1.5; }
-.site-container .rk-home .rk-section-footer a { color: #0066cc; text-decoration: none; }
-.site-container .rk-home .rk-section-footer a:hover { text-decoration: underline; }
 .site-container .rk-home .rk-hmonth .rk-table th:first-child,
 .site-container .rk-home .rk-hmonth .rk-table td:first-child { padding-left: 0; }
 .site-container .rk-home .rk-hmonth .rk-table th:last-child,
 .site-container .rk-home .rk-hmonth .rk-table td:last-child { padding-right: 0; }
-.site-container .rk-home .rk-hmovers .rk-hcard > h3 { min-height: 26px; margin-bottom: 12px; }
-.site-container .rk-home .rk-hmovers .mrow {
-  grid-template-columns: 28px minmax(0, 1fr) 42px 42px;
-}
-.site-container .rk-home .rk-hmovers .mrow .r,
-.site-container .rk-home .rk-hmovers .mrow .rk-chg { text-align: right; }
 
 /* 게임 DB와 게임 상세: 제목·목록의 외곽선과 섹션 간격을 유지한다. */
 .site-container .games-hub-section-title {
@@ -236,13 +218,10 @@ body .site-container .rk .rk-pubtable .rk-pubname { overflow-wrap: break-word; w
   body .site-container .rk .rk-cols,
   body .site-container .rk .rk-grid2,
   body .site-container .rk .rk-grid3,
-  body .site-container .rk .rk-hmovers,
   body .site-container .rk .rk-feat,
-  body .site-container .rk .rk-hmonth,
-  .site-container .rk-home .rk-workspace {
+  body .site-container .rk .rk-hmonth {
     grid-template-columns: minmax(0, 1fr);
   }
-  .site-container .rk-home .rk-workspace { column-gap: 0; }
   .site-container .rk .rk-colh { flex-wrap: wrap; }
   .site-container .rk .rk-colh small { text-align: left; }
   .site-container .rk-home .rk-hmonth .rk-card > h2 { padding-bottom: 16px; }

@@ -1,18 +1,16 @@
 /* 글자만 뉴트럴 톤으로 통일한다. 차트의 stroke·fill과 지표 색상 변수는 유지한다. */
-body a:not(.rk-preview-link):not(.rk-btn),
-body a:not(.rk-preview-link):not(.rk-btn):hover,
-body a:not(.rk-preview-link):not(.rk-btn):visited {
+/* 예외 목록은 :not() 하나에 묶어 이 규칙의 우선순위(0,2,2)를 아래 active 규칙들보다 낮게 유지한다. */
+body a:not(.rk-btn):not(.hm-btn, .hm-more),
+body a:not(.rk-btn):not(.hm-btn, .hm-more):hover,
+body a:not(.rk-btn):not(.hm-btn, .hm-more):visited {
   color: var(--text-secondary) !important;
 }
 body .gs-header .gs-nav a.active,
 body .gs-header .gs-nav a:hover,
 body .site-container .rk .rk-tabs a.active,
-body .site-container .rk .rk-subnav a.active,
-body .site-container .rk-home .rk-hpanel .nm > button[aria-pressed="true"] {
+body .site-container .rk .rk-subnav a.active {
   color: var(--text) !important;
 }
-body .site-container .rk-home .rk-hpanel .nm > button[aria-pressed="true"] { font-weight: 600; }
-body .site-container .rk-home .rk-hpanel .nm > button:hover { color: var(--text); text-decoration: underline; }
 body .site-container .rk .rk-chg.down,
 body .site-container .rk .rk-downc,
 body .site-container .rk .rk-tagnew,

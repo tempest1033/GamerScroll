@@ -132,13 +132,13 @@ function audit(cfg) {
   const SINGLE = {
     nav: '.gs-nav a, .gs-nav button, .nav-item',
     edition: '.gs-lang-btn, .gs-lang-label, .gs-lang-menu a, .gs-lang-menu button',
-    tab: '.rk-subnav a, .rk-tabs > *, .rk-htabs > *, .rk-country-tabs > *, .rk-storeseg > *, .rk-kinds > *, .rk-hcountry > label, [role="tab"]',
+    tab: '.rk-subnav a, .rk-tabs > *, .hm-tabs > label, .hm-pills > label, .hm-mv-tabs > label, .rk-country-tabs > *, .rk-storeseg > *, .rk-kinds > *, [role="tab"]',
     button: 'button:not([data-name]), .btn, .gs-list-action',
     badge: '.rk-tagnew, [class*="badge"], [class*="pill"], [class*="chip"], .tag',
-    kpi: '.rk-kpi .k, .rk-kpi .l, .rk-stat .l, .rk-preview-label, .rk-kpi > span:first-child',
+    kpi: '.hm-top-lab, .hm-dp-lab, .hm-dp-st dt, .rk-stat .l',
     th: 'th, .rk-colh',
     legend: '[class*="legend"] > *',
-    more: '.rk-hmore, .rk-preview-link, .gs-list-link, [class*="see-all"], [class*="expand"], [class*="more"]',
+    more: '.gs-list-link, [class*="see-all"], [class*="expand"], [class*="more"]',
   };
   const wrapKeys = [];
   for (const [group, sel] of Object.entries(SINGLE)) {
@@ -169,7 +169,7 @@ function audit(cfg) {
   }
 
   // d. overlapping siblings
-  const CONTAINERS = '.gs-header-inner, .header-inner, .gs-nav, .nav-inner, .rk-subnav, .rk-tabs, .rk-htabs, .rk-country-tabs, .rk-storeseg, .rk-kinds, .rk-kpis, .rk-preview-kpis, .rk-hpanels, .rk-cols, .rk-toolbar, .rk-control, .rk-head, tr, .rk-podium, .rk-hcard, .rk-card';
+  const CONTAINERS = '.gs-header-inner, .header-inner, .gs-nav, .nav-inner, .rk-subnav, .rk-tabs, .hm-tabrow, .hm-tabs, .hm-pills, .rk-country-tabs, .rk-storeseg, .rk-kinds, .hm-strip, .hm-dp-stores, .hm-dp-btns, .hm-body, .rk-cols, .rk-toolbar, .rk-control, .rk-head, tr, .rk-podium, .hm-mcol, .rk-card';
   const conts = scope ? rootEls.flatMap(r => [...r.querySelectorAll(CONTAINERS)]) : [...document.querySelectorAll(CONTAINERS)];
   for (const c of conts) {
     if (!visible(c)) continue;
@@ -286,21 +286,21 @@ function fixedAudit(OVERLAY_ALLOW_SEL) {
 function homeTabsAudit() {
   const out = [];
   const visible = el => el.checkVisibility && el.checkVisibility({ checkVisibilityCSS: true }) && el.getClientRects().length > 0;
-  const countries = [...document.querySelectorAll('input[name="rk-hc"]')].map(i => i.id.replace('hc-', ''));
-  const stores = [...document.querySelectorAll('input[name="rk-ht"]')].map(i => i.id.replace('ht-', '')).filter(s => s === 'ios' || s === 'and');
+  const countries = [...document.querySelectorAll('input[name="hm-country"]')].map(i => i.id.replace('hmc-', ''));
+  const stores = [...document.querySelectorAll('input[name="hm-store"]')].map(i => i.id.replace('hms-', '')).filter(s => s === 'ios' || s === 'and');
   for (const s of stores) for (const c of countries) {
-    document.querySelector(`label[for="ht-${s}"]`).click();
-    document.querySelector(`label[for="hc-${c}"]`).click();
-    const panel = [...document.querySelectorAll('.rk-hpanel')].find(p => getComputedStyle(p).display !== 'none' && p.classList.contains(s)); // display:contents on the home layout, so no client rects
+    document.querySelector(`label[for="hms-${s}"]`).click();
+    document.querySelector(`label[for="hmc-${c}"]`).click();
+    const panel = [...document.querySelectorAll('.hm-panel')].find(p => visible(p) && p.classList.contains(s));
     const tag = `country=${c} store=${s}`;
-    if (!panel) { out.push({ selector: '.rk-hpanel', text: `${tag}: no visible panel` }); continue; }
-    const blocks = [...panel.querySelectorAll('.rk-cn')].filter(visible);
-    const seen = new Set(blocks.map(b => [...b.classList].find(k => /^rk-c-/.test(k))));
-    if (seen.size !== 1 || !seen.has('rk-c-' + c)) out.push({ selector: '.rk-cn', text: `${tag}: visible country blocks = [${[...seen].join(', ')}]` });
-    const emptyAll = [...panel.querySelectorAll('.rk-empty.rk-cn')];
+    if (!panel) { out.push({ selector: '.hm-panel', text: `${tag}: no visible panel` }); continue; }
+    const blocks = [...panel.querySelectorAll('.hm-cn')].filter(visible);
+    const seen = new Set(blocks.map(b => [...b.classList].find(k => /^hm-cn-/.test(k))));
+    if (seen.size !== 1 || !seen.has('hm-cn-' + c)) out.push({ selector: '.hm-cn', text: `${tag}: visible country blocks = [${[...seen].join(', ')}]` });
+    const emptyAll = [...panel.querySelectorAll('.hm-empty.hm-cn')];
     const emptyVisible = emptyAll.filter(visible);
-    const expected = c === 'cn' && s === 'and' ? emptyAll.filter(e => e.classList.contains('rk-c-cn')) : [];
-    if (emptyVisible.length !== expected.length || emptyVisible.some(e => !expected.includes(e))) out.push({ selector: '.rk-empty.rk-cn', text: `${tag}: ${emptyVisible.length} empty message(s) visible, expected ${expected.length}` });
+    const expected = c === 'cn' && s === 'and' ? emptyAll.filter(e => e.classList.contains('hm-cn-cn')) : [];
+    if (emptyVisible.length !== expected.length || emptyVisible.some(e => !expected.includes(e))) out.push({ selector: '.hm-empty.hm-cn', text: `${tag}: ${emptyVisible.length} empty message(s) visible, expected ${expected.length}` });
   }
   return out;
 }

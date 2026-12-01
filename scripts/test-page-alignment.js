@@ -32,8 +32,8 @@ const routes = [
             const main = document.querySelector('.site-container');
             const mainRect = main.getBoundingClientRect();
             const edge = mainRect.x + parseFloat(getComputedStyle(main).paddingLeft);
-            const headings = [...document.querySelectorAll('.rk-home > .rk-section > h2, .rk-market-heading h2, .page-container.rk > .rk-card > h2, .page-container.rk > .rk-section > h2, .games-hub-section-title, .article-main .blog-heading')].filter(visible).map(rect);
-            const grids = [...document.querySelectorAll('.rk-cols, .rk-grid2, .rk-hmovers, .rk-feat')].filter(visible).map(e => ({
+            const headings = [...document.querySelectorAll('.rk-home > .rk-section > h2, .hm-sec-hd h2, .page-container.rk > .rk-card > h2, .page-container.rk > .rk-section > h2, .games-hub-section-title, .article-main .blog-heading')].filter(visible).map(rect);
+            const grids = [...document.querySelectorAll('.rk-cols, .rk-grid2, .rk-feat')].filter(visible).map(e => ({
               ...rect(e),
               children: [...e.children].filter(visible).map(rect),
               gap: parseFloat(getComputedStyle(e).columnGap),

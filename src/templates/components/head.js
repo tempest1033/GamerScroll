@@ -9,6 +9,7 @@ const { t } = i18n;
 const ADS_ENABLED = process.env.ADS_ENABLED !== 'false';
 const { renderCssLinks } = require('../../build/css-links');
 const { lazyImageLoaderScript } = require('../../build/lazy-images');
+const { PRETENDARD_CSS_HREF } = require('../../build/pretendard');
 const { fitSentences, width, MAX_TITLE_WIDTH } = require('../helpers/fit-description');
 const siteSchema = require('../helpers/site-schema');
 
@@ -378,6 +379,9 @@ function generateHead(options = {}) {
   <link rel="dns-prefetch" href="https://${steamImageHost}">` : ''}
 	  ${deferredCssInitScript}
 	  ${deferredCssGuardStyle}
+	  <!-- 웹 글꼴: 첫 화면을 막지 않도록 늦게 붙인다 (font-display: swap) -->
+	  <link rel="preload" as="style" href="${PRETENDARD_CSS_HREF}" onload="this.onload=null;this.rel='stylesheet'">
+	  <noscript><link rel="stylesheet" href="${PRETENDARD_CSS_HREF}"></noscript>
 	  <!-- 메인 CSS -->
 	  ${cssLinksHtml}${ADS_ENABLED ? `
 	  <!-- AdSense preload: after the stylesheets and the hero image preload, so the ad script never takes their bandwidth -->

@@ -45,7 +45,8 @@ function generateHeader(currentPage = 'home', pagePath = '/', alternateEditions 
     }
     .gs-status { margin-left: 0; font-size: 11px; color: var(--text-muted); white-space: nowrap; }
     @media (max-width: 1120px) { .gs-status { display: none; } .gs-header-inner { gap: 22px; } .gs-nav { gap: 18px; } }
-    .gs-search { position: relative; flex-shrink: 0; width: 240px; margin-left: auto; }
+    /* 로고·메뉴·나라 버튼은 줄지 않으므로, 폭이 모자라면 검색창이 줄어 헤더가 화면 밖으로 밀리지 않게 한다. */
+    .gs-search { position: relative; flex: 0 1 240px; min-width: 0; margin-left: auto; }
     .gs-search .search-box {
       display: flex;
       align-items: center;

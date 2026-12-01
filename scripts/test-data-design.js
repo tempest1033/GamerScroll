@@ -31,21 +31,25 @@ const homeOnly = process.env.HOME_ONLY === '1';
         const response = await page.goto(new URL(route.startsWith('/') && !route.startsWith('/ko/') ? `/ko${route}` : route, baseURL).href, { waitUntil: 'networkidle' });
         assert.equal(response.status(), 200, route);
       };
+      // The home detail panel is redrawn once its data has loaded, so wait for the selected game's title.
+      const panelTitle = (name) => page.waitForFunction((n) => document.querySelector('#hm-detail .hm-dp-title b')?.textContent === n, name, { timeout: 5000 });
       await run(`${width}px 홈 선택·탭·상세 링크`, async () => {
         await visit('/');
-        const firstTitle = await page.locator('#rk-home-preview h2').textContent();
-        const buttons = page.locator('.rk-hpanel [data-rk-preview]:visible');
-        // 처음 선택은 30일 순위 폭이 가장 큰 게임이므로, 선택되지 않은 다른 게임을 고른다.
+        const firstTitle = await page.locator('#hm-detail .hm-dp-title b').textContent();
+        const buttons = page.locator('.hm-panel [data-hm-key]:visible');
+        // 처음에는 보이는 목록의 1위가 선택되어 있으므로, 선택되지 않은 다른 게임을 고른다.
+        assert.equal(await buttons.first().getAttribute('aria-pressed'), 'true', '처음 선택은 1위');
         const index = await buttons.evaluateAll(els => els.findIndex(el => el.getAttribute('aria-pressed') === 'false'));
-        const secondName = await buttons.nth(index).textContent();
+        const secondName = await buttons.nth(index).locator('.hm-nm b').textContent();
         await buttons.nth(index).click();
-        assert.equal(await page.locator('#rk-home-preview h2').textContent(), secondName);
+        await panelTitle(secondName);
         assert.notEqual(secondName, firstTitle);
         assert.equal(await buttons.nth(index).getAttribute('aria-pressed'), 'true');
-        await page.locator('label[for="ht-ccu"]').click();
-        assert.equal(await page.locator('.rk-hpanel.ccu .rk-list').isVisible(), true);
-        assert.match(await page.locator('#rk-home-preview').textContent(), /스팀 동접자/);
-        const detail = await page.locator('#rk-home-preview .rk-preview-acts .rk-btn.primary').getAttribute('href');
+        await page.locator('label[for="hms-ccu"]').click();
+        assert.equal(await page.locator('.hm-panel.ccu .hm-list').isVisible(), true);
+        await panelTitle(await page.locator('.hm-panel.ccu [data-hm-key]').first().locator('.hm-nm b').textContent());
+        assert.match(await page.locator('#hm-detail').textContent(), /스팀 동접자/);
+        const detail = await page.locator('#hm-detail a.hm-btn.primary').getAttribute('href');
         await visit(detail);
         assert.ok(await page.locator('h1').isVisible());
         assert.equal(await page.locator('.rk-chartsvg').count() > 0, true);
@@ -65,18 +69,18 @@ const homeOnly = process.env.HOME_ONLY === '1';
       await run(`${width}px 홈 행 전체 선택·연속 클릭·상세 이동`, async () => {
         await visit('/');
         for (const id of ['and', 'ios', 'ccu', 'sell']) {
-          await page.locator(`label[for="ht-${id}"]`).click();
-          const rows = page.locator(`.rk-hpanel.${id} .rk-list li`);
-          for (const [index, area] of [[1, 'edge'], [2, 'img'], [3, '.rt'], [4, 'button']]) {
+          await page.locator(`label[for="hms-${id}"]`).click();
+          const rows = page.locator(`.hm-panel.${id} [data-hm-key]:visible`);
+          for (const [index, area] of [[1, 'edge'], [2, 'img'], [3, '.hm-rk'], [4, '.hm-nm b']]) {
             const row = rows.nth(index);
-            const name = await row.locator('[data-rk-preview]').textContent();
+            const name = await row.locator('.hm-nm b').textContent();
             if (area === 'edge') await row.click({ position: { x: 4, y: 24 } });
             else await row.locator(area).first().click();
-            assert.equal(await page.locator('#rk-home-preview h2').textContent(), name);
-            assert.equal(await row.locator('[data-rk-preview]').getAttribute('aria-pressed'), 'true');
+            await panelTitle(name);
+            assert.equal(await row.getAttribute('aria-pressed'), 'true');
           }
         }
-        const detail = page.locator('#rk-home-preview a.rk-preview-title');
+        const detail = page.locator('#hm-detail a.hm-dp-title');
         const href = await detail.getAttribute('href');
         await detail.click();
         await page.waitForURL(new URL(href, baseURL).href);
@@ -84,20 +88,19 @@ const homeOnly = process.env.HOME_ONLY === '1';
       });
       await run(`${width}px 홈 국가 탭·10위 표시`, async () => {
         await visit('/');
-        assert.equal(await page.locator('.rk-kpis .rk-kpi').count(), 4, '플랫폼별 1위 4칸');
-        await page.locator('label[for="hc-jp"]').click();
-        const list = page.locator('.rk-hpanel.and .rk-list.rk-c-jp');
+        assert.equal(await page.locator('.hm-strip .hm-top').count(), 4, '플랫폼별 1위 4칸');
+        await page.locator('label[for="hmc-jp"]').click();
+        const list = page.locator('.hm-panel.and .hm-cn-jp .hm-list');
         assert.equal(await list.isVisible(), true);
-        assert.equal(await page.locator('.rk-hpanel.and .rk-list.rk-c-kr').isVisible(), false);
-        assert.match(await page.locator('#rk-home-preview .rk-preview-label').textContent(), /일본 구글플레이 매출/);
-        const pressed = list.locator('[data-rk-preview][aria-pressed="true"]');
+        assert.equal(await page.locator('.hm-panel.and .hm-cn-kr').isVisible(), false);
+        const pressed = list.locator('[data-hm-key][aria-pressed="true"]');
         assert.equal(await pressed.count(), 1, '국가를 바꾸면 그 목록의 게임이 선택됨');
-        assert.equal(await page.locator('#rk-home-preview h2').textContent(), await pressed.textContent());
+        assert.equal(await pressed.evaluate(el => el.closest('li') === el.closest('ol').firstElementChild), true, '그 목록의 1위');
+        await panelTitle(await pressed.locator('.hm-nm b').textContent());
         assert.equal(await list.locator('li').nth(9).isVisible(), true, '10위까지 바로 표시');
-        assert.equal(await page.locator('#hx-more, .rk-hx-more').count(), 0, '더 보기 버튼 없음');
-        assert.equal(await page.locator('.rk-brief').count(), 0, '순위 앞 설명 문단 없음');
-        await page.locator('label[for="ht-ccu"]').click();
-        assert.equal(await page.locator('.rk-hcountry').isVisible(), false, '스팀 탭에서는 국가 탭 숨김');
+        await page.locator('label[for="hms-ccu"]').click();
+        // The reduced-motion rule gives every property a 0.01ms transition, so visibility flips on the next frame.
+        await page.locator('.hm-pills').waitFor({ state: 'hidden', timeout: 2000 });
       });
       await run(`${width}px 홈 모바일 상단 바·메뉴·카드 넘기기`, async () => {
         if (width > 768) return;
@@ -111,8 +114,11 @@ const homeOnly = process.env.HOME_ONLY === '1';
         await bar.locator('.search-close').click();
         assert.equal(await bar.locator('.search-input').isVisible(), false, '닫기');
         assert.equal(await page.locator('.nav .nav-item').first().isVisible(), true, '메뉴 표시');
-        const rows = page.locator('.rk-hmovers .rk-hcard').first().locator('.mrow .i');
+        const rows = page.locator('.hm-mcol.up .hm-mv .i');
         assert.equal(await rows.first().textContent(), '1', '변동 목록 순번');
+        await page.locator('label[for="hmv-down"]').click();
+        assert.equal(await page.locator('.hm-mcol.down').isVisible(), true, '급하락 탭');
+        assert.equal(await page.locator('.hm-mcol.up').isVisible(), false, '한 번에 한 열');
       });
       await run(`${width}px 순위 메뉴 위계·한 줄`, async () => {
         for (const [route, label] of [['/rankings/', '매출'], ['/rankings/publishers/', '개발사']]) {
@@ -156,13 +162,12 @@ const homeOnly = process.env.HOME_ONLY === '1';
           for (const left of result.titles) assert.ok(Math.abs(left - result.h1Left) <= 2, `${route} 섹션 제목 시작선 ${left} / ${result.h1Left}`);
         }
       });
-      await run(`${width}px 홈 이미지 제거·소개 가독성`, async () => {
+      await run(`${width}px 홈 소개 영역 크기`, async () => {
         await visit('/');
-        assert.equal(await page.locator('.rk-home-heading img').count(), 0, '소개 이미지 제거');
         const title = await page.locator('h1').boundingBox();
-        const heading = await page.locator('.rk-home-heading').boundingBox();
+        const heading = await page.locator('.hm-intro').boundingBox();
         assert.ok(title.width <= heading.width, '제목 폭');
-        assert.ok(heading.height < 180, '이미지 제거 후 소개 영역 축소');
+        assert.ok(heading.height < 180, '소개 영역은 제목과 기준 줄만');
       });
       await run(`${width}px 스팀 판매 바로가기·동접 수치`, async () => {
         await visit('/steam/#sell');
@@ -186,26 +191,21 @@ const homeOnly = process.env.HOME_ONLY === '1';
       });
       await visit('/');
       const monthly = await page.locator('a[href^="/ko/rankings/monthly/"]').first().getAttribute('href');
-      await run(`${width}px 홈 1~10위와 분석 박스 정렬`, async () => {
-        assert.equal(await page.locator('.rk-home-heading a').count(), 0);
+      await run(`${width}px 홈 1~10위와 상세 칸 정렬`, async () => {
         for (const id of ['and', 'ios', 'ccu', 'sell']) {
-          await page.locator(`label[for="ht-${id}"]`).click();
-          // 모바일 스토어 탭은 국가별 목록 중 선택한 국가(기본 한국) 하나만 보인다.
-          const rows = page.locator(`.rk-hpanel.${id} .rk-list:visible li`);
+          await page.locator(`label[for="hms-${id}"]`).click();
+          // 모바일 게임 탭은 국가별 목록 중 선택한 국가(기본 한국) 하나만 보인다.
+          const rows = page.locator(`.hm-panel.${id} .hm-list:visible > li`);
           assert.equal(await rows.count(), 10);
-          if (width <= 768) continue;
-          // 분석 박스 상단은 목록 위 안내 줄(.rk-hhint)에 맞춘다.
-          const first = await page.locator('.rk-hhint').boundingBox();
-          const last = await rows.last().boundingBox();
-          // 목록 열은 10행 + '전체 보기' 버튼(.rk-hmore)까지가 한 덩어리 — 분석 박스는 그 바닥선에 맞춘다.
-          const more = page.locator(`.rk-hpanel.${id} .rk-hmore`);
-          const moreBox = (await more.count()) ? await more.first().boundingBox() : null;
-          const columnBottom = moreBox ? moreBox.y + moreBox.height : last.y + last.height;
-          const panel = await page.locator('#rk-home-preview').boundingBox();
+          if (width <= 900) continue;
+          // 상세 칸은 목록 첫 행부터 '전체 보기' 버튼 바닥선까지 같은 높이로 선다.
+          const first = await rows.first().boundingBox();
+          const more = await page.locator(`.hm-panel.${id} a.hm-more:visible`).boundingBox();
+          const panel = await page.locator('#hm-detail').boundingBox();
           assert.ok(Math.abs(first.y - panel.y) <= 2, `${id} 상단 ${first.y} / ${panel.y}`);
-          assert.ok(Math.abs(columnBottom - panel.y - panel.height) <= 2, `${id} 하단 ${columnBottom} / ${panel.y + panel.height}`);
-          const overflow = await page.locator('#rk-home-preview').evaluate(el => el.scrollHeight - el.clientHeight);
-          assert.ok(overflow <= 2, `${id} 분석 내용 넘침 ${overflow}px`);
+          assert.ok(Math.abs(more.y + more.height - panel.y - panel.height) <= 2, `${id} 하단 ${more.y + more.height} / ${panel.y + panel.height}`);
+          const overflow = await page.locator('#hm-detail').evaluate(el => el.scrollHeight - el.clientHeight);
+          assert.ok(overflow <= 2, `${id} 상세 내용 넘침 ${overflow}px`);
         }
       });
       await page.emulateMedia({ colorScheme: 'dark' });
@@ -260,18 +260,16 @@ const homeOnly = process.env.HOME_ONLY === '1';
           el.appendChild(sample);
         });
         const adBox = await slot.boundingBox();
-        const hero = await page.locator('.rk-home-heading').boundingBox();
-        const summary = await page.locator('.rk-kpis').boundingBox();
+        const hero = await page.locator('.hm-intro').boundingBox();
+        const summary = await page.locator('.hm-strip').boundingBox();
         assert.ok(adBox.height >= (width > 768 ? 90 : 100), '광고 규격 높이 확보');
-        assert.ok(adBox.y + adBox.height <= hero.y, '광고 아래 소개 배너');
-        assert.ok(hero.y + hero.height <= summary.y + 1, '소개 아래 요약 지표');
+        assert.ok(adBox.y + adBox.height <= hero.y, '광고 아래 소개');
+        assert.ok(hero.y + hero.height <= summary.y + 1, '소개 아래 플랫폼별 1위 띠');
         assert.ok(adBox.x >= 0 && adBox.x + adBox.width <= width, '광고 가로 넘침 없음');
         await page.screenshot({ path: require('node:path').resolve(__dirname, `../mockups/home-ad-layout-${width}.png`) });
       });
       await run(`${width}px 홈 하단 링크·월간 TOP 3 중앙 정렬`, async () => {
         await visit('/');
-        assert.equal(await page.locator('.rk-market-heading p').count(), 0, '순위 제목 옆 수집 안내 제거');
-        assert.equal(await page.locator('.rk-hmovers .rk-hcard').nth(1).locator('h3 small').count(), 0, '신규 진입 보조 문구 제거');
         assert.equal(await page.locator('.rk-home > .rk-section > h2 a').count(), 0, '전체 보기 링크는 제목에서 분리');
         if (width > 768) {
           const podium = page.locator('.rk-hmonth .rk-podium');
@@ -293,7 +291,7 @@ const homeOnly = process.env.HOME_ONLY === '1';
         }));
         assert.equal(colors.bg, 'rgb(255, 255, 255)');
         assert.equal(colors.text, 'rgb(29, 29, 31)');
-        assert.equal(await page.locator('.rk-workspace').evaluate(el => getComputedStyle(el).display), 'grid');
+        assert.equal(await page.locator('.hm-body').evaluate(el => getComputedStyle(el).display), 'grid');
         if (width <= 768) {
           await page.locator('body > .search-container .search-btn').click();
           const bounds = await page.evaluate(() => ({
@@ -317,10 +315,10 @@ const homeOnly = process.env.HOME_ONLY === '1';
     const page = await context.newPage();
     await run('네이티브 홈 탭 키보드 전환', async () => {
       await page.goto(`${baseURL}/ko/`, { waitUntil: 'domcontentloaded' });
-      await page.locator('#ht-and').focus();
+      await page.locator('#hms-and').focus();
       await page.keyboard.press('ArrowRight');
-      assert.equal(await page.locator('#ht-ios').isChecked(), true);
-      assert.equal(await page.locator('.rk-hpanel.ios .rk-list.rk-c-kr').isVisible(), true);
+      assert.equal(await page.locator('#hms-ios').isChecked(), true);
+      assert.equal(await page.locator('.hm-panel.ios .hm-cn-kr .hm-list').isVisible(), true);
     });
     await context.close();
     }

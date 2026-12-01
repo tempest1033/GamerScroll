@@ -17,16 +17,12 @@
 /* ---------- 굵기: 550 → 500, 650/750/800 → 600 또는 700 ---------- */
 /* h1 · 기사 제목 */
 body:not(.page-home) .site-container .rk h1,
-.page-home .rk-home .rk-home-heading h1,
 body.page-games .games-hub-intro h1,
 body.page-game #game .game-hero-title,
 body .site-container .blog-title { font-weight: var(--fw-bold); }
-/* 홈 h1: 허브 h1(30px)과 통일 */
-.page-home .rk-home .rk-home-heading h1 { font-size: var(--fs-h1); }
 /* 목록·표의 게임명: 550/650 → 500 */
 body .site-container .rk .rk-list .nm > a,
 body .site-container .rk .rk-list .nm > span:first-child,
-body .site-container .rk .rk-hpanel .rk-list .nm > button,
 body .site-container .rk .rk-table .rk-app .t,
 body .site-container .rk .rk-app .t,
 body.page-games .recent-name,
@@ -35,24 +31,18 @@ body.page-games .popular-name { font-weight: var(--fw-medium); }
 body .site-container .rk .rk-list .rk-rk,
 body .site-container .rk .rk-table td.v,
 body .site-container .rk .rk-wk b,
-body .site-container .rk .rk-preview-kpis b,
 body:not(.page-home) .site-container .rk .rk-stat .v,
 body .site-container #steam .rk-steam-summary .v,
 body.page-game #game .rk-game > .rk-stats .rk-stat .v,
-body .site-container .rk .rk-hcard .big,
 body .site-container .ranking-card-score { font-weight: var(--fw-bold); }
 /* 섹션·카드 제목: 800 → 600 */
 body .site-container .rk .rk-h2,
 body .site-container .rk .rk-card h2,
-body .site-container .rk .rk-colh h2,
-body .site-container .rk .rk-home-sec > h2,
-body .site-container .rk .rk-preview-label span:first-child { font-weight: var(--fw-semibold); }
+body .site-container .rk .rk-colh h2 { font-weight: var(--fw-semibold); }
 
 /* ---------- 크기: 반 단계 값 제거 ---------- */
 /* 11.5 → 12 */
 body .site-container .rk .rk-podium .s,
-body .site-container .rk .rk-hcard h3 small,
-body .site-container .rk .rk-hcard .one .l,
 body .site-container .rk .rk-chg.new,
 body .site-container .rk .rk-badge,
 body .site-container .rk .rk-streak,
@@ -67,7 +57,6 @@ body .site-container .rk .rk-pill,
 body .site-container .rk .rk-legend,
 body .site-container .rk .rk-pills span,
 body .site-container .rk.rk-compact .rk-links-row a,
-body .site-container .rk .rk-hcard .one .rk-chg,
 body .site-container .rk .rk-hero .meta,
 body .site-container .rk .rk-table td.rk-rank,
 .site-footer { font-size: var(--fs-ui); }
@@ -82,29 +71,19 @@ body .site-container .blog-table-wrapper .rank-down { font-size: var(--fs-ui); }
 body .site-container .blog-related-issue-title-text,
 body .site-container .blog-related-name,
 body .site-container .trend-nav-btn { font-size: var(--fs-body); }
-/* 홈 미리보기 카드: 제목 22 → 20, 순위 숫자 19/22 → 24 */
-.page-home .rk-home .rk-preview-title h2 { font-size: var(--fs-list-title); }
-.page-home .rk-home .rk-preview-kpis b { font-size: var(--fs-h2); }
 /* 카드 안 제목은 한 가지: 18/600 (홈 월간 카드 · 스팀 허브 월간 카드) */
 body .site-container .rk .rk-grid2 .rk-card h2,
 body .site-container .rk-home .rk-hmonth .rk-card h2 { font-size: var(--fs-card-title); font-weight: var(--fw-semibold); }
-/* 홈 주요 변동 카드 제목 17 → 18 */
-body .site-container .rk-home .rk-hmovers .rk-hcard h3 { font-size: var(--fs-card-title); }
-/* KPI 숫자는 32 하나로 (홈 28 · 스팀 허브 36 · 게임 상세 36) */
-body .site-container .rk .rk-hcard .big,
+/* KPI 숫자는 32 하나로 (스팀 허브 36 · 게임 상세 36) */
 body .site-container #steam .rk-steam-summary .v,
 body.page-game #game .rk-game > .rk-stats .rk-stat .v { font-size: var(--fs-h1-detail); }
 /* 리포트 허브 피처 제목 30 → 26 */
 body.page-reports .site-container .rk .rk-news-layout .rk-news-lead h2.t { font-size: var(--fs-h2-lg); }
 
 @media (max-width: 768px) {
-  body .site-container .rk .rk-hcard .big,
   body .site-container #steam .rk-steam-summary .v,
   body.page-game #game .rk-game > .rk-stats .rk-stat .v,
   body:not(.page-home) .site-container .rk .rk-stat .v { font-size: var(--fs-h2); }
-  .page-home .rk-home .rk-home-heading h1 { font-size: var(--fs-h2); }
-  .page-home .rk-home .rk-preview-title h2 { font-size: var(--fs-card-title); }
-  .page-home .rk-home .rk-preview-kpis b { font-size: var(--fs-list-title); }
   body .site-container .rk .rk-grid2 .rk-card h2,
   body .site-container .rk-home .rk-hmonth .rk-card h2 { font-size: var(--fs-card-title); }
 }

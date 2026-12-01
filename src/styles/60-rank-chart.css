@@ -222,8 +222,6 @@
 .rk .rk-bar span { display: block; height: 100%; }
 .rk .rk-legend { display: flex; gap: 10px 14px; flex-wrap: wrap; font-size: 12.5px; color: var(--rk-muted); }
 .rk .rk-legend i { display: inline-block; width: 8px; height: 8px; border-radius: 2px; margin-right: 6px; }
-.rk .rk-kpirow { display: flex; gap: 8px 16px; padding: 12px 0 0; font-size: 13px; color: var(--rk-muted); flex-wrap: wrap; }
-.rk .rk-kpirow b { color: var(--rk-text); font-weight: 700; }
 .rk .rk-hours { display: flex; gap: 5px; align-items: flex-end; height: 84px; padding: 24px 0 4px; }
 .rk .rk-hours div { flex: 1; background: var(--rk-ios); opacity: .85; border-radius: 4px 4px 2px 2px; position: relative; min-height: 3px; }
 .rk .rk-hours div b { position: absolute; top: -18px; left: 0; right: 0; text-align: center; font-size: 11px; color: var(--rk-muted); font-weight: 600; }

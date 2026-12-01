@@ -11,5 +11,6 @@ module.exports = {
   // rv-: revenue estimate section of the game pages (rendered on request, src/templates/components/revenue-section.js)
   deep: [/^search-/, /^is-/, /^has-/, /^apexcharts-/, /^ad-/, /^rk-/, /^rv-/],
   greedy: [/^gs-ad-/, /^rk-/, /^rv-/],
-  variables: [/^--font-/, /^--data-/, /^--line$/, /^--chip-bg$/, /^--fs-/, /^--fw-/],
+  // Declared in the core bundle but read by the game bundle or by inline styles (--store-*: home chart lines and legend dots), so PurgeCSS sees no use.
+  variables: [/^--font-/, /^--data-/, /^--line$/, /^--line-strong$/, /^--store-/, /^--chip-bg$/, /^--fs-/, /^--fw-/],
 };

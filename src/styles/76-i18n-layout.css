@@ -29,13 +29,6 @@
 body .site-container .rk .rk-table thead th.rank,
 body .site-container .rk .rk-table thead th.spk { white-space: nowrap; }
 
-/* Home store / country tab strips: keep every label visible on a 360px phone. */
-.rk-home .rk-hcountry label { white-space: nowrap; }
-@media (max-width: 420px) {
-  html:not(:lang(ko)) .rk .rk-htabs label { padding-left: 6px; padding-right: 6px; }
-  html:not(:lang(ko)) .rk-home .rk-hcountry label { padding-left: 8px; padding-right: 8px; }
-}
-
 /* Publisher table on phones: rank / count columns wide enough for 3-digit ranks and "第 103 名". */
 @media (max-width: 768px) {
   body .site-container .rk .rk-pubtable th:first-child,
@@ -54,12 +47,6 @@ body .site-container .rk .rk-card .rk-table:not(.rk-month-top3) thead th { white
 .rk .rk-card .rk-table:not(.rk-month-top3) .rk-app > div { min-width: 0; }
 .rk .rk-card .rk-table:not(.rk-month-top3) .rk-app .t,
 .rk .rk-card .rk-table:not(.rk-month-top3) .rk-app .d { max-width: 100%; }
-
-/* Home KPI cards on phones: icon above the name so a long single Latin word (MONOPOLY, BATTLEGROUNDS)
-   gets the full card width instead of being broken mid-word next to the icon. ko keeps its layout. */
-@media (max-width: 420px) {
-  .rk-home .rk-kpi .g { flex-direction: column; align-items: flex-start; gap: 8px; }
-}
 
 /* Steam hub cards sit three-across at ~1024px: stack the capsule above the title so one long word
    (Dressmaker, WARHAMMER) is never split beside the image. */

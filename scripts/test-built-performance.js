@@ -62,7 +62,7 @@ async function main() {
             console.log(`CATALOG ${width}px links=${count} nodes=${await page.locator('*').count()}`);
           }
           if (route === '/') {
-            const choices = page.locator('.rk-hpanel.and button');
+            const choices = page.locator('.hm-panel.and [data-hm-key]:visible');
             if (await choices.count() > 1) {
               await choices.nth(1).click();
               assert.equal(await choices.nth(1).getAttribute('aria-pressed'), 'true');

@@ -133,12 +133,12 @@ function publisherIndex(S, country = 'kr') {
 }
 const countryTabs = (active, chart = 'grossing') => `<div class="rk-tabs rk-country-tabs" role="navigation" aria-label="${tt('rank.country')}">${orderedCountries().map((c) => `<a class="${c === active ? 'active' : ''}" href="${countryHref(c, chart)}">${COUNTRIES[c]}</a>`).join('')}</div>`;
 
-// Metrics ("지표 분석") page of a game in the current edition, or null when that edition has none (the home preview's action).
+// Metrics ("지표 분석") page of a game in the current edition, or null when that edition has none (a home detail panel button).
 // Ranking rows do not link it: metrics pages are noindex. Link prefixing is done by localizeHtml.
 const metricsHref = (g) => { const slug = analysisSlug(g, require('../../i18n').currentEdition().code); return slug ? `/analysis/${encodeURIComponent(slug)}/` : null; };
 
 // 두 스토어 리스트 한 열 (매출/인기 공용). 최대 200위까지 접지 않고 표시한다.
-function storeList(S, C, country, s, chart = 'grossing', { filter = null, limit = 200, preview = null, withinCategory = false, defaultKey = null, listClass = '', podium = false } = {}) {
+function storeList(S, C, country, s, chart = 'grossing', { filter = null, limit = 200, withinCategory = false, listClass = '', podium = false } = {}) {
   const { today, yday, days } = S;
   const isFree = chart === 'free';
   const rows = (isFree ? today.rowsFree : today.rows)[country][s] || [];
@@ -155,11 +155,9 @@ function storeList(S, C, country, s, chart = 'grossing', { filter = null, limit 
       extra = (streak > 1 ? `<span class="rk-streak">${tt('rank.1_for_days_2', { streak })}</span>` : '') + (isNew30 ? tt('rank.new_2') : '');
     }
     const g = S.gameOf(s, r);
-    const key = preview ? preview(r, rank, g) : null;
-    const name = preview ? `<button type="button" data-name data-rk-preview="${esc(key)}"${defaultKey != null && key === defaultKey ? ' data-rk-default' : ''} aria-controls="rk-home-preview" aria-pressed="false">${esc(S.nameOf(s, r))}</button>` : C.nameLink(s, r);
+    const name = C.nameLink(s, r);
     const displayRank = withinCategory ? categoryIndex + 1 : rank;
-    // Preview rows only switch the home panel; the panel carries the links. The chevron marks the selected row.
-    return `<li${podium && displayRank <= 3 ? ` class="rk-pod rk-pod${displayRank}"` : ''}><span class="rk-rk ${displayRank <= 3 ? 'top' : ''}">${displayRank}</span><img src="${esc(C.iconOf(r, g))}" alt="" width="56" height="56" loading="lazy" decoding="async"><div class="nm">${name}<span class="dv">${withinCategory ? `<span class="rk-genre-overall">${tt('rank.overall_2', { rank })}</span> · ` : ''}<span data-name>${esc(r.developer || (g && g.developer) || '')}</span>${extra}</span></div><div class="rt">${chg(rank, prev)}</div>${sparkline(week, { color: trendColor(week) })}${preview ? '<span class="rk-chev" aria-hidden="true">›</span>' : ''}</li>`;
+    return `<li${podium && displayRank <= 3 ? ` class="rk-pod rk-pod${displayRank}"` : ''}><span class="rk-rk ${displayRank <= 3 ? 'top' : ''}">${displayRank}</span><img src="${esc(C.iconOf(r, g))}" alt="" width="56" height="56" loading="lazy" decoding="async"><div class="nm">${name}<span class="dv">${withinCategory ? `<span class="rk-genre-overall">${tt('rank.overall_2', { rank })}</span> · ` : ''}<span data-name>${esc(r.developer || (g && g.developer) || '')}</span>${extra}</span></div><div class="rt">${chg(rank, prev)}</div>${sparkline(week, { color: trendColor(week) })}</li>`;
   };
   return `<ol class="rk-list${podium ? ' rk-pods' : ''}${listClass ? ` ${esc(listClass)}` : ''}">${items.map(li).join('') || tt('rank.no_matching_games')}</ol>`;
 }

@@ -1143,6 +1143,20 @@ async function main() {
       fs.copyFileSync(apexSrc, apexDest);
       console.log('  ✅ ApexCharts 셀프호스팅 동기화 (docs/assets/apexcharts-3.45.1.min.js)');
     }
+    // Pretendard 분할 글꼴: _routes.json 의 '/assets/*/*.*' 정적 규칙에 맞게 CSS와 woff2를 한 폴더에 평평하게 둔다.
+    // CSS를 마지막에 써서, 중간에 끊긴 복사는 다음 빌드가 다시 한다.
+    const { PRETENDARD_DIR } = require('./src/build/pretendard');
+    const pretendardSrc = './node_modules/pretendard/dist/web/variable';
+    const pretendardDest = `${docsAssetsDir}/${PRETENDARD_DIR}`;
+    if (!fs.existsSync(`${pretendardDest}/pretendard.css`)) {
+      fs.mkdirSync(pretendardDest, { recursive: true });
+      for (const file of fs.readdirSync(`${pretendardSrc}/woff2-dynamic-subset`)) {
+        fs.copyFileSync(`${pretendardSrc}/woff2-dynamic-subset/${file}`, `${pretendardDest}/${file}`);
+      }
+      const css = fs.readFileSync(`${pretendardSrc}/pretendardvariable-dynamic-subset.css`, 'utf8').replace(/\.\/woff2-dynamic-subset\//g, './');
+      fs.writeFileSync(`${pretendardDest}/pretendard.css`, css);
+      console.log(`  ✅ Pretendard 셀프호스팅 동기화 (docs/assets/${PRETENDARD_DIR}/)`);
+    }
   } catch (e) {
     console.error(`⚠️ 런타임 스크립트 복사 실패(docs/assets): ${e.message}`);
   }
