@@ -177,6 +177,11 @@ jobs:
         # (next step) and the game pages must link the same slugs. Reads only history/ from the collect step.
         run: node scripts/sync-and-enrich.js
 
+      - name: Install CJK fonts
+        if: steps.due.outputs.deploy == 'true'
+        # 다음 단계가 월간 순위 공유 이미지(og:image PNG)를 그릴 때 쓰는 Noto Sans CJK 글꼴(src/build/share-images.js). 러너 이미지에는 없다.
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends fonts-noto-cjk
+
       - name: Generate report
         id: report
         if: steps.due.outputs.deploy == 'true'
