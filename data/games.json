@@ -17741,7 +17741,7 @@
     },
     "Mahjong Soul": {
       "appIds": {
-        "steam": "2739990",
+        "steam": "1329410",
         "ios_us": "1464872167"
       },
       "aliases": [
@@ -169505,6 +169505,6 @@
       }
     }
   },
-  "lastUpdated": "2026-12-01",
+  "lastUpdated": "2026-12-02",
   "totalGames": 9376
 }
