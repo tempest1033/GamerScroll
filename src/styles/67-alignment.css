@@ -113,11 +113,6 @@ body .site-container .rk .rk-card > h2 small { max-width: 100%; overflow-wrap: b
 .site-container .rk .rk-more { text-align: left; padding: 20px 0 0; }
 
 /* 홈: 모든 두 열의 경계와 주요 제목 시작선을 맞춘다. */
-.rk .rk-genre-filters { margin: 24px 0; display: grid; gap: 12px; }
-.rk .rk-genre-filter-row { display: flex; align-items: center; gap: 16px; min-width: 0; }
-.rk .rk-genre-filter-row > span { flex: 0 0 72px; color: var(--text-muted); font-size: 12px; }
-body .site-container .rk .rk-genre-filter-row .rk-tabs { display: flex; flex-wrap: nowrap; overflow-x: auto; min-width: 0; gap: 8px; margin: 0; padding: 4px 0; }
-.rk .rk-genre-filter-row .rk-tabs a { white-space: nowrap; flex: none; }
 .rk .rk-genre-overall { font-weight: 600; color: var(--text-secondary); }
 @media (min-width: 769px) {
   .site-container .rk .rk-cols.single > .rk-col.ios { grid-column: 2; }
