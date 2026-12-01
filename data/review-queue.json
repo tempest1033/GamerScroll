@@ -55163,6 +55163,83 @@
         }
       ],
       "addedAt": "2026-12-01T07:01:44.467Z"
+    },
+    {
+      "title": "쁘띠플래닛",
+      "status": "single",
+      "appIds": {
+        "ios": 6776621908
+      },
+      "developer": "COGNOSPHERE PTE. LTD.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/f6/31/09f63116-76ce-de1a-aa94-d251a327adc8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-01T11:01:50.060Z"
+    },
+    {
+      "title": "Aegis: Orbit Defense",
+      "status": "single",
+      "appIds": {
+        "ios": 6774063058
+      },
+      "developer": "SuperMagic",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/1a/23/591a23df-f5c3-7720-0a32-e50f015b80a0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-01T11:01:50.304Z"
+    },
+    {
+      "title": "City Lights 3D",
+      "status": "single",
+      "appIds": {
+        "ios": 1665180676
+      },
+      "developer": "M8 Games",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b3/f2/d6/b3f2d624-6dec-807f-8d29-bd46c017a955/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-01T11:01:50.678Z"
+    },
+    {
+      "title": "Do You Really Want to Know 2",
+      "status": "single",
+      "appIds": {
+        "ios": 6478856261
+      },
+      "developer": "Gamtropy Co., Ltd.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/36/87/6b3687fe-560a-032f-fc54-81b89a10b761/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-01T11:01:51.035Z"
+    },
+    {
+      "title": "Orbit Ember Tide",
+      "status": "single",
+      "appIds": {
+        "ios": 6831147464
+      },
+      "developer": "Alperen Sarar",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/47/6b/1d/476b1d03-bd3f-4646-29f6-4c922e956d65/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-01T11:01:51.758Z"
+    },
+    {
+      "title": "Triglav",
+      "status": "single",
+      "appIds": {
+        "ios": 1410545078
+      },
+      "developer": "Sia Nakano",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ea/a8/16/eaa81641-2192-453c-435d-19f3d5d6a17c/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-01T11:01:52.033Z"
+    },
+    {
+      "title": "Cozy Pets",
+      "status": "single",
+      "appIds": {
+        "ios": 6768524389
+      },
+      "developer": "App Onboard, Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/28/d3/aa28d323-b5f7-6bb8-b459-63bcd1af9608/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-01T11:01:52.400Z"
     }
   ],
   "approved": [

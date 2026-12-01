@@ -169291,8 +169291,168 @@
         "탈출-게임-rime",
         "rime-탈출-게임"
       ]
+    },
+    "쁘띠플래닛": {
+      "appIds": {
+        "ios": 6776621908
+      },
+      "aliases": [],
+      "developer": "COGNOSPHERE PTE. LTD.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/f6/31/09f63116-76ce-de1a-aa94-d251a327adc8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "petit-planet",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "쁘띠플래닛",
+        "en": "Petit Planet",
+        "ja": "プチプラネット",
+        "zh-tw": "星布谷地"
+      },
+      "legacySlugs": [
+        "쁘띠플래닛"
+      ]
+    },
+    "Aegis: Orbit Defense": {
+      "appIds": {
+        "ios": 6774063058
+      },
+      "aliases": [],
+      "developer": "SuperMagic",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/1a/23/591a23df-f5c3-7720-0a32-e50f015b80a0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "aegis-orbit-defense",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Aegis: Orbit Defense",
+        "en": "Aegis: Orbit Defense",
+        "ja": "軌道防衛イージス",
+        "zh-tw": "Aegis: Orbit Defense"
+      }
+    },
+    "City Lights 3D": {
+      "appIds": {
+        "ios": 1665180676
+      },
+      "aliases": [],
+      "developer": "M8 Games",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b3/f2/d6/b3f2d624-6dec-807f-8d29-bd46c017a955/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "slug": "city-lights-3d",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "City Lights 3D",
+        "en": "City Lights 3D",
+        "ja": "City Lights 3D",
+        "zh-tw": "City Lights 3D"
+      }
+    },
+    "Do You Really Want to Know 2": {
+      "appIds": {
+        "ios": 6478856261
+      },
+      "aliases": [],
+      "developer": "Gamtropy Co., Ltd.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/36/87/6b3687fe-560a-032f-fc54-81b89a10b761/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+      "slug": "do-you-really-want-to-know-2",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Do You Really Want to Know 2",
+        "en": "Do You Really Want to Know 2",
+        "ja": "Do You Really Want to Know 2",
+        "zh-tw": "愛說不說 2"
+      }
+    },
+    "星布谷地": {
+      "appIds": {
+        "ios_cn": 6776623426
+      },
+      "aliases": [],
+      "developer": "Shanghai miHoYo YingTie Technology Co., Ltd.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a6/fd/b6/a6fdb63a-3737-74ad-523f-e8a0673db9a2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "星布谷地",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-cn": "星布谷地"
+      }
+    },
+    "Orbit Ember Tide": {
+      "appIds": {
+        "ios": 6831147464
+      },
+      "aliases": [],
+      "developer": "Alperen Sarar",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/47/6b/1d/476b1d03-bd3f-4646-29f6-4c922e956d65/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "orbit-ember-tide",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Orbit Ember Tide",
+        "en": "Orbit Ember Tide",
+        "ja": "Orbit Ember Tide",
+        "zh-cn": "忙匆匆宙弹",
+        "zh-tw": "Orbit Ember Tide"
+      }
+    },
+    "Triglav": {
+      "appIds": {
+        "ios": 1410545078
+      },
+      "aliases": [],
+      "developer": "Sia Nakano",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ea/a8/16/eaa81641-2192-453c-435d-19f3d5d6a17c/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+      "slug": "triglav",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Triglav",
+        "en": "Triglav",
+        "ja": "TRIGLAV トリグラフ",
+        "zh-tw": "TRIGLAV 魔塔"
+      }
+    },
+    "Cozy Pets": {
+      "appIds": {
+        "ios": 6768524389
+      },
+      "aliases": [],
+      "developer": "App Onboard, Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/28/d3/aa28d323-b5f7-6bb8-b459-63bcd1af9608/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
+      "slug": "cozy-pets",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Cozy Pets",
+        "en": "Cozy Pets",
+        "ja": "Cozy Pets",
+        "zh-tw": "Cozy Pets"
+      }
+    },
+    "Hela: of Mice & Magic": {
+      "appIds": {
+        "steam": "3161310"
+      },
+      "aliases": [],
+      "developer": "Windup",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3161310/4b541943e56936aa40d5792991abcfd854005a87/capsule_231x87.jpg?t=1796119204",
+      "slug": "hela-of-mice-magic",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Hela: of Mice & Magic"
+      }
     }
   },
   "lastUpdated": "2026-12-01",
-  "totalGames": 9364
+  "totalGames": 9373
 }
