@@ -17741,7 +17741,7 @@
     },
     "Mahjong Soul": {
       "appIds": {
-        "steam": "1329410",
+        "steam": "2739990",
         "ios_us": "1464872167"
       },
       "aliases": [
@@ -168135,14 +168135,18 @@
     },
     "Party in My Dorm: Campus Life": {
       "appIds": {
-        "ios": "1161865954"
+        "ios": "1161865954",
+        "android_us": "ata.squid.pimd"
       },
-      "aliases": [],
+      "aliases": [
+        "Party in my Dorm: Campus Life"
+      ],
       "developer": "A Thinking Ape Entertainment Ltd.",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/cc/73/98cc73c5-f485-3097-b1c6-bed8761fb46c/AppIcon-1x_U007emarketing-0-8-0-sRGB-85-220-0.png/512x512bb.jpg",
       "slug": "party-in-my-dorm-campus-life",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ko": "Party in My Dorm: Campus Life",
@@ -169491,20 +169495,46 @@
     },
     "트롤입니다만 : 방치형 키우기": {
       "appIds": {
-        "ios": 6759440596
+        "ios": 6759440596,
+        "android": "com.abocado.honeydew"
       },
-      "aliases": [],
+      "aliases": [
+        "트롤입니다만? : 방치형 키우기"
+      ],
       "developer": "Abocado Inc",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/3c/94/3b3c940b-0865-9df4-3cf5-289e3d035689/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "slug": "트롤입니다만-방치형-키우기",
+      "slug": "i-am-a-troll-idle-horde-rpg",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
-        "ko": "트롤입니다만 : 방치형 키우기"
+        "ko": "트롤입니다만 : 방치형 키우기",
+        "en": "I Am a Troll: Idle Horde RPG"
+      },
+      "legacySlugs": [
+        "트롤입니다만-방치형-키우기"
+      ]
+    },
+    "極樂之忍:征服女忍 高清福利AI互動遊戲": {
+      "appIds": {
+        "android": "ninja.mlrz.on"
+      },
+      "aliases": [],
+      "developer": "AntocTek",
+      "icon": "https://play-lh.googleusercontent.com/w4IppQL6HAL26wk8L1VRcm4y85ONwmp3zNNoWUI-K28V1Vg6qJT6VQpawHG2B8TGg5aws-gnJuUjHC1r0mE3Ug",
+      "slug": "ai",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "極樂之忍:征服女忍 高清福利AI互動遊戲",
+        "en": "極樂之忍:征服女忍 高清福利AI互動遊戲",
+        "ja": "極樂之忍:征服女忍 高清福利AI互動遊戲",
+        "zh-tw": "極樂之忍:征服女忍 高清福利AI互動遊戲"
       }
     }
   },
   "lastUpdated": "2026-12-02",
-  "totalGames": 9376
+  "totalGames": 9377
 }

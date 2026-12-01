@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T17:20:42.167Z",
+  "updatedAt": "2026-12-01T18:55:51.361Z",
   "period": "30days",
   "games": [
     {
@@ -23,10 +23,6 @@
       "views": 7
     },
     {
-      "slug": "한게임-로얄홀덤",
-      "views": 7
-    },
-    {
       "slug": "age-of-origins",
       "views": 6
     },
@@ -47,19 +43,19 @@
       "views": 6
     },
     {
+      "slug": "한게임-로얄홀덤",
+      "views": 6
+    },
+    {
       "slug": "3d-driving-class",
       "views": 5
     },
     {
-      "slug": "barotrauma",
+      "slug": "arrow-pro-3d",
       "views": 5
     },
     {
       "slug": "go-go-pogo-cat",
-      "views": 5
-    },
-    {
-      "slug": "hero-siege",
       "views": 5
     },
     {
@@ -71,11 +67,15 @@
       "views": 5
     },
     {
-      "slug": "skate",
+      "slug": "snipers-duel",
       "views": 5
     },
     {
-      "slug": "snipers-duel",
+      "slug": "where-winds-meet",
+      "views": 5
+    },
+    {
+      "slug": "레이싱-마스터",
       "views": 5
     }
   ]

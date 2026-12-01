@@ -55254,14 +55254,31 @@
     },
     {
       "title": "트롤입니다만 : 방치형 키우기",
-      "status": "single",
+      "status": "matched",
       "appIds": {
-        "ios": 6759440596
+        "ios": 6759440596,
+        "android": "com.abocado.honeydew"
       },
       "developer": "Abocado Inc",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/3c/94/3b3c940b-0865-9df4-3cf5-289e3d035689/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "searchResults": [],
+      "searchResults": [
+        {
+          "title": "트롤입니다만 : 방치형 키우기",
+          "appId": 6759440596
+        }
+      ],
       "addedAt": "2026-12-01T14:43:22.649Z"
+    },
+    {
+      "title": "極樂之忍:征服女忍 高清福利AI互動遊戲",
+      "status": "single",
+      "appIds": {
+        "android": "ninja.mlrz.on"
+      },
+      "developer": "AntocTek",
+      "icon": "https://play-lh.googleusercontent.com/w4IppQL6HAL26wk8L1VRcm4y85ONwmp3zNNoWUI-K28V1Vg6qJT6VQpawHG2B8TGg5aws-gnJuUjHC1r0mE3Ug",
+      "searchResults": [],
+      "addedAt": "2026-12-01T18:51:05.217Z"
     }
   ],
   "approved": [
