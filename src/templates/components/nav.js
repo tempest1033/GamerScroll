@@ -20,8 +20,6 @@ const navIdOf = (currentPage) => NAV_ALIAS[currentPage] || currentPage;
 
 function generateNav(currentPage = 'home') {
   const activeId = navIdOf(currentPage);
-  // 현재 페이지 인덱스 계산
-  const currentIdx = navItems.findIndex(item => item.id === activeId);
 
   return `
   <nav class="nav">
@@ -29,40 +27,7 @@ function generateNav(currentPage = 'home') {
       ${navItems.map(item => `
       <a class="nav-item${item.id === activeId ? ' active' : ''}${item.badge ? ' gs-nav-badged' : ''}" href="${item.href}">${item.label}${navBadge(item)}</a>`).join('')}
     </div>
-  </nav>
-  <script>
-  (function(){
-    if(window.innerWidth>768)return;
-    var n=document.querySelector('.nav-inner');
-    if(!n)return;
-    // 스와이프로 온 경우 저장된 scrollLeft 즉시 복원
-    try{
-      var saved=sessionStorage.getItem('gs-nav-scroll');
-      if(saved!==null){
-        n.scrollLeft=parseInt(saved,10);
-        sessionStorage.removeItem('gs-nav-scroll');
-        n.classList.add('nav-ready');
-        return;
-      }
-    }catch(e){}
-    function init(r){
-      // 측정을 한 번에 모아서
-      var cw=n.clientWidth,sw=n.scrollWidth;
-      if(cw<=0){if(!r)requestAnimationFrame(function(){init(1);});return;}
-      if(sw<=cw+1){n.classList.add('nav-ready');return;}
-      var idx=${currentIdx};
-      var items=n.querySelectorAll('.nav-item');
-      var t=idx<0?items[0]:items[idx];
-      if(t){
-        var left=t.offsetLeft,tw=t.offsetWidth;
-        n.scrollLeft=Math.max(0,left+tw/2-cw/2);
-      }
-      n.classList.add('nav-ready');
-    }
-    if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);
-    else init();
-  })();
-  </script>`;
+  </nav>`;
 }
 
 module.exports = { generateNav, navItems, navIdOf, navBadge };

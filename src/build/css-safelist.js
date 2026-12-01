@@ -2,7 +2,7 @@
 module.exports = {
   standard: [
     'active', 'loaded', 'open', 'hidden', 'expanded', 'collapsed',
-    'fonts-loaded', 'nav-ready', 'thumb-fallback', 'search-hidden',
+    'fonts-loaded', 'thumb-fallback', 'search-hidden',
     'feed-top-spacer', 'ad-card', 'ad-card-scroll', 'adsbygoogle',
     'ads-disabled', 'deferred-css-pending', 'realtime', 'rk',
     // body class is built as `page-${currentPage}` for game pages (rendered on request) and analysis pages (built in gamerscroll-forecast), so the literals never appear in scanned sources
