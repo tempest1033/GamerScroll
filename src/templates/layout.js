@@ -1847,11 +1847,6 @@ const swipeScript = `
         const url = editionPrefix + (targetPage === 'home' ? '/' : '/' + targetPage + '/');
         setNavActiveIndex(targetIdx);
         animateNavToIndex(targetIdx, SLIDE_OUT_MS);
-        // 목표 scrollLeft 저장 (애니메이션 최종 위치)
-        try {
-          var targetScroll = getNavScrollPosForIndex(targetIdx);
-          if (targetScroll !== null) sessionStorage.setItem('gs-nav-scroll', targetScroll);
-        } catch(e) {}
         slideOutAndNavigate(url, swipeMode);
         return;
       }
@@ -1930,7 +1925,6 @@ const swipeScript = `
     navInner.scrollLeft = scrollPos;
   }
 
-  // 초기 위치는 nav.js 인라인 스크립트에서 처리 (CSS visibility + nav-ready 클래스)
   // pageshow에서 bfcache 복원 시에만 재설정
   window.addEventListener('pageshow', function(e) {
     if (e && e.persisted) {
@@ -2959,7 +2953,7 @@ function wrapWithLayout(content, options = {}) {
       });
     })();
   </script>
-  <script>(function(){if(document.body.classList.contains('search-hidden'))window.scrollTo(0,64);var n=window.innerWidth<=768?document.querySelector('.nav-inner'):null;if(n){n.style.transition='none';n.offsetHeight;n.style.visibility='visible';n.classList.add('nav-ready');}if(n)setTimeout(function(){n.style.transition='';},50);})();</script>
+  <script>if(document.body.classList.contains('search-hidden'))window.scrollTo(0,64);</script>
   <script>(function(){document.addEventListener('click',function(e){var a=e.target.closest('a[href]');if(!a||a.target==='_blank')return;try{if(document.body.classList.contains('search-hidden'))sessionStorage.setItem('gs-search-hidden','1');else sessionStorage.removeItem('gs-search-hidden');}catch(ex){}},true);})();</script>
 </body>
 </html>`;
