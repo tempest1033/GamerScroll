@@ -86,7 +86,7 @@ function renderRegional(regional) {
   return `<div class="home-card grid-full game-regional"><div class="home-card-header"><h2 class="home-card-title">${t('game.regional_title')}</h2></div><div class="home-card-body"><ul class="game-regional-list">${items}</ul></div></div>`;
 }
 
-// Compact "Embed this badge" card below main chart content on indexable pages whose game holds a current rank.
+// "Share" chip in the hero's tag row, opening the embed codes of the rank badge, on indexable pages whose game holds a current rank.
 function renderEmbedBadge({ slug, pageName, canonicalUrl, game, meta, edition }) {
   if (!slug) return '';
   const badge = renderGameBadge(game, meta, edition.code);
@@ -97,11 +97,11 @@ function renderEmbedBadge({ slug, pageName, canonicalUrl, game, meta, edition })
   const copiedText = esc(t('game.embed_copied'));
   const htmlLabel = esc(t('game.embed_html'));
   const mdLabel = esc(t('game.embed_markdown'));
-  return `<div class="home-card grid-full game-embed-badge">`
-    + `<div class="home-card-header"><h2 class="home-card-title">${esc(t('game.embed_title'))}</h2></div>`
-    + `<div class="home-card-body">`
+  return `<details class="game-embed-badge">`
+    + `<summary class="game-platform-badge">${esc(t('game.share'))}</summary>`
+    + `<div class="game-embed-panel">`
     + `<div class="game-embed-top">`
-    + `<p class="game-embed-desc">${esc(t('game.embed_desc'))}</p>`
+    + `<div><b class="game-embed-title">${esc(t('game.embed_title'))}</b><p class="game-embed-desc">${esc(t('game.embed_desc'))}</p></div>`
     + `<div class="game-embed-preview"><img class="game-embed-preview-img" src="${esc(snippets.previewUrl)}" alt="${esc(altText)}" width="${badge.width}" height="${badge.height}" loading="lazy" decoding="async"></div>`
     + `</div>`
     + `<div class="game-embed-rows">`
@@ -109,7 +109,7 @@ function renderEmbedBadge({ slug, pageName, canonicalUrl, game, meta, edition })
     + `<div class="game-embed-row"><span class="game-embed-label">${mdLabel}</span><input type="text" class="game-embed-code" readonly value="${esc(snippets.markdown)}" aria-label="${mdLabel}"><button type="button" class="game-embed-copy" data-embed-copy data-copy-label="${copyText}" data-copied-label="${copiedText}">${copyText}</button></div>`
     + `</div>`
     + `</div>`
-    + `</div>`;
+    + `</details>`;
 }
 
 /**
@@ -355,9 +355,7 @@ function generateGamePage(game, meta = { days: [], hourlyDate: '' }, preview = {
             <div class="game-hero-info">
               <h1 class="game-hero-title" data-name>${esc(pageName)}</h1>
               ${developer ? `<div class="game-hero-developer">${developerHtml}</div>` : ''}
-              ${platforms.length > 0 ? `<div class="game-hero-platforms">${platformBadges}</div>` : ''}
-              ${genreBadges ? `<div class="game-hero-platforms game-hero-genres" aria-label="${esc(t('genres.genre'))}">${genreBadges}</div>` : ''}
-              ${storeLinks ? `<div class="game-hero-platforms game-hero-stores">${storeLinks}</div>` : ''}
+              ${platformBadges || genreBadges || storeLinks || embedBadgeHtml ? `<div class="game-hero-platforms">${platformBadges}${genreBadges}${storeLinks}${embedBadgeHtml}</div>` : ''}
             </div>
             ${summary && summary.hero ? summary.hero : ''}
           </div>
@@ -417,7 +415,7 @@ function generateGamePage(game, meta = { days: [], hourlyDate: '' }, preview = {
           <div class="home-card-body"><div class="rk rk-game"><div class="rk-hero">${steamPills(game.steamRecord)}<div class="actions">${steamStoreLink(game.steamRecord)}</div></div>${renderSteamRecord(game.steamRecord)}</div></div>
         </div>
         ` : ''}
-        ${renderRelated(game.related, edition.code, developer)}${embedBadgeHtml}${revenueSection ? REVENUE_SLOT : ''}
+        ${renderRelated(game.related, edition.code, developer)}${revenueSection ? REVENUE_SLOT : ''}
 
       </div>
     </section>

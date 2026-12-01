@@ -202,7 +202,7 @@ test('embed section appears only on currently ranked indexable pages, uses editi
   assert.ok(enBody.includes('Embed this badge'), 'en heading');
   const chartIdx = enBody.indexOf('rk-game-trend');
   const embedIdx = enBody.indexOf('game-embed-badge');
-  assert.ok(chartIdx > 0 && embedIdx > chartIdx, 'embed section sits after main chart content');
+  assert.ok(embedIdx > 0 && embedIdx < chartIdx, 'embed codes open from the share chip in the hero, above the chart content');
 
   const previewTag = (enBody.match(/<img class="game-embed-preview-img"[^>]+>/) || [])[0];
   assert.ok(previewTag, 'preview img present');
@@ -236,8 +236,8 @@ test('embed section appears only on currently ranked indexable pages, uses editi
   // 2. Ranked Steam game on ko, zh-cn, zh-tw
   const koSteamBody = bodyOf(inEdition('ko', () => generateGamePage(CS2, META)));
   const koSteamBadge = rankBadge.renderGameBadge(CS2, META, 'ko');
-  assert.ok(koSteamBody.includes('이 배지 삽입하기'), 'ko heading');
-  assert.ok(koSteamBody.indexOf('game-embed-badge') > koSteamBody.indexOf('game-steam-chart'), 'below Steam charts');
+  assert.ok(koSteamBody.includes('순위 배지 붙여넣기'), 'ko heading');
+  assert.ok(koSteamBody.indexOf('game-embed-badge') < koSteamBody.indexOf('game-steam-chart'), 'in the hero, above the Steam charts');
   const koPreview = (koSteamBody.match(/<img class="game-embed-preview-img"[^>]+>/) || [])[0];
   assert.ok(koPreview.includes('="/ko/badge/counter-strike-2.svg"'));
   assert.ok(koPreview.includes(`width="${koSteamBadge.width}"`) && koPreview.includes('height="28"'));

@@ -190,6 +190,7 @@ module.exports = {
   "rev.sg_arcade": "Arcade",
   "rev.sg_educational": "Educational",
   "rev.sg_trivia": "Trivia",
+  "game.share": "Share",
   "game.embed_title": "Embed this badge",
   "game.embed_desc": "Live rank badge updated automatically with GamerScroll charts.",
   "game.embed_html": "HTML",

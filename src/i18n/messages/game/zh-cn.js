@@ -190,6 +190,7 @@ module.exports = {
   "rev.sg_arcade": "街机",
   "rev.sg_educational": "教育",
   "rev.sg_trivia": "问答",
+  "game.share": "分享",
   "game.embed_title": "嵌入此徽章",
   "game.embed_desc": "随 GamerScroll 榜单自动更新排名的实时徽章。",
   "game.embed_html": "HTML",

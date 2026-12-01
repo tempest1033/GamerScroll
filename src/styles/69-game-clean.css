@@ -56,7 +56,7 @@
 .page-game #game .game-empty { padding: 32px 16px; color: var(--text-muted); }
 .page-game #game .game-rank-grid { gap: 16px; }
 .page-game #game .game-platform-badge { background: var(--bg-secondary); border: 0; color: var(--text-secondary); }
-.page-game #game .game-hero-genres { flex-wrap: wrap; margin-top: 6px; }
+.page-game #game .game-hero-platforms { flex-wrap: wrap; }
 .page-game #game a.game-platform-badge { text-decoration: none; }
 .page-game #game a.game-platform-badge:hover { color: var(--text); background: var(--chip-bg); }
 .page-game #game .game-hero-developer a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
@@ -89,10 +89,13 @@
 .page-game #game .game-steam-summary .game-hero-stat { align-items: flex-start; text-align: left; background: var(--bg-secondary); border-radius: 18px; padding: 22px; gap: 8px; }
 .page-game #game .game-steam-summary .game-hero-stat-value { font-size: 30px; line-height: 1.2; }
 .page-game #game .game-steam-chart .trend-charts { padding: 20px 12px; margin-top: 16px; background: var(--bg-secondary); border-radius: 18px; }
-.page-game #game .game-embed-badge { padding-top: 20px; border-top: 1px solid var(--line); }
-.page-game #game .game-embed-badge .home-card-header { margin-bottom: 10px; }
-.page-game #game .game-embed-badge .home-card-title { font-size: 18px; }
+.page-game #game .game-hero-content { position: relative; }
+.page-game #game .game-embed-badge > summary { cursor: pointer; list-style: none; user-select: none; }
+.page-game #game .game-embed-badge > summary::-webkit-details-marker { display: none; }
+.page-game #game .game-embed-badge > summary:hover, .page-game #game .game-embed-badge[open] > summary { color: var(--text); background: var(--chip-bg); }
+.page-game #game .game-embed-panel { position: absolute; z-index: 20; top: calc(100% - 12px); left: 0; width: min(600px, 100%); padding: 16px; background: #fff; border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08); }
 .page-game #game .game-embed-top { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; margin-bottom: 12px; }
+.page-game #game .game-embed-title { display: block; margin-bottom: 4px; font-size: 14px; color: var(--text); }
 .page-game #game .game-embed-desc { margin: 0; font-size: 13px; color: var(--text-muted); }
 .page-game #game .game-embed-preview { display: inline-flex; align-items: center; }
 .page-game #game .game-embed-preview-img { display: block; max-width: 100%; height: auto; }

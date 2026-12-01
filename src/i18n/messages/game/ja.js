@@ -190,6 +190,7 @@ module.exports = {
   "rev.sg_arcade": "アーケード",
   "rev.sg_educational": "教育",
   "rev.sg_trivia": "クイズ",
+  "game.share": "共有",
   "game.embed_title": "このバッジを埋め込む",
   "game.embed_desc": "GamerScrollのチャート更新に合わせて順位が自動更新されるバッジです。",
   "game.embed_html": "HTML",
