@@ -81285,24 +81285,6 @@
         "zh-tw": "Color Puzzle Jam - Car Games"
       }
     },
-    "Merge Bubbles - Word Game": {
-      "appIds": {
-        "ios": "6766297786"
-      },
-      "aliases": [],
-      "developer": "ELEPHIT LIMITED",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/11/90/59/119059eb-247c-3da5-08cc-e2eaadc7a6db/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "slug": "merge-bubbles-word-game",
-      "platforms": [
-        "ios"
-      ],
-      "names": {
-        "ko": "Merge Bubbles - Word Game",
-        "en": "Merge Bubbles - Word Game",
-        "ja": "Merge Bubbles - Word Game",
-        "zh-tw": "Merge Bubbles - Word Game"
-      }
-    },
     "Arrow Rush Flow": {
       "appIds": {
         "ios": "6788969607"
@@ -147510,7 +147492,7 @@
     },
     "체스": {
       "appIds": {
-        "android": "com.bigcake.android.chess.offline"
+        "android": "st.ows.chess"
       },
       "aliases": [],
       "developer": "Big Cake",
@@ -167920,14 +167902,16 @@
     },
     "두뇌놀이터": {
       "appIds": {
-        "ios": 6776155903
+        "ios": 6776155903,
+        "android": "com.banglab.brainplayground"
       },
       "aliases": [],
       "developer": "Jihoon Bang",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/da/98/e2/da98e21d-cf2e-66c7-cb2b-a1f6f35e3a5e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "slug": "brain-playground",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ko": "두뇌놀이터",
@@ -168801,16 +168785,19 @@
     },
     "三國志 戦棋版": {
       "appIds": {
-        "ios_jp": 6757841977
+        "ios_jp": 6757841977,
+        "android": "com.qookkagames.sgzzqb.gp.jp"
       },
       "aliases": [],
       "developer": "Qookka Entertainment Limited",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/82/b6/49/82b649c9-0ace-436c-65c7-da7351327e77/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "slug": "三國志-戦棋版",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
+        "ko": "三國志 戦棋版",
         "ja": "三國志 戦棋版"
       }
     },
@@ -168885,14 +168872,16 @@
     },
     "오도짜세! 돌격 상륙장갑차": {
       "appIds": {
-        "ios": 6829262345
+        "ios": 6829262345,
+        "android": "com.sungkisoft.odojjase"
       },
       "aliases": [],
       "developer": "Sungki Bae",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/9d/3a/c29d3a6d-77f2-15ed-2a97-1a90aa2d269e/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
       "slug": "오도짜세-돌격-상륙장갑차",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ko": "오도짜세! 돌격 상륙장갑차",
@@ -169177,8 +169166,88 @@
       "names": {
         "ja": "プロ野球マネジメント〜敏腕スカウト編〜"
       }
+    },
+    "AI커닝을 잡아라!": {
+      "appIds": {
+        "android": "com.aicunning.game",
+        "ios": 6836773191
+      },
+      "aliases": [],
+      "developer": "MEGAMOON",
+      "icon": "https://play-lh.googleusercontent.com/RtXH4AdJtQUXxc99amAyLVCiapx0H61EGnPQR-rVKeH03oCLuZaCYqeihxlNa5AUvsIdOk4H4EY0tJ8QPATTkg",
+      "slug": "catch-the-ai-cheaters",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "names": {
+        "ko": "AI커닝을 잡아라!",
+        "en": "Catch the AI Cheaters!",
+        "ja": "AIカンニングを捕まえろ！",
+        "zh-tw": "揪出AI作弊！"
+      },
+      "legacySlugs": [
+        "ai커닝을-잡아라"
+      ]
+    },
+    "머지 버블 (Merge Bubbles) : 워드 게임": {
+      "appIds": {
+        "android": "com.games.mergebubbles",
+        "ios": 6766297786
+      },
+      "aliases": [
+        "Merge Bubbles - Word Game"
+      ],
+      "developer": "Cheer Games",
+      "icon": "https://play-lh.googleusercontent.com/woljjb93G27V0Q6m2axoeTauOg8PimFJgXIiheNgoIxVXczW0AEDweJebvW76Dq2VdiyioG9jrjSfge4I3LaXQ",
+      "slug": "merge-bubbles",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "names": {
+        "ko": "머지 버블 (Merge Bubbles) : 워드 게임",
+        "en": "Merge Bubbles - Word Game",
+        "ja": "マージバブル (Merge Bubbles)：ワードゲーム",
+        "zh-tw": "Merge Bubbles - Word Game"
+      },
+      "legacySlugs": [
+        "merge-bubbles-word-game"
+      ]
+    },
+    "变形金刚：新纪元": {
+      "appIds": {
+        "ios_cn": 6769632040
+      },
+      "aliases": [],
+      "developer": "HOOLAI GAME LIMITED",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3a/b8/72/3ab87294-24b4-d86c-0675-1491ae3a3265/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "变形金刚新纪元",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-cn": "变形金刚：新纪元"
+      }
+    },
+    "航道終焉：頂上戰爭": {
+      "appIds": {
+        "android": "com.hdzyan.dszz"
+      },
+      "aliases": [],
+      "developer": "Phanttom Studios",
+      "icon": "https://play-lh.googleusercontent.com/2XexNk-32Mb2YdJ7md9QNqQ6k7wJY6wwP5RVDzYG8vY5Q_OHydDV6EZgudexPzAXMYCJZMVIjA6KkP87OasJ4w",
+      "slug": "",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "航道終焉：頂上戰爭",
+        "en": "航道終焉：頂上戰爭",
+        "zh-tw": "航道終焉：頂上戰爭"
+      }
     }
   },
   "lastUpdated": "2026-12-01",
-  "totalGames": 9359
+  "totalGames": 9362
 }

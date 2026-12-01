@@ -41745,7 +41745,7 @@
       "title": "체스",
       "status": "single",
       "appIds": {
-        "android": "com.bigcake.android.chess.offline"
+        "android": "st.ows.chess"
       },
       "developer": "Big Cake",
       "icon": "https://play-lh.googleusercontent.com/YB95qU5ODhCk54Rh9tqMFQD-woPYlctgAeChTEN8smSWCqx7K3oOYTSIgC1QjYFhlDS6t4jmLgv_M0H8WUOmGw",
@@ -54295,13 +54295,27 @@
     },
     {
       "title": "두뇌놀이터",
-      "status": "single",
+      "status": "matched",
       "appIds": {
-        "ios": 6776155903
+        "ios": 6776155903,
+        "android": "com.banglab.brainplayground"
       },
       "developer": "Jihoon Bang",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/da/98/e2/da98e21d-cf2e-66c7-cb2b-a1f6f35e3a5e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "searchResults": [],
+      "searchResults": [
+        {
+          "title": "두뇌놀이터",
+          "appId": 6776155903
+        },
+        {
+          "title": "두뇌 놀이터 - 어르신 두뇌 놀이",
+          "appId": 6838300151
+        },
+        {
+          "title": "Realworld 리얼월드",
+          "appId": 1391415522
+        }
+      ],
       "addedAt": "2026-11-27T05:02:09.881Z"
     },
     {
@@ -54928,13 +54942,19 @@
     },
     {
       "title": "오도짜세! 돌격 상륙장갑차",
-      "status": "single",
+      "status": "matched",
       "appIds": {
-        "ios": 6829262345
+        "ios": 6829262345,
+        "android": "com.sungkisoft.odojjase"
       },
       "developer": "Sungki Bae",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/9d/3a/c29d3a6d-77f2-15ed-2a97-1a90aa2d269e/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
-      "searchResults": [],
+      "searchResults": [
+        {
+          "title": "오도짜세! 돌격 상륙장갑차",
+          "appId": 6829262345
+        }
+      ],
       "addedAt": "2026-11-30T13:01:53.376Z"
     },
     {
@@ -55049,6 +55069,59 @@
       "icon": "https://play-lh.googleusercontent.com/CilZORvEe7Z1eqUZGa6-_hZYx3iESp-goKkhEGphCqA_8SiX23to1-mv99DDevlfkd72GMx57bBDc4wpkxkY",
       "searchResults": [],
       "addedAt": "2026-11-30T23:01:51.076Z"
+    },
+    {
+      "title": "AI커닝을 잡아라!",
+      "status": "matched",
+      "appIds": {
+        "android": "com.aicunning.game",
+        "ios": 6836773191
+      },
+      "developer": "MEGAMOON",
+      "icon": "https://play-lh.googleusercontent.com/RtXH4AdJtQUXxc99amAyLVCiapx0H61EGnPQR-rVKeH03oCLuZaCYqeihxlNa5AUvsIdOk4H4EY0tJ8QPATTkg",
+      "searchResults": [
+        {
+          "title": "AI커닝을 잡아라!",
+          "appId": 6836773191
+        }
+      ],
+      "addedAt": "2026-12-01T01:47:31.840Z"
+    },
+    {
+      "title": "머지 버블 (Merge Bubbles) : 워드 게임",
+      "status": "matched",
+      "appIds": {
+        "android": "com.games.mergebubbles",
+        "ios": 6766297786
+      },
+      "developer": "Cheer Games",
+      "icon": "https://play-lh.googleusercontent.com/woljjb93G27V0Q6m2axoeTauOg8PimFJgXIiheNgoIxVXczW0AEDweJebvW76Dq2VdiyioG9jrjSfge4I3LaXQ",
+      "searchResults": [
+        {
+          "title": "머지 버블 (Merge Bubbles) : 워드 게임",
+          "appId": 6766297786
+        },
+        {
+          "title": "Bubble Sort: Word Puzzle",
+          "appId": 6783400013
+        },
+        {
+          "title": "Bubble Word Jam",
+          "appId": 6754839783
+        }
+      ],
+      "addedAt": "2026-12-01T01:47:34.044Z"
+    },
+    {
+      "title": "航道終焉：頂上戰爭",
+      "status": "single",
+      "appIds": {
+        "android": "com.hdzyan.dszz"
+      },
+      "developer": "Phanttom Studios",
+      "icon": "https://play-lh.googleusercontent.com/2XexNk-32Mb2YdJ7md9QNqQ6k7wJY6wwP5RVDzYG8vY5Q_OHydDV6EZgudexPzAXMYCJZMVIjA6KkP87OasJ4w",
+      "searchResults": [],
+      "addedAt": "2026-12-01T01:47:35.415Z"
     }
   ],
   "approved": [
