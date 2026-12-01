@@ -3,14 +3,13 @@
    2단은 넘치면 옆으로 밀고, 끝에 닿기 전까지 오른쪽을 흐리게 해 항목이 더 있음을 보여 준다. */
 
 /* 2단: 순위 종류 */
-/* 한 줄 가로 스크롤 메뉴 공통 (순위 종류 · 월 선택 · 장르 필터): 끝에 닿기 전까지 오른쪽을 흐리게 */
+/* 한 줄 가로 스크롤 메뉴: 끝에 닿기 전까지 오른쪽을 흐리게 */
 body .site-container .rk .rk-hscroll { position: relative; display: flex; flex-wrap: nowrap; min-width: 0; overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; scrollbar-width: none; }
 body .site-container .rk .rk-hscroll::-webkit-scrollbar { display: none; }
 body .site-container .rk .rk-hscroll > a { flex: none; }
 body .site-container .rk .rk-hscroll { --hs-l: #000; --hs-r: #000; -webkit-mask-image: linear-gradient(to right, var(--hs-l), #000 40px, #000 calc(100% - 40px), var(--hs-r)); mask-image: linear-gradient(to right, var(--hs-l), #000 40px, #000 calc(100% - 40px), var(--hs-r)); }
 body .site-container .rk .rk-hscroll:not(.rk-scroll-start) { --hs-l: transparent; }
 body .site-container .rk .rk-hscroll:not(.rk-scroll-end) { --hs-r: transparent; }
-body .site-container .rk .rk-toolbar > .rk-tabs.months { flex: 1 1 100%; }
 
 body .site-container .rk .rk-subnav.rk-kinds { gap: 8px; margin: 0; padding: 0 0 16px; border-bottom: 1px solid var(--border-subtle); }
 body .site-container .rk .rk-subnav.rk-kinds a { flex: none; display: inline-flex; align-items: center; height: 38px; padding: 0 16px; margin: 0; border: 0; border-radius: 999px; background: var(--bg-secondary); font-size: 14px; font-weight: 500; color: var(--text-secondary) !important; }
@@ -23,19 +22,30 @@ body .site-container .rk .rk-card:has(> .rk-listh:first-child) { margin-top: 20p
 /* 이 카드들은 바로 아래 표 머리글에 구분선이 있으므로 설명 줄의 선은 뺀다 (선 두 줄 방지) */
 body .site-container .rk .rk-card > .rk-listh:first-child { border-bottom: 0 !important; padding-bottom: 6px; }
 
-/* 3단: 국가 · 월 선택 · 장르 필터 — 2단보다 작고 옅은 같은 버튼 */
-body .site-container .rk .rk-country-tabs,
-body .site-container .rk .rk-tabs.months,
-body .site-container .rk .rk-genre-filter-row .rk-tabs { gap: 2px; margin: 0; padding: 0; }
-body .site-container .rk .rk-country-tabs a,
-body .site-container .rk .rk-tabs.months a,
-body .site-container .rk .rk-genre-filter-row .rk-tabs a { height: 30px; padding: 0 12px; border: 0; border-radius: 999px; background: transparent; font-size: 13px; font-weight: 500; }
-body .site-container .rk .rk-country-tabs a.active,
-body .site-container .rk .rk-tabs.months a.active,
-body .site-container .rk .rk-genre-filter-row .rk-tabs a.active { background: #f0f0f2; font-weight: 600; }
-body .site-container .rk .rk-genre-filters { gap: 8px; margin: 20px 0 16px; }
-body .site-container .rk .rk-genre-filter-row { gap: 12px; align-items: center; }
-body .site-container .rk .rk-genre-filter-row > span { flex: 0 0 64px; font-size: 12px; color: var(--text-muted); }
+/* 3단: 국가 — 2단보다 작고 옅은 같은 버튼 */
+body .site-container .rk .rk-country-tabs { gap: 2px; margin: 0; padding: 0; }
+body .site-container .rk .rk-country-tabs a { height: 30px; padding: 0 12px; border: 0; border-radius: 999px; background: transparent; font-size: 13px; font-weight: 500; }
+body .site-container .rk .rk-country-tabs a.active { background: #f0f0f2; font-weight: 600; }
+
+/* 3단(월간 · 장르별): 기간 · 장르 · 테마 버튼. 누르면 아래에 링크 메뉴가 열린다 */
+body .site-container .rk .rk-picks { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 16px 0; }
+body .site-container .rk .rk-pick { position: relative; flex: none; }
+body .site-container .rk .rk-pick > summary { list-style: none; display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 12px 0 15px; border: 1px solid var(--border); border-radius: 999px; background: #fff; font-size: 14px; font-weight: 600; color: var(--text); white-space: nowrap; cursor: pointer; user-select: none; }
+body .site-container .rk .rk-pick > summary::-webkit-details-marker { display: none; }
+body .site-container .rk .rk-pick > summary .k { font-weight: 500; color: var(--text-muted); }
+body .site-container .rk .rk-pick > summary svg { flex: none; width: 12px; height: 12px; transition: transform .15s; }
+body .site-container .rk .rk-pick[open] > summary { border-color: var(--text); }
+body .site-container .rk .rk-pick[open] > summary svg { transform: rotate(180deg); }
+body .site-container .rk .rk-pick > summary:focus-visible,
+body .site-container .rk .rk-pick-opts a:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+body .site-container .rk .rk-pick-menu { position: absolute; z-index: 20; top: calc(100% + 8px); left: 0; width: max-content; max-width: 360px; padding: 14px 16px 16px; border: 1px solid var(--border-subtle); border-radius: 16px; background: #fff; box-shadow: 0 14px 36px rgba(0, 0, 0, .14); }
+body .site-container .rk .rk-pick-genre .rk-pick-menu { max-width: 470px; }
+body .site-container .rk .rk-pick-h { margin: 2px 0 6px; font-size: 12px; font-weight: 600; color: var(--text-muted); }
+body .site-container .rk .rk-pick-opts + .rk-pick-h { margin-top: 12px; }
+body .site-container .rk .rk-pick-opts { display: flex; flex-wrap: wrap; gap: 4px; }
+body .site-container .rk .rk-pick-opts a { display: inline-flex; align-items: center; height: 34px; padding: 0 12px; border-radius: 999px; font-size: 13.5px; font-weight: 500; white-space: nowrap; }
+body .site-container .rk .rk-pick-opts a:hover { background: var(--bg-secondary); color: var(--text) !important; }
+body .site-container .rk .rk-pick-opts a.active { background: var(--text); color: #fff !important; font-weight: 600; }
 
 @media (max-width: 768px) {
   /* 표: 가로 스크롤 대신 보조 열을 숨긴다 (PC에서는 모두 표시) */
@@ -83,10 +93,10 @@ body .site-container .rk .rk-genre-filter-row > span { flex: 0 0 64px; font-size
 
   body .site-container .rk .rk-subnav.rk-kinds { gap: 6px; padding-bottom: 14px; }
   body .site-container .rk .rk-subnav.rk-kinds a { height: 34px; padding: 0 14px; font-size: 13px; }
-  body .site-container .rk .rk-country-tabs a,
-  body .site-container .rk .rk-tabs.months a,
-  body .site-container .rk .rk-genre-filter-row .rk-tabs a { height: 28px; padding: 0 10px; font-size: 12px; }
-  body .site-container .rk .rk-genre-filters { gap: 6px; margin: 16px 0 12px; }
-  body .site-container .rk .rk-genre-filter-row { gap: 8px; }
-  body .site-container .rk .rk-genre-filter-row > span { flex: 0 0 52px; font-size: 11px; }
+  body .site-container .rk .rk-country-tabs a { height: 28px; padding: 0 10px; font-size: 12px; }
+  /* 메뉴는 버튼 줄 전체 폭으로 연다 */
+  body .site-container .rk .rk-picks { position: relative; gap: 6px; margin: 14px 0 12px; }
+  body .site-container .rk .rk-pick { position: static; }
+  body .site-container .rk .rk-pick > summary { height: 38px; font-size: 13.5px; }
+  body .site-container .rk .rk-pick .rk-pick-menu { right: 0; width: auto; max-width: none; }
 }

@@ -55,7 +55,7 @@ console.log('PASS 장르·태그·중복 분류·미분류·현재 전체 순위
         try {
           await page.goto(`${base}/ko/rankings/genres/${category}/`, { waitUntil: 'networkidle' });
           assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
-          assert.equal(await page.locator('.rk-genre-filters a.active').count(), 1);
+          assert.equal(await page.locator('.rk-picks a.active').count(), 1);
           if (width === 390) {
             await page.locator('label[for="rk-st-ios"]').click();
             assert.ok(await page.locator('.rk-col.ios').isVisible());

@@ -5,6 +5,7 @@ const { renderGenreCurves } = require('../components/revenue-reference');
 const { loadRankStats } = require('../../rank/stats');
 const { loadGenres } = require('../../rank/genres');
 const { wrapWithLayout, AD_SLOTS, generateHomeAdPairSlot } = require('../layout');
+const { rankPicks, categoryPicks } = require('../helpers/rank-picks');
 const esc = value => String(value ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 const href = id => id === 'all' ? '/rankings/genres/' : `/rankings/genres/${id}/`;
 // Rows a market contributes to a genre page; a page without any is not built.
@@ -23,7 +24,7 @@ function renderGenre(id = 'all', country = 'kr') {
   const S = loadRankStats(), taxonomy = loadGenres();
   const selected = taxonomy.categories.find(c => c.id === id);
   if (id !== 'all' && !selected) throw new Error(`Unknown genre: ${id}`);
-  const { makeCtx, storeList, subnav, HSCROLL_SCRIPT } = require('./rank-hub');
+  const { makeCtx, storeList, subnav } = require('./rank-hub');
   const C = makeCtx(S), label = selected?.label || t('genres.all');
   // The genre as it reads before "games" in a title or sentence.
   const noun = id === 'all' ? label : t(`genre_noun.${id}`);
@@ -31,8 +32,7 @@ function renderGenre(id = 'all', country = 'kr') {
   const { ios, android, monthlyRows } = marketRows(S, taxonomy, id, country);
   if (!hasData({ ios, android, monthlyRows })) return null;
   const available = new Set(genreIdsWithData(country, S));
-  const tabs = kind => taxonomy.categories.filter(c => c.kind === kind && available.has(c.id) && editionHasPage(currentEdition().code, href(c.id))).map(c => `<a href="${href(c.id)}"${id === c.id ? ' class="active" aria-current="page"' : ''}>${c.label}</a>`).join('');
-  const classification = `<div class="rk-genre-filters"><div class="rk-genre-filter-row"><span>${t('genres.genre')}</span><nav class="rk-tabs rk-hscroll" aria-label="${t('genres.main_genres')}"><a href="${href('all')}"${id === 'all' ? ' class="active" aria-current="page"' : ''}>${t('genres.all')}</a>${tabs('genre')}</nav>${HSCROLL_SCRIPT}</div><div class="rk-genre-filter-row"><span>${t('genres.theme_style')}</span><nav class="rk-tabs rk-hscroll" aria-label="${t('genres.manually_classified_tags')}">${tabs('tag')}</nav>${HSCROLL_SCRIPT}</div></div>`;
+  const classification = rankPicks(categoryPicks({ allHref: href('all'), hrefOf: href, active: id, has: cid => available.has(cid) && editionHasPage(currentEdition().code, href(cid)) }));
   const column = (store, title, css, count) => `<div class="rk-col ${css}"><div class="rk-colh"><h2>${title}</h2><small>${t('genres.in_the_revenue_top_200', { count })}</small></div>${storeList(S, C, country, store, 'grossing', { filter, withinCategory: true, podium: true })}</div>`;
   const mean = values => { const valid = values.filter(Number.isFinite); return valid.length ? (valid.reduce((a, b) => a + b, 0) / valid.length).toFixed(1) : '-'; };
   // The month's full list: its genre page (its combined page for "All") where that page is built.

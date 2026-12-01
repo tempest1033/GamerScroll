@@ -12,6 +12,7 @@ const { t: tt, formatDay, formatMonthDay, formatYearMonth } = require('../../i18
 const { wrapWithLayout, AD_SLOTS, generateHomeAdPairSlot } = require('../layout');
 const { renderInPageAdSlot } = require('../components/ads');
 const { interactiveRankChart, deferredRankChartsScript } = require('../components/interactive-rank-chart');
+const { rankPicks, periodPick, categoryPicks } = require('../helpers/rank-picks');
 const { CARD_WIDTH, CARD_SIZES, cardHeight, renderRankCardSvg } = require('../helpers/rank-card');
 const { resizeIcon } = require('../../utils/resize-icon');
 const { loadRankStats, COUNTRIES, STORES, util } = require('../../rank/stats');
@@ -521,8 +522,7 @@ function renderMonthly(month, country = 'kr') {
   const lead = `${tt('rank.monthly_combined_ranking_for_in', { y, m, p2: COUNTRIES[country], p3: nameA(top), p4: cur.list[1] ? nameA(cur.list[1]) : '-', p5: cur.list[2] ? nameA(cur.list[2]) : '-', n: cur.n, length: cur.list.filter((a) => a.rank <= 100 && !prevRank.has(a.key)).length })}`;
   const body = `<div class="rk-head"><h1>${tt('rank.game_revenue_rankings_2', { month: formatYearMonth(month) })}</h1></div>
 ${subnav(S, 'monthly')}
-<div class="rk-toolbar"><div class="rk-tabs months rk-hscroll">${monthLinks.map((mo) => `<a class="${mo === month ? 'active' : ''}" href="/rankings/monthly/${mo}/">${formatYearMonth(mo)}</a>`).join('')}</div>${HSCROLL_SCRIPT}</div>
-${monthGenreFilters(month, null)}
+${monthPicks(monthLinks, month, (mo) => `/rankings/monthly/${mo}/`, 'all')}
 <div class="rk-colh rk-listh"><h2>${tt('rank.monthly_combined_top_100')}</h2><small>${tt('rank.daily_average_of_two_stores')}</small></div>
 ${monthList}
 <div class="rk-note">${tt('rank.days_outside_the_chart_beyond')}</div>
@@ -559,16 +559,10 @@ function monthlyGenreKeys(S, country) {
     return categories.filter((c) => list.filter((a) => matches(a.game, c.id)).length >= MONTH_GENRE_MIN).map((c) => `${mo}/${c.id}`);
   });
 }
-// Genre rows under a month's tabs: "All" is the month's combined page, the others its genre pages that are built.
-function monthGenreFilters(month, active) {
-  const i18n = require('../../i18n');
-  const { categories } = require('../../rank/genres').loadGenres();
-  const pageOf = (id) => `/rankings/monthly/${month}/${id}/`;
-  const tabs = (kind) => categories.filter((c) => c.kind === kind && i18n.editionHasPage(i18n.currentEdition().code, pageOf(c.id))).map((c) => `<a href="${pageOf(c.id)}"${c.id === active ? ' class="active" aria-current="page"' : ''}>${c.label}</a>`).join('');
-  const genres = tabs('genre'), themes = tabs('tag');
-  if (!genres && !themes) return '';
-  const row = (label, aria, links) => `<div class="rk-genre-filter-row"><span>${label}</span><nav class="rk-tabs rk-hscroll" aria-label="${aria}">${links}</nav>${HSCROLL_SCRIPT}</div>`;
-  return `<div class="rk-genre-filters">${row(tt('genres.genre'), tt('genres.main_genres'), `<a href="/rankings/monthly/${month}/"${active ? '' : ' class="active" aria-current="page"'}>${tt('genres.all')}</a>${genres}`)}${themes ? row(tt('genres.theme_style'), tt('genres.manually_classified_tags'), themes) : ''}</div>`;
+// Period, genre and theme buttons of a month's pages: months are the ones whose page hrefOf(month) is built, the genre
+// menus the month's combined page ("All") and its genre pages. active: the page's genre id, 'all' on the combined page.
+function monthPicks(months, month, hrefOf, active) {
+  return rankPicks([periodPick(months, month, hrefOf), ...categoryPicks({ allHref: `/rankings/monthly/${month}/`, hrefOf: (id) => `/rankings/monthly/${month}/${id}/`, active })]);
 }
 // Opening sentences from the data: the month's #1 and its place the month before, the biggest climb into the genre's top 10,
 // and how many of the genre's games charted. name(a) renders a game's name (escaped; marked up on the page).
@@ -652,8 +646,7 @@ function renderMonthlyGenre(month, id, country = 'kr') {
   const chart = monthGenreChart(S, month, country, list.slice(0, 5));
   const body = `<div class="rk-head"><h1>${title}</h1></div>
 ${subnav(S, 'monthly')}
-<div class="rk-toolbar"><div class="rk-tabs months rk-hscroll">${months.map((mo) => `<a class="${mo === month ? 'active' : ''}" href="/rankings/monthly/${mo}/${id}/">${formatYearMonth(mo)}</a>`).join('')}</div>${HSCROLL_SCRIPT}</div>
-${monthGenreFilters(month, id)}
+${monthPicks(months, month, (mo) => `/rankings/monthly/${mo}/${id}/`, id)}
 <p class="rk-lead">${monthGenreLead(S, month, id, ranking, (a) => `<span data-name>${esc(S.nameOf(a.store, a.row))}</span>`)}</p>
 <div class="rk-colh rk-listh rk-mg-listh"><h2>${tt('rank.mg_list_title', { label })}</h2><small>${tt('rank.daily_average_of_two_stores')} · ${tt('rank.days_counted', { n: S.daysIn(month).length })}</small>${share.button}</div>
 <ol class="rk-list wide rk-pods">${list.slice(0, 100).map((a, i) => monthItem(S, C, country, a, i + 1, prevRank.get(a.key), a.rank)).join('')}</ol>
@@ -1011,4 +1004,4 @@ function renderGameRankSummary(gameInfo, slug) {
   return require('../helpers/game-rank-summary').renderGameRankSummary(rank, summaryMeta(S), gameInfo.key || gameInfo.name || slug, homeCountry());
 }
 
-module.exports = { renderHistory, metricsHref, renderTrending, renderRankingsHub, renderStoreChart, storeChartSpecs, storeChartHref, STORE_SLUGS, CHART_SLUGS, renderGenre: (id, country = 'kr') => require('./genres').renderGenre(id, country), marketPages, marketAvailability, renderMonthly, renderMonthlyGenre, monthlyGenreCard, monthlyCardPath, renderGlobal, renderRecords, renderPublishers, renderPublisher, renderAbout, renderGameRankSummary, publisherIndex, publisherPages, countryHref, homeCountry, orderedCountries, makeCtx, storeList, subnav, HSCROLL_SCRIPT, chg, sparkline, trendColor };
+module.exports = { renderHistory, metricsHref, renderTrending, renderRankingsHub, renderStoreChart, storeChartSpecs, storeChartHref, STORE_SLUGS, CHART_SLUGS, renderGenre: (id, country = 'kr') => require('./genres').renderGenre(id, country), marketPages, marketAvailability, renderMonthly, renderMonthlyGenre, monthlyGenreCard, monthlyCardPath, renderGlobal, renderRecords, renderPublishers, renderPublisher, renderAbout, renderGameRankSummary, publisherIndex, publisherPages, countryHref, homeCountry, orderedCountries, makeCtx, storeList, subnav, chg, sparkline, trendColor };

@@ -20,7 +20,7 @@ module.exports = {
   "game.market_top10": "Days in TOP 10",
   "game.market_avg30": "30-day average",
   "game.market_off": "Not ranked",
-  "game.market_note": "Averages count only the days on the chart; ▲▼ compares them with the 30 days before.",
+  "game.market_note": "Averages include only days on the chart; ▲▼ shows the change from the prior 30-day average.",
   "game.no_analysis_records": "There are not enough ranking records to analyze.",
   "game.no_data": "No data available",
   "game.no_data_short": "No data",
