@@ -1,6 +1,6 @@
 /**
  * HTML <head> 컴포넌트
- * SEO 메타, 스타일, Firebase Analytics 등
+ * SEO 메타, 스타일, Google Analytics 등
  */
 
 // 광고 활성화 여부 (ADS_ENABLED=false면 비활성화)
@@ -387,70 +387,26 @@ function generateHead(options = {}) {
 	  <!-- AdSense preload: after the stylesheets and the hero image preload, so the ad script never takes their bandwidth -->
 	  <link rel="preload" as="script" crossorigin="anonymous" href="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js">` : ''}
 	  ${lazyImageLoaderScript}
-	  <!-- Firebase Analytics (프로덕션만) -->
+	  <!-- Google Analytics (프로덕션만) -->
 	  <script>
-	    // 페이지뷰 큐 (Firebase 로드 전 이벤트 저장) - 일반 스크립트로 즉시 실행
 	    (function() {
-	      var host = window.location.hostname;
-	      if (host !== 'gamerscroll.com') return;
-	      window.__gcPageViewQueue = [];
-	      window.__gcLogPageView = function(path) {
-	        window.__gcPageViewQueue.push(path);
-	      };
-	    })();
-	  </script>
-	  <script type="module">
-	    (function() {
-	      var host = window.location.hostname;
-	      if (host !== 'gamerscroll.com') return;
-
-	      // 페이지 로드 완료 후 Firebase 초기화 (LCP 영향 제거)
-	      function initFirebase() {
-	        (async function() {
-	          try {
-	            const [{ initializeApp }, { getAnalytics, logEvent }] = await Promise.all([
-	              import('https://www.gstatic.com/firebasejs/11.0.2/firebase-app.js'),
-	              import('https://www.gstatic.com/firebasejs/11.0.2/firebase-analytics.js')
-	            ]);
-	          const firebaseConfig = {
-	            apiKey: "AIzaSyBn7HyeG6RhNZcWYOTg6_GfRHxuMZOgSTI",
-	            authDomain: "gamerscroll-958b4.firebaseapp.com",
-	            projectId: "gamerscroll-958b4",
-	            storageBucket: "gamerscroll-958b4.firebasestorage.app",
-	            messagingSenderId: "529297035305",
-	            appId: "1:529297035305:web:a0df9b47d2189ed5d50c38",
-	            measurementId: "G-W6SPVQ67NJ"
-	          };
-	          const app = initializeApp(firebaseConfig);
-	          const analytics = getAnalytics(app);
-
-	          // 큐에 쌓인 페이지뷰 처리
-	          if (window.__gcPageViewQueue) {
-	            window.__gcPageViewQueue.forEach(function(path) {
-	              logEvent(analytics, 'page_view', {
-	                page_path: path,
-	                page_location: window.location.origin + path
-	              });
-	            });
-	          }
-
-	          // 실제 로깅 함수로 교체 (SPA 페이지 전환용, 현재 미사용)
-	          window.__gcLogPageView = function(path) {
-	            logEvent(analytics, 'page_view', {
-	              page_path: path,
-	              page_location: window.location.origin + path
-	            });
-	          };
-
-	          // Firebase 자동 page_view 추적 사용 (getAnalytics 호출 시 자동 전송)
-	          } catch (e) {}
-	        })();
+	      if (window.location.hostname !== 'gamerscroll.com') return;
+	      // gtag.js를 붙인다. config가 이 페이지의 page_view를 보낸다.
+	      function loadAnalytics() {
+	        window.dataLayer = window.dataLayer || [];
+	        window.gtag = function() { window.dataLayer.push(arguments); };
+	        window.gtag('js', new Date());
+	        window.gtag('config', 'G-W6SPVQ67NJ');
+	        var script = document.createElement('script');
+	        script.async = true;
+	        script.src = 'https://www.googletagmanager.com/gtag/js?id=G-W6SPVQ67NJ';
+	        document.head.appendChild(script);
 	      }
 	      // 페이지 로드 후 상단 광고 결과(filled/unfilled)가 나오면 실행 (최대 3초 대기):
-	      // 분석 스크립트(gtag 포함 약 190KB)가 광고 소재와 대역폭·CPU를 나눠 쓰지 않게 한다.
+	      // 분석 스크립트(gtag.js 약 150KB)가 광고 소재와 대역폭·CPU를 나눠 쓰지 않게 한다.
 	      function afterTopAd() {
 	        var ad = document.querySelector('ins.adsbygoogle[data-gs-ad-pushed="1"]');
-	        if (!ad || ad.getAttribute('data-ad-status')) return initFirebase();
+	        if (!ad || ad.getAttribute('data-ad-status')) return loadAnalytics();
 	        var started = false;
 	        var observer = new MutationObserver(function() {
 	          if (ad.getAttribute('data-ad-status')) start();
@@ -459,7 +415,7 @@ function generateHead(options = {}) {
 	          if (started) return;
 	          started = true;
 	          observer.disconnect();
-	          initFirebase();
+	          loadAnalytics();
 	        }
 	        observer.observe(ad, { attributes: true, attributeFilter: ['data-ad-status'] });
 	        setTimeout(start, 3000);

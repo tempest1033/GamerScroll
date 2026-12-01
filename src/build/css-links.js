@@ -4,7 +4,7 @@ const postcss = require('postcss');
 const selectorParser = require('postcss-selector-parser');
 const cheerio = require('cheerio');
 const { standard: runtimeStates } = require('./css-safelist');
-const escapeAttr = value => value.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+const { renderCssMarkup } = require('./css-links-markup');
 
 // 초기 HTML의 모든 요소를 보존한다. 화면 높이를 추측해서 아래 요소를 잘라내지 않는다.
 // 상태 클래스·복잡한 속성·알 수 없는 pseudo는 보수적으로 남긴다.
@@ -95,65 +95,35 @@ function pageCss(source, tokens) {
   return css;
 }
 
-// 전체 CSS 파일은 첫 화면을 인라인 CSS로 그린 뒤, 광고 스크립트와 대역폭을 나눠 쓰지 않도록
-// 페이지 load 또는 첫 조작(터치·키 입력·포커스) 중 먼저 오는 때에 받는다.
-// 각 인라인 CSS 바로 뒤에 넣어 지금과 같은 캐스케이드 순서를 지킨다.
-// deferred-css-pending(전환 효과 잠금)은 CSS가 다 오거나 3.2초가 지나면 푼다.
-// 인라인 CSS와 한 묶음으로 출력해, 다시 생성되지 않은 docs 페이지도 CSS 링크 재작성 때 로더를 함께 받는다.
-const deferredCssLoaderScript = `<script data-css-loader>
-    (function() {
-      var root = document.documentElement;
-      var started = false;
-      function unlock() { root.classList.remove('deferred-css-pending'); }
-      setTimeout(unlock, 3200);
-      function start() {
-        if (started) return;
-        started = true;
-        var styles = document.querySelectorAll('style[data-layout-css]');
-        var pending = styles.length;
-        if (!pending) return unlock();
-        [].forEach.call(styles, function(style) {
-          var link = document.createElement('link');
-          link.rel = 'stylesheet';
-          link.href = style.getAttribute('data-layout-css');
-          link.onload = link.onerror = function() { if (--pending === 0) unlock(); };
-          style.parentNode.insertBefore(link, style.nextSibling);
-        });
-      }
-      window.addEventListener('load', start);
-      ['pointerdown', 'keydown', 'focusin'].forEach(function(type) {
-        window.addEventListener(type, start, { capture: true, once: true, passive: true });
-      });
-    })();
-  </script>`;
+// 요청 시 렌더링하는 페이지(게임 상세)는 빌드 때 HTML이 없으므로, 렌더러 코드가 만들 수 있는 이름을 페이지 토큰으로 쓴다:
+// 코드에 그대로 나오는 이름과, 보간 앞뒤의 조각으로 시작하거나 끝나는 이름(`rk-gc-${cc}` → rk-gc-, `${slot}-card` → -card).
+function templateCss(source, code) {
+  const words = new Set(code.match(/[A-Za-z0-9_-]+/g));
+  const prefixes = [...words].filter(word => /[A-Za-z0-9]-$/.test(word));
+  const suffixes = [...words].filter(word => /^-[A-Za-z0-9]/.test(word));
+  const { universe } = compile(source);
+  const present = values => new Set([...values].filter(value => words.has(value)
+    || prefixes.some(prefix => value.startsWith(prefix)) || suffixes.some(suffix => value.endsWith(suffix))));
+  const tokens = { tag: present(universe.tag), class: present(universe.class), id: present(universe.id) };
+  runtimeStates.forEach(name => tokens.class.add(name));
+  return pageCss(source, tokens);
+}
 
 function renderCssLinks(cssFiles, assetDir = null, html = '') {
-  const files = [...new Set(cssFiles.map(file => String(file || '').trim()).filter(Boolean))];
-  if (!files.length) files.push('/styles-core.css');
   const tokens = html ? pageTokens(html) : null;
-  let inlined = false;
-  const links = files.map((file) => {
-    const href = escapeAttr(file);
-    const link = `<link rel="stylesheet" href="${href}">`;
-    if (!tokens) return link;
+  return renderCssMarkup(cssFiles, (file) => {
     // 미생성 자산/외부 CSS는 레이아웃이 없는 상태로 그리지 않고 정상 stylesheet로 처리한다.
-    if (!/^\/styles(?:-[a-z]+)?(?:\.[a-f0-9]{8})?\.css$/.test(file)) return link;
+    if (!tokens || !/^\/styles(?:-[a-z]+)?(?:\.[a-f0-9]{8})?\.css$/.test(file)) return null;
     const directory = assetDir || path.resolve(__dirname, '../..', /\.[a-f0-9]{8}\.css$/.test(file) ? 'docs' : '.');
-    const filename = path.join(directory, file.slice(1));
     let source;
     try {
-      source = fs.readFileSync(filename, 'utf8');
+      source = fs.readFileSync(path.join(directory, file.slice(1)), 'utf8');
     } catch (error) {
-      if (error.code === 'ENOENT') return link;
+      if (error.code === 'ENOENT') return null;
       throw error;
     }
-    inlined = true;
-    return `<style data-layout-css="${href}">${pageCss(source, tokens)}</style>
-  <noscript>${link}</noscript>`;
+    return pageCss(source, tokens);
   });
-  if (inlined) links.push(deferredCssLoaderScript);
-  else if (files.length > 1) links.push(`<script data-css-loader>document.documentElement.classList.remove('deferred-css-pending');</script>`);
-  return links.join('\n  ');
 }
 
 function applyPageCss(html, cssFiles, assetDir = null) {
@@ -169,4 +139,4 @@ function applyPageCss(html, cssFiles, assetDir = null) {
   return (head.includes(marker) ? head.replace(marker, () => marker + '\n' + links) : head + links) + html.slice(end);
 }
 
-module.exports = { renderCssLinks, applyPageCss };
+module.exports = { renderCssLinks, applyPageCss, templateCss };
