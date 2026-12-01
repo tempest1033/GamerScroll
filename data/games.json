@@ -168947,27 +168947,6 @@
         "zh-cn": "超能下蛋鸭"
       }
     },
-    "탈출 게임 Rime": {
-      "appIds": {
-        "ios": 1397147638
-      },
-      "aliases": [],
-      "developer": "izumiArtisan",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/68/fb/a3/68fba312-766f-cd12-5179-88bd09642209/AppIcon-1x_U007emarketing-0-7-85-220-0.png/512x512bb.jpg",
-      "slug": "rime-room-escape-game",
-      "platforms": [
-        "ios"
-      ],
-      "names": {
-        "ko": "탈출 게임 Rime",
-        "en": "Rime - room escape game -",
-        "ja": "脱出ゲーム Rime",
-        "zh-tw": "密室逃脫 : Rime"
-      },
-      "legacySlugs": [
-        "탈출-게임-rime"
-      ]
-    },
     "Sakura Arms ~Radiant Duels~ Characters \"Another\" Form": {
       "appIds": {
         "steam": "3543160"
@@ -169000,16 +168979,20 @@
     },
     "僕のヒーローアカデミア ULTRA RUMBLE モバイル": {
       "appIds": {
-        "ios_jp": 6761741781
+        "ios_jp": 6761741781,
+        "android": "com.bandainamcoent.heroacaur_jp",
+        "ios": 6761741781
       },
       "aliases": [],
       "developer": "Bandai Namco Entertainment Inc.",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/35/f5/0c35f529-2220-0fb7-16ed-9fa4bfdf6cb3/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/512x512bb.jpg",
       "slug": "僕のヒーローアカデミア-ultra-rumble-モバイル",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
+        "ko": "僕のヒーローアカデミア ULTRA RUMBLE モバイル",
         "ja": "僕のヒーローアカデミア ULTRA RUMBLE モバイル"
       }
     },
@@ -169060,14 +169043,19 @@
     },
     "탈출 게임 garden": {
       "appIds": {
-        "ios": 6450245662
+        "ios": 6450245662,
+        "android": "com.izumiartisan.garden2"
       },
-      "aliases": [],
+      "aliases": [
+        "탈출게임 garden",
+        "密室逃脫 : garden"
+      ],
       "developer": "izumiArtisan",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/ef/0c/3bef0cf6-9fea-61f2-e61f-e374f53841a0/AppIcon-1x_U007emarketing-0-8-85-220-0.png/512x512bb.jpg",
       "slug": "garden-room-escape-game",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ko": "탈출 게임 garden",
@@ -169246,8 +169234,65 @@
         "en": "航道終焉：頂上戰爭",
         "zh-tw": "航道終焉：頂上戰爭"
       }
+    },
+    "EGINQUEST エギンクエスト": {
+      "appIds": {
+        "ios_jp": 6838561498
+      },
+      "aliases": [],
+      "developer": "SOVIE, K.K.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/dd/3b/4cdd3be4-b9fb-04b6-2b69-fc12ebba22a8/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+      "slug": "eginquest-エギンクエスト",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ja": "EGINQUEST エギンクエスト"
+      }
+    },
+    "日轮破晓": {
+      "appIds": {
+        "ios_cn": 6817613307
+      },
+      "aliases": [],
+      "developer": "Noble Tech Network Limited",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/09/28/9d092816-8bd2-e006-f20b-977dbe0d75a6/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "slug": "日轮破晓",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-cn": "日轮破晓"
+      }
+    },
+    "Rime – 탈출 게임": {
+      "appIds": {
+        "android": "com.izumiartisan.rime",
+        "ios": 1397147638
+      },
+      "aliases": [
+        "密室逃脫 : Rime",
+        "탈출 게임 Rime"
+      ],
+      "developer": "IzumiArtisan",
+      "icon": "https://play-lh.googleusercontent.com/0r-1_D51hSZC-TbANu7zI4f6Wl7h21IiJbUUxzYkAaJm4prF32dDia6xsAjPeX_P3M0O40PmvsYDNX5zKsYl",
+      "slug": "rime-room-escape-game",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "names": {
+        "ko": "Rime – 탈출 게임",
+        "en": "Rime - room escape game -",
+        "ja": "脱出ゲーム Rime",
+        "zh-tw": "Rime – 逃脫遊戲"
+      },
+      "legacySlugs": [
+        "탈출-게임-rime",
+        "rime-탈출-게임"
+      ]
     }
   },
   "lastUpdated": "2026-12-01",
-  "totalGames": 9362
+  "totalGames": 9364
 }
