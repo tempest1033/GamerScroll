@@ -13,7 +13,7 @@ const { wrapWithLayout, AD_SLOTS, generateHomeAdPairSlot } = require('../layout'
 const { renderInPageAdSlot } = require('../components/ads');
 const { interactiveRankChart, deferredRankChartsScript } = require('../components/interactive-rank-chart');
 const { rankPicks, periodPick, categoryPicks } = require('../helpers/rank-picks');
-const { CARD_WIDTH, CARD_SIZES, cardHeight, renderRankCardSvg } = require('../helpers/rank-card');
+const { CARD_WIDTH, CARD_SIZES, SHARE_WIDTH, SHARE_HEIGHT, SHARE_ROWS, cardHeight, renderRankCardSvg, renderRankShareSvg } = require('../helpers/rank-card');
 const { resizeIcon } = require('../../utils/resize-icon');
 const { loadRankStats, COUNTRIES, STORES, util } = require('../../rank/stats');
 const { publisherMark } = require('../components/publisher-mark');
@@ -180,7 +180,8 @@ const storeCols = (S, C, country, chart, opts, stores) => {
 
 // dataset: { country, description, dateModified? } of the data the page shows (Dataset JSON-LD named after the page,
 // src/templates/helpers/site-schema.js), or null. adAtEnd: the banner follows the content as an in-page slot instead of heading it.
-function shell(S, { body, title, brand = true, description, canonical, crumbs, keywords, dataset = null, noindex = false, adAtEnd = false }) {
+// shareImage: absolute URL of the page's share picture (renderRankShareSvg), its og:image.
+function shell(S, { body, title, brand = true, description, canonical, crumbs, keywords, dataset = null, noindex = false, adAtEnd = false, shareImage = '' }) {
   const content = `
     <section class="section active" id="rankings">
       ${adAtEnd ? '' : generateHomeAdPairSlot(AD_SLOTS.PCHome001, AD_SLOTS.Mobile001)}
@@ -190,6 +191,7 @@ function shell(S, { body, title, brand = true, description, canonical, crumbs, k
   return wrapWithLayout(content, {
     currentPage: 'rankings',
     title, brand, description, keywords, canonical, noindex,
+    ...(shareImage ? { ogImage: shareImage, ogImageWidth: SHARE_WIDTH, ogImageHeight: SHARE_HEIGHT } : {}),
     breadcrumbs: [{ name: tt('about.home'), url: `${siteBaseUrl}/` }, { name: tt('rank.mobile_rankings'), url: `${siteBaseUrl}/rankings/` }, ...(crumbs || [])].filter((c, i, a) => a.findIndex((d) => d.url === c.url) === i),
     jsonLd: dataset ? [datasetNode({ name: title, url: pageUrl(canonical), ...dataset }, S)] : null,
   });
@@ -485,14 +487,17 @@ function monthItem(S, C, country, a, rank, prev, overall = null) {
   return `<li${rank <= 3 ? ` class="rk-pod rk-pod${rank}"` : ''}><span class="rk-rk ${rank <= 3 ? 'top' : ''}">${rank}</span><img src="${esc(C.iconOf(a.row, g))}" alt="" width="56" height="56" loading="lazy" decoding="async"><div class="nm">${C.nameLink(a.store, a.row)}<span class="dv">${overall ? `<span class="rk-genre-overall">${tt('rank.overall_2', { rank: overall })}</span> · ` : ''}<span data-name>${esc(a.row.developer || (g && g.developer) || '')}</span>${a.ones ? `<span class="rk-streak">${tt('rank.1_for_days', { ones: a.ones })}</span>` : ''}</span></div><span class="num"><b>${fmt1(avg(a.android))}</b><i>${tt('genres.google_play_average')}</i></span><span class="num"><b>${fmt1(avg(a.ios))}</b><i>${tt('genres.app_store_average')}</i></span><div class="rt">${chg(rank, prev)}<span class="sub">${prev ? `${tt('rank.prev_month_3', { p: prev })}` : tt('rank.new')}</span></div>${sparkline(trend, { cap: 200, color: trendColor(trend) })}</li>`;
 }
 
+// cur: the month's stats (null without data), list: its combined list; prevRank: game key → its rank the month before.
+function monthRanking(S, month, country) {
+  const cur = S.monthStats(month, country), prev = S.monthStats(prevMonthOf(month), country);
+  return { cur, list: cur ? cur.list : [], prevRank: new Map((prev ? prev.list : []).map((a) => [a.key, a.rank])) };
+}
 function renderMonthly(month, country = 'kr') {
   const S = loadRankStats();
   const C = makeCtx(S);
-  const cur = S.monthStats(month, country);
+  const { cur, prevRank } = monthRanking(S, month, country);
   if (!cur || !cur.list.length) return null;
   const [y, m] = month.split('-').map(Number);
-  const prev = S.monthStats(prevMonthOf(month), country);
-  const prevRank = new Map((prev ? prev.list : []).map((a) => [a.key, a.rank]));
   const nameA = (a) => esc(S.nameOf(a.store, a.row));
   const nameSpan = (a) => `<span data-name>${nameA(a)}</span>`;
   const withPrev = cur.list.filter((a) => prevRank.has(a.key));
@@ -533,6 +538,7 @@ ${monthList}
     title: tt('rank.mobile_game_revenue_rankings_top', { month: formatYearMonth(month) }),
     description: lead,
     keywords: `${tt('rank.mobile_game_revenue_rankings_game', { y, m, m2: m })}`,
+    shareImage: shareImageUrl(month, 'all'),
     canonical,
     crumbs: [{ name: `${tt('rank.year_month', { y, m })}`, url: canonical }],
     // A completed month's data ends on its last day (the sitemap's lastmod too, src/build/editions.js).
@@ -609,6 +615,9 @@ function monthGenreChart(S, month, country, games) {
 }
 // A card image's path below the edition prefix; the build writes the cards there next to the game badges (src/build/editions.js).
 const monthlyCardPath = (month, id, n) => `/badge/monthly/${month}/${id}-top${n}.svg`;
+// A month's page picture (og:image) beside the cards, id 'all' for the combined page; the build writes it as PNG.
+const monthlySharePath = (month, id) => `/badge/monthly/${month}/${id}-share.png`;
+const shareImageUrl = (month, id) => { const i18n = require('../../i18n'); return `${i18n.SITE_ORIGIN}${i18n.currentEdition().prefix}${monthlySharePath(month, id)}`; };
 // The share dialog's behaviour: size switch, copy of the HTML, and a PNG download drawn from the SVG card (twice its size).
 const MCARD_SCRIPT = `(function(){var d=document.currentScript.previousElementSibling,c=JSON.parse(d.querySelector('script[type="application/json"]').textContent),img=d.querySelector('.rk-mcard-preview img'),code=d.querySelector('.rk-mcard-code'),copy=d.querySelector('[data-mcard-copy]'),label=copy.textContent;function cur(){return c[d.querySelector('input[name="rk-mcard-n"]:checked').value];}document.querySelectorAll('[data-mcard-open]').forEach(function(b){b.addEventListener('click',function(){d.showModal();});});d.querySelector('[data-mcard-close]').addEventListener('click',function(){d.close();});d.addEventListener('click',function(e){if(e.target===d)d.close();});d.querySelectorAll('input[name="rk-mcard-n"]').forEach(function(r){r.addEventListener('change',function(){var x=cur();img.src=x.src;img.height=x.h;img.alt=x.alt;code.value=x.html;});});code.addEventListener('focus',function(){code.select();});copy.addEventListener('click',function(){var done=function(){copy.textContent=copy.dataset.copied;setTimeout(function(){copy.textContent=label;},1800);};var fallback=function(){code.select();document.execCommand('copy');done();};if(navigator.clipboard)navigator.clipboard.writeText(code.value).then(done,fallback);else fallback();});d.querySelector('[data-mcard-save]').addEventListener('click',function(){var x=cur();fetch(x.src).then(function(r){return r.text();}).then(function(svg){var u=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml'})),im=new Image();im.onload=function(){var cv=document.createElement('canvas');cv.width=im.width*2;cv.height=im.height*2;var g=cv.getContext('2d');g.scale(2,2);g.drawImage(im,0,0);URL.revokeObjectURL(u);cv.toBlob(function(b){var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=x.file;a.click();},'image/png');};im.src=u;});});})();`;
 // The "embed" button and dialog: the TOP 5 / TOP 10 card images with the HTML that links them back to the page.
@@ -657,6 +666,7 @@ ${share.dialog}`;
     body,
     title: tt('rank.mg_title', { month: formatYearMonth(month), label }),
     description: monthGenreLead(S, month, id, ranking, (a) => esc(S.nameOf(a.store, a.row))),
+    shareImage: shareImageUrl(month, id),
     canonical,
     crumbs: [{ name: tt('rank.year_month', { y, m }), url: `${siteBaseUrl}/rankings/monthly/${month}/` }, { name: category.label, url: canonical }],
     // A completed month's data ends on its last day (the sitemap's lastmod too, src/build/editions.js).
@@ -664,19 +674,22 @@ ${share.dialog}`;
     adAtEnd: true,
   });
 }
-// The share card of a monthly genre page: its top n with each game's move in the genre's list from the month before.
-function monthlyGenreCard(month, id, country, n) {
+// A month's card content: the top n of its combined list (id 'all') or of a genre's, each game with its move in that list
+// from the month before.
+function monthlyCardData(month, id, country, n) {
   const S = loadRankStats();
-  const { list, prevRank } = monthGenreRanking(S, month, id, country);
-  return renderRankCardSvg({
-    title: tt('rank.mg_h1', { month: formatYearMonth(month), label: tt(`genre_noun.${id}`) }),
+  const { list, prevRank } = id === 'all' ? monthRanking(S, month, country) : monthGenreRanking(S, month, id, country);
+  return {
+    title: id === 'all' ? tt('rank.game_revenue_rankings_2', { month: formatYearMonth(month) }) : tt('rank.mg_h1', { month: formatYearMonth(month), label: tt(`genre_noun.${id}`) }),
     subtitle: `${COUNTRIES[country]} · ${tt('rank.daily_average_of_two_stores')}`,
     rows: list.slice(0, n).map((a, i) => {
       const rank = i + 1, p = prevRank.get(a.key);
       return { rank, name: S.nameOf(a.store, a.row), change: p == null ? { dir: 'new', text: tt('rank.new') } : p > rank ? { dir: 'up', text: `▲${p - rank}` } : p < rank ? { dir: 'down', text: `▼${rank - p}` } : { dir: 'same', text: '=' } };
     }),
-  });
+  };
 }
+const monthlyGenreCard = (month, id, country, n) => renderRankCardSvg(monthlyCardData(month, id, country, n));
+const monthlyShareCard = (month, id, country) => renderRankShareSvg(monthlyCardData(month, id, country, SHARE_ROWS), require('../../i18n').currentEdition().code);
 
 // ---------- 3. 글로벌 종합 ----------
 function renderGlobal() {
@@ -1004,4 +1017,4 @@ function renderGameRankSummary(gameInfo, slug) {
   return require('../helpers/game-rank-summary').renderGameRankSummary(rank, summaryMeta(S), gameInfo.key || gameInfo.name || slug, homeCountry());
 }
 
-module.exports = { renderHistory, metricsHref, renderTrending, renderRankingsHub, renderStoreChart, storeChartSpecs, storeChartHref, STORE_SLUGS, CHART_SLUGS, renderGenre: (id, country = 'kr') => require('./genres').renderGenre(id, country), marketPages, marketAvailability, renderMonthly, renderMonthlyGenre, monthlyGenreCard, monthlyCardPath, renderGlobal, renderRecords, renderPublishers, renderPublisher, renderAbout, renderGameRankSummary, publisherIndex, publisherPages, countryHref, homeCountry, orderedCountries, makeCtx, storeList, subnav, chg, sparkline, trendColor };
+module.exports = { renderHistory, metricsHref, renderTrending, renderRankingsHub, renderStoreChart, storeChartSpecs, storeChartHref, STORE_SLUGS, CHART_SLUGS, renderGenre: (id, country = 'kr') => require('./genres').renderGenre(id, country), marketPages, marketAvailability, renderMonthly, renderMonthlyGenre, monthlyGenreCard, monthlyCardPath, monthlyShareCard, monthlySharePath, renderGlobal, renderRecords, renderPublishers, renderPublisher, renderAbout, renderGameRankSummary, publisherIndex, publisherPages, countryHref, homeCountry, orderedCountries, makeCtx, storeList, subnav, chg, sparkline, trendColor };

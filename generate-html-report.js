@@ -25,6 +25,7 @@ const FEED_ASSETS_DIR = './assets/feed';
 const { ensureDir, collectHtmlFilesUnderDir } = require('./src/build/utils');
 const i18n = require('./src/i18n');
 const { buildEditions, writeSitemaps } = require('./src/build/editions');
+const { writeShareImages } = require('./src/build/share-images');
 const { CSS_ASSET_FILES, computeCssAssetVersion, ensureDocsCssAssetCopies } = require('./src/build/css-version');
 const { buildServiceWorker } = require('./src/build/service-worker');
 let currentCssAssetVersion = '';
@@ -995,6 +996,7 @@ async function main() {
     rankingsCacheVersion,
     steamCacheVersion
   });
+  await writeShareImages(editionResults.flatMap((r) => r.shares));
   const runtimeAssetVersion = crypto.createHash('md5').update(editionResults.map((r) => r.assets.version).join('|')).digest('hex').slice(0, 8);
   const englishAssets = editionResults.find((r) => r.code === 'en').assets;
 

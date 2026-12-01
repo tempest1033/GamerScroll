@@ -110,3 +110,21 @@ test('a month\'s genre page is served where it is built and sent to its month wh
   });
 });
 
+test('a month\'s page shares its own picture: a PNG in its edition, declared at the size the picture is drawn', () => {
+  withPlans((S, plans) => {
+    const meta = (html, prop) => html.match(new RegExp(`<meta property="${prop}" content="([^"]+)"`))[1];
+    for (const code of ['ko', 'en']) {
+      const { country, prefix } = i18n.EDITIONS.find((e) => e.code === code);
+      const [mo, id] = [...plans[code].monthlyGenres][0].split('/');
+      i18n.setEdition(code);
+      for (const [html, picture] of [[hub.renderMonthly(mo, country), hub.monthlyShareCard(mo, 'all', country)], [hub.renderMonthlyGenre(mo, id, country), hub.monthlyShareCard(mo, id, country)]]) {
+        const image = new URL(meta(html, 'og:image'));
+        assert.equal(image.origin, new URL(meta(html, 'og:url')).origin);
+        assert.ok(image.pathname.startsWith(`${prefix}/badge/`) && image.pathname.endsWith('.png'), `${code}: ${image.pathname}`);
+        const [, width, height] = picture.match(/^<svg [^>]*width="(\d+)" height="(\d+)"/);
+        assert.deepEqual([meta(html, 'og:image:width'), meta(html, 'og:image:height')], [width, height], `${code}: declared size`);
+      }
+    }
+  });
+});
+

@@ -179,6 +179,8 @@ function buildEditions(ctx) {
     const home = edition.country;
     let pages = 0;
     const sitemap = [];
+    // Monthly pages' share pictures ({ file, svg }), drawn to PNG by the caller (src/build/share-images.js).
+    const shares = [];
 
     const write = (rel, html, priority, lastmod = null) => {
       const file = path.join(outDir, rel);
@@ -291,13 +293,15 @@ function buildEditions(ctx) {
       for (const year of plan.recordYears) sub(`records/${year}`, hub.renderRecords(home, year), undefined, lastDate(S.days.filter((d) => d.date.startsWith(`${year}-`))));
       removeOrphanDirs(path.join(outDir, 'rankings', 'records'), plan.recordYears, (name) => /^\d{4}$/.test(name), `${edition.code}/rankings/records`);
       for (const mo of plan.monthly) {
+        const share = (id) => shares.push({ file: path.join(outDir, hub.monthlySharePath(mo, id).slice(1)), svg: hub.monthlyShareCard(mo, id, home) });
         const html = hub.renderMonthly(mo, home);
-        if (html) sub(`monthly/${mo}`, html, undefined, lastDate(S.daysIn(mo)));
+        if (html) { sub(`monthly/${mo}`, html, undefined, lastDate(S.daysIn(mo))); share('all'); }
         // The month's genre pages, each with its share cards (TOP 5 / TOP 10) written next to the game badges.
         const genreIds = [...plan.monthlyGenres].filter((key) => key.startsWith(`${mo}/`)).map((key) => key.slice(mo.length + 1));
         for (const id of genreIds) {
           sub(`monthly/${mo}/${id}`, hub.renderMonthlyGenre(mo, id, home), undefined, lastDate(S.daysIn(mo)));
           for (const n of CARD_SIZES) write(hub.monthlyCardPath(mo, id, n).slice(1), hub.monthlyGenreCard(mo, id, home, n));
+          share(id);
         }
         removeOrphanDirs(path.join(outDir, 'rankings', 'monthly', mo), new Set(genreIds), () => true, `${edition.code}/rankings/monthly/${mo}`);
       }
@@ -328,6 +332,7 @@ function buildEditions(ctx) {
       sitemap: sitemap.map((e) => ({ loc: i18n.absoluteUrl(edition.code, e.path), path: e.path, priority: e.priority, lastmod: e.lastmod })),
       assets: { core: m.layout.LAYOUT_CORE_ASSET, runtime: m.layout.LAYOUT_RUNTIME_ASSET, version: assetVersion },
       searchVersion,
+      shares,
       seconds: ((Date.now() - started) / 1000).toFixed(1),
     });
     console.log(`  ✅ [${edition.code}] ${pages} pages → ${path.relative(ROOT, outDir) || 'docs'} (${results[results.length - 1].seconds}s)`);
