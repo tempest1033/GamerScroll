@@ -180,7 +180,12 @@ jobs:
       - name: Install CJK fonts
         if: steps.due.outputs.deploy == 'true'
         # 다음 단계가 월간 순위 공유 이미지(og:image PNG)를 그릴 때 쓰는 Noto Sans CJK 글꼴(src/build/share-images.js). 러너 이미지에는 없다.
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends fonts-noto-cjk
+        # apt 설치는 패키지 목록 갱신에만 4분 넘게 걸려, 같은 글꼴 파일(Sans 2.004)을 시스템 글꼴 폴더에 직접 받는다.
+        run: |
+          sudo mkdir -p /usr/share/fonts/noto-cjk
+          for w in Regular Bold; do
+            sudo curl -fsSL -o "/usr/share/fonts/noto-cjk/NotoSansCJK-$w.ttc" "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/OTC/NotoSansCJK-$w.ttc"
+          done
 
       - name: Generate report
         id: report
