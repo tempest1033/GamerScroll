@@ -154,6 +154,17 @@ function renderHomeAdPair(pcSlotId, mobileSlotId, opts) {
 }
 
 /**
+ * 본문 중간 배너 한 자리 (.gs-ad-inpage)
+ * PC 970×250, 모바일 300×250 중 화면 폭에 맞는 하나만 요청된다(layout.js visibleAds). 화면 가까이 오면 요청하고(layout.js btfObserver),
+ * unfilled 이고 화면 아래에 있으면 자리를 접는다(layout.js collapseUnfilledInPageAd). 상단 배너와 달리 조기 요청 스크립트가 없다.
+ */
+function renderInPageAdSlot(pcSlotId, mobileSlotId, extraClass = '') {
+  const pcAd = renderDesktopOnlyHomeAd(pcSlotId);
+  const mobileAd = renderMobileOnlyHomeAd(mobileSlotId, { inPage: true });
+  return pcAd || mobileAd ? `<div class="gs-ad-inpage grid-full${extraClass ? ` ${extraClass}` : ''}">${pcAd}${mobileAd}</div>` : '';
+}
+
+/**
  * 사이드바 세로 광고 (PC only)
  * Desktop: 300x600, Mobile/Tablet: 숨김
  */
@@ -271,6 +282,7 @@ module.exports = {
   renderDesktopOnlyHomeAd,
   renderMobileOnlyHomeAd,
   renderHomeAdPair,
+  renderInPageAdSlot,
   renderSidebarVerticalAd,
   renderSidebarRectangleAd,
   renderMobileOnlyAd,

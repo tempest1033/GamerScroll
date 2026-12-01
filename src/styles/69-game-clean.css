@@ -63,19 +63,32 @@
 .page-game #game .game-hero-developer a:hover { color: var(--text); }
 .page-game #game .rk .rk-ticker { margin-top: 0; }
 .page-game #game .rk .rk-card { margin-top: 32px; }
-.page-game #game .rk-interactive-chart { position: relative; min-width: 0; }
-.page-game #game .rk-interactive-chart > svg { cursor: crosshair; touch-action: pan-y; }
-.page-game #game .rk-interactive-chart > svg:focus { outline: none; }
-.page-game #game .rk-interactive-chart > svg.rk-chart-keyboard:focus { outline: 2px solid #86868b; outline-offset: 4px; }
-.page-game #game .rk-chart-tooltip { position: absolute; left: 0; top: 0; max-width: calc(100% - 16px); padding: 10px 14px; border: 1px solid var(--border); border-radius: 10px; background: #fff; color: var(--text); box-shadow: 0 4px 16px #00000010; font-size: 13px; pointer-events: none; z-index: 2; }
+.page-game #game .rk-interactive-chart,
+.rk .rk-mg-chart .rk-interactive-chart { position: relative; min-width: 0; }
+.page-game #game .rk-interactive-chart > svg,
+.rk .rk-mg-chart .rk-interactive-chart > svg { cursor: crosshair; touch-action: pan-y; }
+.page-game #game .rk-interactive-chart > svg:focus,
+.rk .rk-mg-chart .rk-interactive-chart > svg:focus { outline: none; }
+.page-game #game .rk-interactive-chart > svg.rk-chart-keyboard:focus,
+.rk .rk-mg-chart .rk-interactive-chart > svg.rk-chart-keyboard:focus { outline: 2px solid #86868b; outline-offset: 4px; }
+.page-game #game .rk-chart-tooltip,
+.rk .rk-mg-chart .rk-chart-tooltip { position: absolute; left: 0; top: 0; max-width: calc(100% - 16px); padding: 10px 14px; border: 1px solid var(--border); border-radius: 10px; background: #fff; color: var(--text); box-shadow: 0 4px 16px #00000010; font-size: 13px; pointer-events: none; z-index: 2; }
 .page-game #game .rk-chart-tooltip strong,
-.page-game #game .rk-chart-tooltip span { display: block; white-space: nowrap; line-height: 1.7; }
+.page-game #game .rk-chart-tooltip span,
+.rk .rk-mg-chart .rk-chart-tooltip strong,
+.rk .rk-mg-chart .rk-chart-tooltip span { display: block; white-space: nowrap; line-height: 1.7; }
 .page-game #game .rk-chart-tooltip i,
-.page-game #game .rk-chart-legend i { display: inline-block; width: 16px; height: 3px; vertical-align: middle; margin-right: 6px; }
-.page-game #game .rk-chart-legend { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 12px; }
-.page-game #game .rk-chart-legend button { border: 0; border-radius: 6px; background: transparent; padding: 6px 4px; color: var(--text-secondary); font: inherit; font-size: 12px; cursor: pointer; }
-.page-game #game .rk-chart-legend button[aria-pressed="false"] { opacity: .45; text-decoration: line-through; }
-.page-game #game .rk-chart-tooltip[hidden] { display: none; }
+.page-game #game .rk-chart-legend i,
+.rk .rk-mg-chart .rk-chart-tooltip i,
+.rk .rk-mg-chart .rk-chart-legend i { display: inline-block; width: 16px; height: 3px; vertical-align: middle; margin-right: 6px; }
+.page-game #game .rk-chart-legend,
+.rk .rk-mg-chart .rk-chart-legend { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 12px; }
+.page-game #game .rk-chart-legend button,
+.rk .rk-mg-chart .rk-chart-legend button { border: 0; border-radius: 6px; background: transparent; padding: 6px 4px; color: var(--text-secondary); font: inherit; font-size: 12px; cursor: pointer; }
+.page-game #game .rk-chart-legend button[aria-pressed="false"],
+.rk .rk-mg-chart .rk-chart-legend button[aria-pressed="false"] { opacity: .45; text-decoration: line-through; }
+.page-game #game .rk-chart-tooltip[hidden],
+.rk .rk-mg-chart .rk-chart-tooltip[hidden] { display: none; }
 .page-game #game .rk-game > .rk-stats .rk-stat { display: flex; flex-direction: column; gap: 10px; padding: 24px; min-width: 0; }
 .page-game #game .rk-game > .rk-stats .rk-stat .l { font-size: 14px; font-weight: 500; line-height: 1.5; color: var(--text-secondary); }
 .page-game #game .rk-game > .rk-stats .rk-stat .v { margin: 0; font-size: 36px; font-weight: 600; line-height: 1.2; color: var(--text); }

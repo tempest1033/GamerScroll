@@ -332,7 +332,9 @@ test('game rank summary country links follow data-driven singleStoreCountries', 
   assert.deepEqual(meta.singleStoreCountries, S.singleStoreCountries);
   assert.deepEqual(meta.singleStoreCountries, ['cn']);
 
-  const rank = { s: { us: { ios: { o: meta.days.length - 5, v: [1, 2, 3, 4, 5] } } }, h: {} };
+  // The market table lists the markets the game charted in: the US, China and Taiwan here.
+  const charted = { ios: { o: meta.days.length - 5, v: [1, 2, 3, 4, 5] } };
+  const rank = { s: { us: charted, cn: charted, tw: charted }, h: {} };
   inEdition('en', () => {
     const withCn = renderGameRankSummary(rank, { ...meta, singleStoreCountries: ['cn'] }, 'Sample', 'us').html;
     assert.ok(withCn.includes('href="/rankings/"'));

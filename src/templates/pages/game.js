@@ -6,8 +6,8 @@
  */
 
 const { t, has, currentEdition, formatNumber, href, formatDay, formatMonthDay } = require('../../i18n');
-const { wrapWithLayout, AD_SLOTS, generateHomeAdPairSlot } = require('../layout');
-const { renderDesktopOnlyHomeAd } = require('../components/ads');
+const { wrapWithLayout, AD_SLOTS } = require('../layout');
+const { renderInPageAdSlot } = require('../components/ads');
 const { resizeIcon } = require('../../utils/resize-icon');
 const { interactiveRankChart } = require('../components/interactive-rank-chart');
 const { describeGame, trimDescription, cleanDescription } = require('../helpers/game-description');
@@ -25,14 +25,11 @@ const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').
 const jsonForScript = (value) => JSON.stringify(value).replace(/</g, '\\u003c').replace(/\u2028|\u2029/g, '');
 
 // 분석 카드 아래: 가로 배너 1개 + 관련 게임 카드 (순위가 비슷한 게임 · 같은 개발사의 다른 게임).
-// 배너: PC 는 상단 광고와 같은 970×250 빌보드 고정 요청(250px 예약, ads.js renderDesktopOnlyHomeAd), 모바일은 300×250 단위 —
-// 화면 폭에 맞는 하나만 요청된다(layout.js visibleAds). 화면 가까이 오면 요청하고(layout.js btfObserver), unfilled 이고 화면 아래에 있으면 자리를 접는다(layout.js collapseUnfilledInPageAd).
-// 관련 게임 데이터(related)는 scripts/generate-game-pages.js 가 에디션별로 만든다. 링크는 localizeHtml 이 같은 에디션 경로로 바꾼다.
+// 배너는 본문 중간 광고 자리(ads.js renderInPageAdSlot). 관련 게임 데이터(related)는 scripts/generate-game-pages.js 가 에디션별로 만든다.
+// 링크는 localizeHtml 이 같은 에디션 경로로 바꾼다.
 // 본문 중간 광고 1개 (관련 게임 위, 지표 분석 탭의 패널 아래). extraClass: 지표 분석은 ga-ad.
 function renderInPageAd(extraClass = '') {
-  const pcAd = renderDesktopOnlyHomeAd(AD_SLOTS.ResponsivePC001);
-  const mobileAd = generateHomeAdPairSlot(null, AD_SLOTS.RectanglePC001, { mobileOnly: true, inPage: true });
-  return pcAd || mobileAd ? `<div class="gs-ad-inpage grid-full${extraClass ? ` ${extraClass}` : ''}">${pcAd}${mobileAd}</div>` : '';
+  return renderInPageAdSlot(AD_SLOTS.ResponsivePC001, AD_SLOTS.RectanglePC001, extraClass);
 }
 
 // "순위 기록 | 지표 분석" tab bar of the public page. `analysis` (games-data/<slug>.json) lists the editions that have a metrics
@@ -136,7 +133,9 @@ function generateGamePage(game, meta = { days: [], hourlyDate: '' }, preview = {
   // 모바일 순위 섹션 표시 여부 (모바일 플랫폼이 있거나 모바일 순위 데이터가 있을 때)
   const showMobileRanking = hasMobilePlatform || ranked;
 
-  const summary = renderGameRankSummary(rank, meta, plainName, edition.country);
+  // The banner that used to head the page follows its first chart: the rank trend, or the Steam charts on Steam-only pages.
+  const chartAd = renderInPageAdSlot(AD_SLOTS.PCHome001, AD_SLOTS.Mobile001);
+  const summary = renderGameRankSummary(rank, meta, plainName, edition.country, { ad: chartAd });
   // Metrics renderers live outside this repository and are supplied only by the local preview server, never by the public Worker.
   const previewEnabled = preview.localPreview === true && Boolean(game.revenue) && Boolean(preview.generateAnalysisTabs);
   const analysisPage = previewEnabled && preview.active === 'analysis';
@@ -345,7 +344,6 @@ function generateGamePage(game, meta = { days: [], hourlyDate: '' }, preview = {
 
   let content = `
     <section class="section active" id="game">
-      ${generateHomeAdPairSlot(AD_SLOTS.PCHome001, AD_SLOTS.Mobile001)}
       <div class="page-container game-page-grid">
         <!-- 게임 히어로 -->
         <div class="home-card game-hero grid-full">
@@ -399,6 +397,7 @@ function generateGamePage(game, meta = { days: [], hourlyDate: '' }, preview = {
           </div>
           <div class="home-card-body">${generateSteamChartSection('sales')}</div>
         </div>
+        ${chartAd}
         ` : showMobileRanking ? `
         <!-- 이력이 부족해도 동일한 상세 레이아웃을 유지한다. -->
         <div class="home-card grid-full">
@@ -407,6 +406,7 @@ function generateGamePage(game, meta = { days: [], hourlyDate: '' }, preview = {
           </div>
           <div class="home-card-body">${summary ? summary.html : `<div class="game-empty">${t('game.no_analysis_records')}</div>`}</div>
         </div>
+        ${summary ? '' : chartAd}
         ` : ''}
         ${game.steamRecord ? `
         <!-- Steam record (the former /steam/<appid>/ page) -->

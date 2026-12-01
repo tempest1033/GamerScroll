@@ -48,6 +48,7 @@ function allPages(edition) {
   for (const id of ['all', ...genreIdsWithData(home)]) out.push([`genres/${id}`, hub.renderGenre(id, home)]);
   for (const p of hub.publisherPages(hub.publisherIndex(S, home))) out.push([`publishers/${p.slug}`, hub.renderPublisher(p, home), p.name]);
   for (const mo of S.builtMonths) out.push([`monthly/${mo}`, hub.renderMonthly(mo, home)]);
+  for (const key of hub.marketPages(S, home).monthlyGenres) { const [mo, id] = key.split('/'); out.push([`monthly/${key}`, hub.renderMonthlyGenre(mo, id, home)]); }
   for (const id of m.steamHub.steamGameIds()) out.push([`steam/${id}`, m.steamHub.renderSteamGame(id), require('../src/rank/steam-stats').loadSteamStats().info(id).name]);
   const LONG = 'Borderlands®4 - Story Pack 1: Mad Ellie and the Vault of the Damned 7Rスマスロ痛いのは嫌なので防御力に極振り';
   const UNSPLIT = 'A Game About Feeding A Black Hole And Other Very Long Stories Told Twice';

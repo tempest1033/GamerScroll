@@ -180,6 +180,18 @@ test('Steam badge wording reads "#1 Most Played · Steam" and edition equivalent
   assert.ok(escaped.includes('A &amp; B &lt;&quot;Test&quot;&gt;'));
 });
 
+test('a monthly ranking card is a self-contained SVG that lists its rows in order with names escaped', () => {
+  const { renderRankCardSvg } = require('../src/templates/helpers/rank-card');
+  const svg = renderRankCardSvg({ title: 'RPG & Strategy', subtitle: 'Korea', rows: [
+    { rank: 1, name: 'A & B <"Test">', change: { dir: 'up', text: '▲2' } },
+    { rank: 2, name: 'Second', change: { dir: 'new', text: 'NEW' } },
+  ] });
+  const first = svg.indexOf('>A &amp; B &lt;&quot;Test&quot;&gt;</text>'), second = svg.indexOf('>Second</text>');
+  assert.ok(first > 0 && first < second, 'rows in rank order, the name escaped');
+  assert.doesNotMatch(svg, /&(?!amp;|lt;|gt;|quot;)/, 'no bare ampersand, the title included');
+  assert.doesNotMatch(svg, /<script|<image|javascript:|href="https?:|url\(["']?https?:/i, 'self-contained SVG');
+});
+
 test('badge URLs use edition paths with no query parameters and no /badge Pages Function exists', () => {
   assert.equal(rankBadge.badgeUrl('fategrand-order', 'en'), 'https://gamerscroll.com/badge/fategrand-order.svg');
   assert.equal(rankBadge.badgeUrl('fategrand-order', 'ja'), 'https://gamerscroll.com/ja/badge/fategrand-order.svg');

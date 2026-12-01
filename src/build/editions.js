@@ -10,6 +10,7 @@ const path = require('path');
 const crypto = require('crypto');
 const i18n = require('../i18n');
 const { ensureDir, externalizeDeferredJsonFromHtml } = require('./utils');
+const { CARD_SIZES } = require('../templates/helpers/rank-card');
 
 const ROOT = path.resolve(__dirname, '..', '..');
 const TEMPLATES_DIR = path.join(ROOT, 'src', 'templates') + path.sep;
@@ -292,6 +293,13 @@ function buildEditions(ctx) {
       for (const mo of plan.monthly) {
         const html = hub.renderMonthly(mo, home);
         if (html) sub(`monthly/${mo}`, html, undefined, lastDate(S.daysIn(mo)));
+        // The month's genre pages, each with its share cards (TOP 5 / TOP 10) written next to the game badges.
+        const genreIds = [...plan.monthlyGenres].filter((key) => key.startsWith(`${mo}/`)).map((key) => key.slice(mo.length + 1));
+        for (const id of genreIds) {
+          sub(`monthly/${mo}/${id}`, hub.renderMonthlyGenre(mo, id, home), undefined, lastDate(S.daysIn(mo)));
+          for (const n of CARD_SIZES) write(hub.monthlyCardPath(mo, id, n).slice(1), hub.monthlyGenreCard(mo, id, home, n));
+        }
+        removeOrphanDirs(path.join(outDir, 'rankings', 'monthly', mo), new Set(genreIds), () => true, `${edition.code}/rankings/monthly/${mo}`);
       }
       // /rankings/monthly/ used to be a 404 → redirect page to the latest month (noindex, not in the sitemap)
       const latestBuilt = [...plan.monthly].pop(); // the edition's latest built month

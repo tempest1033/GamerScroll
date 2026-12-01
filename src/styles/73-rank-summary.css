@@ -30,6 +30,8 @@
 .rk.rk-related.rk-related-single { grid-template-columns: minmax(0, 1fr); }
 /* 간격은 게임 상세 그리드 간격 하나만 쓴다 (게임 상세 .rk-card 의 위 여백·안쪽 여백, 제목 양끝 정렬을 이 카드에서만 끈다) */
 .page-game #game .game-page-grid > .gs-ad-inpage { margin: 0; }
+/* 순위 추이 카드 아래 광고(src/templates/helpers/game-rank-summary.js)는 게임 상세 카드 사이 간격을 그대로 쓴다 */
+.page-game #game .rk-game > .gs-ad-inpage { margin-top: 32px; }
 .page-game #game .rk.rk-related > .rk-card { margin: 0; padding: 0; }
 .page-game #game .rk.rk-related > .rk-card h2 { display: block; }
 .rk .rk-rel-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); column-gap: 24px; }
@@ -52,4 +54,39 @@
   .rk.rk-related { grid-template-columns: minmax(0, 1fr); gap: 28px; }
   .rk .rk-rel-list.rk-rel-cols { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; grid-auto-flow: row; }
   .page-game #game .game-regional .game-regional-list { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* 게임 상세 시장별 기록 표: 나라 아래 스토어, 최고 순위 아래 그 날짜 */
+.rk .rk-market-sub { display: block; margin-top: 2px; font-size: 12px; font-weight: 400; color: var(--rk-muted); white-space: nowrap; }
+
+/* 월간 장르 순위 (src/templates/pages/rank-hub.js renderMonthlyGenre): 목록 제목 줄 끝의 퍼가기 버튼과 대화창, 본문 끝 광고 */
+.rk .rk-mg-listh small { margin-left: auto; }
+.rk .rk-mcard-open { flex: none; height: 30px; padding: 0 14px; border: 1px solid var(--rk-line); border-radius: 999px; background: var(--rk-bg, #fff); color: var(--rk-text); font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
+.rk .rk-mcard-open:hover { background: #f0f0f2; }
+body .site-container .rk > .gs-ad-inpage { margin-top: var(--layout-section-gap); }
+/* margin: 공통 초기화(* { margin: 0 })가 지운 모달의 가운데 정렬을 되살린다 */
+.rk dialog.rk-mcard { box-sizing: border-box; width: min(680px, calc(100vw - 32px)); max-width: none; max-height: calc(100vh - 32px); margin: auto; padding: 24px; border: 0; border-radius: 16px; background: var(--rk-bg, #fff); color: var(--rk-text); box-shadow: 0 20px 60px rgba(0, 0, 0, .18); }
+.rk dialog.rk-mcard::backdrop { background: rgba(17, 17, 19, .45); }
+.rk .rk-mcard-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.rk .rk-mcard-head h2 { margin: 0; padding: 0; border: 0; font-size: 18px; font-weight: 600; letter-spacing: -.02em; }
+.rk .rk-mcard-close { flex: none; width: 32px; height: 32px; border: 0; border-radius: 999px; background: #f0f0f2; color: var(--rk-text); font-size: 20px; line-height: 1; cursor: pointer; }
+.rk .rk-mcard-desc { margin: 8px 0 16px; font-size: 13px; line-height: 1.6; color: var(--rk-muted); }
+.rk .rk-mcard-sizes { display: flex; gap: 4px; margin: 0 0 12px; }
+.rk .rk-mcard-sizes label { position: relative; }
+.rk .rk-mcard-sizes input { position: absolute; opacity: 0; pointer-events: none; }
+.rk .rk-mcard-sizes span { display: inline-flex; align-items: center; height: 30px; padding: 0 12px; border-radius: 999px; font-size: 13px; font-weight: 500; color: var(--rk-text2); cursor: pointer; }
+.rk .rk-mcard-sizes input:checked + span { background: #f0f0f2; font-weight: 600; color: var(--rk-text); }
+.rk .rk-mcard-sizes input:focus-visible + span { outline: 2px solid var(--primary); outline-offset: 2px; }
+.rk .rk-mcard-preview { padding: 12px; border: 1px solid var(--rk-line); border-radius: 12px; background: var(--rk-bg2); }
+.rk .rk-mcard-preview img { display: block; width: auto; max-width: 100%; height: auto; max-height: 50vh; margin: 0 auto; }
+.rk .rk-mcard-code { display: block; box-sizing: border-box; width: 100%; margin: 12px 0 0; padding: 10px 12px; border: 1px solid var(--rk-line); border-radius: 8px; background: var(--rk-bg, #fff); color: var(--rk-text2); font: 12px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; resize: none; }
+.rk .rk-mcard-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 12px; }
+.rk .rk-mcard-actions button { height: 38px; padding: 0 16px; border: 1px solid var(--rk-line); border-radius: 999px; background: var(--rk-bg, #fff); color: var(--rk-text); font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+.rk .rk-mcard-actions .rk-mcard-copy { border-color: var(--rk-text); background: var(--rk-text); color: #fff; }
+@media (max-width: 768px) {
+  /* 모바일 목록 제목은 한 줄 설명(75-rank-nav.css)이라 버튼을 그 줄 오른쪽 끝에 둔다 */
+  body .site-container .rk .rk-listh.rk-mg-listh { display: flex; align-items: center; gap: 4px; }
+  body .site-container .rk .rk-mg-listh small { margin: 0 auto 0 0; }
+  .rk .rk-mcard-open { height: 28px; margin-left: auto; padding: 0 12px; font-size: 12px; }
+  .rk dialog.rk-mcard { width: 100%; max-height: 90vh; margin: auto 0 0; padding: 20px 16px calc(16px + env(safe-area-inset-bottom)); border-radius: 16px 16px 0 0; }
 }

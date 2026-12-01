@@ -21,22 +21,8 @@ const STORE_KEYS = { ios: 'stats.app_store', android: 'stats.google_play' };
 const nums = (arr) => arr.filter((x) => x != null);
 const min = (arr) => (nums(arr).length ? Math.min(...nums(arr)) : null);
 const avg = (arr) => (nums(arr).length ? nums(arr).reduce((x, y) => x + y, 0) / nums(arr).length : null);
-const std = (arr) => { const v = nums(arr); if (v.length < 2) return null; const m = avg(v); return Math.sqrt(v.reduce((s, x) => s + (x - m) ** 2, 0) / v.length); };
 const fmt1 = (n) => (n == null || Number.isNaN(n) ? '-' : Number(n).toFixed(1));
 const dirText = (rank, prev) => (prev == null || rank == null ? '' : prev - rank > 0 ? `▲${prev - rank}` : prev - rank < 0 ? `▼${rank - prev}` : '=');
-
-function sparkline(arr, { w = 72, h = 22, color = 'var(--rk-text)', cap = 100 } = {}) {
-  const v = arr.map((x) => (x == null || x > cap ? null : x));
-  const present = nums(v);
-  if (present.length < 2) return `<svg class="rk-spark" viewBox="0 0 ${w} ${h}" aria-hidden="true"><text x="0" y="15" font-size="10" fill="var(--rk-dim)">-</text></svg>`;
-  const lo = Math.min(...present), hi = Math.max(...present);
-  const y = (r) => (hi === lo ? h / 2 : 2 + ((r - lo) / (hi - lo)) * (h - 4));
-  const x = (i) => (i / (v.length - 1)) * (w - 2) + 1;
-  let d = ''; let open = false;
-  v.forEach((r, i) => { if (r == null) { open = false; return; } d += (open ? 'L' : 'M') + x(i).toFixed(1) + ' ' + y(r).toFixed(1) + ' '; open = true; });
-  const last = v[v.length - 1];
-  return `<svg class="rk-spark" viewBox="0 0 ${w} ${h}" aria-hidden="true"><path d="${d}" fill="none" stroke="${color}" stroke-width="1.25" stroke-linejoin="round" opacity=".8"/>${last != null ? `<circle cx="${x(v.length - 1)}" cy="${y(last)}" r="2" fill="${color}"/>` : ''}</svg>`;
-}
 
 // {o, v} → full-length series (null where the game was not on the chart)
 function expand(entry, length) {
@@ -100,7 +86,8 @@ function indexableEditionCodes(rank, steamDays, meta) {
   return EDITIONS.filter((e) => isIndexableGame(rank, steamDays, meta, e.country)).map((e) => e.code);
 }
 
-function renderGameRankSummary(rank, meta, name, home) {
+// ad: the banner set right after the trend chart (the game page's former top banner).
+function renderGameRankSummary(rank, meta, name, home, { ad = '' } = {}) {
   if (!rank) return null;
   const days = meta.days;
   const L = days.length;
@@ -123,11 +110,6 @@ function renderGameRankSummary(rank, meta, name, home) {
   const bestDay = allBest == null ? null : days[base.indexOf(allBest)];
   const seen = (() => { const i = base.findIndex((x) => x != null); return i < 0 ? null : days[i]; })();
   const top1Days = base.filter((x) => x === 1).length;
-  let streak = 0;
-  for (let i = L - 1; i >= 0 && base[i] === 1; i--) streak++;
-  const vol30 = std(last30);
-  const top10Window = days.map((d, i) => ({ date: d, rank: base[i] })).filter((d) => Date.parse(d.date) >= Date.parse(todayDate) - 29 * 86400000);
-  const top10Days = top10Window.filter((d) => d.rank != null && d.rank <= 10).length;
 
   const text = tt('game.sum_text', { name, date: formatDay(todayDate), c, p2: stores[baseStore], p3: cur != null ? tt('rank.current_rank_number', { cur }) : tt('rank.no_current_record'), p4: prev != null && cur != null ? ` ${tt('rank.previous_day_2', { p0: dirText(cur, prev) })}` : '', p5: stores[otherStore], p6: last(other) != null ? tt('rank.rank_number', { p0: last(other) }) : tt('rank.no_current_record'), p7: present.length ? tt('rank.30_day_average_all_time', { p0: fmt1(avg(last30)), allBest, bestDay: formatDay(bestDay), top1Days }) : tt('game.sum_no_history', { c }) });
 
@@ -209,17 +191,21 @@ function renderGameRankSummary(rank, meta, name, home) {
   })).join('');
   const comparisonCard = `<div class="rk-card"><h2>${tt('rank.recent_period_comparison')} <small>${tt('game.sum_as_of', { c, date: formatDay(todayDate) })}</small></h2><table class="rk-table"><thead><tr><th>${tt('rank.store')}</th><th class="c">${tt('rank.period')}</th><th class="c">${tt('rank.avg_rank')}</th><th class="c">${tt('home.best_rank')}</th><th class="c">${tt('rank.days_on_chart')}</th></tr></thead><tbody>${comparisonRows}</tbody></table><div class="rk-note">${tt('rank.only_chart_entry_records_within')}</div></div>`;
 
-  // 국가별 (이 에디션의 홈 국가 페이지가 /rankings/ 이다)
+  // 시장별 매출 기록: 차트 기록이 있는 나라·스토어마다 지금 순위, 역대 최고와 처음 오른 날, TOP 10에 든 날, 최근 30일 평균과
+  // 그 전 30일 평균 대비 변화. 평균은 차트에 오른 날만 센다(최근 기간 비교와 같은 기준). 이 에디션의 홈 국가 페이지가 /rankings/ 이다.
   const singleStore = new Set(Array.isArray(meta.singleStoreCountries) ? meta.singleStoreCountries : []);
   const countryHref = (cc) => (cc === home ? '/rankings/' : singleStore.has(cc) ? `/rankings/${cc}/app-store/top-grossing/` : `/rankings/${cc}/`);
-  const countryIdx = days.map((d, i) => i).filter((i) => Date.parse(days[i]) >= Date.parse(todayDate) - 29 * 86400000);
-  const countryRows = COUNTRIES.map((cc) => {
-    const fullIos = series(cc, 'ios'), fullAndroid = series(cc, 'android');
-    const ios = countryIdx.map((i) => fullIos[i]);
-    const android = countryIdx.map((i) => fullAndroid[i]);
-    return `<tr><td><a href="${countryHref(cc)}">${tt(COUNTRY_KEYS[cc])}</a></td><td class="c">${last(fullIos) ?? '-'}</td><td class="spk">${sparkline(ios, { cap: 200, color: 'var(--rk-ios)' })}</td><td class="c">${last(fullAndroid) ?? '-'}</td><td class="spk">${sparkline(android, { cap: 200, color: 'var(--rk-and)' })}</td><td class="c" data-period-best="${cc}">${min(ios) ?? '-'} / ${min(android) ?? '-'}</td></tr>`;
-  }).join('');
-  const countryCard = `<div class="rk-card rk-country-period"><h2>${tt('rank.rankings_by_country')} <small>${tt('rank.5_countries_revenue_last_30')}</small></h2><table class="rk-table"><thead><tr><th>${tt('rank.country')}</th><th class="c">${stores.ios}</th><th class="spk">${tt('rank.30_day_trend')}</th><th class="c">${stores.android}</th><th class="spk">${tt('rank.30_day_trend')}</th><th class="c">${tt('rank.30_day_best')}</th></tr></thead><tbody>${countryRows}</tbody></table><p class="rk-note">${tt('rank.best_rank_app_store_google', { p0: days[countryIdx[0]] ? formatDay(days[countryIdx[0]]) : '-', date: formatDay(todayDate) })}</p></div>`;
+  const daysAgo = (i) => (Date.parse(todayDate) - Date.parse(days[i])) / 86400000;
+  const recentIdx = days.map((d, i) => i).filter((i) => daysAgo(i) < 30);
+  const priorIdx = days.map((d, i) => i).filter((i) => daysAgo(i) >= 30 && daysAgo(i) < 60);
+  const rankText = (r) => tt('rank.rank_number', { p0: r });
+  const marketRows = [country, ...COUNTRIES.filter((cc) => cc !== country)].flatMap((cc) => ['ios', 'android'].map((s) => ({ cc, s, v: series(cc, s) }))).filter(({ v }) => nums(v).length).map(({ cc, s, v }) => {
+    const now = last(v), best = min(v), top10 = v.filter((r) => r != null && r <= 10).length;
+    const recent = avg(recentIdx.map((i) => v[i])), prior = avg(priorIdx.map((i) => v[i]));
+    const change = recent != null && prior != null ? prior - recent : null;
+    return `<tr><td><a href="${countryHref(cc)}">${tt(COUNTRY_KEYS[cc])}</a><span class="rk-market-sub">${stores[s]}</span></td><td class="c">${now == null ? `<span class="rk-dim">${tt('game.market_off')}</span>` : rankText(now)}</td><td class="c">${rankText(best)}<span class="rk-market-sub">${formatDay(days[v.indexOf(best)])}</span></td><td class="c">${top10 ? tt('rank.days_2', { length: top10 }) : '-'}</td><td class="c">${recent == null ? '-' : rankText(fmt1(recent))}${change == null || Math.abs(change) < 0.05 ? '' : ` <span class="rk-chg ${change > 0 ? 'up' : 'down'}">${change > 0 ? '▲' : '▼'}${Math.abs(change).toFixed(1)}</span>`}</td></tr>`;
+  });
+  const marketCard = marketRows.length ? `<div class="rk-card rk-market"><h2>${tt('game.market_title')} <small>${tt('game.market_sub', { date: formatDay(days[0]) })}</small></h2><div class="rk-scroll"><table class="rk-table rk-mh-5"><thead><tr><th>${tt('game.market_col')}</th><th class="c">${tt('game.market_now')}</th><th class="c">${tt('game.market_best')}</th><th class="c">${tt('game.market_top10')}</th><th class="c">${tt('game.market_avg30')}</th></tr></thead><tbody>${marketRows.join('')}</tbody></table></div><p class="rk-note rk-m-hide">${tt('game.market_note')}</p></div>` : '';
 
   // 월별 표
   const months = [...new Set(days.map((d) => d.slice(0, 7)))];
@@ -239,21 +225,13 @@ function renderGameRankSummary(rank, meta, name, home) {
   base.forEach((r, i) => { if (i > 0 && base[i - 1] != null && r != null && base[i - 1] - r >= 20) events.push([days[i], tt('rank.jumped_from_to_in_one', { p0: base[i - 1], r })]); });
   const recordCard = `<div class="rk-card"><h2>${tt('rank.key_records')} <small>${tt('game.sum_store', { c, p0: stores[baseStore] })}</small></h2><table class="rk-table rk-game-records"><thead><tr><th>${tt('rank.date')}</th><th>${tt('rank.record')}</th></tr></thead><tbody>${events.sort((a, b) => b[0].localeCompare(a[0])).slice(0, 8).map(([d, tx]) => `<tr><td>${formatDay(d)}</td><td>${tx}</td></tr>`).join('') || tt('rank.no_records_were_collected')}</tbody></table></div>`;
 
-  const hasTop10Data = top10Window.some((d) => d.rank != null);
-  const stats = `<div class="rk-stats">
-<div class="rk-stat"><div class="l">${tt('rank.current_rank')}</div><div class="v">${cur ?? '-'}<small>${cur != null ? tt('chart.rank_unit') : tt('chart.no_record')}</small></div><div class="s">${tt('game.sum_store_prev', { c, p0: stores[baseStore], p1: prev != null && cur != null ? tt('rank.previous_day') + dirText(cur, prev) : '' })}<br>${stores[otherStore]} ${last(other) != null ? last(other) + tt('chart.rank_unit') : tt('chart.no_record')}</div></div>
-<div class="rk-stat"><div class="l">${tt('rank.30_day_best_average')}</div><div class="v">${min(last30) ?? '-'}<small>${tt('chart.rank_unit')}</small></div><div class="s">${tt('rank.avg_volatility', { p0: fmt1(avg(last30)), p1: fmt1(vol30) })}</div></div>
-<div class="rk-stat"><div class="l">${tt('rank.all_time_best_days_at')}</div><div class="v">${allBest ?? '-'}<small>${tt('chart.rank_unit')}</small></div><div class="s">${tt('rank.1_for_days_3', { p0: bestDay ? formatDay(bestDay) : '', top1Days, p2: streak > 1 ? ` ${tt('rank.days_in_a_row', { streak })}` : '' })}</div></div>
-<div class="rk-stat"><div class="l">${tt('rank.top_10_streak_in_the')}</div><div class="v">${hasTop10Data ? top10Days : '-'}<small>${tt('rank.days')}</small></div><div class="s">${hasTop10Data ? tt('game.sum_cum_days', { c, p0: stores[baseStore] }) : tt('rank.no_records_for_this_period')}</div></div>
-</div>`;
-
   const html = `<div class="rk rk-game">
+${marketCard}
 <div class="rk-card rk-game-trend"><h2>${periods.length > 1 ? tt('rank.ranking_trend') : tt('rank.ranking_trend_last_days', { N })} <small>${tt('game.sum_revenue', { c })}</small></h2><div class="rk-chart rk-chart-dual">${present.length || nums(other).length ? `${periodTabs}${chart}${deferredRankChartsScript()}` : tt('game.sum_none', { c })}</div></div>
-${stats}
+${ad}
 ${freeCard}
 ${hourCard}
 ${comparisonCard}
-${countryCard}
 <div class="rk-grid2">${monthlyCard}${recordCard}</div>
 </div>`;
   // 머리말 오른쪽: 기준 차트의 현재 순위와 전일 대비

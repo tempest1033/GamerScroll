@@ -2,13 +2,15 @@
 
 // Which market pages (genres, publishers, monthly, records) each edition builds, and where a page that is not built
 // should send visitors. One implementation for the build (CommonJS require) and the Pages middleware (bundled import).
-// A plan is { genres, publisherHub, publishers, monthly, records, recordYears } with Set or array members; plans = { <edition code>: plan }.
+// A plan is { genres, publisherHub, publishers, monthly, monthlyGenres, records, recordYears } with Set or array members; plans = { <edition code>: plan }.
+// monthlyGenres holds '<YYYY-MM>/<genre id>' keys of the months' genre pages.
 
 const has = (collection, value) => (collection instanceof Set ? collection.has(value) : Array.isArray(collection) && collection.includes(value));
 
 const GENRE_RE = /^\/rankings\/genres\/([^/]+)\/$/;
 const PUBLISHER_RE = /^\/rankings\/publishers\/([^/]+)\/$/;
 const MONTH_RE = /^\/rankings\/monthly\/(\d{4}-\d{2})\/$/;
+const MONTH_GENRE_RE = /^\/rankings\/monthly\/(\d{4}-\d{2})\/([^/]+)\/$/;
 const RECORD_YEAR_RE = /^\/rankings\/records\/(\d{4})\/$/;
 
 // Pages that moved: built in no edition any more, they redirect to their successor (or its nearest built parent).
@@ -22,7 +24,7 @@ function decode(value) {
 // Paths this module governs; every other path is always available.
 function isMarketPath(p) {
   return p === '/rankings/genres/' || p === '/rankings/publishers/' || p === '/rankings/monthly/' || p === '/rankings/records/'
-    || GENRE_RE.test(p) || PUBLISHER_RE.test(p) || MONTH_RE.test(p) || RECORD_YEAR_RE.test(p) || moved(p);
+    || GENRE_RE.test(p) || PUBLISHER_RE.test(p) || MONTH_RE.test(p) || MONTH_GENRE_RE.test(p) || RECORD_YEAR_RE.test(p) || moved(p);
 }
 
 function available(plan, p) {
@@ -35,12 +37,13 @@ function available(plan, p) {
   if ((m = PUBLISHER_RE.exec(p))) return has(plan.publishers, decode(m[1]));
   if (p === '/rankings/monthly/') return (plan.monthly instanceof Set ? plan.monthly.size : (plan.monthly || []).length) > 0;
   if ((m = MONTH_RE.exec(p))) return has(plan.monthly, m[1]);
+  if ((m = MONTH_GENRE_RE.exec(p))) return has(plan.monthlyGenres, `${m[1]}/${decode(m[2])}`);
   if (p === '/rankings/records/') return Boolean(plan.records);
   if ((m = RECORD_YEAR_RE.exec(p))) return has(plan.recordYears, m[1]);
   return true;
 }
 
-const parentOf = (p) => (GENRE_RE.test(p) ? '/rankings/genres/' : PUBLISHER_RE.test(p) ? '/rankings/publishers/' : MONTH_RE.test(p) ? '/rankings/monthly/' : RECORD_YEAR_RE.test(p) ? '/rankings/records/' : '/rankings/');
+const parentOf = (p) => (MONTH_GENRE_RE.test(p) ? p.replace(/[^/]+\/$/, '') : GENRE_RE.test(p) ? '/rankings/genres/' : PUBLISHER_RE.test(p) ? '/rankings/publishers/' : MONTH_RE.test(p) ? '/rankings/monthly/' : RECORD_YEAR_RE.test(p) ? '/rankings/records/' : '/rankings/');
 
 // The page itself, else its nearest built parent in the edition.
 function nearestBuilt(plan, p) {
@@ -56,7 +59,7 @@ function builtSomewhere(plans, p) {
 
 // Arrays for JSON (docs/games-data/_pages.json, read by the middleware).
 function serialize(plan) {
-  return { genres: [...plan.genres], publisherHub: plan.publisherHub, publishers: [...plan.publishers], monthly: [...plan.monthly], records: plan.records, recordYears: [...(plan.recordYears || [])] };
+  return { genres: [...plan.genres], publisherHub: plan.publisherHub, publishers: [...plan.publishers], monthly: [...plan.monthly], monthlyGenres: [...(plan.monthlyGenres || [])], records: plan.records, recordYears: [...(plan.recordYears || [])] };
 }
 
 // Static Pages redirect rules ("from to 301") for every localized URL that some edition builds and this one does not:
@@ -68,6 +71,7 @@ function redirectRules(plans, prefixes) {
     for (const id of plan.genres) candidates.add(`/rankings/genres/${id === 'all' ? '' : id + '/'}`);
     for (const slug of plan.publishers) candidates.add(`/rankings/publishers/${slug}/`);
     for (const mo of plan.monthly) candidates.add(`/rankings/monthly/${mo}/`);
+    for (const key of plan.monthlyGenres || []) candidates.add(`/rankings/monthly/${key}/`);
     for (const year of plan.recordYears || []) candidates.add(`/rankings/records/${year}/`);
   }
   const rules = new Set();

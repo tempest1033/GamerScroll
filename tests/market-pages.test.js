@@ -4,6 +4,8 @@ const assert = require('node:assert/strict');
 const i18n = require('../src/i18n');
 const { loadRankStats } = require('../src/rank/stats');
 const hub = require('../src/templates/pages/rank-hub');
+const marketPlan = require('../functions/_lib/market-plan');
+const { redirectsText } = require('../src/build/routing');
 
 const HOME = { en: 'us', ja: 'jp', 'zh-cn': 'cn', ko: 'kr', 'zh-tw': 'tw' };
 
@@ -56,6 +58,55 @@ test('a genre page without market rows is not built', () => {
     const missing = [...plans.ja.genres].find((id) => !plans['zh-cn'].genres.has(id));
     i18n.setEdition('zh-cn');
     assert.equal(hub.renderGenre(missing, 'cn'), null);
+  });
+});
+
+test('a month\'s genre page is built exactly where the plan lists it, and every link to one reaches a built page', () => {
+  withPlans((S, plans) => {
+    const { categories } = require('../src/rank/genres').loadGenres();
+    const LINK = /href="(\/(?:ja|ko|zh-cn|zh-tw))?\/rankings\/monthly\/(\d{4}-\d{2})\/([^/"]+)\/"/g;
+    // zh-tw builds some genres in some months only; zh-cn builds none.
+    for (const code of ['zh-tw', 'zh-cn']) {
+      const { country } = i18n.EDITIONS.find((e) => e.code === code);
+      const plan = plans[code];
+      i18n.setEdition(code);
+      const pages = [...plan.genres].map((id) => hub.renderGenre(id, country));
+      for (const mo of S.builtMonthsFor(country)) {
+        pages.push(hub.renderMonthly(mo, country));
+        for (const { id } of categories) {
+          const html = hub.renderMonthlyGenre(mo, id, country);
+          assert.equal(html !== null, plan.monthlyGenres.has(`${mo}/${id}`), `${code} ${mo}/${id}`);
+          pages.push(html);
+        }
+      }
+      const links = pages.filter(Boolean).flatMap((html) => [...html.matchAll(LINK)]);
+      for (const [, prefix, mo, id] of links) {
+        const target = prefix ? prefix.slice(1) : 'en';
+        assert.ok(plans[target].monthlyGenres.has(`${mo}/${id}`), `${code} page links ${target} ${mo}/${id}`);
+      }
+      assert.equal(links.length > 0, plan.monthlyGenres.size > 0, `${code}: its genre months are linked`);
+    }
+  });
+});
+
+test('a month\'s genre page is served where it is built and sent to its month where it is not', () => {
+  withPlans((S, plans) => {
+    const page = (key) => `/rankings/monthly/${key}/`;
+    const monthPage = (plan, key) => { const mo = key.split('/')[0]; return plan.monthly.has(mo) ? `/rankings/monthly/${mo}/` : '/rankings/monthly/'; };
+    // Localized editions: static redirects, within the Pages rule budget (redirectsText throws beyond it).
+    const rules = redirectsText(plans, Object.fromEntries(i18n.EDITIONS.map((e) => [e.code, e.prefix]))).split('\n');
+    const cnLacks = [...plans.ko.monthlyGenres].find((key) => !plans['zh-cn'].monthlyGenres.has(key));
+    assert.ok(cnLacks, 'fixture: a genre month that kr has and cn lacks');
+    assert.ok(rules.includes(`/zh-cn${page(cnLacks)} /zh-cn${monthPage(plans['zh-cn'], cnLacks)} 301`));
+    assert.ok(!rules.some((rule) => rule.startsWith(`/ko${page(cnLacks)} `)), 'a built page is not redirected');
+    // The unprefixed edition: the middleware decides from the serialized plan (docs/games-data/_pages.json).
+    const served = JSON.parse(JSON.stringify(marketPlan.serialize(plans.en)));
+    const enBuilt = [...plans.en.monthlyGenres][0];
+    const enLacks = [...plans.ko.monthlyGenres].find((key) => !plans.en.monthlyGenres.has(key));
+    assert.ok(enBuilt && enLacks, 'fixture: genre months that us has and lacks');
+    assert.equal(marketPlan.available(served, page(enBuilt)), true);
+    assert.equal(marketPlan.isMarketPath(page(enLacks)), true);
+    assert.equal(marketPlan.nearestBuilt(served, page(enLacks)), monthPage(plans.en, enLacks));
   });
 });
 

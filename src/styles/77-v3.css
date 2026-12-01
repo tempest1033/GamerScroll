@@ -118,10 +118,9 @@ body .site-container .rk.rk-trend .rk-trend-list li { height: auto; min-height: 
   .rk.rk-trend .rk-heat-cell { height: 44px; }
 }
 
-/* 게임 상세: 차트 카드가 섹션의 첫 요소일 때 제목과의 빈 간격을 없앤다 */
-body.page-game #game .rk-game > .rk-game-trend:first-child { margin-top: 0; }
-body.page-game #game .rk-game > .rk-game-trend:first-child > h2 { margin-top: 0; padding-top: 0; }
-body.page-game #game .rk-game > .rk-game-trend + .rk-stats { margin-top: 24px; }
+/* 게임 상세: 섹션의 첫 카드(시장별 기록 표, 없으면 차트 카드)는 제목과의 빈 간격을 없앤다 */
+body.page-game #game .rk-game > .rk-card:first-child { margin-top: 0; }
+body.page-game #game .rk-game > .rk-card:first-child > h2 { margin-top: 0; padding-top: 0; }
 /* 트렌딩: 섹션 제목 아래 가는 줄로 구획을 나눈다 */
 .rk.rk-trend .rk-section > h2 { padding-bottom: 12px; border-bottom: 1px solid var(--rk-text); margin-bottom: 8px; }
 .rk.rk-trend .rk-bump { margin-top: 14px; }

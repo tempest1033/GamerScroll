@@ -244,6 +244,7 @@ module.exports = {
   resolveHeadlineBadgeRank,
   badgeLabel,
   badgeDimensions,
+  estimateTextWidth,
   renderBadgeSvg,
   renderGameBadge,
   badgePath,
