@@ -135589,16 +135589,19 @@
     },
     "忘卻前夜": {
       "appIds": {
-        "ios_tw": "6447354022"
+        "ios_tw": "6447354022",
+        "android": "com.sialiagames.z1.gp.twnew"
       },
       "aliases": [],
       "developer": "Qingniao Interactive Entertainment Company Limited",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/16/c1/6c/16c16c5e-8755-ffa4-829f-d10c74ade39e/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
       "slug": "忘卻前夜",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
+        "ko": "忘卻前夜",
         "zh-tw": "忘卻前夜"
       }
     },
@@ -150305,14 +150308,16 @@
     },
     "Yarnation: Unravel Flow": {
       "appIds": {
-        "ios": 6759294686
+        "ios": 6759294686,
+        "android": "com.unicogames.yarnation"
       },
       "aliases": [],
       "developer": "UNICO GAMES BILISIM LIMITED SIRKETI",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/02/42/020242b0-d371-af1f-7ff7-09f399552ffe/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "slug": "yarnation-unravel-flow",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ko": "Yarnation: Unravel Flow",
@@ -169020,16 +169025,19 @@
     },
     "ボロ剣勇者": {
       "appIds": {
-        "ios_jp": 6807299850
+        "ios_jp": 6807299850,
+        "android": "com.vfives.gpjp"
       },
       "aliases": [],
       "developer": "Medusa Media Limited",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/67/74/f0/6774f023-b7c3-5790-f245-1a33809b7a0a/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "slug": "ボロ剣勇者",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
+        "ko": "ボロ剣勇者",
         "ja": "ボロ剣勇者"
       }
     },
@@ -169551,8 +169559,49 @@
         "ja": "Cozy Cat Sudoku",
         "zh-tw": "Cozy Cat Sudoku"
       }
+    },
+    "GlowFit: Jigsaw Makeover Story": {
+      "appIds": {
+        "android": "com.art.game.jigsaw.glow",
+        "ios": 6822705280
+      },
+      "aliases": [],
+      "developer": "XinHangTech",
+      "icon": "https://play-lh.googleusercontent.com/6m0NOXKZ0Lc-dBGcslKwlOjA8l77FNhlgGFgIrS3Ffc_9SmJtfVmEK9tFUGKWYY6SkGnFcfRjm7tSlxYp_zI",
+      "slug": "glowfit-jigsaw-makeover-story",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "names": {
+        "ko": "GlowFit: Jigsaw Makeover Story",
+        "en": "GlowFit: Jigsaw Makeover Story",
+        "ja": "GlowFit: Jigsaw Makeover Story",
+        "zh-tw": "GlowFit: Jigsaw Makeover Story"
+      }
+    },
+    "듀즈 배드 데이: 블록 래그돌 복싱": {
+      "appIds": {
+        "android": "com.MadReality.DudeBadDay"
+      },
+      "aliases": [],
+      "developer": "Freeplay Inc",
+      "icon": "https://play-lh.googleusercontent.com/k5R9LfybIKmaKvkOaQ0i28o2jSs04tRfHKSRC2ODz3FLuyjqZhd2dRAmF3k-OaaIW9tY_gfTCgJ1LGJvf6_w",
+      "slug": "dudes-bad-day-ragdoll-smash",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "듀즈 배드 데이: 블록 래그돌 복싱",
+        "en": "Dude's Bad Day: Ragdoll Smash",
+        "ja": "デューズ・バッド・デイ：ストレス発散ラグドール",
+        "zh-tw": "Dude's Bad Day: Ragdoll Smash"
+      },
+      "legacySlugs": [
+        "듀즈-배드-데이-블록-래그돌-복싱"
+      ]
     }
   },
   "lastUpdated": "2026-12-02",
-  "totalGames": 9378
+  "totalGames": 9380
 }

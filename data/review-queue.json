@@ -43729,13 +43729,23 @@
     },
     {
       "title": "Yarnation: Unravel Flow",
-      "status": "single",
+      "status": "matched",
       "appIds": {
-        "ios": 6759294686
+        "ios": 6759294686,
+        "android": "com.unicogames.yarnation"
       },
       "developer": "UNICO GAMES BILISIM LIMITED SIRKETI",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/02/42/020242b0-d371-af1f-7ff7-09f399552ffe/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "searchResults": [],
+      "searchResults": [
+        {
+          "title": "Yarnation: Unravel Flow",
+          "appId": 6759294686
+        },
+        {
+          "title": "Wool Connect: 뜨개질 퍼즐 게임",
+          "appId": 6814395879
+        }
+      ],
       "addedAt": "2026-10-14T09:14:20.044Z"
     },
     {
@@ -55303,6 +55313,34 @@
         }
       ],
       "addedAt": "2026-12-01T19:07:10.523Z"
+    },
+    {
+      "title": "GlowFit: Jigsaw Makeover Story",
+      "status": "matched",
+      "appIds": {
+        "android": "com.art.game.jigsaw.glow",
+        "ios": 6822705280
+      },
+      "developer": "XinHangTech",
+      "icon": "https://play-lh.googleusercontent.com/6m0NOXKZ0Lc-dBGcslKwlOjA8l77FNhlgGFgIrS3Ffc_9SmJtfVmEK9tFUGKWYY6SkGnFcfRjm7tSlxYp_zI",
+      "searchResults": [
+        {
+          "title": "GlowFit: Jigsaw Makeover Story",
+          "appId": 6822705280
+        }
+      ],
+      "addedAt": "2026-12-01T20:34:18.574Z"
+    },
+    {
+      "title": "듀즈 배드 데이: 블록 래그돌 복싱",
+      "status": "single",
+      "appIds": {
+        "android": "com.MadReality.DudeBadDay"
+      },
+      "developer": "Freeplay Inc",
+      "icon": "https://play-lh.googleusercontent.com/k5R9LfybIKmaKvkOaQ0i28o2jSs04tRfHKSRC2ODz3FLuyjqZhd2dRAmF3k-OaaIW9tY_gfTCgJ1LGJvf6_w",
+      "searchResults": [],
+      "addedAt": "2026-12-01T20:34:19.432Z"
     }
   ],
   "approved": [
