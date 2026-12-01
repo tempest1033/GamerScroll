@@ -477,6 +477,12 @@ body .page-container > .ad-card-responsive-home + .ad-card-mobile-top + .article
   visibility: hidden;
 }
 
+/* Auto ads 사이드 레일: 구글이 <html> 바로 아래에 넣고 광고 응답이 올 때까지 스타일 없이 두어, 그동안 푸터 밑에 600px 빈 공간이 생긴다.
+   응답 뒤에는 구글이 인라인 !important 로 위치를 직접 정한다. */
+html > ins.adsbygoogle {
+  position: fixed;
+}
+
 /* 빈 광고 컨테이너 숨김 (Grid 레이아웃에서 gap 영향 방지) */
 .mobile-only-ad:empty {
   display: none;
