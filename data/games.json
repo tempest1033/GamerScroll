@@ -169533,8 +169533,26 @@
         "ja": "極樂之忍:征服女忍 高清福利AI互動遊戲",
         "zh-tw": "極樂之忍:征服女忍 高清福利AI互動遊戲"
       }
+    },
+    "Cozy Cat Sudoku": {
+      "appIds": {
+        "android": "com.cozycatsd.cozycatlogicpuzzle"
+      },
+      "aliases": [],
+      "developer": "Blaze Praise",
+      "icon": "https://play-lh.googleusercontent.com/mdx513QT0Pr7tRDfiLCcsnqtTATfJBz4Z-AldSck9U4t9zLipj6b1OGWfHvpDkAhSwFVdh_Z3OS7gDut79w-",
+      "slug": "cozy-cat-sudoku",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Cozy Cat Sudoku",
+        "en": "Cozy Cat Sudoku",
+        "ja": "Cozy Cat Sudoku",
+        "zh-tw": "Cozy Cat Sudoku"
+      }
     }
   },
   "lastUpdated": "2026-12-02",
-  "totalGames": 9377
+  "totalGames": 9378
 }
