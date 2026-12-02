@@ -76174,7 +76174,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "jp.co.mixi.monsterstrikeTW",
+        "android": "com.interserv.L3K",
         "ios_tw": "850251209"
       },
       "aliases": [
@@ -169766,8 +169766,105 @@
       "names": {
         "zh-tw": "iRetroPacket"
       }
+    },
+    "운전면허 시뮬레이터 - 광고없음,2026,기능,실기": {
+      "appIds": {
+        "ios": 6739198408
+      },
+      "aliases": [],
+      "developer": "TG SOCIETY Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/70/df/7b/70df7b82-433a-37a8-b851-de8bb42da20f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "운전면허-시뮬레이터-광고없음2026기능실기",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "운전면허 시뮬레이터 - 광고없음,2026,기능,실기",
+        "en": "운전면허 시뮬레이터 - 광고없음,2026,기능,실기",
+        "ja": "운전면허 시뮬레이터 - 광고없음,2026,기능,실기",
+        "zh-cn": "운전면허 시뮬레이터 - 광고없음,2026,기능,실기",
+        "zh-tw": "운전면허 시뮬레이터 - 광고없음,2026,기능,실기"
+      }
+    },
+    "왕검 키우기 : 방치형 RPG": {
+      "appIds": {
+        "ios": 6779879945
+      },
+      "aliases": [],
+      "developer": "Zozic Games Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/4d/01/f14d0169-b83e-444d-1307-00e936479903/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "왕검-키우기-방치형-rpg",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "왕검 키우기 : 방치형 RPG"
+      }
+    },
+    "解压找一找：喵趣时光": {
+      "appIds": {
+        "ios_cn": 6838663738
+      },
+      "aliases": [],
+      "developer": "虹宇 李",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/37/a4/5537a432-d422-a86d-399b-d30f76f73752/AppIcon-0-1x_U007ephone-0-1-85-220-0.png/512x512bb.jpg",
+      "slug": "解压找一找喵趣时光",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "en": "解压找一找：喵趣时光",
+        "ja": "解压找一找：喵趣时光",
+        "zh-cn": "解压找一找：喵趣时光",
+        "zh-tw": "解压找一找：喵趣时光"
+      }
+    },
+    "Book Nook": {
+      "appIds": {
+        "steam": "4414620"
+      },
+      "aliases": [],
+      "developer": "Malapata Studio",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4414620/20729a45d3049f529c480ee6705fcec9bfe44c88/capsule_231x87.jpg?t=1796162462",
+      "slug": "book-nook",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Book Nook"
+      }
+    },
+    "Kingdom Two Crowns": {
+      "appIds": {
+        "steam": "701160"
+      },
+      "aliases": [],
+      "developer": "Fury Studios",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/701160/b7bdae239547bde0ff3e2b92a6ceedade043ce34/capsule_231x87_alt_assets_19.jpg?t=1796200664",
+      "slug": "kingdom-two-crowns",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Kingdom Two Crowns"
+      }
+    },
+    "Zombies Aren't Real": {
+      "appIds": {
+        "steam": "5185890"
+      },
+      "aliases": [],
+      "developer": "Jogamedev",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5185890/4dfc1ad826933c4d3a1d344533b377b1b4a0397c/capsule_231x87.jpg?t=1795454637",
+      "slug": "zombies-arent-real",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Zombies Aren't Real"
+      }
     }
   },
   "lastUpdated": "2026-12-02",
-  "totalGames": 9389
+  "totalGames": 9395
 }
