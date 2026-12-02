@@ -76174,7 +76174,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "com.interserv.L3K",
+        "android": "jp.co.mixi.monsterstrikeTW",
         "ios_tw": "850251209"
       },
       "aliases": [
@@ -106324,14 +106324,18 @@
       ],
       "developer": "GOOD SMILE COMPANY, Inc",
       "icon": "https://play-lh.googleusercontent.com/45aV6EAt1AkptqprA1nEILbh6GGR7b2vLdAqE2XkDeSh3EgGDEw9cMCujrrFkXDz_tcwulfBCW01g3u6X4IA5EQ",
-      "slug": "東京リベンジャーズ-unlimitedアンリベ",
+      "slug": "tokyo-revengers-unlimited",
       "platforms": [
         "android",
         "ios"
       ],
       "names": {
-        "ja": "東京リベンジャーズ UNLIMITED（アンリベ）"
-      }
+        "ja": "東京リベンジャーズ UNLIMITED（アンリベ）",
+        "zh-tw": "Tokyo Revengers UNLIMITED"
+      },
+      "legacySlugs": [
+        "東京リベンジャーズ-unlimitedアンリベ"
+      ]
     },
     "Twerk Race 3D  달리기 게임": {
       "appIds": {
@@ -169747,8 +169751,23 @@
       "names": {
         "en": "SCRAPSCRAP"
       }
+    },
+    "iRetroPacket": {
+      "appIds": {
+        "ios_tw": 6835819904
+      },
+      "aliases": [],
+      "developer": "ZHENG-FENG LIN",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/c9/5c/abc95c11-0a72-e2d3-595c-ac64e755939d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "iretropacket",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-tw": "iRetroPacket"
+      }
     }
   },
   "lastUpdated": "2026-12-02",
-  "totalGames": 9388
+  "totalGames": 9389
 }
