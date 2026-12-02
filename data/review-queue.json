@@ -55176,13 +55176,19 @@
     },
     {
       "title": "쁘띠플래닛",
-      "status": "single",
+      "status": "matched",
       "appIds": {
-        "ios": 6776621908
+        "ios": 6776621908,
+        "android": "com.HoYoverse.Planet"
       },
       "developer": "COGNOSPHERE PTE. LTD.",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/f6/31/09f63116-76ce-de1a-aa94-d251a327adc8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "searchResults": [],
+      "searchResults": [
+        {
+          "title": "쁘띠플래닛",
+          "appId": 6776621908
+        }
+      ],
       "addedAt": "2026-12-01T11:01:50.060Z"
     },
     {
@@ -55341,6 +55347,90 @@
       "icon": "https://play-lh.googleusercontent.com/k5R9LfybIKmaKvkOaQ0i28o2jSs04tRfHKSRC2ODz3FLuyjqZhd2dRAmF3k-OaaIW9tY_gfTCgJ1LGJvf6_w",
       "searchResults": [],
       "addedAt": "2026-12-01T20:34:19.432Z"
+    },
+    {
+      "title": "울라리",
+      "status": "matched",
+      "appIds": {
+        "android": "com.mobigames.ulrali",
+        "ios": 6823053979
+      },
+      "developer": "MOBIGAMES INC.",
+      "icon": "https://play-lh.googleusercontent.com/N2i-hWWKo4CI6nGT3kVNF0LQWV06HBBbSVRUfiOjWRzSZmQlIKCEswnDttkjkFHUfSjbsaTNNv_XWK6BsLZ1Gyg",
+      "searchResults": [
+        {
+          "title": "울라리",
+          "appId": 6823053979
+        },
+        {
+          "title": "종족 디펜스: 유즈맵 협동 TD",
+          "appId": 6742435255
+        },
+        {
+          "title": "커맨드 앤 컨커 : 라이벌 PVP",
+          "appId": 1261165213
+        }
+      ],
+      "addedAt": "2026-12-02T01:01:49.714Z"
+    },
+    {
+      "title": "Relax Toys Games",
+      "status": "single",
+      "appIds": {
+        "android": "com.yg.toys.games"
+      },
+      "developer": "SUPERIOR  STUDIO",
+      "icon": "https://play-lh.googleusercontent.com/urHoeJz-mMwQVHX4Jznv6T0JD_4l-2jAIIGoLadI2Hc2aag34ynzd81-OpL_rEsMGYclanmv1htHrLyrDtWg2LU",
+      "searchResults": [
+        {
+          "title": "Antistress - relaxation toys",
+          "appId": 1207565651
+        },
+        {
+          "title": "편안한 장난감 미니 게임",
+          "appId": 6695740631
+        },
+        {
+          "title": "Mini Antistress Relaxing Games",
+          "appId": 6480044742
+        }
+      ],
+      "addedAt": "2026-12-02T01:01:50.140Z"
+    },
+    {
+      "title": "Sheru Bhai Life Simulator Game",
+      "status": "single",
+      "appIds": {
+        "android": "com.Skorax.SheruBhaiGame"
+      },
+      "developer": "Skorax",
+      "icon": "https://play-lh.googleusercontent.com/p9mgDDQEed-cnxxcW-MCpqF_bTNZjEcZkpFxMZ0-umKnV2jDKC-qtXeG9hIlGeTElmb_w5dpmuequBksCymrZPw",
+      "searchResults": [
+        {
+          "title": "Royal City - Sheru Bhai Aura",
+          "appId": 6772679678
+        },
+        {
+          "title": "Indian Truck Simulator Games",
+          "appId": 1598707696
+        },
+        {
+          "title": "Indian Vehicle Simulator 3d",
+          "appId": 6450851402
+        }
+      ],
+      "addedAt": "2026-12-02T01:01:51.771Z"
+    },
+    {
+      "title": "Bunny Feeding Frenzy",
+      "status": "single",
+      "appIds": {
+        "ios": 6799762826
+      },
+      "developer": "Michael Kadie",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/46/d0/ec46d0c9-2746-969f-ea69-06163305814b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-02T01:01:52.636Z"
     }
   ],
   "approved": [

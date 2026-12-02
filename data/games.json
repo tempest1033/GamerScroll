@@ -169309,14 +169309,16 @@
     },
     "쁘띠플래닛": {
       "appIds": {
-        "ios": 6776621908
+        "ios": 6776621908,
+        "android": "com.HoYoverse.Planet"
       },
       "aliases": [],
       "developer": "COGNOSPHERE PTE. LTD.",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/f6/31/09f63116-76ce-de1a-aa94-d251a327adc8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "slug": "petit-planet",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ko": "쁘띠플래닛",
@@ -169600,8 +169602,86 @@
       "legacySlugs": [
         "듀즈-배드-데이-블록-래그돌-복싱"
       ]
+    },
+    "울라리": {
+      "appIds": {
+        "android": "com.mobigames.ulrali",
+        "ios": 6823053979
+      },
+      "aliases": [],
+      "developer": "MOBIGAMES INC.",
+      "icon": "https://play-lh.googleusercontent.com/N2i-hWWKo4CI6nGT3kVNF0LQWV06HBBbSVRUfiOjWRzSZmQlIKCEswnDttkjkFHUfSjbsaTNNv_XWK6BsLZ1Gyg",
+      "slug": "ultrarisk",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "names": {
+        "ko": "울라리",
+        "en": "ULTRARISK",
+        "ja": "ULTRARISK",
+        "zh-tw": "ULTRARISK"
+      },
+      "legacySlugs": [
+        "울라리"
+      ]
+    },
+    "Relax Toys Games": {
+      "appIds": {
+        "android": "com.yg.toys.games"
+      },
+      "aliases": [],
+      "developer": "SUPERIOR  STUDIO",
+      "icon": "https://play-lh.googleusercontent.com/urHoeJz-mMwQVHX4Jznv6T0JD_4l-2jAIIGoLadI2Hc2aag34ynzd81-OpL_rEsMGYclanmv1htHrLyrDtWg2LU",
+      "slug": "relax-toys-games",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Relax Toys Games",
+        "en": "Relax Toys Games",
+        "ja": "リラックスおもちゃゲーム",
+        "zh-tw": "Relax Toys Games"
+      }
+    },
+    "Sheru Bhai Life Simulator Game": {
+      "appIds": {
+        "android": "com.Skorax.SheruBhaiGame"
+      },
+      "aliases": [],
+      "developer": "Skorax",
+      "icon": "https://play-lh.googleusercontent.com/p9mgDDQEed-cnxxcW-MCpqF_bTNZjEcZkpFxMZ0-umKnV2jDKC-qtXeG9hIlGeTElmb_w5dpmuequBksCymrZPw",
+      "slug": "sheru-bhai-life-simulator-game",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Sheru Bhai Life Simulator Game",
+        "en": "Sheru Bhai Life Simulator Game",
+        "ja": "Sheru Bhai Life Simulator Game",
+        "zh-tw": "Sheru Bhai Life Simulator Game"
+      }
+    },
+    "Bunny Feeding Frenzy": {
+      "appIds": {
+        "ios": 6799762826
+      },
+      "aliases": [],
+      "developer": "Michael Kadie",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/46/d0/ec46d0c9-2746-969f-ea69-06163305814b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "bunny-feeding-frenzy",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Bunny Feeding Frenzy",
+        "en": "Bunny Feeding Frenzy",
+        "ja": "Bunny Feeding Frenzy",
+        "zh-cn": "Bunny Feeding Frenzy",
+        "zh-tw": "Bunny Feeding Frenzy"
+      }
     }
   },
   "lastUpdated": "2026-12-02",
-  "totalGames": 9380
+  "totalGames": 9384
 }
