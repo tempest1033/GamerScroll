@@ -55497,6 +55497,68 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6a/82/73/6a8273e1-0fe7-4882-aca1-96390d9de122/AppIcon-1x_U007ephone-0-1-85-220-0.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-12-02T17:01:57.573Z"
+    },
+    {
+      "title": "Hexa Word - Relaxing Puzzle",
+      "status": "single",
+      "appIds": {
+        "android": "com.agavegames.hexaword"
+      },
+      "developer": "Agave Plus",
+      "icon": "https://play-lh.googleusercontent.com/F1qDIQUZI7K4rNKNsjEmIwIDPBT6yAHsBsTv7OJKGWzqYmXSU_y13KyIGIf_k6NqgkJxkb49eyJeDKQtsfAXmQ",
+      "searchResults": [
+        {
+          "title": "Hexa Away",
+          "appId": 6504324020
+        },
+        {
+          "title": "1010! Block Puzzle Game",
+          "appId": 911793120
+        },
+        {
+          "title": "Pencil Sort™ - Color Sorting",
+          "appId": 6502805895
+        }
+      ],
+      "addedAt": "2026-12-02T21:01:55.309Z"
+    },
+    {
+      "title": "Slice Master: Drop Fest",
+      "status": "single",
+      "appIds": {
+        "android": "com.sg.slice.master.drop.fest.jam"
+      },
+      "developer": "PIXEL KING PTE. LTD.",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphadAGm2RXyjxnds8mxr2fOK6ZpnhxUSEpM4TxO6Mb0GfaTh_wPk7B2usfuIrsCka6lhljFrjiEq6m38ihYRnt98-WJ-2w4",
+      "searchResults": [
+        {
+          "title": "Instagram",
+          "appId": 389801252
+        }
+      ],
+      "addedAt": "2026-12-02T21:01:56.436Z"
+    },
+    {
+      "title": "ToTheTop! Swipe RPG",
+      "status": "single",
+      "appIds": {
+        "android": "com.ukato.ttt"
+      },
+      "developer": "Ukato",
+      "icon": "https://play-lh.googleusercontent.com/drGsKSpL-2D16ZgazTA1PPuoxBdGZN272Uv9M4tSJsvQ558G-2ShbhkFlxhHLpjkr8F3t5e3ECxX7yx-E8A48w",
+      "searchResults": [],
+      "addedAt": "2026-12-02T21:01:57.128Z"
+    },
+    {
+      "title": "Teddy Push: Lace Arrow",
+      "status": "single",
+      "appIds": {
+        "android": "com.teddypush.lacearrow"
+      },
+      "developer": "luisi",
+      "icon": "https://play-lh.googleusercontent.com/k4kyGEZD9uyMf--Lsc1c2W0jHrZk5Mx1W09PvShyQiacy_bKTDs6htlCsQFVeO3FtO5NwlaLlq7YLMNUnj2Gc6A",
+      "searchResults": [],
+      "addedAt": "2026-12-02T21:01:57.560Z"
     }
   ],
   "approved": [

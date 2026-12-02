@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T18:55:51.361Z",
+  "updatedAt": "2026-12-02T21:02:03.485Z",
   "period": "30days",
   "games": [
     {
@@ -7,7 +7,15 @@
       "views": 9
     },
     {
+      "slug": "cell-survivor-shoot-defense",
+      "views": 8
+    },
+    {
       "slug": "epic-seven-smilegate-holdings",
+      "views": 8
+    },
+    {
+      "slug": "sled-surfers",
       "views": 8
     },
     {
@@ -15,11 +23,7 @@
       "views": 8
     },
     {
-      "slug": "cell-survivor-shoot-defense",
-      "views": 7
-    },
-    {
-      "slug": "sled-surfers",
+      "slug": "blight-war-idle-rpg",
       "views": 7
     },
     {
@@ -27,11 +31,11 @@
       "views": 6
     },
     {
-      "slug": "blight-war-idle-rpg",
+      "slug": "lordrush",
       "views": 6
     },
     {
-      "slug": "lordrush",
+      "slug": "monopoly-go",
       "views": 6
     },
     {
@@ -55,6 +59,10 @@
       "views": 5
     },
     {
+      "slug": "geometry-dash-lite",
+      "views": 5
+    },
+    {
       "slug": "go-go-pogo-cat",
       "views": 5
     },
@@ -63,19 +71,11 @@
       "views": 5
     },
     {
-      "slug": "monopoly-go",
+      "slug": "mistfall-hunter",
       "views": 5
     },
     {
-      "slug": "snipers-duel",
-      "views": 5
-    },
-    {
-      "slug": "where-winds-meet",
-      "views": 5
-    },
-    {
-      "slug": "레이싱-마스터",
+      "slug": "my-hero-ultra-rumble",
       "views": 5
     }
   ]
