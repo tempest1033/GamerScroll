@@ -55431,6 +55431,28 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/46/d0/ec46d0c9-2746-969f-ea69-06163305814b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-12-02T01:01:52.636Z"
+    },
+    {
+      "title": "Skate-It!",
+      "status": "single",
+      "appIds": {
+        "ios": 6835616314
+      },
+      "developer": "Roman Shkredov",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/57/32/54/57325493-d1dc-e874-abe3-552e7fe97f26/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-02T05:01:57.615Z"
+    },
+    {
+      "title": "悟空与唐僧",
+      "status": "single",
+      "appIds": {
+        "ios": 6778747825
+      },
+      "developer": "Beijing Mihuan Games Technology Co., Ltd",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/05/ab/4c05ab8b-2902-5377-5d8b-8ed94044f093/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-02T05:01:57.971Z"
     }
   ],
   "approved": [

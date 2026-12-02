@@ -169680,8 +169680,75 @@
         "zh-cn": "Bunny Feeding Frenzy",
         "zh-tw": "Bunny Feeding Frenzy"
       }
+    },
+    "Skate-It!": {
+      "appIds": {
+        "ios": 6835616314
+      },
+      "aliases": [],
+      "developer": "Roman Shkredov",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/57/32/54/57325493-d1dc-e874-abe3-552e7fe97f26/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "slug": "skate-it",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Skate-It!",
+        "en": "Skate-It!",
+        "ja": "Skate-It!",
+        "zh-tw": "Skate-It!"
+      }
+    },
+    "悟空与唐僧": {
+      "appIds": {
+        "ios": 6778747825
+      },
+      "aliases": [],
+      "developer": "Beijing Mihuan Games Technology Co., Ltd",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/05/ab/4c05ab8b-2902-5377-5d8b-8ed94044f093/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+      "slug": "",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "悟空与唐僧",
+        "en": "悟空与唐僧",
+        "ja": "悟空与唐僧",
+        "zh-cn": "悟空与唐僧",
+        "zh-tw": "悟空与唐僧"
+      }
+    },
+    "DRAGON QUEST MONSTERS: The Withered World": {
+      "appIds": {
+        "steam": "3681610"
+      },
+      "aliases": [],
+      "developer": "Square Enix",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3681610/44c83c8d1e4d6589f532e488bbfed39f5a025738/capsule_231x87.jpg?t=1795769522",
+      "slug": "dragon-quest-monsters-the-withered-world",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "DRAGON QUEST MONSTERS: The Withered World"
+      }
+    },
+    "SCRAPSCRAP": {
+      "appIds": {
+        "steam": "5279840"
+      },
+      "aliases": [],
+      "developer": "Maison Bap",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5279840/110fb9ac70aedd95c09aff7901290485034aac33/capsule_231x87.jpg?t=1796141133",
+      "slug": "scrapscrap",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "SCRAPSCRAP"
+      }
     }
   },
   "lastUpdated": "2026-12-02",
-  "totalGames": 9384
+  "totalGames": 9388
 }
