@@ -76174,7 +76174,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "com.interserv.L3K",
+        "android": "jp.co.mixi.monsterstrikeTW",
         "ios_tw": "850251209"
       },
       "aliases": [
@@ -169863,8 +169863,106 @@
       "names": {
         "en": "Zombies Aren't Real"
       }
+    },
+    "Clover Tales: Idle Adventure": {
+      "appIds": {
+        "ios_us": 6805021521
+      },
+      "aliases": [],
+      "developer": "LEAN PARTNER SDN. BHD.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/03/e0/46/03e046ce-d34f-fd00-5f5a-3fdb24bebe3f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "slug": "clover-tales-idle-adventure",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "en": "Clover Tales: Idle Adventure"
+      }
+    },
+    "Berry A Berry Tiles": {
+      "appIds": {
+        "ios": 6787825566
+      },
+      "aliases": [],
+      "developer": "Duong He Thi",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dd/f4/be/ddf4befd-f8bd-41e9-7d91-713dfee55183/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "berry-a-berry-tiles",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Berry A Berry Tiles",
+        "en": "Berry A Berry Tiles",
+        "ja": "Berry A Berry Tiles",
+        "zh-tw": "Berry A Berry Tiles"
+      }
+    },
+    "打一手毛线": {
+      "appIds": {
+        "ios": 6839448165
+      },
+      "aliases": [],
+      "developer": "嘉懿 石",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6a/82/73/6a8273e1-0fe7-4882-aca1-96390d9de122/AppIcon-1x_U007ephone-0-1-85-220-0.png/512x512bb.jpg",
+      "slug": "",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "打一手毛线",
+        "en": "打一手毛线",
+        "ja": "打一手毛线",
+        "zh-cn": "打一手毛线",
+        "zh-tw": "打一手毛线"
+      }
+    },
+    "城主霸業": {
+      "appIds": {
+        "ios_tw": 6829650800
+      },
+      "aliases": [],
+      "developer": "WUATKEY ALEXANDER",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/db/f1/04dbf17e-53d9-ffb9-cec5-d8cf4d143a36/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "城主霸業",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "en": "城主霸業",
+        "zh-tw": "城主霸業"
+      }
+    },
+    "Barotrauma - Home & Harbor Expansion": {
+      "appIds": {
+        "steam": "3714450"
+      },
+      "aliases": [],
+      "developer": "FakeFish",
+      "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3714450/a5255fe029f49e386332bb625aa171ad30d27161/capsule_231x87.jpg?t=1796219297",
+      "slug": "barotrauma-home-harbor-expansion",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Barotrauma - Home & Harbor Expansion"
+      }
+    },
+    "Attack on Titan 3 / A.O.T. 3": {
+      "appIds": {
+        "steam": "2916700"
+      },
+      "aliases": [],
+      "developer": "KOEI TECMO GAMES CO., LTD.",
+      "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916700/b54319595447ecdf726ab86d88c24acab9c5790e/capsule_231x87.jpg?t=1796086815",
+      "slug": "attack-on-titan-3-aot-3",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Attack on Titan 3 / A.O.T. 3"
+      }
     }
   },
-  "lastUpdated": "2026-12-02",
-  "totalGames": 9395
+  "lastUpdated": "2026-12-03",
+  "totalGames": 9401
 }
