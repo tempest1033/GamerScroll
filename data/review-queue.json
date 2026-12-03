@@ -55616,6 +55616,52 @@
       "icon": "https://play-lh.googleusercontent.com/Mkul4XMACPmZx5sfQp7lDHEjbpjzGbRFD564ZQ4Uz-ZKTJP_S_TCc99u6tGhC6qC25_06zxt1r3RIIzEaIHW",
       "searchResults": [],
       "addedAt": "2026-12-03T05:01:59.139Z"
+    },
+    {
+      "title": "Missile Evolve-Evolution game",
+      "status": "single",
+      "appIds": {
+        "android": "com.Konsordo.MissileEvolve"
+      },
+      "developer": "VOODOO",
+      "icon": "https://play-lh.googleusercontent.com/QHHgf35-BKotHPbVcVBN2rxaOC2ASW_teJ_l9NCP10MeNkmlV82hi0jLn96UAO9R3Olt_W2b3Fx0nrL6VQvRxw",
+      "searchResults": [
+        {
+          "title": "Idle Missile - Evolve Game",
+          "appId": 6801607933
+        },
+        {
+          "title": "Tire Evolution",
+          "appId": 6787623148
+        },
+        {
+          "title": "Boulder Evolution",
+          "appId": 6819762049
+        }
+      ],
+      "addedAt": "2026-12-03T09:01:45.566Z"
+    },
+    {
+      "title": "Rummy – Classic Card Game",
+      "status": "single",
+      "appIds": {
+        "ios": 6636495643
+      },
+      "developer": "MobilityWare",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/4f/11/3d4f1144-51ff-a204-e8eb-ce27f6d0315d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-03T09:01:46.168Z"
+    },
+    {
+      "title": "Tapzz: Guess the Song Quiz",
+      "status": "single",
+      "appIds": {
+        "ios": 6754511325
+      },
+      "developer": "Aymeric Granier",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/76/97/12/76971254-aaeb-761a-aa2b-0d7be4773443/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-03T09:01:46.702Z"
     }
   ],
   "approved": [

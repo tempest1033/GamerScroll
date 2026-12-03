@@ -76153,7 +76153,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "com.interserv.L3K",
+        "android": "jp.co.fantag.frontline",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -169931,22 +169931,6 @@
         "en": "Attack on Titan 3 / A.O.T. 3"
       }
     },
-    "Hexa Word - Relaxing Puzzle": {
-      "appIds": {
-        "android": "com.agavegames.hexaword"
-      },
-      "aliases": [],
-      "developer": "Agave Plus",
-      "icon": "https://play-lh.googleusercontent.com/F1qDIQUZI7K4rNKNsjEmIwIDPBT6yAHsBsTv7OJKGWzqYmXSU_y13KyIGIf_k6NqgkJxkb49eyJeDKQtsfAXmQ",
-      "slug": "hexa-word-relaxing-puzzle",
-      "platforms": [
-        "android"
-      ],
-      "names": {
-        "ko": "Hexa Word - Relaxing Puzzle",
-        "en": "Hexa Word - Relaxing Puzzle"
-      }
-    },
     "Slice Master: Drop Fest": {
       "appIds": {
         "android": "com.sg.slice.master.drop.fest.jam"
@@ -170119,8 +170103,193 @@
       "names": {
         "en": "DJMAX RESPECT V - CLEAR PASS : S21 PREMIUM TICKET"
       }
+    },
+    "e新世紀エヴァンゲリオン ～はじまりの記憶～": {
+      "appIds": {
+        "ios_jp": "6796565085"
+      },
+      "aliases": [],
+      "developer": "Commseed Corporation",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/16/41/601641de-42fe-1d68-be9e-6ded19d3939e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "e新世紀エヴァンゲリオン-はじまりの記憶",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ja": "e新世紀エヴァンゲリオン ～はじまりの記憶～"
+      }
+    },
+    "Missile Evolve-Evolution game": {
+      "appIds": {
+        "android": "com.Konsordo.MissileEvolve"
+      },
+      "aliases": [],
+      "developer": "VOODOO",
+      "icon": "https://play-lh.googleusercontent.com/QHHgf35-BKotHPbVcVBN2rxaOC2ASW_teJ_l9NCP10MeNkmlV82hi0jLn96UAO9R3Olt_W2b3Fx0nrL6VQvRxw",
+      "slug": "missile-evolve-evolution-game",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Missile Evolve-Evolution game",
+        "en": "Missile Evolve-Evolution game",
+        "ja": "Missile Evolve-Evolution game",
+        "zh-tw": "Missile Evolve-Evolution game"
+      }
+    },
+    "Rummy – Classic Card Game": {
+      "appIds": {
+        "ios": 6636495643
+      },
+      "aliases": [],
+      "developer": "MobilityWare",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/4f/11/3d4f1144-51ff-a204-e8eb-ce27f6d0315d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "rummy-classic-card-game",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Rummy – Classic Card Game",
+        "en": "Rummy – Classic Card Game",
+        "ja": "Rummy – Classic Card Game",
+        "zh-tw": "Rummy – Classic Card Game"
+      }
+    },
+    "Hexa Word!": {
+      "appIds": {
+        "ios_us": 6820968108,
+        "android": "com.agavegames.hexaword"
+      },
+      "aliases": [
+        "Hexa Word - Relaxing Puzzle"
+      ],
+      "developer": "Agave Plus Bilisim Yazilim ve Pazarlama Anonim Sirketi",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/77/c2/85/77c285ba-bfc7-1a05-6866-e0da9e291159/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "hexa-word",
+      "platforms": [
+        "ios",
+        "android"
+      ],
+      "names": {
+        "en": "Hexa Word!",
+        "ko": "Hexa Word - Relaxing Puzzle"
+      },
+      "legacySlugs": [
+        "hexa-word-relaxing-puzzle"
+      ]
+    },
+    "Tapzz: Guess the Song Quiz": {
+      "appIds": {
+        "ios": 6754511325
+      },
+      "aliases": [],
+      "developer": "Aymeric Granier",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/76/97/12/76971254-aaeb-761a-aa2b-0d7be4773443/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "tapzz-guess-the-song-quiz",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Tapzz: Guess the Song Quiz",
+        "en": "Tapzz: Guess the Song Quiz",
+        "ja": "Tapzz：イントロクイズ",
+        "zh-tw": "Tapzz: Guess the Song Quiz"
+      }
+    },
+    "辞書乱闘": {
+      "appIds": {
+        "ios_jp": 6818458270
+      },
+      "aliases": [],
+      "developer": "GenStar Games Limited",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b4/68/12/b4681287-fb8a-daf8-a215-9ca9e23039c8/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "slug": "辞書乱闘",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ja": "辞書乱闘"
+      }
+    },
+    "[グリパチ]オールスターII": {
+      "appIds": {
+        "ios_jp": 6791800873
+      },
+      "aliases": [],
+      "developer": "Commseed Corporation",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/69/74/ff6974bf-05d3-0a4f-ed23-eb9c5e4b9dc2/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+      "slug": "グリパチオールスターii",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ja": "[グリパチ]オールスターII"
+      }
+    },
+    "拾全拾美-匣间拾趣": {
+      "appIds": {
+        "ios_cn": 6839106390
+      },
+      "aliases": [],
+      "developer": "铂川 鲁",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3e/15/a5/3e15a5b6-8716-9c9f-75cc-09e86dfe543b/AppIcon-1x_U007ephone-0-1-85-220-0.png/512x512bb.jpg",
+      "slug": "拾全拾美-匣间拾趣",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "en": "拾全拾美-匣间拾趣",
+        "ja": "拾全拾美-匣间拾趣",
+        "zh-cn": "拾全拾美-匣间拾趣",
+        "zh-tw": "拾全拾美-匣间拾趣"
+      }
+    },
+    "拉尼亚": {
+      "appIds": {
+        "ios_cn": 6815146734
+      },
+      "aliases": [],
+      "developer": "Guangzhou Guima Network Co., Ltd",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/0e/1f/020e1f38-55e1-2f67-5e42-a9df4c0f96ed/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "拉尼亚",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-cn": "拉尼亚"
+      }
+    },
+    "DJMAX RESPECT V - CLEAR PASS : S21 CLEAR POINT BOOSTER": {
+      "appIds": {
+        "steam": "5521160"
+      },
+      "aliases": [],
+      "developer": "NEOWIZ",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5521160/7cf9b7b93174b6a1ed0c9cbac00847ba95b4eeb2/capsule_231x87.jpg?t=1796266869",
+      "slug": "djmax-respect-v-clear-pass-s21-clear-point-booster",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "DJMAX RESPECT V - CLEAR PASS : S21 CLEAR POINT BOOSTER"
+      }
+    },
+    "Waltz and Jam": {
+      "appIds": {
+        "steam": "2686570"
+      },
+      "aliases": [],
+      "developer": "Flyway Games, Inc.",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2686570/7314e7b13896ad8a13478dbb78ba5a7bb499da92/capsule_231x87.jpg?t=1796286884",
+      "slug": "waltz-and-jam",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Waltz and Jam"
+      }
     }
   },
   "lastUpdated": "2026-12-03",
-  "totalGames": 9409
+  "totalGames": 9419
 }
