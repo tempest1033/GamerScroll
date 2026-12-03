@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-02T21:02:03.485Z",
+  "updatedAt": "2026-12-03T21:02:06.830Z",
   "period": "30days",
   "games": [
     {
       "slug": "pirate-legends-idle-rpg",
-      "views": 9
+      "views": 10
     },
     {
       "slug": "cell-survivor-shoot-defense",
@@ -27,15 +27,15 @@
       "views": 7
     },
     {
+      "slug": "monopoly-go",
+      "views": 7
+    },
+    {
       "slug": "age-of-origins",
       "views": 6
     },
     {
       "slug": "lordrush",
-      "views": 6
-    },
-    {
-      "slug": "monopoly-go",
       "views": 6
     },
     {
@@ -55,14 +55,6 @@
       "views": 5
     },
     {
-      "slug": "arrow-pro-3d",
-      "views": 5
-    },
-    {
-      "slug": "geometry-dash-lite",
-      "views": 5
-    },
-    {
       "slug": "go-go-pogo-cat",
       "views": 5
     },
@@ -71,11 +63,19 @@
       "views": 5
     },
     {
-      "slug": "mistfall-hunter",
+      "slug": "nonogram-jigsaw-number-game",
       "views": 5
     },
     {
-      "slug": "my-hero-ultra-rumble",
+      "slug": "snipers-duel",
+      "views": 5
+    },
+    {
+      "slug": "쿠키런-킹덤",
+      "views": 5
+    },
+    {
+      "slug": "피망-포커-카지노-로얄-홀덤-7포커-바둑이",
       "views": 5
     }
   ]

@@ -55717,6 +55717,107 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/3a/2b/3f3a2bdf-986e-da05-a016-c66adfc38596/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-12-03T17:01:59.632Z"
+    },
+    {
+      "title": "혈맹 키우기 : 고전 RPG의 재림",
+      "status": "single",
+      "appIds": {
+        "android": "com.onwstudio.bloodpledge"
+      },
+      "developer": "ONW Studio",
+      "icon": "https://play-lh.googleusercontent.com/r3tJbmIrB5XqoHSZTU_M-ZS5UKAng02tlvw8jCCLTYvDWmMHv-QO0QDfUpAS1FW4qnbKmnwePvn3lMxc555ULQ",
+      "searchResults": [
+        {
+          "title": "혈맹키우기",
+          "appId": 6834298002
+        }
+      ],
+      "addedAt": "2026-12-03T21:01:54.305Z"
+    },
+    {
+      "title": "사신키우기 클래식",
+      "status": "single",
+      "appIds": {
+        "ios": 6810907679
+      },
+      "developer": "DAERI SOFT",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/0e/91/f30e91f5-ad33-ee06-627a-73045eb88a2d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-03T21:01:55.293Z"
+    },
+    {
+      "title": "방탈출 게임 오아시스",
+      "status": "single",
+      "appIds": {
+        "ios": 6817602869
+      },
+      "developer": "Jammsworks Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/95/46/4a9546e2-cdf4-3d31-a5ee-cc84b78effb2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-03T21:01:55.527Z"
+    },
+    {
+      "title": "Mahjong Lite",
+      "status": "single",
+      "appIds": {
+        "android": "com.nebula.mahjonglite"
+      },
+      "developer": "Nebula  Studio",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZdaPqWyAo7TFE5s5iLmYdzoy1AzQQRuTz8as5z8KFA-xxEiAnOZEFMwdfR0MYMQAgM0uqyVaS0TFHcppEv15nFvyZaxmUs",
+      "searchResults": [
+        {
+          "title": "마작 블래스트 (Mahjong Blast)",
+          "appId": 6747492600
+        },
+        {
+          "title": "Mahjong City Tours: Tile Match",
+          "appId": 1217925171
+        },
+        {
+          "title": "비타 마작(Vita Mahjong)",
+          "appId": 6468921495
+        }
+      ],
+      "addedAt": "2026-12-03T21:01:56.546Z"
+    },
+    {
+      "title": "Rodora",
+      "status": "single",
+      "appIds": {
+        "ios": 6839208097
+      },
+      "developer": "Nhu Tran Ngoc Quynh",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dd/fe/29/ddfe2999-4e67-76b9-bf11-212f4e5e16d6/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-03T21:01:56.927Z"
+    },
+    {
+      "title": "Creepy Cases: Merge & Mystery",
+      "status": "single",
+      "appIds": {
+        "ios": 6795389489
+      },
+      "developer": "AUTUMN STUDIOS LIMITED",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/c2/b4/ccc2b420-0721-feca-45df-188cb7a99d0e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-03T21:01:57.305Z"
+    },
+    {
+      "title": "네모네모 브릭탐험대",
+      "status": "matched",
+      "appIds": {
+        "android": "com.qooyobong.find4leaf",
+        "ios": 6835308605
+      },
+      "developer": "Qooyobong Studio",
+      "icon": "https://play-lh.googleusercontent.com/46q-v4tQF5YwBrxqJaU2E6uIK2QRaFUaYZSRhtr0gUfQnvzEmooz6PlkUtunLL-EIR5-gA1YisvmbGWh_PGeeQ",
+      "searchResults": [
+        {
+          "title": "네모네모 브릭탐험대",
+          "appId": 6835308605
+        }
+      ],
+      "addedAt": "2026-12-03T21:01:58.065Z"
     }
   ],
   "approved": [

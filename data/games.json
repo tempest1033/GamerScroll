@@ -76153,7 +76153,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "jp.co.fantag.frontline",
+        "android": "com.interserv.L3K",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -170213,14 +170213,16 @@
     },
     "[グリパチ]オールスターII": {
       "appIds": {
-        "ios_jp": 6791800873
+        "ios_jp": 6791800873,
+        "android_jp": "net.commseed.gp.sa010001"
       },
       "aliases": [],
       "developer": "Commseed Corporation",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/69/74/ff6974bf-05d3-0a4f-ed23-eb9c5e4b9dc2/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
       "slug": "グリパチオールスターii",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ja": "[グリパチ]オールスターII"
@@ -170462,8 +170464,141 @@
         "zh-cn": "High Lance: Tap to Flap Arcade",
         "zh-tw": "High Lance: Tap to Flap Arcade"
       }
+    },
+    "혈맹 키우기 : 고전 RPG의 재림": {
+      "appIds": {
+        "android": "com.onwstudio.bloodpledge"
+      },
+      "aliases": [],
+      "developer": "ONW Studio",
+      "icon": "https://play-lh.googleusercontent.com/r3tJbmIrB5XqoHSZTU_M-ZS5UKAng02tlvw8jCCLTYvDWmMHv-QO0QDfUpAS1FW4qnbKmnwePvn3lMxc555ULQ",
+      "slug": "혈맹-키우기-고전-rpg의-재림",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "혈맹 키우기 : 고전 RPG의 재림",
+        "en": "혈맹 키우기 : 고전 RPG의 재림",
+        "ja": "혈맹 키우기 : 고전 RPG의 재림",
+        "zh-tw": "혈맹 키우기 : 고전 RPG의 재림"
+      }
+    },
+    "사신키우기 클래식": {
+      "appIds": {
+        "ios": 6810907679
+      },
+      "aliases": [],
+      "developer": "DAERI SOFT",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/0e/91/f30e91f5-ad33-ee06-627a-73045eb88a2d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "사신키우기-클래식",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "사신키우기 클래식"
+      }
+    },
+    "방탈출 게임 오아시스": {
+      "appIds": {
+        "ios": 6817602869
+      },
+      "aliases": [],
+      "developer": "Jammsworks Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/95/46/4a9546e2-cdf4-3d31-a5ee-cc84b78effb2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "escape-game-oasis",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "방탈출 게임 오아시스",
+        "en": "Escape Game: Oasis",
+        "zh-tw": "逃脫遊戲：綠洲"
+      },
+      "legacySlugs": [
+        "방탈출-게임-오아시스"
+      ]
+    },
+    "Mahjong Lite": {
+      "appIds": {
+        "android": "com.nebula.mahjonglite"
+      },
+      "aliases": [],
+      "developer": "Nebula  Studio",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZdaPqWyAo7TFE5s5iLmYdzoy1AzQQRuTz8as5z8KFA-xxEiAnOZEFMwdfR0MYMQAgM0uqyVaS0TFHcppEv15nFvyZaxmUs",
+      "slug": "mahjong-lite",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Mahjong Lite",
+        "en": "Mahjong Lite",
+        "ja": "Mahjong Lite",
+        "zh-tw": "Mahjong Lite"
+      }
+    },
+    "Rodora": {
+      "appIds": {
+        "ios": 6839208097
+      },
+      "aliases": [],
+      "developer": "Nhu Tran Ngoc Quynh",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dd/fe/29/ddfe2999-4e67-76b9-bf11-212f4e5e16d6/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "slug": "rodora",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Rodora",
+        "en": "Rodora",
+        "ja": "Rodora",
+        "zh-cn": "Rodora",
+        "zh-tw": "Rodora"
+      }
+    },
+    "Creepy Cases: Merge & Mystery": {
+      "appIds": {
+        "ios": 6795389489
+      },
+      "aliases": [],
+      "developer": "AUTUMN STUDIOS LIMITED",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/c2/b4/ccc2b420-0721-feca-45df-188cb7a99d0e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "creepy-cases-merge-mystery",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Creepy Cases: Merge & Mystery",
+        "en": "Creepy Cases: Merge & Mystery",
+        "ja": "怪異ファイル：マージ＆謎解き",
+        "zh-tw": "怪談事件簿"
+      }
+    },
+    "네모네모 브릭탐험대": {
+      "appIds": {
+        "android": "com.qooyobong.find4leaf",
+        "ios": 6835308605
+      },
+      "aliases": [
+        "네모네모 브릭 탐험대"
+      ],
+      "developer": "Qooyobong Studio",
+      "icon": "https://play-lh.googleusercontent.com/46q-v4tQF5YwBrxqJaU2E6uIK2QRaFUaYZSRhtr0gUfQnvzEmooz6PlkUtunLL-EIR5-gA1YisvmbGWh_PGeeQ",
+      "slug": "brick-explorers",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "names": {
+        "ko": "네모네모 브릭 탐험대",
+        "en": "Brick Explorers",
+        "ja": "Brick Explorers",
+        "zh-tw": "Brick Explorers"
+      },
+      "legacySlugs": [
+        "네모네모-브릭탐험대"
+      ]
     }
   },
   "lastUpdated": "2026-12-04",
-  "totalGames": 9429
+  "totalGames": 9436
 }
