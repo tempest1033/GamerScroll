@@ -65379,27 +65379,6 @@
         "zh-tw": "Screw Match®: ASMR Game"
       }
     },
-    "맛있는 몬스터 타운: 요리 타이쿤 게임": {
-      "appIds": {
-        "android": "com.catlab.cookingtown"
-      },
-      "aliases": [],
-      "developer": "Cat Lab",
-      "icon": "https://play-lh.googleusercontent.com/TY06QcvTJRm43f64ZWzlaSAwPg7nYkQFGpXahHsd2jddu3MHes3NPzyJ3FBLtJJ1YGv5aCaHVFGjkA4r_AjjFA",
-      "slug": "tasty-monster-town",
-      "platforms": [
-        "android"
-      ],
-      "names": {
-        "ko": "맛있는 몬스터 타운: 요리 타이쿤 게임",
-        "en": "Tasty Monster Town",
-        "ja": "おいしいモンスタータウン",
-        "zh-tw": "美味怪物小鎮"
-      },
-      "legacySlugs": [
-        "맛있는-몬스터-타운-요리-타이쿤-게임"
-      ]
-    },
     "In Falsus": {
       "appIds": {
         "steam": "3971950"
@@ -76174,7 +76153,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "jp.co.fantag.frontline",
+        "android": "com.interserv.L3K",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -170036,8 +170015,112 @@
       "names": {
         "en": "ROB RUN"
       }
+    },
+    "캔들나이트": {
+      "appIds": {
+        "ios": 6759582307
+      },
+      "aliases": [],
+      "developer": "Youngdal Kim",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b2/7f/c1/b27fc16d-4444-9d3d-94c0-3de7b25b3dad/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+      "slug": "candle-knight",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "캔들나이트",
+        "en": "Candle Knight",
+        "ja": "キャンドルナイト",
+        "zh-tw": "蠟燭騎士"
+      },
+      "legacySlugs": [
+        "캔들나이트"
+      ]
+    },
+    "맛있는 몬스터 타운": {
+      "appIds": {
+        "ios": 6762172435,
+        "android": "com.catlab.cookingtown"
+      },
+      "aliases": [
+        "맛있는 몬스터 타운: 요리 타이쿤 게임"
+      ],
+      "developer": "Indie Cat Co.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6f/9e/91/6f9e913a-16dc-d9cc-b19e-a1bf31def930/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "tasty-monster-town",
+      "platforms": [
+        "ios",
+        "android"
+      ],
+      "names": {
+        "ko": "맛있는 몬스터 타운",
+        "en": "Tasty Monster Town",
+        "ja": "おいしいモンスタータウン",
+        "zh-tw": "美味怪物小鎮"
+      },
+      "legacySlugs": [
+        "맛있는-몬스터-타운-요리-타이쿤-게임",
+        "맛있는-몬스터-타운"
+      ]
+    },
+    "Pack the Mess: 쏙쏙 정리 퍼즐": {
+      "appIds": {
+        "android": "com.kiwigames.packthemess.find.sort"
+      },
+      "aliases": [],
+      "developer": "LifeSim",
+      "icon": "https://play-lh.googleusercontent.com/eTp85rQFeXyZx3tnC2jn_UnU4R4yRUM9CoZwR3QHVpW2boqF72AggK-8hjAfMuImZzqlBulnRb1F3olryvyJLg",
+      "slug": "pack-the-mess-find-sort",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Pack the Mess: 쏙쏙 정리 퍼즐",
+        "en": "Pack the Mess: Find & Sort",
+        "ja": "Pack the Mess - すっきりお片づけパズル",
+        "zh-tw": "Pack the Mess: Find & Sort"
+      },
+      "legacySlugs": [
+        "pack-the-mess-쏙쏙-정리-퍼즐"
+      ]
+    },
+    "불빛을 삼키는 밤": {
+      "appIds": {
+        "android": "com.game.xcompute.ltd"
+      },
+      "aliases": [],
+      "developer": "PIXEL RABBIT LIMITED",
+      "icon": "https://play-lh.googleusercontent.com/Mkul4XMACPmZx5sfQp7lDHEjbpjzGbRFD564ZQ4Uz-ZKTJP_S_TCc99u6tGhC6qC25_06zxt1r3RIIzEaIHW",
+      "slug": "lit-till-dawn",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "불빛을 삼키는 밤",
+        "en": "Lit Till Dawn",
+        "ja": "灯火を喰らう夜",
+        "zh-tw": "燃至破曉"
+      },
+      "legacySlugs": [
+        "불빛을-삼키는-밤"
+      ]
+    },
+    "DJMAX RESPECT V - CLEAR PASS : S21 PREMIUM TICKET": {
+      "appIds": {
+        "steam": "5521150"
+      },
+      "aliases": [],
+      "developer": "NEOWIZ",
+      "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5521150/7789eb63e84bc491a6a4e686810c43b3f88b18d6/capsule_231x87.jpg?t=1796266855",
+      "slug": "djmax-respect-v-clear-pass-s21-premium-ticket",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "DJMAX RESPECT V - CLEAR PASS : S21 PREMIUM TICKET"
+      }
     }
   },
   "lastUpdated": "2026-12-03",
-  "totalGames": 9405
+  "totalGames": 9409
 }

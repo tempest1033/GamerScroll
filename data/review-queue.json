@@ -55559,6 +55559,63 @@
       "icon": "https://play-lh.googleusercontent.com/k4kyGEZD9uyMf--Lsc1c2W0jHrZk5Mx1W09PvShyQiacy_bKTDs6htlCsQFVeO3FtO5NwlaLlq7YLMNUnj2Gc6A",
       "searchResults": [],
       "addedAt": "2026-12-02T21:01:57.560Z"
+    },
+    {
+      "title": "캔들나이트",
+      "status": "single",
+      "appIds": {
+        "ios": 6759582307
+      },
+      "developer": "Youngdal Kim",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b2/7f/c1/b27fc16d-4444-9d3d-94c0-3de7b25b3dad/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-03T05:01:57.738Z"
+    },
+    {
+      "title": "맛있는 몬스터 타운",
+      "status": "single",
+      "appIds": {
+        "ios": 6762172435
+      },
+      "developer": "Indie Cat Co.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6f/9e/91/6f9e913a-16dc-d9cc-b19e-a1bf31def930/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-03T05:01:57.915Z"
+    },
+    {
+      "title": "Pack the Mess: 쏙쏙 정리 퍼즐",
+      "status": "single",
+      "appIds": {
+        "android": "com.kiwigames.packthemess.find.sort"
+      },
+      "developer": "LifeSim",
+      "icon": "https://play-lh.googleusercontent.com/eTp85rQFeXyZx3tnC2jn_UnU4R4yRUM9CoZwR3QHVpW2boqF72AggK-8hjAfMuImZzqlBulnRb1F3olryvyJLg",
+      "searchResults": [
+        {
+          "title": "냥냥쏙쏙",
+          "appId": 6811561817
+        },
+        {
+          "title": "차곡차곡 택배",
+          "appId": 6837795172
+        },
+        {
+          "title": "요괴마을 대소동: 보물 정리",
+          "appId": 6833295421
+        }
+      ],
+      "addedAt": "2026-12-03T05:01:58.367Z"
+    },
+    {
+      "title": "불빛을 삼키는 밤",
+      "status": "single",
+      "appIds": {
+        "android": "com.game.xcompute.ltd"
+      },
+      "developer": "PIXEL RABBIT LIMITED",
+      "icon": "https://play-lh.googleusercontent.com/Mkul4XMACPmZx5sfQp7lDHEjbpjzGbRFD564ZQ4Uz-ZKTJP_S_TCc99u6tGhC6qC25_06zxt1r3RIIzEaIHW",
+      "searchResults": [],
+      "addedAt": "2026-12-03T05:01:59.139Z"
     }
   ],
   "approved": [
