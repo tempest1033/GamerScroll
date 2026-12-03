@@ -76153,7 +76153,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "jp.co.fantag.frontline",
+        "android": "com.interserv.L3K",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -170171,8 +170171,8 @@
         "android"
       ],
       "names": {
-        "en": "Hexa Word!",
-        "ko": "Hexa Word - Relaxing Puzzle"
+        "ko": "Hexa Word - Relaxing Puzzle",
+        "en": "Hexa Word!"
       },
       "legacySlugs": [
         "hexa-word-relaxing-puzzle"
@@ -170288,8 +170288,129 @@
       "names": {
         "en": "Waltz and Jam"
       }
+    },
+    "不思议迷宫": {
+      "appIds": {
+        "ios_cn": "1156084215"
+      },
+      "aliases": [],
+      "developer": "Shenzhen Leiting Information Technology Co., Ltd.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/73/e5/6b73e576-463c-cb71-7854-44d8b9449156/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "不思议迷宫",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-cn": "不思议迷宫"
+      }
+    },
+    "67 Doi Doi: Six Seven Game": {
+      "appIds": {
+        "ios": 6754794359
+      },
+      "aliases": [],
+      "developer": "Artem Lanin",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/b0/ed/99b0ed4f-137c-7228-0a93-77e7bd38655e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "67-doi-doi-six-seven-game",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "67 Doi Doi: Six Seven Game",
+        "en": "67 Doi Doi: Six Seven Game",
+        "ja": "67 Doi Doi: Six Seven Game",
+        "zh-cn": "67 Doi Doi: Six Seven Game",
+        "zh-tw": "67 Doi Doi: Six Seven Game"
+      }
+    },
+    "姥姥的小农院": {
+      "appIds": {
+        "ios_cn": 6761050241
+      },
+      "aliases": [],
+      "developer": "智明 杨",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/5b/f1/585bf1a0-caec-5c65-6a4a-fc5b26fe9a0f/AppIcon-0-1x_U007ephone-0-1-85-220-0.png/512x512bb.jpg",
+      "slug": "姥姥的小农院",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "en": "姥姥的小农院",
+        "ja": "姥姥的小农院",
+        "zh-cn": "姥姥的小农院",
+        "zh-tw": "姥姥的小农院"
+      }
+    },
+    "Tear Them All: 액션 슈팅 게임": {
+      "appIds": {
+        "ios": 6447255668
+      },
+      "aliases": [],
+      "developer": "Freeplay LLC",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/3c/61/753c619a-f503-38b1-59b0-69f100628862/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "tear-them-all-robot-fighting",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Tear Them All: 액션 슈팅 게임",
+        "en": "Tear Them All: Robot fighting",
+        "ja": "Tear Them All | ロボットゲーム",
+        "zh-tw": "Tear Them All | 第一人稱射擊遊戲"
+      },
+      "legacySlugs": [
+        "tear-them-all-액션-슈팅-게임"
+      ]
+    },
+    "Cat Premium Buffet": {
+      "appIds": {
+        "android": "com.yaho.game.foodtycoon"
+      },
+      "aliases": [],
+      "developer": "PLAYBOMGAME",
+      "icon": "https://play-lh.googleusercontent.com/vMR8EAfmEBbo_REqFvgn2fC2GMgVJaGP1fevhvzcv646Nni1ZOrHmJBl4SZ3FTMS_cNO-hsbaY8CvxBOtr2n",
+      "slug": "cat-premium-buffet",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Cat Premium Buffet",
+        "en": "Cat Premium Buffet",
+        "ja": "ねこのプレミアムビュッフェ",
+        "zh-tw": "貓咪高級自助餐"
+      }
+    },
+    "HUNGER": {
+      "appIds": {
+        "steam": "1752080"
+      },
+      "aliases": [],
+      "developer": "GOOD FUN CORP",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1752080/capsule_231x87.jpg?t=1796291355",
+      "slug": "hunger",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "HUNGER"
+      }
+    },
+    "SEVEN DAYS: Strange Locked-Room Life": {
+      "appIds": {
+        "steam": "4996610"
+      },
+      "aliases": [],
+      "developer": "ぽめ屋",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4996610/5d89bfddccd4a867d8ae7fc348c5f31217d29e2b/capsule_231x87.jpg?t=1796271614",
+      "slug": "seven-days-strange-locked-room-life",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "SEVEN DAYS: Strange Locked-Room Life"
+      }
     }
   },
   "lastUpdated": "2026-12-03",
-  "totalGames": 9419
+  "totalGames": 9426
 }

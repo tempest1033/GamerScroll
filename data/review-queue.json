@@ -55662,6 +55662,39 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/76/97/12/76971254-aaeb-761a-aa2b-0d7be4773443/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-12-03T09:01:46.702Z"
+    },
+    {
+      "title": "67 Doi Doi: Six Seven Game",
+      "status": "single",
+      "appIds": {
+        "ios": 6754794359
+      },
+      "developer": "Artem Lanin",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/b0/ed/99b0ed4f-137c-7228-0a93-77e7bd38655e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-03T13:01:57.275Z"
+    },
+    {
+      "title": "Tear Them All: 액션 슈팅 게임",
+      "status": "single",
+      "appIds": {
+        "ios": 6447255668
+      },
+      "developer": "Freeplay LLC",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/3c/61/753c619a-f503-38b1-59b0-69f100628862/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-03T13:01:57.852Z"
+    },
+    {
+      "title": "Cat Premium Buffet",
+      "status": "single",
+      "appIds": {
+        "android": "com.yaho.game.foodtycoon"
+      },
+      "developer": "PLAYBOMGAME",
+      "icon": "https://play-lh.googleusercontent.com/vMR8EAfmEBbo_REqFvgn2fC2GMgVJaGP1fevhvzcv646Nni1ZOrHmJBl4SZ3FTMS_cNO-hsbaY8CvxBOtr2n",
+      "searchResults": [],
+      "addedAt": "2026-12-03T13:01:58.421Z"
     }
   ],
   "approved": [
