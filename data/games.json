@@ -76174,13 +76174,15 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "com.interserv.L3K",
-        "ios_tw": "850251209"
+        "android": "jp.co.fantag.frontline",
+        "ios_tw": "850251209",
+        "ios_jp": 6792681102
       },
       "aliases": [
         "我在三國當村長-經營養成系RPG",
         "怪物彈珠",
-        "ロールコール - 学園戦略シミュレーションRPG"
+        "ロールコール - 学園戦略シミュレーションRPG",
+        "ロールコール"
       ],
       "developer": "XFLAG, Inc.",
       "icon": "https://play-lh.googleusercontent.com/VXmEovF11TDuMVkScxKtOeg9P4bjQa6ugINkZ32fp7ayDtXZhymRbXXpI63ju5hSPqg8U2SQzelaydmjjoDu",
@@ -76195,7 +76197,8 @@
         "zh-tw": "怪物彈珠 - RPG手機遊戲"
       },
       "legacySlugs": [
-        "怪物彈珠-rpg手機遊戲"
+        "怪物彈珠-rpg手機遊戲",
+        "ロールコール"
       ]
     },
     "[乃木坂46公式ゲーム]乃木恋～坂道の下であの日僕は恋をした": {
@@ -169146,21 +169149,6 @@
         "모리멘스-morimens"
       ]
     },
-    "ロールコール": {
-      "appIds": {
-        "ios_jp": 6792681102
-      },
-      "aliases": [],
-      "developer": "FANTAG, K.K.",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/93/80/be9380c2-1501-324d-58e2-f3bc63661bb0/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
-      "slug": "ロールコール",
-      "platforms": [
-        "ios"
-      ],
-      "names": {
-        "ja": "ロールコール"
-      }
-    },
     "プロ野球マネジメント〜敏腕スカウト編〜": {
       "appIds": {
         "ios_jp": 6834022196
@@ -170051,5 +170039,5 @@
     }
   },
   "lastUpdated": "2026-12-03",
-  "totalGames": 9406
+  "totalGames": 9405
 }
