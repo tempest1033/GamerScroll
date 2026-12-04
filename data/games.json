@@ -76153,7 +76153,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "com.interserv.L3K",
+        "android": "jp.co.fantag.frontline",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -169234,13 +169234,18 @@
       "aliases": [],
       "developer": "SOVIE, K.K.",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/dd/3b/4cdd3be4-b9fb-04b6-2b69-fc12ebba22a8/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
-      "slug": "eginquest-エギンクエスト",
+      "slug": "eginquest-squid-fishing",
       "platforms": [
         "ios"
       ],
       "names": {
-        "ja": "EGINQUEST エギンクエスト"
-      }
+        "en": "EGINQUEST: Squid Fishing",
+        "ja": "EGINQUEST エギンクエスト",
+        "zh-tw": "EGINQUEST：木蝦釣軟絲"
+      },
+      "legacySlugs": [
+        "eginquest-エギンクエスト"
+      ]
     },
     "日轮破晓": {
       "appIds": {
@@ -170828,8 +170833,78 @@
       "names": {
         "en": "PowerWash Simulator 2 - Barbie Pack"
       }
+    },
+    "체스 - 채스 온라인": {
+      "appIds": {
+        "ios": 1547549647
+      },
+      "aliases": [],
+      "developer": "Wuhan Dobest Information Technology Co, Ltd.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/8f/99/e48f9979-491d-e73d-962e-df1af9d14177/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "chess-chess-online",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "체스 - 채스 온라인",
+        "en": "Chess - Chess Online",
+        "ja": "チェス - チェス 初心者",
+        "zh-cn": "国际象棋 - 国际象棋小游戏",
+        "zh-tw": "西洋棋 - 國際象棋 熱門中國際象棋暗棋大師"
+      },
+      "legacySlugs": [
+        "체스-채스-온라인"
+      ]
+    },
+    "ネイリスト": {
+      "appIds": {
+        "ios": 6825803780
+      },
+      "aliases": [],
+      "developer": "atsuto omosu",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bb/c0/73/bbc0736b-b0ad-7ab7-f8f1-5eff7afabb41/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+      "slug": "",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "ネイリスト",
+        "en": "ネイリスト",
+        "ja": "ネイリスト",
+        "zh-tw": "ネイリスト"
+      }
+    },
+    "銀次チャーハン道 -益々荘おもてなし生活-": {
+      "appIds": {
+        "ios_jp": 6831483491
+      },
+      "aliases": [],
+      "developer": "YOSHIMOTO KOGYO CO.,LTD.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/00/7a/09/007a0913-5995-457c-b669-e8b7aa18eb30/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "銀次チャーハン道-益々荘おもてなし生活",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ja": "銀次チャーハン道 -益々荘おもてなし生活-"
+      }
+    },
+    "旅行青蛙·中国之旅": {
+      "appIds": {
+        "ios_cn": 1406239931
+      },
+      "aliases": [],
+      "developer": "Lingxi Games Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2f/b2/ad/2fb2ad3e-5e36-1cad-f7f3-abbe6ada3025/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/512x512bb.jpg",
+      "slug": "旅行青蛙中国之旅",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-cn": "旅行青蛙·中国之旅"
+      }
     }
   },
-  "lastUpdated": "2026-12-04",
-  "totalGames": 9449
+  "lastUpdated": "2026-12-05",
+  "totalGames": 9453
 }

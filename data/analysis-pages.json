@@ -979,6 +979,13 @@
   "zh-cn",
   "zh-tw"
  ],
+ "com-bzs-tw-gp1": [
+  "en",
+  "ja",
+  "ko",
+  "zh-cn",
+  "zh-tw"
+ ],
  "com-dreamforest-google": [
   "en",
   "ja",
@@ -2652,13 +2659,6 @@
   "zh-cn",
   "zh-tw"
  ],
- "idle-moonrabbit-afk-rpg": [
-  "en",
-  "ja",
-  "ko",
-  "zh-cn",
-  "zh-tw"
- ],
  "idle-obelisk-miner": [
   "en",
   "ja",
@@ -3968,13 +3968,6 @@
   "zh-cn",
   "zh-tw"
  ],
- "moo-moo-liars-dice": [
-  "en",
-  "ja",
-  "ko",
-  "zh-cn",
-  "zh-tw"
- ],
  "morimens": [
   "en",
   "ja",
@@ -4389,6 +4382,13 @@
   "zh-tw"
  ],
  "path-to-nowhere": [
+  "en",
+  "ja",
+  "ko",
+  "zh-cn",
+  "zh-tw"
+ ],
+ "petit-planet": [
   "en",
   "ja",
   "ko",
@@ -5635,13 +5635,6 @@
   "zh-tw"
  ],
  "teenieping-magic-match": [
-  "en",
-  "ja",
-  "ko",
-  "zh-cn",
-  "zh-tw"
- ],
- "tetris-block-party": [
   "en",
   "ja",
   "ko",
@@ -8175,6 +8168,13 @@
   "zh-cn",
   "zh-tw"
  ],
+ "不思议迷宫": [
+  "en",
+  "ja",
+  "ko",
+  "zh-cn",
+  "zh-tw"
+ ],
  "不朽地牢": [
   "en",
   "ja",
@@ -9771,13 +9771,6 @@
   "zh-cn",
   "zh-tw"
  ],
- "小將超兇": [
-  "en",
-  "ja",
-  "ko",
-  "zh-cn",
-  "zh-tw"
- ],
  "小花仙拉贝尔之约": [
   "en",
   "ja",
@@ -10744,6 +10737,13 @@
   "zh-cn",
   "zh-tw"
  ],
+ "星布谷地": [
+  "en",
+  "ja",
+  "ko",
+  "zh-cn",
+  "zh-tw"
+ ],
  "星球重啟": [
   "en",
   "ja",
@@ -11536,13 +11536,6 @@
   "zh-tw"
  ],
  "煙雨江湖-第五人上陣-tw": [
-  "en",
-  "ja",
-  "ko",
-  "zh-cn",
-  "zh-tw"
- ],
- "熱舞": [
   "en",
   "ja",
   "ko",
@@ -14742,6 +14735,13 @@
   "zh-tw"
  ],
  "현상금-해적단-키우기": [
+  "en",
+  "ja",
+  "ko",
+  "zh-cn",
+  "zh-tw"
+ ],
+ "혈맹-키우기-고전-rpg의-재림": [
   "en",
   "ja",
   "ko",

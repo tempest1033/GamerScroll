@@ -55941,6 +55941,28 @@
       "icon": "https://play-lh.googleusercontent.com/ZvXFHPcLnIHhZZdFj4qTsbSL-NmYq-enNt9ItGmGUw--aIKQy789hmCuss7a18YuJNWw-XghKWliAEjAZ02Qtw",
       "searchResults": [],
       "addedAt": "2026-12-04T09:01:52.758Z"
+    },
+    {
+      "title": "체스 - 채스 온라인",
+      "status": "single",
+      "appIds": {
+        "ios": 1547549647
+      },
+      "developer": "Wuhan Dobest Information Technology Co, Ltd.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/8f/99/e48f9979-491d-e73d-962e-df1af9d14177/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-04T17:02:06.339Z"
+    },
+    {
+      "title": "ネイリスト",
+      "status": "single",
+      "appIds": {
+        "ios": 6825803780
+      },
+      "developer": "atsuto omosu",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bb/c0/73/bbc0736b-b0ad-7ab7-f8f1-5eff7afabb41/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-04T17:02:06.590Z"
     }
   ],
   "approved": [
