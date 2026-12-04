@@ -76153,7 +76153,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "com.interserv.L3K",
+        "android": "jp.co.fantag.frontline",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -170740,8 +170740,66 @@
       "names": {
         "en": "Dumpster Gang"
       }
+    },
+    "星灯花园": {
+      "appIds": {
+        "ios": 6823657496
+      },
+      "aliases": [],
+      "developer": "MANGELS BRIAN L",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/af/52/09/af52091c-5aa6-53b2-fdd3-6af93f98bfbc/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+      "slug": "",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "星灯花园",
+        "en": "星灯花园",
+        "ja": "星灯花园",
+        "zh-cn": "星灯花园",
+        "zh-tw": "星灯花园"
+      }
+    },
+    "Cozy Brew Café: 카페 경영 게임": {
+      "appIds": {
+        "ios": 6840253416
+      },
+      "aliases": [],
+      "developer": "Kredo Technologies OPC",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/7c/c4/227cc4e8-7fa2-160b-452b-8949ff09d2ec/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+      "slug": "cozy-brew-cafe-coffee-shop",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Cozy Brew Café: 카페 경영 게임",
+        "en": "Cozy Brew Café: Coffee Shop",
+        "ja": "Cozy Brew Café: カフェ経営ゲーム",
+        "zh-tw": "Cozy Brew Café: 咖啡廳模擬經營"
+      },
+      "legacySlugs": [
+        "cozy-brew-caf-카페-경영-게임"
+      ]
+    },
+    "Arrow Cash Glow": {
+      "appIds": {
+        "android": "com.arrow.tapcash.glow"
+      },
+      "aliases": [],
+      "developer": "MOODTHESALON LTD",
+      "icon": "https://play-lh.googleusercontent.com/ZvXFHPcLnIHhZZdFj4qTsbSL-NmYq-enNt9ItGmGUw--aIKQy789hmCuss7a18YuJNWw-XghKWliAEjAZ02Qtw",
+      "slug": "arrow-cash-glow",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Arrow Cash Glow",
+        "en": "Arrow Cash Glow",
+        "ja": "Arrow Cash Glow",
+        "zh-tw": "Arrow Cash Glow"
+      }
     }
   },
   "lastUpdated": "2026-12-04",
-  "totalGames": 9444
+  "totalGames": 9447
 }
