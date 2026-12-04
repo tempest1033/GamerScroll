@@ -580,7 +580,7 @@ module.exports = {
   "genre.lineage-like": "リネージュライク",
   "genre.subculture": "サブカルチャー",
   "genre.idle": "放置系",
-  "rank.title_country": "{where}スマホゲーム売上ランキング（今日）— {stores}",
+  "rank.title_country": "{where}スマホゲーム セルラン（売上ランキング）— {stores}",
   "rank.stores_both": "App Store・Google Play",
   "rank.stores_ios": "App Store",
   "rank.where_us": "アメリカの",
