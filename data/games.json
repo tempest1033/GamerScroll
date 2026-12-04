@@ -76153,7 +76153,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "jp.co.fantag.frontline",
+        "android": "com.interserv.L3K",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -170798,8 +170798,38 @@
         "ja": "Arrow Cash Glow",
         "zh-tw": "Arrow Cash Glow"
       }
+    },
+    "Quadrillion Carrots": {
+      "appIds": {
+        "steam": "5152560"
+      },
+      "aliases": [],
+      "developer": "TryMyGames",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5152560/da088077f9673af0d03530dd13741d65fd6f4166/capsule_231x87.jpg?t=1796313682",
+      "slug": "quadrillion-carrots",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Quadrillion Carrots"
+      }
+    },
+    "PowerWash Simulator 2 - Barbie™ Pack": {
+      "appIds": {
+        "steam": "4556380"
+      },
+      "aliases": [],
+      "developer": "FuturLab",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4556380/faae6b72592e40724c1e7c30e70432d4b41573d9/capsule_231x87.jpg?t=1796309603",
+      "slug": "powerwash-simulator-2-barbie-pack",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "PowerWash Simulator 2 - Barbie Pack"
+      }
     }
   },
   "lastUpdated": "2026-12-04",
-  "totalGames": 9447
+  "totalGames": 9449
 }
