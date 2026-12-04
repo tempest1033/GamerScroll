@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T21:02:06.830Z",
+  "updatedAt": "2026-12-04T21:02:11.642Z",
   "period": "30days",
   "games": [
     {
@@ -31,15 +31,15 @@
       "views": 7
     },
     {
+      "slug": "tanghulu-master-mukbang-asmr",
+      "views": 7
+    },
+    {
       "slug": "age-of-origins",
       "views": 6
     },
     {
       "slug": "lordrush",
-      "views": 6
-    },
-    {
-      "slug": "tanghulu-master-mukbang-asmr",
       "views": 6
     },
     {
@@ -67,15 +67,15 @@
       "views": 5
     },
     {
+      "slug": "palworld",
+      "views": 5
+    },
+    {
       "slug": "snipers-duel",
       "views": 5
     },
     {
       "slug": "쿠키런-킹덤",
-      "views": 5
-    },
-    {
-      "slug": "피망-포커-카지노-로얄-홀덤-7포커-바둑이",
       "views": 5
     }
   ]

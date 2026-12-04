@@ -55747,13 +55747,23 @@
     },
     {
       "title": "방탈출 게임 오아시스",
-      "status": "single",
+      "status": "matched",
       "appIds": {
-        "ios": 6817602869
+        "ios": 6817602869,
+        "android": "org.unity.jamms.oasis"
       },
       "developer": "Jammsworks Inc.",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/95/46/4a9546e2-cdf4-3d31-a5ee-cc84b78effb2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "searchResults": [],
+      "searchResults": [
+        {
+          "title": "방탈출 게임 오아시스",
+          "appId": 6817602869
+        },
+        {
+          "title": "탈출 게임 아라비안나이트~알라딘과 마법의 램프~",
+          "appId": 1521790140
+        }
+      ],
       "addedAt": "2026-12-03T21:01:55.527Z"
     },
     {
@@ -55963,6 +55973,31 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bb/c0/73/bbc0736b-b0ad-7ab7-f8f1-5eff7afabb41/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-12-04T17:02:06.590Z"
+    },
+    {
+      "title": "초월의 기사: 혈월의 맹세",
+      "status": "matched",
+      "appIds": {
+        "android": "com.playtrapgames.knightoftranscendence",
+        "ios": 6829112974
+      },
+      "developer": "PLAYTRAP",
+      "icon": "https://play-lh.googleusercontent.com/7ylQ1MfL3zleWs6_54WapBZIEaR7X3QqZJmKG654SN-qc_cFJ4Wbq1mBKOOsnW6BryA0FE4QCiNgnW1XletBaLU",
+      "searchResults": [
+        {
+          "title": "초월의 기사: 혈월의 맹세",
+          "appId": 6829112974
+        },
+        {
+          "title": "카툰워즈3",
+          "appId": 919010633
+        },
+        {
+          "title": "스트리머 키우기",
+          "appId": 6756912213
+        }
+      ],
+      "addedAt": "2026-12-04T21:02:00.790Z"
     }
   ],
   "approved": [

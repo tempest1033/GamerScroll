@@ -76153,7 +76153,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "jp.co.fantag.frontline",
+        "android": "com.interserv.L3K",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -168965,16 +168965,19 @@
     },
     "MY HERO ULTRA RUMBLE Mobile": {
       "appIds": {
-        "ios_us": 6761742181
+        "ios_us": 6761742181,
+        "android": "com.bandainamcoent.heroacaur_us"
       },
       "aliases": [],
       "developer": "Bandai Namco Entertainment Inc.",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/54/d6/68/54d668d7-22bc-5a98-35d3-87270b459e2c/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/512x512bb.jpg",
       "slug": "my-hero-ultra-rumble-mobile",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
+        "ko": "MY HERO ULTRA RUMBLE Mobile",
         "en": "MY HERO ULTRA RUMBLE Mobile"
       }
     },
@@ -170515,18 +170518,21 @@
     },
     "방탈출 게임 오아시스": {
       "appIds": {
-        "ios": 6817602869
+        "ios": 6817602869,
+        "android": "org.unity.jamms.oasis"
       },
       "aliases": [],
       "developer": "Jammsworks Inc.",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/95/46/4a9546e2-cdf4-3d31-a5ee-cc84b78effb2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "slug": "escape-game-oasis",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ko": "방탈출 게임 오아시스",
         "en": "Escape Game: Oasis",
+        "ja": "脱出ゲーム オアシス",
         "zh-tw": "逃脫遊戲：綠洲"
       },
       "legacySlugs": [
@@ -170903,8 +170909,41 @@
       "names": {
         "zh-cn": "旅行青蛙·中国之旅"
       }
+    },
+    "초월의 기사: 혈월의 맹세": {
+      "appIds": {
+        "android": "com.playtrapgames.knightoftranscendence",
+        "ios": 6829112974
+      },
+      "aliases": [],
+      "developer": "PLAYTRAP",
+      "icon": "https://play-lh.googleusercontent.com/7ylQ1MfL3zleWs6_54WapBZIEaR7X3QqZJmKG654SN-qc_cFJ4Wbq1mBKOOsnW6BryA0FE4QCiNgnW1XletBaLU",
+      "slug": "초월의-기사-혈월의-맹세",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "names": {
+        "ko": "초월의 기사: 혈월의 맹세",
+        "zh-tw": "超越騎士：血月之誓"
+      }
+    },
+    "天命行者 ：逆命西行": {
+      "appIds": {
+        "ios_cn": 6824754840
+      },
+      "aliases": [],
+      "developer": "一 王",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/dc/d4/02dcd475-bbe6-4515-558c-3f1a5b5bcd76/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "天命行者-逆命西行",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-cn": "天命行者 ：逆命西行"
+      }
     }
   },
   "lastUpdated": "2026-12-05",
-  "totalGames": 9453
+  "totalGames": 9455
 }
