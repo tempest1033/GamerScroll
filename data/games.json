@@ -76153,7 +76153,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "jp.co.fantag.frontline",
+        "android": "com.interserv.L3K",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -154613,14 +154613,16 @@
     },
     "漢字つなぎ": {
       "appIds": {
-        "android": "com.keepgamesimple.kc"
+        "android": "com.keepgamesimple.kc",
+        "ios_jp": 6821296587
       },
       "aliases": [],
       "developer": "keepgamesimple LLC",
       "icon": "https://play-lh.googleusercontent.com/ZZlVd0YFQMO8rl6lZr1O7F1vG_P9rPU0RwBNZ-sG8l3N8AudFiitxPXmcu8qfYFjO-18iurQ41f-L9tYBW50",
       "slug": "",
       "platforms": [
-        "android"
+        "android",
+        "ios"
       ],
       "names": {
         "ja": "漢字つなぎ"
@@ -162680,14 +162682,16 @@
     },
     "Idle Engine Simulator": {
       "appIds": {
-        "android": "com.studioadept.engine"
+        "android": "com.studioadept.engine",
+        "ios": 6825222844
       },
       "aliases": [],
       "developer": "Mamboo Entertainment",
       "icon": "https://play-lh.googleusercontent.com/Xl2XViYGNQlJA4JbB9o4sssGPB8BL6kfYmtIZlmM3g2pZXQ4bFP6dkxqSLZ4mI_FrztLsAewZN5YoUK3Qt4z",
       "slug": "idle-engine-simulator",
       "platforms": [
-        "android"
+        "android",
+        "ios"
       ],
       "names": {
         "ko": "Idle Engine Simulator",
@@ -170658,8 +170662,86 @@
       "names": {
         "en": "DK ONLINE - SEASON5 BLOOD & GOLD ULTIMATE PACK"
       }
+    },
+    "忍道物語：幻瞳秘術": {
+      "appIds": {
+        "ios_tw": 6793343647
+      },
+      "aliases": [],
+      "developer": "全胜 刘",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/16/91/03/169103a9-1d15-32d1-928e-7e34b268b1ee/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+      "slug": "忍道物語幻瞳秘術",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-tw": "忍道物語：幻瞳秘術"
+      }
+    },
+    "시바 모험단": {
+      "appIds": {
+        "ios": 6749886262
+      },
+      "aliases": [],
+      "developer": "MPGames Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/e8/fa/9be8fab3-d659-e594-1121-0dcf827551f8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "시바-모험단",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "시바 모험단",
+        "ja": "柴犬冒険団",
+        "zh-tw": "柴犬冒險團"
+      }
+    },
+    "RO仙境傳說：放置冒險記": {
+      "appIds": {
+        "android": "com.ggv.rogo.cbt"
+      },
+      "aliases": [],
+      "developer": "Gravity Game Vision",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphb_Jw1RP7v2S6SfAjXJ8vz_N_QbRrgKj7qBL9TVguZ-kP7zxOSWJEA-0WWSaFZ3Gq7DJ7nvvDNPfWtNAgaeMh0HY-NBHLc",
+      "slug": "ro",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "RO仙境傳說：放置冒險記",
+        "zh-tw": "RO仙境傳說：放置冒險記"
+      }
+    },
+    "Ready or Not: The Fifth Gate": {
+      "appIds": {
+        "steam": "5354180"
+      },
+      "aliases": [],
+      "developer": "VOID Interactive",
+      "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5354180/b0c0dec3b7cad825a6ee1c8fef96252f4d4fc794/capsule_231x87.jpg?t=1796332173",
+      "slug": "ready-or-not-the-fifth-gate",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Ready or Not: The Fifth Gate"
+      }
+    },
+    "Dumpster Gang": {
+      "appIds": {
+        "steam": "2870790"
+      },
+      "aliases": [],
+      "developer": "Coyote House Games",
+      "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/445964dd45c198cc6c524bb29b1dc7b519aeda09/capsule_231x87.jpg?t=1796320780",
+      "slug": "dumpster-gang",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Dumpster Gang"
+      }
     }
   },
   "lastUpdated": "2026-12-04",
-  "totalGames": 9439
+  "totalGames": 9444
 }

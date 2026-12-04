@@ -55873,6 +55873,41 @@
         }
       ],
       "addedAt": "2026-12-04T01:02:24.534Z"
+    },
+    {
+      "title": "시바 모험단",
+      "status": "single",
+      "appIds": {
+        "ios": 6749886262
+      },
+      "developer": "MPGames Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/e8/fa/9be8fab3-d659-e594-1121-0dcf827551f8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-04T05:01:49.344Z"
+    },
+    {
+      "title": "RO仙境傳說：放置冒險記",
+      "status": "single",
+      "appIds": {
+        "android": "com.ggv.rogo.cbt"
+      },
+      "developer": "Gravity Game Vision",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphb_Jw1RP7v2S6SfAjXJ8vz_N_QbRrgKj7qBL9TVguZ-kP7zxOSWJEA-0WWSaFZ3Gq7DJ7nvvDNPfWtNAgaeMh0HY-NBHLc",
+      "searchResults": [
+        {
+          "title": "仙境初心百科",
+          "appId": 6502325721
+        },
+        {
+          "title": "三界修仙誌 - 不一樣修仙",
+          "appId": 1366540171
+        },
+        {
+          "title": "守爱百科",
+          "appId": 1434655006
+        }
+      ],
+      "addedAt": "2026-12-04T05:01:49.817Z"
     }
   ],
   "approved": [
