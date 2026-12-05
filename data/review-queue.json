@@ -56016,6 +56016,56 @@
         }
       ],
       "addedAt": "2026-12-05T01:01:50.752Z"
+    },
+    {
+      "title": "오늘의 색: 붓으로 물감 섞기",
+      "status": "single",
+      "appIds": {
+        "ios": 6836861888
+      },
+      "developer": "YOUNGOCK SON",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8e/b5/82/8eb582e9-b718-af9b-71b6-0f3a28d23fb7/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-05T05:01:51.952Z"
+    },
+    {
+      "title": "PawDoku - Puzzle Game",
+      "status": "single",
+      "appIds": {
+        "ios": 6788326590
+      },
+      "developer": "MECLOUD MOBILE (HONGKONG) CO., LIMITED",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/70/83/77/7083773b-0e76-fea5-e148-113876b9e5a6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-05T05:01:52.591Z"
+    },
+    {
+      "title": "방마부 : 방치된 마왕성을 부탁해!",
+      "status": "matched",
+      "appIds": {
+        "android": "com.yhdatabase.bangmabu",
+        "ios": 6829621477
+      },
+      "developer": "YHDatabase Co., Ltd.",
+      "icon": "https://play-lh.googleusercontent.com/oxo_rlB6SoS6xA3STwZJ1M2c7Q3xotBK5FqG1JIs7XgYLqOWs8-OKjspG59Ork2Rp9SN3wz0h-rWPbXH2_3RvA",
+      "searchResults": [
+        {
+          "title": "방마부 : 방치된 마왕성을 부탁해!",
+          "appId": 6829621477
+        }
+      ],
+      "addedAt": "2026-12-05T05:01:52.944Z"
+    },
+    {
+      "title": "Family Style: Second Serving",
+      "status": "single",
+      "appIds": {
+        "ios": 6471904321
+      },
+      "developer": "Co-op Kitchen LLC",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/0f/0b/6c0f0b2d-2059-3aae-acc1-5f6f7e9ea187/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-05T05:01:53.184Z"
     }
   ],
   "approved": [
