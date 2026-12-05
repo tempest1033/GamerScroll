@@ -76153,7 +76153,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "jp.co.fantag.frontline",
+        "android": "com.interserv.L3K",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -171144,8 +171144,96 @@
         "ja": "Route Venture Idle",
         "zh-tw": "Route Venture Idle"
       }
+    },
+    "永夜起源-暗黑西游卡牌手游": {
+      "appIds": {
+        "ios_cn": 6808578499
+      },
+      "aliases": [],
+      "developer": "Guangzhou 5199 Network Technology Co., Ltd",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/0e/89/620e8902-99b3-7735-c9e5-8725fae111ab/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+      "slug": "永夜起源-暗黑西游卡牌手游",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-cn": "永夜起源-暗黑西游卡牌手游"
+      }
+    },
+    "灵植守卫": {
+      "appIds": {
+        "ios": 6783919537
+      },
+      "aliases": [],
+      "developer": "Emma Moore",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cb/73/01/cb730145-1b9b-cbc6-57f3-0c8c4c43b9f8/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "slug": "",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "灵植守卫",
+        "en": "灵植守卫",
+        "ja": "灵植守卫",
+        "zh-cn": "灵植守卫",
+        "zh-tw": "灵植守卫"
+      }
+    },
+    "來杯木瓜牛奶": {
+      "appIds": {
+        "ios": 6831810905
+      },
+      "aliases": [],
+      "developer": "Hsiangyu Hu",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/7a/2c/5c7a2c1f-1145-f597-3e3c-7641036026e1/Papaya-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
+      "slug": "",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "來杯木瓜牛奶",
+        "en": "Papaya Milk",
+        "ja": "來杯木瓜牛奶",
+        "zh-tw": "來杯木瓜牛奶"
+      }
+    },
+    "Dicevaders": {
+      "appIds": {
+        "ios": 6795440707
+      },
+      "aliases": [],
+      "developer": "Playstack Ltd",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bd/a3/0e/bda30e90-5d0a-6c1b-f283-bbd5b751e22a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "dicevaders",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Dicevaders",
+        "en": "Dicevaders - Try & Buy",
+        "ja": "Dicevaders",
+        "zh-tw": "Dicevaders"
+      }
+    },
+    "Jelly X2: 2048 Merge": {
+      "appIds": {
+        "ios": 6832462351
+      },
+      "aliases": [],
+      "developer": "Meta Innovation",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/16/69/9d/16699d54-c1e9-1d9d-6534-a88830e4e891/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "jelly-x2-2048-merge",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Jelly X2: 2048 Merge",
+        "en": "Jelly X2: 2048 Merge",
+        "ja": "Jelly X2: 2048 Merge",
+        "zh-tw": "Jelly X2: 2048 Merge"
+      }
     }
   },
   "lastUpdated": "2026-12-05",
-  "totalGames": 9466
+  "totalGames": 9471
 }

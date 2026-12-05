@@ -56099,6 +56099,50 @@
       "icon": "https://play-lh.googleusercontent.com/smhwFYeXDybuYDwlucajyxpdyGzCEOCIjH0sBGbv3GDYrWyXhj5u_u2uXvzmPB8AzQ0HdbVRISOhhhdjnKSa",
       "searchResults": [],
       "addedAt": "2026-12-05T09:02:03.467Z"
+    },
+    {
+      "title": "灵植守卫",
+      "status": "single",
+      "appIds": {
+        "ios": 6783919537
+      },
+      "developer": "Emma Moore",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cb/73/01/cb730145-1b9b-cbc6-57f3-0c8c4c43b9f8/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-05T13:01:56.625Z"
+    },
+    {
+      "title": "來杯木瓜牛奶",
+      "status": "single",
+      "appIds": {
+        "ios": 6831810905
+      },
+      "developer": "Hsiangyu Hu",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/7a/2c/5c7a2c1f-1145-f597-3e3c-7641036026e1/Papaya-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-05T13:01:56.999Z"
+    },
+    {
+      "title": "Dicevaders",
+      "status": "single",
+      "appIds": {
+        "ios": 6795440707
+      },
+      "developer": "Playstack Ltd",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bd/a3/0e/bda30e90-5d0a-6c1b-f283-bbd5b751e22a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-05T13:01:57.373Z"
+    },
+    {
+      "title": "Jelly X2: 2048 Merge",
+      "status": "single",
+      "appIds": {
+        "ios": 6832462351
+      },
+      "developer": "Meta Innovation",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/16/69/9d/16699d54-c1e9-1d9d-6534-a88830e4e891/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-05T13:01:57.731Z"
     }
   ],
   "approved": [
