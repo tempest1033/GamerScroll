@@ -76153,7 +76153,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "com.interserv.L3K",
+        "android": "jp.co.fantag.frontline",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -171090,8 +171090,62 @@
       "names": {
         "en": "Lost Bitcoin"
       }
+    },
+    "DraftCoach AI": {
+      "appIds": {
+        "ios": 6760192171
+      },
+      "aliases": [],
+      "developer": "Igor Slobodnichenko",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f7/aa/41/f7aa415c-f098-ab20-ead8-8f13f3b46b2f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "draftcoach-ai",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "DraftCoach AI",
+        "en": "DraftCoach AI",
+        "ja": "DraftCoach AI",
+        "zh-tw": "DraftCoach AI"
+      }
+    },
+    "Rising Racer": {
+      "appIds": {
+        "ios": 6825025047
+      },
+      "aliases": [],
+      "developer": "Yigit Oguzhan Atmaca",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/61/90/4261908b-f41f-e832-8a48-f12711d6cb5b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "rising-racer",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Rising Racer",
+        "en": "Rising Racer",
+        "ja": "Rising Racer",
+        "zh-tw": "Rising Racer"
+      }
+    },
+    "Route Venture Idle": {
+      "appIds": {
+        "android": "com.zentrix.bus.idle"
+      },
+      "aliases": [],
+      "developer": "ZENTRIXPLAYVERSE",
+      "icon": "https://play-lh.googleusercontent.com/smhwFYeXDybuYDwlucajyxpdyGzCEOCIjH0sBGbv3GDYrWyXhj5u_u2uXvzmPB8AzQ0HdbVRISOhhhdjnKSa",
+      "slug": "route-venture-idle",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Route Venture Idle",
+        "en": "Route Venture Idle",
+        "ja": "Route Venture Idle",
+        "zh-tw": "Route Venture Idle"
+      }
     }
   },
   "lastUpdated": "2026-12-05",
-  "totalGames": 9463
+  "totalGames": 9466
 }

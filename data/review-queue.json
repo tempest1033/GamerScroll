@@ -56066,6 +56066,39 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/0f/0b/6c0f0b2d-2059-3aae-acc1-5f6f7e9ea187/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-12-05T05:01:53.184Z"
+    },
+    {
+      "title": "DraftCoach AI",
+      "status": "single",
+      "appIds": {
+        "ios": 6760192171
+      },
+      "developer": "Igor Slobodnichenko",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f7/aa/41/f7aa415c-f098-ab20-ead8-8f13f3b46b2f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-05T09:02:02.876Z"
+    },
+    {
+      "title": "Rising Racer",
+      "status": "single",
+      "appIds": {
+        "ios": 6825025047
+      },
+      "developer": "Yigit Oguzhan Atmaca",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/61/90/4261908b-f41f-e832-8a48-f12711d6cb5b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-05T09:02:03.040Z"
+    },
+    {
+      "title": "Route Venture Idle",
+      "status": "single",
+      "appIds": {
+        "android": "com.zentrix.bus.idle"
+      },
+      "developer": "ZENTRIXPLAYVERSE",
+      "icon": "https://play-lh.googleusercontent.com/smhwFYeXDybuYDwlucajyxpdyGzCEOCIjH0sBGbv3GDYrWyXhj5u_u2uXvzmPB8AzQ0HdbVRISOhhhdjnKSa",
+      "searchResults": [],
+      "addedAt": "2026-12-05T09:02:03.467Z"
     }
   ],
   "approved": [
