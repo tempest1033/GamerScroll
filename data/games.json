@@ -76153,7 +76153,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "com.interserv.L3K",
+        "android": "jp.co.fantag.frontline",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -169232,16 +169232,22 @@
     },
     "EGINQUEST エギンクエスト": {
       "appIds": {
-        "ios_jp": 6838561498
+        "ios_jp": 6838561498,
+        "android": "jp.sovie.eginquest",
+        "ios": 6838561498
       },
-      "aliases": [],
+      "aliases": [
+        "EGINQUEST"
+      ],
       "developer": "SOVIE, K.K.",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/dd/3b/4cdd3be4-b9fb-04b6-2b69-fc12ebba22a8/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
       "slug": "eginquest-squid-fishing",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
+        "ko": "EGINQUEST",
         "en": "EGINQUEST: Squid Fishing",
         "ja": "EGINQUEST エギンクエスト",
         "zh-tw": "EGINQUEST：木蝦釣軟絲"
@@ -170942,8 +170948,41 @@
       "names": {
         "zh-cn": "天命行者 ：逆命西行"
       }
+    },
+    "放开那只羊：小羊出逃": {
+      "appIds": {
+        "ios_cn": 6822220817
+      },
+      "aliases": [],
+      "developer": "凯 殷",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/bb/3f/cdbb3f9a-b5be-2910-4d02-630eb4db8034/AppIcon-0-1x_U007ephone-0-1-85-220-0.png/512x512bb.jpg",
+      "slug": "放开那只羊小羊出逃",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "en": "放开那只羊：小羊出逃",
+        "ja": "放开那只羊：小羊出逃",
+        "zh-cn": "放开那只羊：小羊出逃",
+        "zh-tw": "放开那只羊：小羊出逃"
+      }
+    },
+    "Dinghai: The Ocean Pillar": {
+      "appIds": {
+        "steam": "4542740"
+      },
+      "aliases": [],
+      "developer": "Justdan",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4542740/692700f615f9997bd3f66b409ed110108175f9d1/capsule_231x87.jpg?t=1796286124",
+      "slug": "dinghai-the-ocean-pillar",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Dinghai: The Ocean Pillar"
+      }
     }
   },
   "lastUpdated": "2026-12-05",
-  "totalGames": 9455
+  "totalGames": 9457
 }

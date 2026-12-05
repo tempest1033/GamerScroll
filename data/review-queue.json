@@ -55998,6 +55998,24 @@
         }
       ],
       "addedAt": "2026-12-04T21:02:00.790Z"
+    },
+    {
+      "title": "EGINQUEST エギンクエスト",
+      "status": "matched",
+      "appIds": {
+        "ios_jp": 6838561498,
+        "android": "jp.sovie.eginquest",
+        "ios": 6838561498
+      },
+      "developer": "SOVIE, K.K.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/dd/3b/4cdd3be4-b9fb-04b6-2b69-fc12ebba22a8/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+      "searchResults": [
+        {
+          "title": "EGINQUEST エギンクエスト",
+          "appId": 6838561498
+        }
+      ],
+      "addedAt": "2026-12-05T01:01:50.752Z"
     }
   ],
   "approved": [
