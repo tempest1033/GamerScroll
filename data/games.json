@@ -76153,7 +76153,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "jp.co.fantag.frontline",
+        "android": "com.interserv.L3K",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -170216,16 +170216,19 @@
     },
     "辞書乱闘": {
       "appIds": {
-        "ios_jp": 6818458270
+        "ios_jp": 6818458270,
+        "android": "com.genstar.km.jp.gp"
       },
       "aliases": [],
       "developer": "GenStar Games Limited",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b4/68/12/b4681287-fb8a-daf8-a215-9ca9e23039c8/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "slug": "辞書乱闘",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
+        "ko": "辞書乱闘",
         "ja": "辞書乱闘"
       }
     },
@@ -171232,8 +171235,62 @@
         "ja": "Jelly X2: 2048 Merge",
         "zh-tw": "Jelly X2: 2048 Merge"
       }
+    },
+    "던전 공주 4! : 육성&수집 게임": {
+      "appIds": {
+        "android": "com.ssicosm.dungeon_princess_4_free"
+      },
+      "aliases": [],
+      "developer": "Ssicosm",
+      "icon": "https://play-lh.googleusercontent.com/y36BQcyrBSc5_hKo1RSKTGX0_QExI6OZOwGx-cWJsPIAOzkdSsV4_JAm57uhKjnFUhdHOR7JEUdEXRw711SZ",
+      "slug": "dungeon-princess-4",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "던전 공주 4! : 육성&수집 게임",
+        "en": "Dungeon Princess 4!",
+        "ja": "ダンジョンプリンセス4! : 育成&収集ゲーム",
+        "zh-tw": "地下城公主4!：成長與收集遊戲"
+      },
+      "legacySlugs": [
+        "던전-공주-4-육성수집-게임"
+      ]
+    },
+    "フック設定攻略アプリ - クレーンゲーム": {
+      "appIds": {
+        "android": "jp.harucolorapp.hookSettings"
+      },
+      "aliases": [],
+      "developer": "HarucolorApp",
+      "icon": "https://play-lh.googleusercontent.com/lgocA1Wn9py_TkPTvBKfGKJFzrfQlBlX_qu_7QGi8jh5Zrm5CtnLtiwilCEX2J0Fmus5-nibjUm_ua0octyEOw",
+      "slug": "",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "フック設定攻略アプリ - クレーンゲーム",
+        "ja": "フック設定攻略アプリ - クレーンゲーム"
+      }
+    },
+    "Wanderling: Idle AFK RPG": {
+      "appIds": {
+        "android": "com.billionaire.jj"
+      },
+      "aliases": [],
+      "developer": "BillionaireGames",
+      "icon": "https://play-lh.googleusercontent.com/G-_X3-174t-5dtnCPYFPpIyELdf_L7mQ0EfGevxC5PTSf9N-9yM5u_79nbYUFGEweClldqdtoSdpgJOZsND9ZZ8",
+      "slug": "wanderling-idle-afk-rpg",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Wanderling: Idle AFK RPG",
+        "en": "Wanderling: Idle AFK RPG",
+        "zh-tw": "拾劍旅記：放置冒險RPG"
+      }
     }
   },
   "lastUpdated": "2026-12-06",
-  "totalGames": 9471
+  "totalGames": 9474
 }

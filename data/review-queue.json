@@ -56143,6 +56143,61 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/16/69/9d/16699d54-c1e9-1d9d-6534-a88830e4e891/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-12-05T13:01:57.731Z"
+    },
+    {
+      "title": "던전 공주 4! : 육성&수집 게임",
+      "status": "single",
+      "appIds": {
+        "android": "com.ssicosm.dungeon_princess_4_free"
+      },
+      "developer": "Ssicosm",
+      "icon": "https://play-lh.googleusercontent.com/y36BQcyrBSc5_hKo1RSKTGX0_QExI6OZOwGx-cWJsPIAOzkdSsV4_JAm57uhKjnFUhdHOR7JEUdEXRw711SZ",
+      "searchResults": [
+        {
+          "title": "던전 공주 3",
+          "appId": 6477741390
+        },
+        {
+          "title": "던전 공주 3!",
+          "appId": 6477812630
+        }
+      ],
+      "addedAt": "2026-12-05T21:01:50.811Z"
+    },
+    {
+      "title": "フック設定攻略アプリ - クレーンゲーム",
+      "status": "single",
+      "appIds": {
+        "android": "jp.harucolorapp.hookSettings"
+      },
+      "developer": "HarucolorApp",
+      "icon": "https://play-lh.googleusercontent.com/lgocA1Wn9py_TkPTvBKfGKJFzrfQlBlX_qu_7QGi8jh5Zrm5CtnLtiwilCEX2J0Fmus5-nibjUm_ua0octyEOw",
+      "searchResults": [
+        {
+          "title": "フックAim - フック設定クレーンゲーム練習",
+          "appId": 6831628665
+        },
+        {
+          "title": "Cratre - 크레인 게임 연습",
+          "appId": 6819570474
+        },
+        {
+          "title": "AI 크레인 게임 군사 - 크레인 게임 공략 앱",
+          "appId": 6760863324
+        }
+      ],
+      "addedAt": "2026-12-05T21:01:51.285Z"
+    },
+    {
+      "title": "Wanderling: Idle AFK RPG",
+      "status": "single",
+      "appIds": {
+        "android": "com.billionaire.jj"
+      },
+      "developer": "BillionaireGames",
+      "icon": "https://play-lh.googleusercontent.com/G-_X3-174t-5dtnCPYFPpIyELdf_L7mQ0EfGevxC5PTSf9N-9yM5u_79nbYUFGEweClldqdtoSdpgJOZsND9ZZ8",
+      "searchResults": [],
+      "addedAt": "2026-12-05T21:01:51.992Z"
     }
   ],
   "approved": [
