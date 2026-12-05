@@ -76153,7 +76153,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "com.interserv.L3K",
+        "android": "jp.co.fantag.frontline",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -171234,6 +171234,6 @@
       }
     }
   },
-  "lastUpdated": "2026-12-05",
+  "lastUpdated": "2026-12-06",
   "totalGames": 9471
 }
