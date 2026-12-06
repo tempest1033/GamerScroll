@@ -56335,6 +56335,17 @@
         }
       ],
       "addedAt": "2026-12-06T17:01:50.908Z"
+    },
+    {
+      "title": "Escape Game NOEL",
+      "status": "single",
+      "appIds": {
+        "ios": 6839388085
+      },
+      "developer": "Kensuke Miyahara",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ea/26/1a/ea261a5d-c29d-79dd-8449-6cd1f924ff69/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-06T21:01:52.286Z"
     }
   ],
   "approved": [
