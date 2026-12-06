@@ -76153,7 +76153,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "jp.co.mixi.monsterstrikeTW",
+        "android": "com.interserv.L3K",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -138168,18 +138168,26 @@
     },
     "小島有晴天": {
       "appIds": {
-        "android_tw": "com.surpass.island"
+        "android_tw": "com.surpass.island",
+        "ios_cn": 6811784868
       },
-      "aliases": [],
+      "aliases": [
+        "小岛有晴天-治愈种田模拟经营"
+      ],
       "developer": "FUNCONNECT PTE. LTD.",
       "icon": "https://play-lh.googleusercontent.com/IEJ0HuEGJto8AvUs1mNRiNWx0oftvsvcE5qYSon09huyNSHKfBHo6fwjZcTo3u2H6soNWoYZ1TsESto3-vuzlw",
       "slug": "小島有晴天",
       "platforms": [
-        "android"
+        "android",
+        "ios"
       ],
       "names": {
-        "zh-tw": "小島有晴天"
-      }
+        "zh-tw": "小島有晴天",
+        "zh-cn": "小岛有晴天-治愈种田模拟经营"
+      },
+      "legacySlugs": [
+        "小岛有晴天-治愈种田模拟经营"
+      ]
     },
     "开运麻将": {
       "appIds": {
@@ -171414,8 +171422,70 @@
         "ja": "台北餐戰 - 2.5D 街邊餐飲經營",
         "zh-tw": "台北餐戰 - 2.5D 街邊餐飲經營"
       }
+    },
+    "기니피그 키우기 - 힐링 귀여운 동물 육성게임": {
+      "appIds": {
+        "ios": 6822014101
+      },
+      "aliases": [],
+      "developer": "NOBUHIKO YAMAKOSHI",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/85/1d/ff851d42-5185-23d1-47d9-32623bcd3901/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "guinea-pig-garden-cozy-pet",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "기니피그 키우기 - 힐링 귀여운 동물 육성게임",
+        "en": "Guinea Pig Garden: Cozy Pet",
+        "ja": "モルモット育成 - 癒しのかわいい動物ペット飼育ゲーム",
+        "zh-cn": "Guinea Pig Garden: Cozy Pet",
+        "zh-tw": "Guinea Pig Garden: Cozy Pet"
+      },
+      "legacySlugs": [
+        "기니피그-키우기-힐링-귀여운-동물-육성게임"
+      ]
+    },
+    "Spin The Wheel - GK 랜덤픽커": {
+      "appIds": {
+        "ios": 6749498589
+      },
+      "aliases": [],
+      "developer": "Godlikeaid",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/11/6c/b2/116cb2cb-1cbe-3551-07ed-24c0f29b80a2/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+      "slug": "spin-the-wheel-gk-random",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Spin The Wheel - GK 랜덤픽커",
+        "en": "Spin The Wheel - GK Random",
+        "ja": "Spin The Wheel - GK ランダムピッカー",
+        "zh-tw": "Spin The Wheel - GK 随机選擇器"
+      },
+      "legacySlugs": [
+        "spin-the-wheel-gk-랜덤픽커"
+      ]
+    },
+    "Dirt MX Bikes Skills Motocross": {
+      "appIds": {
+        "ios": 1623629463
+      },
+      "aliases": [],
+      "developer": "Hossein Kazemi",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/93/21/22/93212217-47b2-b03e-e709-095fdb060b4d/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+      "slug": "dirt-mx-bikes-skills-motocross",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Dirt MX Bikes Skills Motocross",
+        "en": "Dirt MX Bikes Skills Motocross",
+        "ja": "Dirt MX Bikes Skills Motocross",
+        "zh-cn": "Dirt MX Bikes Skills Motocross",
+        "zh-tw": "Dirt MX Bikes Skills Motocross"
+      }
     }
   },
   "lastUpdated": "2026-12-06",
-  "totalGames": 9481
+  "totalGames": 9484
 }
