@@ -76153,7 +76153,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "com.interserv.L3K",
+        "android": "jp.co.mixi.monsterstrikeTW",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -138182,8 +138182,8 @@
         "ios"
       ],
       "names": {
-        "zh-tw": "小島有晴天",
-        "zh-cn": "小岛有晴天-治愈种田模拟经营"
+        "zh-cn": "小岛有晴天-治愈种田模拟经营",
+        "zh-tw": "小島有晴天"
       },
       "legacySlugs": [
         "小岛有晴天-治愈种田模拟经营"
@@ -171484,8 +171484,26 @@
         "zh-cn": "Dirt MX Bikes Skills Motocross",
         "zh-tw": "Dirt MX Bikes Skills Motocross"
       }
+    },
+    "Be A Pro: 一球封神": {
+      "appIds": {
+        "android": "com.footy.gp.tw",
+        "ios": 6744717472
+      },
+      "aliases": [],
+      "developer": "Gunamedia",
+      "icon": "https://play-lh.googleusercontent.com/Nw5ZfNt3v0vZmQkTNEYUSNIOF3b-Yq-oZyfAir6QxNq7BVgkZodYM51T3lmgYWUyXv1iVbTidujC8AmEDzXx",
+      "slug": "be-a-pro",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "names": {
+        "ko": "Be A Pro: 一球封神",
+        "zh-tw": "Be A Pro: 一球封神"
+      }
     }
   },
-  "lastUpdated": "2026-12-06",
-  "totalGames": 9484
+  "lastUpdated": "2026-12-07",
+  "totalGames": 9485
 }

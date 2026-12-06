@@ -56318,6 +56318,23 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/93/21/22/93212217-47b2-b03e-e709-095fdb060b4d/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-12-06T13:01:54.302Z"
+    },
+    {
+      "title": "Be A Pro: 一球封神",
+      "status": "matched",
+      "appIds": {
+        "android": "com.footy.gp.tw",
+        "ios": 6744717472
+      },
+      "developer": "Gunamedia",
+      "icon": "https://play-lh.googleusercontent.com/Nw5ZfNt3v0vZmQkTNEYUSNIOF3b-Yq-oZyfAir6QxNq7BVgkZodYM51T3lmgYWUyXv1iVbTidujC8AmEDzXx",
+      "searchResults": [
+        {
+          "title": "Be A Pro: 一球封神",
+          "appId": 6744717472
+        }
+      ],
+      "addedAt": "2026-12-06T17:01:50.908Z"
     }
   ],
   "approved": [
