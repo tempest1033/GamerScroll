@@ -76153,7 +76153,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "com.interserv.L3K",
+        "android": "jp.co.mixi.monsterstrikeTW",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -171397,8 +171397,25 @@
       "names": {
         "en": "Cinderwake"
       }
+    },
+    "台北餐戰 - 2.5D 街邊餐飲經營": {
+      "appIds": {
+        "ios_tw": 6838830044
+      },
+      "aliases": [],
+      "developer": "TSU PEI CHEN",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/30/ef/5d30efb9-35e2-0ff6-58cb-9ebc0130121a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "slug": "台北餐戰-25d-街邊餐飲經營",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "en": "台北餐戰 - 2.5D 街邊餐飲經營",
+        "ja": "台北餐戰 - 2.5D 街邊餐飲經營",
+        "zh-tw": "台北餐戰 - 2.5D 街邊餐飲經營"
+      }
     }
   },
   "lastUpdated": "2026-12-06",
-  "totalGames": 9480
+  "totalGames": 9481
 }
