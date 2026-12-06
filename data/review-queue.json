@@ -55932,13 +55932,19 @@
     },
     {
       "title": "Cozy Brew Café: 카페 경영 게임",
-      "status": "single",
+      "status": "matched",
       "appIds": {
-        "ios": 6840253416
+        "ios": 6840253416,
+        "android": "com.akkram.littlebean"
       },
       "developer": "Kredo Technologies OPC",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/7c/c4/227cc4e8-7fa2-160b-452b-8949ff09d2ec/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
-      "searchResults": [],
+      "searchResults": [
+        {
+          "title": "Cozy Brew Café: 咖啡廳模擬經營",
+          "appId": 6840253416
+        }
+      ],
       "addedAt": "2026-12-04T09:01:52.389Z"
     },
     {
@@ -56198,6 +56204,54 @@
       "icon": "https://play-lh.googleusercontent.com/G-_X3-174t-5dtnCPYFPpIyELdf_L7mQ0EfGevxC5PTSf9N-9yM5u_79nbYUFGEweClldqdtoSdpgJOZsND9ZZ8",
       "searchResults": [],
       "addedAt": "2026-12-05T21:01:51.992Z"
+    },
+    {
+      "title": "Monster Merge Battle",
+      "status": "single",
+      "appIds": {
+        "android": "com.RC38.merge.battle.monster.fight"
+      },
+      "developer": "Tappy Game",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYzTM1UihKw-PFKbtAykYGvH3oubKCH3Pl1uEcsk_ih9KnIPu0569K4_VfnoWTSkv4Rip5XqdZpKkLOawD6YCTBlHRKeJ5D",
+      "searchResults": [
+        {
+          "title": "LUDUS: PvP 전략 카드 배틀 아레나 RPG 게임",
+          "appId": 6446642912
+        },
+        {
+          "title": "브레인로트 파이트: 몬스터 머지 배틀",
+          "appId": 6747565760
+        },
+        {
+          "title": "Merge Anything - Mutant Battle",
+          "appId": 1622154250
+        }
+      ],
+      "addedAt": "2026-12-06T01:01:51.025Z"
+    },
+    {
+      "title": "Steal An Egg: Egg Heist",
+      "status": "single",
+      "appIds": {
+        "android": "com.novas.steal.an.eggs"
+      },
+      "developer": "Coup Coup LTD",
+      "icon": "https://play-lh.googleusercontent.com/pLe9v2RA8u2c4zrO2WGXRsh_bTFtHCiNGbP10ee5MmrvIRwbqoX02EeZCbxUuEpZh6qUsCxd5_uI0Nkr_Sy7xQ",
+      "searchResults": [
+        {
+          "title": "Steal An Egg Run",
+          "appId": 6779048858
+        },
+        {
+          "title": "Steal Egg - Grow Animals",
+          "appId": 6810360917
+        },
+        {
+          "title": "Steal an Egg: Pet Heist",
+          "appId": 6818963018
+        }
+      ],
+      "addedAt": "2026-12-06T01:01:51.598Z"
     }
   ],
   "approved": [

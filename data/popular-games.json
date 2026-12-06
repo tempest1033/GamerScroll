@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T21:02:11.642Z",
+  "updatedAt": "2026-12-06T01:01:58.762Z",
   "period": "30days",
   "games": [
     {
@@ -7,11 +7,11 @@
       "views": 10
     },
     {
-      "slug": "cell-survivor-shoot-defense",
-      "views": 8
+      "slug": "epic-seven-smilegate-holdings",
+      "views": 9
     },
     {
-      "slug": "epic-seven-smilegate-holdings",
+      "slug": "cell-survivor-shoot-defense",
       "views": 8
     },
     {
@@ -67,16 +67,16 @@
       "views": 5
     },
     {
-      "slug": "palworld",
-      "views": 5
-    },
-    {
       "slug": "snipers-duel",
       "views": 5
     },
     {
       "slug": "쿠키런-킹덤",
       "views": 5
+    },
+    {
+      "slug": "arrow-pro-3d",
+      "views": 4
     }
   ]
 }

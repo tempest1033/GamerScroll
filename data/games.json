@@ -76153,7 +76153,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "com.interserv.L3K",
+        "android": "jp.co.mixi.monsterstrikeTW",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -170782,14 +170782,18 @@
     },
     "Cozy Brew Café: 카페 경영 게임": {
       "appIds": {
-        "ios": 6840253416
+        "ios": 6840253416,
+        "android": "com.akkram.littlebean"
       },
-      "aliases": [],
+      "aliases": [
+        "Cozy Brew Café: 咖啡廳模擬經營"
+      ],
       "developer": "Kredo Technologies OPC",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/7c/c4/227cc4e8-7fa2-160b-452b-8949ff09d2ec/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
       "slug": "cozy-brew-cafe-coffee-shop",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ko": "Cozy Brew Café: 카페 경영 게임",
@@ -171289,8 +171293,44 @@
         "en": "Wanderling: Idle AFK RPG",
         "zh-tw": "拾劍旅記：放置冒險RPG"
       }
+    },
+    "Monster Merge Battle": {
+      "appIds": {
+        "android": "com.RC38.merge.battle.monster.fight"
+      },
+      "aliases": [],
+      "developer": "Tappy Game",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYzTM1UihKw-PFKbtAykYGvH3oubKCH3Pl1uEcsk_ih9KnIPu0569K4_VfnoWTSkv4Rip5XqdZpKkLOawD6YCTBlHRKeJ5D",
+      "slug": "monster-merge-battle",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Monster Merge Battle",
+        "en": "Monster Merge Battle",
+        "ja": "Monster Merge Battle",
+        "zh-tw": "Monster Merge Battle"
+      }
+    },
+    "Steal An Egg: Egg Heist": {
+      "appIds": {
+        "android": "com.novas.steal.an.eggs"
+      },
+      "aliases": [],
+      "developer": "Coup Coup LTD",
+      "icon": "https://play-lh.googleusercontent.com/pLe9v2RA8u2c4zrO2WGXRsh_bTFtHCiNGbP10ee5MmrvIRwbqoX02EeZCbxUuEpZh6qUsCxd5_uI0Nkr_Sy7xQ",
+      "slug": "steal-an-egg-egg-heist",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Steal An Egg: Egg Heist",
+        "en": "Steal An Egg: Egg Heist",
+        "ja": "Steal An Egg: Egg Heist",
+        "zh-tw": "Steal An Egg: Egg Heist"
+      }
     }
   },
   "lastUpdated": "2026-12-06",
-  "totalGames": 9474
+  "totalGames": 9476
 }
