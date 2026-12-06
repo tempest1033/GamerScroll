@@ -76153,7 +76153,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "jp.co.mixi.monsterstrikeTW",
+        "android": "com.interserv.L3K",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -171329,8 +171329,76 @@
         "ja": "Steal An Egg: Egg Heist",
         "zh-tw": "Steal An Egg: Egg Heist"
       }
+    },
+    "무한 환생: 무명 협객에서 무림지존까지": {
+      "appIds": {
+        "ios": 6831022500
+      },
+      "aliases": [],
+      "developer": "pingkehk111@sina.com",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/de/e2/1b/dee21b0b-aa02-defe-077d-a3c864c4e1e2/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+      "slug": "무한-환생-무명-협객에서-무림지존까지",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "무한 환생: 무명 협객에서 무림지존까지"
+      }
+    },
+    "Chaos Crew: 타워 부수기": {
+      "appIds": {
+        "ios": 6807448799
+      },
+      "aliases": [],
+      "developer": "Supercraft Oyun Teknolojileri Anonim Sirketi",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/ac/05/ecac05a8-7bc4-a0ce-bfcc-bb8ad23735b2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "chaos-crew-tower-smash",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Chaos Crew: 타워 부수기",
+        "en": "Chaos Crew: Tower Smash",
+        "ja": "Chaos Crew: タワー崩し",
+        "zh-tw": "Chaos Crew: Tower Smash"
+      },
+      "legacySlugs": [
+        "chaos-crew-타워-부수기"
+      ]
+    },
+    "最終呼吸：血紋戰譚": {
+      "appIds": {
+        "ios": 6811043737
+      },
+      "aliases": [],
+      "developer": "BSAB TAIWAN CO., LTD.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/18/62/c9/1862c9f7-66d0-3359-7cba-937fa5ca7407/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "slug": "",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "最終呼吸：血紋戰譚",
+        "en": "最終呼吸：血紋戰譚",
+        "zh-tw": "最終呼吸：血紋戰譚"
+      }
+    },
+    "Cinderwake": {
+      "appIds": {
+        "steam": "5404010"
+      },
+      "aliases": [],
+      "developer": "Leifyy",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5404010/4710b3073c1cd0e0a86bf0d63f285338f07bd72a/capsule_231x87.jpg?t=1796034204",
+      "slug": "cinderwake",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Cinderwake"
+      }
     }
   },
   "lastUpdated": "2026-12-06",
-  "totalGames": 9476
+  "totalGames": 9480
 }
