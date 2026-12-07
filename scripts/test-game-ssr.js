@@ -90,10 +90,16 @@ const hreflangs = (html) => [...html.matchAll(/<link rel="alternate" hreflang="(
               assert.ok(ogImg && ogImg !== 'https://gamerscroll.com/og-image.png', `per-game og:image (${ogImg})`);
             }
             const ldBlocks = [...first.body.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1]));
-            const sw = ldBlocks.find((d) => d['@type'] === 'SoftwareApplication');
-            assert.ok(sw, 'SoftwareApplication JSON-LD');
-            assert.equal(sw.author && sw.author['@type'], 'Organization', 'SoftwareApplication.author.@type');
-            assert.ok(sw.author && sw.author.name, 'SoftwareApplication.author.name');
+            const sw = ldBlocks.find((d) => Array.isArray(d['@type']) ? (d['@type'].includes('VideoGame') && d['@type'].includes('SoftwareApplication')) : d['@type'] === 'SoftwareApplication');
+            assert.ok(sw, 'VideoGame + SoftwareApplication JSON-LD');
+            assert.deepEqual(sw['@type'], ['VideoGame', 'SoftwareApplication'], 'game JSON-LD @type');
+            assert.equal(sw.author && sw.author['@type'], 'Organization', 'game JSON-LD author.@type');
+            assert.ok(sw.author && sw.author.name, 'game JSON-LD author.name');
+            assert.equal(sw.publisher && sw.publisher['@type'], 'Organization', 'game JSON-LD publisher.@type');
+            assert.equal(sw.publisher && sw.publisher.name, sw.author.name, 'game JSON-LD publisher.name');
+            assert.equal(sw.inLanguage, edition.hreflang, 'game JSON-LD inLanguage');
+            assert.ok(Array.isArray(sw.gamePlatform) && sw.gamePlatform.length > 0, 'game JSON-LD gamePlatform');
+            assert.match(sw.dateModified || '', /^\d{4}-\d{2}-\d{2}$/, 'game JSON-LD dateModified');
             // hreflang names the editions that index this game (its own among them), x-default with the English one.
             const links = hreflangs(first.body);
             const listed = EDITIONS.filter((e) => links.some(([lang]) => lang === e.hreflang));
