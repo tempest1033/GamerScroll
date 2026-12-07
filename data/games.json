@@ -171679,8 +171679,101 @@
       "names": {
         "en": "Warhammer 40,000: Darktide - Sisters Novitiate Class"
       }
+    },
+    "천상비M2": {
+      "appIds": {
+        "android": "com.sesisoft.cheonsangbim2.google"
+      },
+      "aliases": [],
+      "developer": "Sesisoft",
+      "icon": "https://play-lh.googleusercontent.com/Ht-FcynR1JQnLN6RoWmSjc_HV_Mq7-GKYvy8N9_nNKhNZo1GSwOzu0GowSR7Ap46PAvmE9jzST9A_97Aoqw9ric",
+      "slug": "천상비m2",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "천상비M2"
+      }
+    },
+    "다크에덴R": {
+      "appIds": {
+        "android": "com.playworks.aos.darkedenr",
+        "ios": 6806967283
+      },
+      "aliases": [],
+      "developer": "Playworks. Corporation",
+      "icon": "https://play-lh.googleusercontent.com/z90o-9nlXCEeiIacKlS6aXXVfuDAtqKBUEXCKB96ZrshDDaIzzXSEWbeftzhWiKDr8TabpL9gTiNddTxLSVZfQ",
+      "slug": "다크에덴r",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "names": {
+        "ko": "다크에덴R",
+        "en": "다크에덴R",
+        "ja": "다크에덴R",
+        "zh-tw": "다크에덴R"
+      }
+    },
+    "리얼 카 레이싱 얼티밋": {
+      "appIds": {
+        "android": "com.zdb.c28.traffic.driving2"
+      },
+      "aliases": [],
+      "developer": "Bacon Ltd",
+      "icon": "https://play-lh.googleusercontent.com/lrG2XGHYc9wLnb5BDMnQUd8z3S11IXSwJCdVH0zNf7rNYuSQwQzLKtc9P_AvGcn4UNKCEWQ5fHnnFyI-yg-TeP4",
+      "slug": "real-car-racing-ultimate",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "리얼 카 레이싱 얼티밋",
+        "en": "Real Car Racing Ultimate",
+        "ja": "リアルカーレース究極",
+        "zh-tw": "Real Car Racing Ultimate"
+      },
+      "legacySlugs": [
+        "리얼-카-레이싱-얼티밋"
+      ]
+    },
+    "Grind Drop: Slicing Puzzle": {
+      "appIds": {
+        "android": "com.grind.drop.slicing.puzzle"
+      },
+      "aliases": [],
+      "developer": "IEC Holding L.L.C-FZ",
+      "icon": "https://play-lh.googleusercontent.com/_pp5OkQwVkJ8VNJRzwAgqc3XEp3KIstDh0pyVGHoU7dWo2LNg4m3cOmnlBsySKrZRSqcNeG4ibTUkJ7eTVFNtA",
+      "slug": "grind-drop-slicing-puzzle",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Grind Drop: Slicing Puzzle",
+        "en": "Grind Drop: Slicing Puzzle",
+        "ja": "Grind Drop: Slicing Puzzle",
+        "zh-tw": "Grind Drop: Slicing Puzzle"
+      }
+    },
+    "Enduro Motocross Dirt MX Bikes": {
+      "appIds": {
+        "ios": 1624217862
+      },
+      "aliases": [],
+      "developer": "Hossein Kazemi",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/2e/5d/c9/2e5dc91a-e453-a19b-4125-139f7a8f6d14/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
+      "slug": "enduro-motocross-dirt-mx-bikes",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Enduro Motocross Dirt MX Bikes",
+        "en": "Enduro Motocross Dirt MX Bikes",
+        "ja": "Enduro Motocross Dirt MX Bikes",
+        "zh-cn": "Enduro Motocross Dirt MX Bikes",
+        "zh-tw": "Enduro Motocross Dirt MX Bikes"
+      }
     }
   },
   "lastUpdated": "2026-12-08",
-  "totalGames": 9495
+  "totalGames": 9500
 }

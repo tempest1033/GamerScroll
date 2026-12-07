@@ -56426,6 +56426,93 @@
       "icon": "https://play-lh.googleusercontent.com/JHordLVd3bL-HWkFUNSEx_uB893iK-Gd-JjWGQKHtl0ytoeptRgNrgHt9gfzaK7ns3QcIPwn0oXYtb4waXmyDg",
       "searchResults": [],
       "addedAt": "2026-12-07T17:02:07.914Z"
+    },
+    {
+      "title": "천상비M2",
+      "status": "single",
+      "appIds": {
+        "android": "com.sesisoft.cheonsangbim2.google"
+      },
+      "developer": "Sesisoft",
+      "icon": "https://play-lh.googleusercontent.com/Ht-FcynR1JQnLN6RoWmSjc_HV_Mq7-GKYvy8N9_nNKhNZo1GSwOzu0GowSR7Ap46PAvmE9jzST9A_97Aoqw9ric",
+      "searchResults": [
+        {
+          "title": "천상비M",
+          "appId": 1636438292
+        }
+      ],
+      "addedAt": "2026-12-07T21:02:04.125Z"
+    },
+    {
+      "title": "다크에덴R",
+      "status": "matched",
+      "appIds": {
+        "android": "com.playworks.aos.darkedenr",
+        "ios": 6806967283
+      },
+      "developer": "Playworks. Corporation",
+      "icon": "https://play-lh.googleusercontent.com/z90o-9nlXCEeiIacKlS6aXXVfuDAtqKBUEXCKB96ZrshDDaIzzXSEWbeftzhWiKDr8TabpL9gTiNddTxLSVZfQ",
+      "searchResults": [
+        {
+          "title": "다크에덴R",
+          "appId": 6806967283
+        },
+        {
+          "title": "다크에덴M",
+          "appId": 6450254751
+        },
+        {
+          "title": "질서:수호자",
+          "appId": 6752684846
+        }
+      ],
+      "addedAt": "2026-12-07T21:02:04.491Z"
+    },
+    {
+      "title": "리얼 카 레이싱 얼티밋",
+      "status": "single",
+      "appIds": {
+        "android": "com.zdb.c28.traffic.driving2"
+      },
+      "developer": "Bacon Ltd",
+      "icon": "https://play-lh.googleusercontent.com/lrG2XGHYc9wLnb5BDMnQUd8z3S11IXSwJCdVH0zNf7rNYuSQwQzLKtc9P_AvGcn4UNKCEWQ5fHnnFyI-yg-TeP4",
+      "searchResults": [
+        {
+          "title": "Need for Speed: No Limits 레이싱",
+          "appId": 883393043
+        },
+        {
+          "title": "버스 시뮬레이터 : Ultimate",
+          "appId": 1461749632
+        },
+        {
+          "title": "Real Car Driving - Racing City",
+          "appId": 6450103715
+        }
+      ],
+      "addedAt": "2026-12-07T21:02:04.998Z"
+    },
+    {
+      "title": "Grind Drop: Slicing Puzzle",
+      "status": "single",
+      "appIds": {
+        "android": "com.grind.drop.slicing.puzzle"
+      },
+      "developer": "IEC Holding L.L.C-FZ",
+      "icon": "https://play-lh.googleusercontent.com/_pp5OkQwVkJ8VNJRzwAgqc3XEp3KIstDh0pyVGHoU7dWo2LNg4m3cOmnlBsySKrZRSqcNeG4ibTUkJ7eTVFNtA",
+      "searchResults": [],
+      "addedAt": "2026-12-07T21:02:05.453Z"
+    },
+    {
+      "title": "Enduro Motocross Dirt MX Bikes",
+      "status": "single",
+      "appIds": {
+        "ios": 1624217862
+      },
+      "developer": "Hossein Kazemi",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/2e/5d/c9/2e5dc91a-e453-a19b-4125-139f7a8f6d14/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-07T21:02:06.133Z"
     }
   ],
   "approved": [
