@@ -54703,9 +54703,10 @@
     },
     {
       "title": "Yarn Sort Craze!",
-      "status": "single",
+      "status": "matched",
       "appIds": {
-        "android": "puzzle.yarn.sort.craze"
+        "android": "puzzle.yarn.sort.craze",
+        "ios": 6838203800
       },
       "developer": "kiwilab",
       "icon": "https://play-lh.googleusercontent.com/JbRTlZXakcfZFqT0dk6EbBs5O6HneROB_PbvIiXQrqtUY1CYiHAwBwjQpfw9i62xR9mOJal9li3QrPFQ9_Os5iQ",
@@ -56392,6 +56393,39 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/44/85/50/448550a5-7258-95a6-248a-6754b384c1b3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-12-07T09:01:57.571Z"
+    },
+    {
+      "title": "용접의 달인: 용접 시뮬레이터",
+      "status": "single",
+      "appIds": {
+        "ios": 6835350514
+      },
+      "developer": "KWANGJO KIM",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f6/78/0f/f6780f08-9f4d-7749-1f94-d54d23858714/AppIcon-0-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-07T17:02:06.517Z"
+    },
+    {
+      "title": "敵人就在本能寺",
+      "status": "single",
+      "appIds": {
+        "ios": 6832399612
+      },
+      "developer": "Solwen AI",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/1d/23/0c1d2363-fd49-6192-d942-dba941ab49b3/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-07T17:02:07.462Z"
+    },
+    {
+      "title": "忍者之路：影の意志",
+      "status": "single",
+      "appIds": {
+        "android": "chni.yingf.gtan"
+      },
+      "developer": "espercom",
+      "icon": "https://play-lh.googleusercontent.com/JHordLVd3bL-HWkFUNSEx_uB893iK-Gd-JjWGQKHtl0ytoeptRgNrgHt9gfzaK7ns3QcIPwn0oXYtb4waXmyDg",
+      "searchResults": [],
+      "addedAt": "2026-12-07T17:02:07.914Z"
     }
   ],
   "approved": [

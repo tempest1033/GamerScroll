@@ -168017,14 +168017,17 @@
       "aliases": [],
       "developer": "KuanChih Lin",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/41/36/464136a2-70d1-fb2d-a129-af4e09c2e9c5/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/512x512bb.jpg",
-      "slug": "怪物與我",
+      "slug": "monster-and-me",
       "platforms": [
         "ios"
       ],
       "names": {
-        "en": "怪物與我",
+        "en": "Monster and Me",
         "zh-tw": "怪物與我"
-      }
+      },
+      "legacySlugs": [
+        "怪物與我"
+      ]
     },
     "Evermyth - 신의 인생 시뮬레이터": {
       "appIds": {
@@ -168538,14 +168541,16 @@
     },
     "Yarn Sort Craze!": {
       "appIds": {
-        "android": "puzzle.yarn.sort.craze"
+        "android": "puzzle.yarn.sort.craze",
+        "ios": 6838203800
       },
       "aliases": [],
       "developer": "kiwilab",
       "icon": "https://play-lh.googleusercontent.com/JbRTlZXakcfZFqT0dk6EbBs5O6HneROB_PbvIiXQrqtUY1CYiHAwBwjQpfw9i62xR9mOJal9li3QrPFQ9_Os5iQ",
       "slug": "yarn-sort-craze",
       "platforms": [
-        "android"
+        "android",
+        "ios"
       ],
       "names": {
         "ko": "Yarn Sort Craze!",
@@ -171589,8 +171594,93 @@
       "names": {
         "ko": "아르케인: 작은 영웅들의 신화 2D MMORPG"
       }
+    },
+    "용접의 달인: 용접 시뮬레이터": {
+      "appIds": {
+        "ios": 6835350514
+      },
+      "aliases": [],
+      "developer": "KWANGJO KIM",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f6/78/0f/f6780f08-9f4d-7749-1f94-d54d23858714/AppIcon-0-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg",
+      "slug": "welding-simulator-3d",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "용접의 달인: 용접 시뮬레이터",
+        "en": "Welding Simulator 3D",
+        "ja": "溶接シミュレーター 3D",
+        "zh-tw": "Welding Simulator 3D 銲接模擬器"
+      },
+      "legacySlugs": [
+        "용접의-달인-용접-시뮬레이터"
+      ]
+    },
+    "Reel Spin Quest Legends": {
+      "appIds": {
+        "ios_us": 6785002490
+      },
+      "aliases": [],
+      "developer": "Hangzhou Kunsheng Equipment Rental Service Co., Ltd.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/39/30/a93930da-af86-4e38-a865-df116ecf710d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+      "slug": "reel-spin-quest-legends",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "en": "Reel Spin Quest Legends"
+      }
+    },
+    "敵人就在本能寺": {
+      "appIds": {
+        "ios": 6832399612
+      },
+      "aliases": [],
+      "developer": "Solwen AI",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/1d/23/0c1d2363-fd49-6192-d942-dba941ab49b3/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "slug": "",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "敵人就在本能寺",
+        "en": "敵人就在本能寺",
+        "ja": "敵人就在本能寺",
+        "zh-tw": "敵人就在本能寺"
+      }
+    },
+    "忍者之路：影の意志": {
+      "appIds": {
+        "android": "chni.yingf.gtan"
+      },
+      "aliases": [],
+      "developer": "espercom",
+      "icon": "https://play-lh.googleusercontent.com/JHordLVd3bL-HWkFUNSEx_uB893iK-Gd-JjWGQKHtl0ytoeptRgNrgHt9gfzaK7ns3QcIPwn0oXYtb4waXmyDg",
+      "slug": "",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "忍者之路：影の意志",
+        "zh-tw": "忍者之路：影の意志"
+      }
+    },
+    "Warhammer 40,000: Darktide - Sisters Novitiate Class": {
+      "appIds": {
+        "steam": "5026140"
+      },
+      "aliases": [],
+      "developer": "Fatshark",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5026140/47e163b0d0aae18184886b8e45df60f49ea8e22e/capsule_231x87.jpg?t=1796662529",
+      "slug": "warhammer-40-000-darktide-sisters-novitiate-class",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Warhammer 40,000: Darktide - Sisters Novitiate Class"
+      }
     }
   },
-  "lastUpdated": "2026-12-07",
-  "totalGames": 9490
+  "lastUpdated": "2026-12-08",
+  "totalGames": 9495
 }
