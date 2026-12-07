@@ -171574,8 +171574,23 @@
         "ja": "Sorcery Fighters: Pixel Arena",
         "zh-tw": "Sorcery Fighters: Pixel Arena"
       }
+    },
+    "아르케인: 작은 영웅들의 신화 2D MMORPG": {
+      "appIds": {
+        "ios": "6829629765"
+      },
+      "aliases": [],
+      "developer": "Jeonggon Kim",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/44/85/50/448550a5-7258-95a6-248a-6754b384c1b3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "아르케인-작은-영웅들의-신화-2d-mmorpg",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "아르케인: 작은 영웅들의 신화 2D MMORPG"
+      }
     }
   },
   "lastUpdated": "2026-12-07",
-  "totalGames": 9489
+  "totalGames": 9490
 }
