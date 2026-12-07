@@ -171520,8 +171520,44 @@
         "ja": "脱出ゲーム NOEL",
         "zh-tw": "Escape Game NOEL"
       }
+    },
+    "스매시 페스트!": {
+      "appIds": {
+        "android": "com.candy.king.blast.smash"
+      },
+      "aliases": [],
+      "developer": "Sunwink Games",
+      "icon": "https://play-lh.googleusercontent.com/TdVuSs9fzexb7hqDN2WAmcQh4Pxm-LKpg1ZhkZO7DoF_4Bu5P-ILNVHAfXectsz1tSZbpbcy6XSic4CivxKWjQ",
+      "slug": "smash-fest-sunwink-games",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "스매시 페스트!",
+        "en": "Smash Fest!",
+        "ja": "スマッシュフェスト！",
+        "zh-tw": "Smash Fest!"
+      },
+      "legacySlugs": [
+        "스매시-페스트"
+      ]
+    },
+    "Jackpot Dance: Casino Slots": {
+      "appIds": {
+        "android_us": "com.jackpot.golden"
+      },
+      "aliases": [],
+      "developer": "GLOWSTAR LIMITED",
+      "icon": "https://play-lh.googleusercontent.com/mn7MLDOSMIdtOCBIl_7KJ2moqxtrRQupx7guLlkwvqF7xCYqunq52w1VUFxPk48zEXflmArtQMlQR7RIj6WpAFM",
+      "slug": "jackpot-dance-casino-slots",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "en": "Jackpot Dance: Casino Slots"
+      }
     }
   },
   "lastUpdated": "2026-12-07",
-  "totalGames": 9486
+  "totalGames": 9488
 }

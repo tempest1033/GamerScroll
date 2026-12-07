@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T01:01:58.762Z",
+  "updatedAt": "2026-12-07T01:02:08.311Z",
   "period": "30days",
   "games": [
     {
@@ -11,15 +11,15 @@
       "views": 9
     },
     {
+      "slug": "stylish-room-decorating-games",
+      "views": 9
+    },
+    {
       "slug": "cell-survivor-shoot-defense",
       "views": 8
     },
     {
       "slug": "sled-surfers",
-      "views": 8
-    },
-    {
-      "slug": "stylish-room-decorating-games",
       "views": 8
     },
     {
@@ -35,6 +35,10 @@
       "views": 7
     },
     {
+      "slug": "3d-driving-class",
+      "views": 6
+    },
+    {
       "slug": "age-of-origins",
       "views": 6
     },
@@ -43,19 +47,23 @@
       "views": 6
     },
     {
-      "slug": "카오스-제로-나이트메어",
-      "views": 6
-    },
-    {
       "slug": "한게임-로얄홀덤",
       "views": 6
     },
     {
-      "slug": "3d-driving-class",
+      "slug": "barotrauma",
       "views": 5
     },
     {
       "slug": "go-go-pogo-cat",
+      "views": 5
+    },
+    {
+      "slug": "hero-siege",
+      "views": 5
+    },
+    {
+      "slug": "jujutsu-kaisen-phantom-parade",
       "views": 5
     },
     {
@@ -67,16 +75,8 @@
       "views": 5
     },
     {
-      "slug": "snipers-duel",
+      "slug": "skate",
       "views": 5
-    },
-    {
-      "slug": "쿠키런-킹덤",
-      "views": 5
-    },
-    {
-      "slug": "arrow-pro-3d",
-      "views": 4
     }
   ]
 }

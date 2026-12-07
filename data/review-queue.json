@@ -56346,6 +56346,30 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ea/26/1a/ea261a5d-c29d-79dd-8449-6cd1f924ff69/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-12-06T21:01:52.286Z"
+    },
+    {
+      "title": "스매시 페스트!",
+      "status": "single",
+      "appIds": {
+        "android": "com.candy.king.blast.smash"
+      },
+      "developer": "Sunwink Games",
+      "icon": "https://play-lh.googleusercontent.com/TdVuSs9fzexb7hqDN2WAmcQh4Pxm-LKpg1ZhkZO7DoF_4Bu5P-ILNVHAfXectsz1tSZbpbcy6XSic4CivxKWjQ",
+      "searchResults": [
+        {
+          "title": "Whack Stack! - Smash Puzzle",
+          "appId": 6790234266
+        },
+        {
+          "title": "Smash Down: 시원하게 날려라!",
+          "appId": 6792969650
+        },
+        {
+          "title": "짜증나는 프라이팬: 펀치 충전기",
+          "appId": 6748254054
+        }
+      ],
+      "addedAt": "2026-12-07T01:01:59.252Z"
     }
   ],
   "approved": [
