@@ -17,15 +17,32 @@ async function t(name, fn) { await fn(); n++; console.log("ok -", name); }
 const pass = (r) => assert.equal(r.status, 200);
 const G = "https://gamerscroll.com";
 
-await t("KR / -> /ko/", async () => { const r = await call(G + "/", { country: "KR" }); assert.equal(r.status, 302); assert.equal(loc(r), "/ko/"); assert.equal(r.headers.get("cache-control"), "private, no-store"); });
-await t("KR /rankings/?x=1", async () => { const r = await call(G + "/rankings/?x=1", { country: "KR" }); assert.equal(r.status, 302); assert.equal(loc(r), "/ko/rankings/?x=1"); });
+await t("KR / without cookie stays on EN (no IP redirect)", async () => pass(await call(G + "/", { country: "KR" })));
+await t("KR /rankings/?x=1 without cookie stays on EN", async () => pass(await call(G + "/rankings/?x=1", { country: "KR" })));
 await t("US / pass", async () => pass(await call(G + "/", { country: "US" })));
 await t("DE / pass", async () => pass(await call(G + "/", { country: "DE" })));
 await t("no header pass", async () => pass(await call(G + "/")));
-for (const [c, p] of [["JP", "/ja/"], ["CN", "/zh-cn/"], ["TW", "/zh-tw/"]]) {
-  await t(`${c} -> ${p}`, async () => { const r = await call(G + "/", { country: c }); assert.equal(r.status, 302); assert.equal(loc(r), p); });
+for (const c of ["KR", "JP", "CN", "TW"]) {
+  await t(`${c} without cookie stays on EN`, async () => pass(await call(G + "/", { country: c })));
 }
+await t("/en and /en/* redirect 301 to bare EN paths", async () => {
+  for (const [from, to] of [
+    [G + "/en", "https://gamerscroll.com/"],
+    [G + "/en/", "https://gamerscroll.com/"],
+    [G + "/en/rankings/?x=1", "https://gamerscroll.com/rankings/?x=1"],
+    ["https://www.gamerscroll.com/en/games/foo/?a=1", "https://gamerscroll.com/games/foo/?a=1"],
+  ]) {
+    const r = await call(from, { country: "KR" });
+    assert.equal(r.status, 301, from);
+    assert.equal(r.headers.get("location"), to, from);
+  }
+  const gb = await call(G + "/en/", { ua: "Mozilla/5.0 (compatible; Googlebot/2.1)" });
+  assert.equal(gb.status, 301);
+  assert.equal(gb.headers.get("location"), "https://gamerscroll.com/");
+  pass(await call(G + "/endfield/", { country: "KR" }));
+});
 await t("KR cookie en pass", async () => pass(await call(G + "/", { country: "KR", cookie: "a=b; gs_locale=en" })));
+await t("KR cookie ko -> /ko/", async () => { const r = await call(G + "/", { country: "KR", cookie: "gs_locale=ko" }); assert.equal(r.status, 302); assert.equal(loc(r), "/ko/"); assert.equal(r.headers.get("cache-control"), "private, no-store"); });
 await t("US cookie ja -> /ja/", async () => { const r = await call(G + "/rankings/", { country: "US", cookie: "gs_locale=ja" }); assert.equal(loc(r), "/ja/rankings/"); });
 await t("US ?locale=ko redirect + cookie", async () => {
   const r = await call(G + "/rankings/?locale=ko", { country: "US" });
@@ -36,16 +53,17 @@ await t("KR ?locale=en pass + cookie", async () => { const r = await call(G + "/
 await t("KR /ko/rankings/ pass", async () => pass(await call(G + "/ko/rankings/", { country: "KR" })));
 await t("KR /ko pass", async () => pass(await call(G + "/ko", { country: "KR" })));
 await t("Googlebot KR pass", async () => pass(await call(G + "/", { country: "KR", ua: "Mozilla/5.0 (compatible; Googlebot/2.1)" })));
-await t("KR /games/foo/ -> /ko/games/foo/", async () => { const r = await call(G + "/games/foo/", { country: "KR" }); assert.equal(r.status, 302); assert.equal(loc(r), "/ko/games/foo/"); });
-await t("KR /games/ hub -> /ko/games/", async () => { const r = await call(G + "/games/", { country: "KR" }); assert.equal(r.status, 302); assert.equal(loc(r), "/ko/games/"); });
-await t("JP Hangul slug keeps encoding", async () => { const r = await call(G + "/games/%EB%A9%94%EC%9D%B4%ED%94%8C/?x=1", { country: "JP" }); assert.equal(r.status, 302); assert.equal(r.headers.get("location"), "/ja/games/%EB%A9%94%EC%9D%B4%ED%94%8C/?x=1"); });
+await t("KR /games/foo/ without cookie stays on EN", async () => pass(await call(G + "/games/foo/", { country: "KR" })));
+await t("KR /games/foo/ with cookie ko -> /ko/games/foo/", async () => { const r = await call(G + "/games/foo/", { country: "KR", cookie: "gs_locale=ko" }); assert.equal(r.status, 302); assert.equal(loc(r), "/ko/games/foo/"); });
+await t("KR /games/ hub with cookie ko -> /ko/games/", async () => { const r = await call(G + "/games/", { country: "KR", cookie: "gs_locale=ko" }); assert.equal(r.status, 302); assert.equal(loc(r), "/ko/games/"); });
+await t("JP cookie Hangul slug keeps encoding", async () => { const r = await call(G + "/games/%EB%A9%94%EC%9D%B4%ED%94%8C/?x=1", { country: "JP", cookie: "gs_locale=ja" }); assert.equal(r.status, 302); assert.equal(r.headers.get("location"), "/ja/games/%EB%A9%94%EC%9D%B4%ED%94%8C/?x=1"); });
 await t("US /games/foo/ pass", async () => pass(await call(G + "/games/foo/", { country: "US" })));
 await t("KR /ko/games/foo/ pass", async () => pass(await call(G + "/ko/games/foo/", { country: "KR" })));
 await t("Googlebot KR /games/foo/ pass", async () => pass(await call(G + "/games/foo/", { country: "KR", ua: "Googlebot/2.1" })));
 await t("KR /games/search-index.json pass", async () => pass(await call(G + "/games/search-index.json", { country: "KR" })));
 await t("KR data.json pass", async () => { pass(await call(G + "/rankings/data.json", { country: "KR" })); pass(await call(G + "/steam/data.json", { country: "KR" })); });
 await t("KR assets/robots/sitemap pass", async () => { for (const p of ["/assets/a.js", "/robots.txt", "/sitemap-1.xml", "/favicon.ico"]) pass(await call(G + p, { country: "KR" })); });
-await t("KR .html redirects", async () => assert.equal((await call(G + "/rankings/index.html", { country: "KR" })).status, 302));
+await t("cookie ko .html redirects", async () => assert.equal((await call(G + "/rankings/index.html", { country: "KR", cookie: "gs_locale=ko" })).status, 302));
 await t("/magazine/issue/x/ 410", async () => assert.equal((await call(G + "/magazine/issue/x/", { country: "KR" })).status, 410));
 await t("/magazine 410", async () => assert.equal((await call(G + "/magazine")).status, 410));
 await t("ranking articles -> their successor in the edition of the URL (unprefixed = the Korean site)", async () => {
@@ -88,19 +106,21 @@ async function hop(url, { country, ua, cookie } = {}) {
 const W = "https://www.gamerscroll.com";
 await t("retired slug, Googlebot: one 301", async () => assert.deepEqual(await hop(G + OLD, { country: "KR", ua: "Googlebot/2.1" }), [301, "https://gamerscroll.com/games/monopoly-go/", "private, no-store"]));
 await t("retired slug, US visitor: one 301", async () => assert.deepEqual(await hop(G + OLD + "?x=1", { country: "US" }), [301, "https://gamerscroll.com/games/monopoly-go/?x=1", "private, no-store"]));
-await t("retired slug, KR visitor: one 302 to the Korean page under its current slug", async () => assert.deepEqual(await hop(G + OLD, { country: "KR" }), [302, "https://gamerscroll.com/ko/games/monopoly-go/", "private, no-store"]));
+await t("retired slug, KR visitor without cookie: one 301 to EN current slug", async () => assert.deepEqual(await hop(G + OLD, { country: "KR" }), [301, "https://gamerscroll.com/games/monopoly-go/", "private, no-store"]));
+await t("retired slug, visitor with cookie ko: one 302 to the Korean page under its current slug", async () => assert.deepEqual(await hop(G + OLD, { country: "KR", cookie: "gs_locale=ko" }), [302, "https://gamerscroll.com/ko/games/monopoly-go/", "private, no-store"]));
 await t("retired slug, Yeti: one permanent 301 to the Korean page", async () => assert.deepEqual(await hop(G + OLD, { ua: "Mozilla/5.0 (compatible; Yeti/1.1; +https://naver.me/spd)" }), [301, "https://gamerscroll.com/ko/games/monopoly-go/", "private, no-store"]));
 await t("current slug, Yeti: one permanent 301 to the Korean page (Naver indexes the Korean URL, not the English one)", async () => assert.deepEqual(await hop(G + "/games/monopoly-go/", { ua: "Mozilla/5.0 (compatible; Yeti/1.1; +https://naver.me/spd)" }), [301, "/ko/games/monopoly-go/", "private, no-store"]));
 await t("retired slug under an edition prefix: one 301 within that edition", async () => assert.deepEqual(await hop(G + "/ja" + OLD, { country: "KR" }), [301, "https://gamerscroll.com/ja/games/monopoly-go/", null]));
 await t("www + retired slug, Googlebot: one 301 to the bare host and current slug", async () => assert.deepEqual(await hop(W + OLD, { ua: "Googlebot/2.1" }), [301, "https://gamerscroll.com/games/monopoly-go/", "private, no-store"]));
 await t("www + edition prefix + retired slug: one 301", async () => assert.deepEqual(await hop(W + "/ko" + OLD), [301, "https://gamerscroll.com/ko/games/monopoly-go/", null]));
-await t("www + retired slug, JP visitor: one 302 to the Japanese page", async () => assert.deepEqual(await hop(W + OLD, { country: "JP" }), [302, "https://gamerscroll.com/ja/games/monopoly-go/", "private, no-store"]));
-await t("www + current slug, KR visitor: one 302", async () => assert.deepEqual(await hop(W + "/games/monopoly-go/", { country: "KR" }), [302, "https://gamerscroll.com/ko/games/monopoly-go/", "private, no-store"]));
+await t("www + retired slug, cookie ja: one 302 to the Japanese page", async () => assert.deepEqual(await hop(W + OLD, { country: "JP", cookie: "gs_locale=ja" }), [302, "https://gamerscroll.com/ja/games/monopoly-go/", "private, no-store"]));
+await t("www + current slug, cookie ko: one 302", async () => assert.deepEqual(await hop(W + "/games/monopoly-go/", { country: "KR", cookie: "gs_locale=ko" }), [302, "https://gamerscroll.com/ko/games/monopoly-go/", "private, no-store"]));
 await t("current slug on the bare host is untouched", async () => { assert.deepEqual(await hop(G + "/games/monopoly-go/", { country: "US" }), [200, null, null]); assert.deepEqual(await hop(G + "/ko/games/monopoly-go/", { country: "KR" }), [200, null, null]); });
-await t("slashless game URL normalizes in one hop (301 canonical / 302 regional)", async () => {
+await t("slashless game URL normalizes in one hop (301 canonical / 302 cookie)", async () => {
   assert.deepEqual(await hop(G + "/games/monopoly-go", { country: "US" }), [301, "https://gamerscroll.com/games/monopoly-go/", "private, no-store"]);
   assert.deepEqual(await hop(G + "/games/monopoly-go?x=1", { country: "KR", ua: "Googlebot/2.1" }), [301, "https://gamerscroll.com/games/monopoly-go/?x=1", "private, no-store"]);
-  assert.deepEqual(await hop(G + "/games/monopoly-go", { country: "KR" }), [302, "https://gamerscroll.com/ko/games/monopoly-go/", "private, no-store"]);
+  assert.deepEqual(await hop(G + "/games/monopoly-go", { country: "KR" }), [301, "https://gamerscroll.com/games/monopoly-go/", "private, no-store"]);
+  assert.deepEqual(await hop(G + "/games/monopoly-go", { country: "KR", cookie: "gs_locale=ko" }), [302, "https://gamerscroll.com/ko/games/monopoly-go/", "private, no-store"]);
   assert.deepEqual(await hop(G + "/games/monopoly-go", { ua: "Mozilla/5.0 (compatible; Yeti/1.1; +https://naver.me/spd)" }), [301, "https://gamerscroll.com/ko/games/monopoly-go/", "private, no-store"]);
   assert.deepEqual(await hop(G + "/ko/games/monopoly-go", { country: "KR" }), [301, "https://gamerscroll.com/ko/games/monopoly-go/", null]);
 });
@@ -116,7 +136,7 @@ await t("www + removed section: 410 without a host hop; www + trends: one 301", 
 await t("www + ordinary page: one 301 to the bare host, query kept", async () => assert.deepEqual(await hop(W + "/ja/steam/?a=1"), [301, "https://gamerscroll.com/ja/steam/?a=1", null]));
 // Steam record pages of apps with a game page: one hop to /games/<slug>/ (the page that now shows the record).
 await t("Steam page with a game page, Googlebot: one 301 to the game page", async () => assert.deepEqual(await hop(G + "/steam/730/", { country: "KR", ua: "Googlebot/2.1" }), [301, "https://gamerscroll.com/games/counter-strike-2/", "private, no-store"]));
-await t("Steam page with a game page, KR visitor: one 302 to the Korean game page", async () => assert.deepEqual(await hop(G + "/steam/730/?a=1", { country: "KR" }), [302, "https://gamerscroll.com/ko/games/counter-strike-2/?a=1", "private, no-store"]));
+await t("Steam page with a game page, cookie ko: one 302 to the Korean game page", async () => assert.deepEqual(await hop(G + "/steam/730/?a=1", { country: "KR", cookie: "gs_locale=ko" }), [302, "https://gamerscroll.com/ko/games/counter-strike-2/?a=1", "private, no-store"]));
 await t("Steam page under an edition prefix and on www: one 301 within that edition", async () => {
   assert.deepEqual(await hop(G + "/ja/steam/1973710/", { country: "KR" }), [301, "https://gamerscroll.com/ja/games/%ED%97%A4%EB%B8%90-%EB%B2%88%EC%A6%88-%EB%A0%88%EB%93%9C/", null]);
   assert.deepEqual(await hop(W + "/ko/steam/730", { ua: "Googlebot/2.1" }), [301, "https://gamerscroll.com/ko/games/counter-strike-2/", null]);
@@ -128,7 +148,7 @@ await t("Steam page under an edition prefix and on www: one 301 within that edit
 });
 await t("Steam page whose own page is a noindex twin on ko redirects ko to the edition's winner", async () => {
   assert.deepEqual(await hop(G + "/ko/steam/271590/", { ua: "Googlebot/2.1" }), [301, "https://gamerscroll.com/ko/games/grand-theft-auto-v-enhanced/", null]);
-  assert.deepEqual(await hop(G + "/steam/271590/", { country: "KR" }), [302, "https://gamerscroll.com/ko/games/grand-theft-auto-v-enhanced/", "private, no-store"]);
+  assert.deepEqual(await hop(G + "/steam/271590/", { country: "KR", cookie: "gs_locale=ko" }), [302, "https://gamerscroll.com/ko/games/grand-theft-auto-v-enhanced/", "private, no-store"]);
   assert.deepEqual(await hop(G + "/steam/271590/", { ua: "Mozilla/5.0 (compatible; Yeti/1.1; +https://naver.me/spd)" }), [301, "https://gamerscroll.com/ko/games/grand-theft-auto-v-enhanced/", "private, no-store"]);
   assert.deepEqual(await hop(G + "/steam/271590/", { country: "KR", ua: "Googlebot/2.1" }), [301, "https://gamerscroll.com/games/grand-theft-auto-v-legacy/", "private, no-store"]);
   assert.deepEqual(await hop(G + "/ja/steam/271590/", { country: "KR" }), [301, "https://gamerscroll.com/ja/games/grand-theft-auto-v-legacy/", null]);

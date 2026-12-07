@@ -85,7 +85,6 @@ function goneResponse() {
 
 const GS_LOCALE_PREFIXES = ["ko", "ja", "zh-cn", "zh-tw"];
 const GS_LOCALES = ["en", ...GS_LOCALE_PREFIXES];
-const GS_COUNTRY_LOCALE = { KR: "ko", JP: "ja", CN: "zh-cn", TW: "zh-tw" };
 // Path prefixes that never get the edition redirect (none: game pages are localized since they render per edition).
 const GS_LOCALE_EXCLUDED_PREFIXES = [];
 // Regional search engines get their market's edition (they ignore hreflang and index root URLs as-is).
@@ -96,6 +95,12 @@ const BOT_UA_RE = /(?:^|[^a-z])(?:googlebot|google-inspectiontool|googleother|ad
 
 function gsLocalePrefixOf(path) {
   return GS_LOCALE_PREFIXES.find((p) => path === "/" + p || path.startsWith("/" + p + "/")) || null;
+}
+
+function gsStripEnPrefix(path) {
+  if (path === "/en" || path === "/en/") return "/";
+  if (path.startsWith("/en/")) return path.slice(3);
+  return null;
 }
 
 function gsIsStaticPath(path) {
@@ -149,8 +154,9 @@ function rankingArticleTarget(path, prefix, plans) {
 // Edition a root URL is served in for this visitor: { locale, cookie, permanent } (cookie = Set-Cookie value when ?locale=
 // chose it), or null for bots, which stay on the URL they asked for. Regional search engines always get their market's
 // edition, permanently (301): under a temporary redirect they kept indexing the English root URL with the localized
-// page's content, so their users' queries landed on English URLs.
-function gsEditionChoice(request, url, country) {
+// page's content, so their users' queries landed on English URLs. Human visitors without ?locale= or gs_locale stay on
+// English rather than being IP-redirected; the in-page banner offers a switch instead.
+function gsEditionChoice(request, url) {
   const ua = (request.headers.get("User-Agent") || "").toLowerCase();
   const engine = ua.match(GS_SEARCH_ENGINE_RE);
   if (engine) return { locale: GS_SEARCH_ENGINE_LOCALE[engine[1]], cookie: null, permanent: true };
@@ -160,7 +166,7 @@ function gsEditionChoice(request, url, country) {
   const cookieMatch = (request.headers.get("Cookie") || "").match(/(?:^|;\s*)gs_locale=([a-z-]+)(?:;|$)/);
   const cookieLocale = cookieMatch && GS_LOCALES.includes(cookieMatch[1]) ? cookieMatch[1] : null;
   return {
-    locale: (hasQuery && queryLocale) || cookieLocale || GS_COUNTRY_LOCALE[country] || "en",
+    locale: (hasQuery && queryLocale) || cookieLocale || "en",
     cookie: hasQuery ? `gs_locale=${queryLocale}; Max-Age=31536000; Path=/; SameSite=Lax; Secure` : null
   };
 }
@@ -168,7 +174,7 @@ function gsEditionChoice(request, url, country) {
 // A game page asked for on the www host, without a trailing slash, or by a retired slug: one redirect that settles host,
 // edition, slash and slug together, instead of a hop for each. 302 when the visitor's edition is part of it (per visitor,
 // never cached; 301 for a regional search engine), otherwise 301.
-async function gameRedirect(context, url, path, www, country) {
+async function gameRedirect(context, url, path, www) {
   const prefix = gsLocalePrefixOf(path);
   const slug = gameSlugOf(prefix ? path.slice(prefix.length + 1) : path);
   if (!slug) return null;
@@ -178,13 +184,13 @@ async function gameRedirect(context, url, path, www, country) {
   if (!redirects) return new Response("Game data unavailable", { status: 503, headers: { "Cache-Control": "no-store", "Retry-After": "60" } });
   const moved = Object.prototype.hasOwnProperty.call(redirects, slug) ? redirects[slug] : null;
   if (!www && !moved && path.endsWith("/")) return null;
-  return gamePageRedirect(context, url, prefix, moved || slug, country);
+  return gamePageRedirect(context, url, prefix, moved || slug);
 }
 
 // A Steam record page whose app has a game page (the page shows the same record): one redirect to that game page,
 // settling host and edition like gameRedirect, for every edition prefix, with or without the trailing slash. Unknown apps
 // fall through to the static page; with the map unreadable the page may have moved, so the same 503 as gameRedirect.
-async function steamRedirect(context, url, path, country) {
+async function steamRedirect(context, url, path) {
   const prefix = gsLocalePrefixOf(path);
   const app = steamAppOf(prefix ? path.slice(prefix.length + 1) : path);
   if (!app || !context.env || !context.env.ASSETS) return null;
@@ -192,16 +198,16 @@ async function steamRedirect(context, url, path, country) {
   if (!pages) return new Response("Game data unavailable", { status: 503, headers: { "Cache-Control": "no-store", "Retry-After": "60" } });
   const entry = Object.prototype.hasOwnProperty.call(pages, app) ? pages[app] : null;
   if (!entry) return null;
-  const choice = prefix ? null : gsEditionChoice(context.request, url, country);
+  const choice = prefix ? null : gsEditionChoice(context.request, url);
   const edition = prefix || (choice && choice.locale) || "en";
-  const slug = typeof entry === "string" ? entry : (Object.prototype.hasOwnProperty.call(entry, edition) ? entry[edition] : entry._);
-  return slug ? gamePageRedirect(context, url, prefix, slug, country, choice) : null;
+  const slug = typeof entry === 'string' ? entry : (Object.prototype.hasOwnProperty.call(entry, edition) ? entry[edition] : entry._);
+  return slug ? gamePageRedirect(context, url, prefix, slug, choice) : null;
 }
 
 // Redirect to /games/<slug>/ on the bare host, in the URL's edition (prefix) or, for an unprefixed URL, the visitor's.
-// Unprefixed redirects depend on visitor country/cookie/UA so they must never be shared-cached; explicit edition
+// Unprefixed redirects depend on visitor cookie/UA so they must never be shared-cached; explicit edition
 // prefixes resolve deterministically and remain cacheable.
-function gamePageRedirect(context, url, prefix, slug, country, choice = prefix ? null : gsEditionChoice(context.request, url, country)) {
+function gamePageRedirect(context, url, prefix, slug, choice = prefix ? null : gsEditionChoice(context.request, url)) {
   const page = `/games/${encodeURIComponent(slug)}/${url.search}`;
   const local = Boolean(choice && choice.locale !== "en");
   const headers = new Headers({ Location: `https://gamerscroll.com${local ? "/" + choice.locale : prefix ? "/" + prefix : ""}${page}` });
@@ -259,13 +265,19 @@ async function handleGamerScrollLegacyRedirect(url, fullPath, loadPlans) {
 export async function onRequest(context) {
   const { request, next } = context;
   const url = new URL(request.url);
-  const country = request.headers.get("CF-IPCountry") || "";
   const path = url.pathname;
   const host = (request.headers.get("host") || url.hostname || "").toLowerCase();
 
   if (host.includes("gamerscroll.com")) {
+    const enBare = gsStripEnPrefix(path);
+    if (enBare !== null) {
+      const target = new URL("https://gamerscroll.com/");
+      target.pathname = enBare;
+      target.search = url.search;
+      return Response.redirect(target.href, 301);
+    }
     const www = host.startsWith("www.");
-    const gameHop = (await gameRedirect(context, url, path, www, country)) || (await steamRedirect(context, url, path, country));
+    const gameHop = (await gameRedirect(context, url, path, www)) || (await steamRedirect(context, url, path));
     if (gameHop) return gameHop;
     // Removed-section rules run before the host hop and build their targets on the bare host, so a www URL of a
     // removed page reaches its successor (or its 410) in one step.
@@ -304,7 +316,7 @@ export async function onRequest(context) {
     // RSS 피드는 리포트 섹션과 함께 없어졌다 (2026-10): 404 대신 410
     if (path === "/rss.xml" || path === "/feed" || path === "/feed/") return goneResponse();
     if (gsIsStaticPath(path)) return next();
-    const choice = gsEditionChoice(request, url, country);
+    const choice = gsEditionChoice(request, url);
     if (!choice || GS_LOCALE_EXCLUDED_PREFIXES.some((p) => path.startsWith(p))) return next();
 
     if (choice.locale !== "en") {

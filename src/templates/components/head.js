@@ -32,7 +32,7 @@ function generateHead(options = {}) {
     articleSchema = null,  // Article JSON-LD (리포트 페이지용)
     articleSection = '',  // article:section OG 메타 (카테고리별 다르게 설정)
     breadcrumbs = null,  // BreadcrumbList JSON-LD [{name, url}]
-    softwareSchema = null,  // SoftwareApplication JSON-LD (게임 페이지용) {name, description, url, image, author, operatingSystem, genre, sameAs, aggregateRating}
+    softwareSchema = null,  // VideoGame + SoftwareApplication JSON-LD (게임 페이지용) {name, alternateName, description, url, inLanguage, image, author, publisher, operatingSystem, gamePlatform, genre, dateModified, sameAs, aggregateRating}
     jsonLd = null,  // 그 밖의 JSON-LD 노드 배열 (소개 페이지 Organization·Person, 순위 페이지 Dataset)
     noindex = false,  // 검색엔진 인덱싱 제외 (thin content용)
     alternateEditions = null,  // hreflang에 올릴 에디션 코드 (null = 페이지가 있는 모든 에디션). 일부 에디션만 색인되는 페이지용
@@ -204,35 +204,43 @@ function generateHead(options = {}) {
   }
   </script>` : '';
 
-  // SoftwareApplication JSON-LD 생성 (게임 페이지용)
-  const softwareAuthor = softwareSchema && softwareSchema.author
-    ? (typeof softwareSchema.author === 'string'
-      ? { '@type': 'Organization', name: softwareSchema.author }
-      : softwareSchema.author)
+  // VideoGame + SoftwareApplication JSON-LD 생성 (게임 페이지용)
+  const normalizeOrg = (value) => value
+    ? (typeof value === 'string' ? { '@type': 'Organization', name: value } : value)
     : null;
-  const softwareJsonLd = softwareSchema ? `
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": ${jsonString(softwareSchema.name)},
-    "description": ${jsonString(softwareSchema.description)},
-    "applicationCategory": "GameApplication"${softwareSchema.url ? `,
-    "url": ${jsonString(softwareSchema.url)}` : ''}${softwareAuthor ? `,
-    "author": ${jsonValue(softwareAuthor)}` : ''}${softwareSchema.operatingSystem ? `,
-    "operatingSystem": ${jsonString(softwareSchema.operatingSystem)}` : ''}${softwareSchema.genre && softwareSchema.genre.length ? `,
-    "genre": ${jsonValue(softwareSchema.genre)}` : ''}${softwareSchema.image ? `,
-    "image": ${jsonString(softwareSchema.image)}` : ''}${softwareSchema.sameAs && softwareSchema.sameAs.length ? `,
-    "sameAs": ${jsonValue(softwareSchema.sameAs)}` : ''}${softwareSchema.aggregateRating ? `,
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": ${jsonString(softwareSchema.aggregateRating.ratingValue)},
-      "bestRating": "100",
-      "worstRating": "0"${softwareSchema.aggregateRating.ratingCount ? `,
-      "ratingCount": ${softwareSchema.aggregateRating.ratingCount}` : ''}
-    }` : ''}
-  }
-  </script>` : '';
+  const softwareJsonLd = (() => {
+    if (!softwareSchema) return '';
+    const author = normalizeOrg(softwareSchema.author);
+    const publisher = normalizeOrg(softwareSchema.publisher);
+    const node = {
+      '@context': 'https://schema.org',
+      '@type': ['VideoGame', 'SoftwareApplication'],
+      name: softwareSchema.name,
+      ...(softwareSchema.alternateName && softwareSchema.alternateName.length ? { alternateName: softwareSchema.alternateName } : {}),
+      description: softwareSchema.description,
+      applicationCategory: 'GameApplication',
+      ...(softwareSchema.url ? { url: softwareSchema.url } : {}),
+      ...(softwareSchema.inLanguage ? { inLanguage: softwareSchema.inLanguage } : {}),
+      ...(author ? { author } : {}),
+      ...(publisher ? { publisher } : {}),
+      ...(softwareSchema.operatingSystem ? { operatingSystem: softwareSchema.operatingSystem } : {}),
+      ...(softwareSchema.gamePlatform && softwareSchema.gamePlatform.length ? { gamePlatform: softwareSchema.gamePlatform } : {}),
+      ...(softwareSchema.genre && softwareSchema.genre.length ? { genre: softwareSchema.genre } : {}),
+      ...(softwareSchema.image ? { image: softwareSchema.image } : {}),
+      ...(softwareSchema.dateModified ? { dateModified: softwareSchema.dateModified } : {}),
+      ...(softwareSchema.sameAs && softwareSchema.sameAs.length ? { sameAs: softwareSchema.sameAs } : {}),
+      ...(softwareSchema.aggregateRating ? {
+        aggregateRating: {
+          '@type': 'AggregateRating',
+          ratingValue: String(softwareSchema.aggregateRating.ratingValue),
+          bestRating: '100',
+          worstRating: '0',
+          ...(softwareSchema.aggregateRating.ratingCount ? { ratingCount: softwareSchema.aggregateRating.ratingCount } : {})
+        }
+      } : {})
+    };
+    return `\n  <script type="application/ld+json">${jsonValue(node)}</script>`;
+  })();
 
   const extraJsonLd = (jsonLd || []).map((node) => `
   <script type="application/ld+json">${jsonValue(node)}</script>`).join('');

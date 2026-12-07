@@ -43,7 +43,12 @@ const editionSelectorStyle = `
     /* 헤더가 좁아지는 폭(header.js 1120px)에서는 나라 이름 대신 코드(US·KR)를 보여 검색창 자리를 남긴다. */
     .gs-lang:not(.gs-lang-mobile) .gs-lang-code { display: none; }
     @media (max-width: 1120px) { .gs-lang:not(.gs-lang-mobile) .gs-lang-label { display: none; } .gs-lang:not(.gs-lang-mobile) .gs-lang-code { display: inline; } }
-    @media (max-width: 768px) { .gs-lang-mobile { display: block; position: relative; flex: 0 0 auto; } .gs-lang-mobile .gs-lang-btn { height: 34px; padding: 0 8px; gap: 4px; background: transparent; } .gs-lang-mobile .gs-lang-code { font-size: 13px; line-height: 1; } }`;
+    @media (max-width: 768px) { .gs-lang-mobile { display: block; position: relative; flex: 0 0 auto; } .gs-lang-mobile .gs-lang-btn { height: 34px; padding: 0 8px; gap: 4px; background: transparent; } .gs-lang-mobile .gs-lang-code { font-size: 13px; line-height: 1; } }
+    .gs-locale-banner { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 8px 12px; padding: 8px 16px; background: var(--card, #fff); border-bottom: 1px solid var(--border); color: var(--text); font-size: 13px; line-height: 1.4; }
+    .gs-locale-banner-actions { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 6px; }
+    .gs-locale-banner-go { display: inline-flex; align-items: center; padding: 4px 10px; border: 1px solid var(--primary); border-radius: 8px; background: var(--primary); color: #fff; font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; white-space: nowrap; }
+    .gs-locale-banner-stay { display: inline-flex; align-items: center; padding: 4px 10px; border: 1px solid var(--border); border-radius: 8px; background: transparent; color: var(--text); font: inherit; font-weight: 500; cursor: pointer; white-space: nowrap; }
+    .gs-locale-banner-stay:hover { border-color: var(--primary); }`;
 
 // editions: the editions where this page is indexable (layout alternateEditions). The link of another edition then names its
 // parent page, so crawlers are not sent to a noindex copy; a visitor's click still opens the same page (no data-path).
@@ -95,6 +100,76 @@ const editionSelectorScript = `<script>
     closeAll(null);
   });
   document.addEventListener('keydown', function(event) { if (event.key === 'Escape') closeAll(null); });
+  var BANNER_COPY = {
+    ko: { lang: 'ko', msg: '한국어 버전으로 볼까요?', go: '한국어 보기', stay: 'English 유지' },
+    ja: { lang: 'ja', msg: '日本語版を表示しますか？', go: '日本語で見る', stay: 'Englishのまま' },
+    'zh-cn': { lang: 'zh-Hans', msg: '要切换到简体中文版吗？', go: '切换中文', stay: '保持 English' },
+    'zh-tw': { lang: 'zh-Hant', msg: '要切換到繁體中文版嗎？', go: '切換中文', stay: '保持 English' }
+  };
+  function detectLocale() {
+    var list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''];
+    for (var i = 0; i < list.length; i++) {
+      var l = String(list[i] || '').toLowerCase();
+      if (!l) continue;
+      if (l === 'en' || l.indexOf('en-') === 0) return null;
+      if (l === 'ko' || l.indexOf('ko-') === 0) return 'ko';
+      if (l === 'ja' || l.indexOf('ja-') === 0) return 'ja';
+      if (l.indexOf('zh') === 0) {
+        return (l.indexOf('hant') !== -1 || l.indexOf('-tw') !== -1 || l.indexOf('-hk') !== -1 || l.indexOf('-mo') !== -1) ? 'zh-tw' : 'zh-cn';
+      }
+    }
+    return null;
+  }
+  function setLocaleCookie(code) {
+    document.cookie = 'gs_locale=' + code + '; Path=/; Max-Age=31536000; SameSite=Lax; Secure';
+  }
+  function mountLocaleBanner() {
+    if (PREFIX_RE.test(location.pathname)) return;
+    if (/(?:^|;\s*)gs_locale=/.test(document.cookie || '')) return;
+    if (document.querySelector('[data-locale-banner]')) return;
+    var code = detectLocale();
+    var copy = code && BANNER_COPY[code];
+    if (!copy || !document.body) return;
+    var link = document.querySelector('[data-edition-link][data-edition="' + code + '"]');
+    var path = (link && link.getAttribute('data-path')) || location.pathname.replace(PREFIX_RE, '') || '/';
+    var prefix = (link && link.getAttribute('data-prefix')) || ('/' + code);
+    var target = prefix + path + location.search + location.hash;
+    var bar = document.createElement('div');
+    bar.className = 'gs-locale-banner';
+    bar.setAttribute('role', 'region');
+    bar.setAttribute('lang', copy.lang);
+    bar.setAttribute('translate', 'no');
+    bar.setAttribute('data-name', '');
+    bar.setAttribute('data-locale-banner', code);
+    var msg = document.createElement('span');
+    msg.textContent = copy.msg;
+    var actions = document.createElement('span');
+    actions.className = 'gs-locale-banner-actions';
+    var go = document.createElement('a');
+    go.className = 'gs-locale-banner-go';
+    go.href = target;
+    go.textContent = copy.go;
+    go.addEventListener('click', function(event) {
+      event.preventDefault();
+      setLocaleCookie(code);
+      location.href = target;
+    });
+    var stay = document.createElement('button');
+    stay.type = 'button';
+    stay.className = 'gs-locale-banner-stay';
+    stay.textContent = copy.stay;
+    stay.addEventListener('click', function() {
+      setLocaleCookie('en');
+      bar.remove();
+    });
+    actions.appendChild(go);
+    actions.appendChild(stay);
+    bar.appendChild(msg);
+    bar.appendChild(actions);
+    document.body.insertBefore(bar, document.body.firstChild);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mountLocaleBanner);
+  else mountLocaleBanner();
 })();
 </script>`;
 

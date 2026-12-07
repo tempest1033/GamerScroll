@@ -495,10 +495,26 @@ function generateGamePage(game, meta = { days: [], hourlyDate: '' }, preview = {
     : fallbackDescription;
   const seoKeywords = t(hasMobilePlatform ? 'game.seo_keywords_mobile' : 'game.seo_keywords_steam', { name: plainName });
 
-  // 플랫폼에 따른 운영체제 목록 생성
+  // 플랫폼에 따른 운영체제·게임 플랫폼 목록 생성
   const osMap = { ios: 'iOS', android: 'Android', pc: 'Windows', steam: 'Windows', ps5: 'PlayStation 5', xbox: 'Xbox', switch: 'Nintendo Switch' };
   const operatingSystems = [...new Set(platforms.map(p => osMap[p]).filter(Boolean))];
   const operatingSystem = operatingSystems.length > 0 ? operatingSystems.join(', ') : null;
+  const platformMap = { ios: 'iOS', android: 'Android', pc: 'PC', steam: 'Steam', ps5: 'PlayStation 5', xbox: 'Xbox', switch: 'Nintendo Switch' };
+  const gamePlatforms = [...new Set([
+    ...platforms.map(p => platformMap[p]).filter(Boolean),
+    ...(storeUrls.some(u => u.startsWith('https://store.steampowered.com/')) ? ['Steam'] : [])
+  ])];
+  const alternateNames = [...new Set(
+    [game.name, ...(game.names ? Object.values(game.names) : [])]
+      .map(v => String(v || '').trim())
+      .filter(v => v && v !== pageName)
+  )];
+  const latestMetaDate = meta && Array.isArray(meta.days) && meta.days.length ? meta.days[meta.days.length - 1] : '';
+  const latestSteamDate = steamHistory.reduce((max, h) => (h && h.date && h.date > max ? h.date : max), '');
+  const schemaDateModified = [latestMetaDate, latestSteamDate].filter(Boolean).sort().pop() || null;
+  const schemaDescription = overview.length
+    ? overview.join(t('game.desc_join'))
+    : cleanDescription(seoDescription, overview, t('game.desc_join'));
 
   // 게임별 OG 이미지: iOS/Android 아이콘은 512px로 정규화하고, 최소 규격 미달 Steam 소형 캡슐은 기본 OG로 폴백한다.
   const ogMeta = (() => {
@@ -531,7 +547,20 @@ function generateGamePage(game, meta = { days: [], hourlyDate: '' }, preview = {
       { name: plainName, url: canonicalUrl }
     ],
     // noindex 페이지는 스키마 생략. genre: 히어로에 보이는 장르, sameAs: 공식 스토어 페이지 (game.storeUrls)
-    softwareSchema: indexable ? { name: pageName, description: cleanDescription(seoDescription, overview, t('game.desc_join')), url: canonicalUrl, image: ogMeta.ogImage || icon || null, ...(developer ? { author: developer } : {}), operatingSystem, genre: genreIds.map(genreLabel), sameAs: Array.isArray(game.storeUrls) ? game.storeUrls : [] } : null
+    softwareSchema: indexable ? {
+      name: pageName,
+      ...(alternateNames.length ? { alternateName: alternateNames } : {}),
+      description: schemaDescription,
+      url: canonicalUrl,
+      inLanguage: edition.hreflang,
+      image: ogMeta.ogImage || icon || null,
+      ...(developer ? { author: developer, publisher: developer } : {}),
+      operatingSystem,
+      ...(gamePlatforms.length ? { gamePlatform: gamePlatforms } : {}),
+      genre: genreIds.map(genreLabel),
+      ...(schemaDateModified ? { dateModified: schemaDateModified } : {}),
+      sameAs: Array.isArray(game.storeUrls) ? game.storeUrls : []
+    } : null
   });
   // The revenue section (no links, images or names to post-process; its charts and tables render in the browser) joins
   // after the layout's whole-page passes, which would otherwise rescan it within the Workers CPU budget.
