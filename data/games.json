@@ -76153,7 +76153,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "jp.co.mixi.monsterstrikeTW",
+        "android": "com.interserv.L3K",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -152130,21 +152130,28 @@
     },
     "Sand Drop - Color Puzzle": {
       "appIds": {
-        "ios": 6786642612
+        "ios": 6786642612,
+        "android": "com.fingersyoda.sanddrop"
       },
-      "aliases": [],
+      "aliases": [
+        "Sand Drop: Color Sort Puzzle"
+      ],
       "developer": "Lion Studios Plus",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/92/de/9a92de24-f6f5-a592-2419-bd8a2c4dbae5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "slug": "sand-drop-color-puzzle",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ko": "Sand Drop: Color Sort Puzzle",
         "en": "Sand Drop: Color Sort Puzzle",
         "ja": "Sand Drop: Color Sort Puzzle",
         "zh-tw": "Sand Drop: Color Sort Puzzle"
-      }
+      },
+      "legacySlugs": [
+        "sand-drop-color-sort-puzzle"
+      ]
     },
     "초고속사격": {
       "appIds": {
@@ -171772,8 +171779,56 @@
         "zh-cn": "Enduro Motocross Dirt MX Bikes",
         "zh-tw": "Enduro Motocross Dirt MX Bikes"
       }
+    },
+    "드래곤W: 금기의 마법": {
+      "appIds": {
+        "ios": 6821798238
+      },
+      "aliases": [],
+      "developer": "Efun Mobile Company Limited",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/48/1c/b0481c78-b4d5-a2f8-2b79-0a45adbc8018/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "드래곤w-금기의-마법",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "드래곤W: 금기의 마법"
+      }
+    },
+    "Asobi: Remote Play": {
+      "appIds": {
+        "ios": 6754204833
+      },
+      "aliases": [],
+      "developer": "Inside Internet",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4e/1d/9d/4e1d9da9-785f-1b03-aa1e-8db27fb7c0b8/asobi-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "slug": "asobi-remote-play",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Asobi: Remote Play",
+        "en": "Asobi: Remote Play",
+        "ja": "Asobi: Remote Play",
+        "zh-tw": "Asobi: Remote Play"
+      }
+    },
+    "Guns of Eschaton": {
+      "appIds": {
+        "steam": "3734220"
+      },
+      "aliases": [],
+      "developer": "Eschatology Entertainment",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3734220/26d28f1c81b073f9ffc2e49779127b6438e07cd2/capsule_231x87.jpg?t=1796687988",
+      "slug": "guns-of-eschaton",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Guns of Eschaton"
+      }
     }
   },
   "lastUpdated": "2026-12-08",
-  "totalGames": 9500
+  "totalGames": 9503
 }

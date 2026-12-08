@@ -56513,6 +56513,53 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/2e/5d/c9/2e5dc91a-e453-a19b-4125-139f7a8f6d14/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-12-07T21:02:06.133Z"
+    },
+    {
+      "title": "드래곤W: 금기의 마법",
+      "status": "single",
+      "appIds": {
+        "ios": 6821798238
+      },
+      "developer": "Efun Mobile Company Limited",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/48/1c/b0481c78-b4d5-a2f8-2b79-0a45adbc8018/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-08T03:54:03.569Z"
+    },
+    {
+      "title": "Sand Drop: Color Sort Puzzle",
+      "status": "matched",
+      "appIds": {
+        "android": "com.fingersyoda.sanddrop",
+        "ios": 6786642612
+      },
+      "developer": "Lion Studios Plus",
+      "icon": "https://play-lh.googleusercontent.com/ZDAjEfnGeIW2tAVtznImqP3XwMxTWlJZ25_Mwr6Ugy0Ee8rFIUwEt3fzv0dh6ShgHbgXADHEHJCCicDhpCsMzQ",
+      "searchResults": [
+        {
+          "title": "Sand Drop: Color Sort Puzzle",
+          "appId": 6786642612
+        },
+        {
+          "title": "Sand Blocks: Drop Puzzle",
+          "appId": 6757140488
+        },
+        {
+          "title": "Fill Sand: Block Puzzle",
+          "appId": 6797907221
+        }
+      ],
+      "addedAt": "2026-12-08T03:54:04.083Z"
+    },
+    {
+      "title": "Asobi: Remote Play",
+      "status": "single",
+      "appIds": {
+        "ios": 6754204833
+      },
+      "developer": "Inside Internet",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4e/1d/9d/4e1d9da9-785f-1b03-aa1e-8db27fb7c0b8/asobi-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-08T03:54:04.366Z"
     }
   ],
   "approved": [
