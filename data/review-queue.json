@@ -56429,9 +56429,10 @@
     },
     {
       "title": "천상비M2",
-      "status": "single",
+      "status": "matched",
       "appIds": {
-        "android": "com.sesisoft.cheonsangbim2.google"
+        "android": "com.sesisoft.cheonsangbim2.google",
+        "ios": 6822542352
       },
       "developer": "Sesisoft",
       "icon": "https://play-lh.googleusercontent.com/Ht-FcynR1JQnLN6RoWmSjc_HV_Mq7-GKYvy8N9_nNKhNZo1GSwOzu0GowSR7Ap46PAvmE9jzST9A_97Aoqw9ric",
@@ -56439,6 +56440,10 @@
         {
           "title": "천상비M",
           "appId": 1636438292
+        },
+        {
+          "title": "천상비M2",
+          "appId": "com.sesisoft.cheonsangbim2.google"
         }
       ],
       "addedAt": "2026-12-07T21:02:04.125Z"
@@ -56560,6 +56565,50 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4e/1d/9d/4e1d9da9-785f-1b03-aa1e-8db27fb7c0b8/asobi-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-12-08T03:54:04.366Z"
+    },
+    {
+      "title": "BlockVerse: ColorBlast",
+      "status": "single",
+      "appIds": {
+        "ios": 6829641290
+      },
+      "developer": "EASY PLAY GAME TECHNOLOGY LIMITED",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/c8/7c/30c87c85-967f-cbc2-c101-8b240d8c0f9f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-08T09:01:58.011Z"
+    },
+    {
+      "title": "风筝手记",
+      "status": "single",
+      "appIds": {
+        "ios": 6835795276
+      },
+      "developer": "Nguyen Dang Quang",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/27/e1/c7/27e1c718-9e5a-a368-e724-f452637ad1f2/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-08T09:01:58.394Z"
+    },
+    {
+      "title": "Horde Alert: 워 디펜스 TD",
+      "status": "single",
+      "appIds": {
+        "ios": 6821947859
+      },
+      "developer": "Antares Games s.r.o.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/a8/d2/aaa8d261-5a94-e882-2f49-4cd1b3e6ed39/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-08T09:01:59.146Z"
+    },
+    {
+      "title": "이모탈 파티: 용병단 키우기 도트 RPG 게임",
+      "status": "single",
+      "appIds": {
+        "ios": 6822333339
+      },
+      "developer": "Freeplay LLC",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/1a/dd/ac1add76-a68e-2f17-23c9-1224e3c6bfdc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-08T09:01:59.602Z"
     }
   ],
   "approved": [

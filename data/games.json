@@ -76153,7 +76153,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "com.interserv.L3K",
+        "android": "jp.co.mixi.monsterstrikeTW",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -171689,14 +171689,16 @@
     },
     "천상비M2": {
       "appIds": {
-        "android": "com.sesisoft.cheonsangbim2.google"
+        "android": "com.sesisoft.cheonsangbim2.google",
+        "ios": 6822542352
       },
       "aliases": [],
       "developer": "Sesisoft",
       "icon": "https://play-lh.googleusercontent.com/Ht-FcynR1JQnLN6RoWmSjc_HV_Mq7-GKYvy8N9_nNKhNZo1GSwOzu0GowSR7Ap46PAvmE9jzST9A_97Aoqw9ric",
       "slug": "천상비m2",
       "platforms": [
-        "android"
+        "android",
+        "ios"
       ],
       "names": {
         "ko": "천상비M2"
@@ -171827,8 +171829,147 @@
       "names": {
         "en": "Guns of Eschaton"
       }
+    },
+    "BlockVerse: ColorBlast": {
+      "appIds": {
+        "ios": 6829641290
+      },
+      "aliases": [],
+      "developer": "EASY PLAY GAME TECHNOLOGY LIMITED",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/c8/7c/30c87c85-967f-cbc2-c101-8b240d8c0f9f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "blockverse-colorblast",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "BlockVerse: ColorBlast",
+        "en": "BlockVerse: ColorBlast",
+        "ja": "BlockVerse: ColorBlast",
+        "zh-tw": "BlockVerse: ColorBlast"
+      }
+    },
+    "风筝手记": {
+      "appIds": {
+        "ios": 6835795276
+      },
+      "aliases": [],
+      "developer": "Nguyen Dang Quang",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/27/e1/c7/27e1c718-9e5a-a368-e724-f452637ad1f2/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+      "slug": "",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "风筝手记",
+        "en": "风筝手记",
+        "ja": "风筝手记",
+        "zh-cn": "风筝手记",
+        "zh-tw": "风筝手记"
+      }
+    },
+    "滑雪大冒险2": {
+      "appIds": {
+        "ios_cn": 1006605215
+      },
+      "aliases": [],
+      "developer": "Yodo1, LTD",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/07/84/b0078420-ea91-4869-a5ef-6ec2e088a425/AppIcon-1x_U007emarketing-0-9-0-85-220-0.png/512x512bb.jpg",
+      "slug": "滑雪大冒险2",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-cn": "滑雪大冒险2"
+      }
+    },
+    "Horde Alert: 워 디펜스 TD": {
+      "appIds": {
+        "ios": 6821947859
+      },
+      "aliases": [],
+      "developer": "Antares Games s.r.o.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/a8/d2/aaa8d261-5a94-e882-2f49-4cd1b3e6ed39/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "horde-alert-war-defense-td",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Horde Alert: 워 디펜스 TD",
+        "en": "Horde Alert: War Defense TD",
+        "ja": "Horde Alert: タワーディフェンスTD",
+        "zh-tw": "Horde Alert: 戰爭塔防TD"
+      },
+      "legacySlugs": [
+        "horde-alert-워-디펜스-td"
+      ]
+    },
+    "이모탈 파티: 용병단 키우기 도트 RPG 게임": {
+      "appIds": {
+        "ios": 6822333339
+      },
+      "aliases": [],
+      "developer": "Freeplay LLC",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/1a/dd/ac1add76-a68e-2f17-23c9-1224e3c6bfdc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "immortal-party-pixel-quest",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "이모탈 파티: 용병단 키우기 도트 RPG 게임",
+        "en": "Immortal Party: Pixel Quest",
+        "ja": "イモータル・パーティー：ドット絵RPG",
+        "zh-tw": "Immortal Party: Pixel Quest"
+      },
+      "legacySlugs": [
+        "이모탈-파티-용병단-키우기-도트-rpg-게임"
+      ]
+    },
+    "Gunfire Reborn - Lunar Melody": {
+      "appIds": {
+        "steam": "5301730"
+      },
+      "aliases": [],
+      "developer": "Gunfire Reborn Studio",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5301730/50322e82656743a00410308b97c101c9582e9f84/capsule_231x87.jpg?t=1796704683",
+      "slug": "gunfire-reborn-lunar-melody",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Gunfire Reborn - Lunar Melody"
+      }
+    },
+    "Novice Dungeon Master": {
+      "appIds": {
+        "steam": "2886090"
+      },
+      "aliases": [],
+      "developer": "LazyCnD",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2886090/2e067ae3f85b1ab3604370452f94154f4caa18ee/capsule_231x87_alt_assets_0.jpg?t=1796697595",
+      "slug": "novice-dungeon-master",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Novice Dungeon Master"
+      }
+    },
+    "Scam With Your Friends": {
+      "appIds": {
+        "steam": "4954910"
+      },
+      "aliases": [],
+      "developer": "JakeHub",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4954910/fdc89c6c4b782fa4cf0e73269a6d235d491fffae/capsule_231x87.jpg?t=1796334545",
+      "slug": "scam-with-your-friends",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Scam With Your Friends"
+      }
     }
   },
   "lastUpdated": "2026-12-08",
-  "totalGames": 9503
+  "totalGames": 9511
 }
