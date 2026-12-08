@@ -56683,6 +56683,79 @@
         }
       ],
       "addedAt": "2026-12-08T17:02:02.763Z"
+    },
+    {
+      "title": "방 정리 퍼즐: 물건 분류하기",
+      "status": "single",
+      "appIds": {
+        "android": "com.room.puzzle.tidy.sort"
+      },
+      "developer": "Purple Monster Games",
+      "icon": "https://play-lh.googleusercontent.com/0FzAMobuWcTw_qxXlBaJmQ6gsh9Kpu3VIhgIm9XZoSt8mOWXCl-jObsCu2tySuiqxR1M9_allE68T6b07F_s",
+      "searchResults": [
+        {
+          "title": "방 정리!",
+          "appId": 6831317859
+        },
+        {
+          "title": "상품 정렬: 매치 3 퍼즐 - Goods Sorting",
+          "appId": 6482849843
+        },
+        {
+          "title": "Amochiroom Puzzle - Room Sort",
+          "appId": 6802597830
+        }
+      ],
+      "addedAt": "2026-12-08T21:01:50.639Z"
+    },
+    {
+      "title": "Sort My Room",
+      "status": "single",
+      "appIds": {
+        "android": "com.hw.sort.my.room"
+      },
+      "developer": "Casual Games For Fun",
+      "icon": "https://play-lh.googleusercontent.com/csmSZ4s0O79Jq6lmSo_M0erFlc7HzusMMqgVKwX24P0cBD4RG87-Q5f32Cf4cgzpgCN5Ambo_284WsNw_T_tHQ",
+      "searchResults": [
+        {
+          "title": "Sort My Room: 힐링 정리 퍼즐",
+          "appId": 6839953168
+        },
+        {
+          "title": "Dreamy Room - 꿈의 방",
+          "appId": 6742221896
+        },
+        {
+          "title": "My Perfect Home: Design Game",
+          "appId": 6745540079
+        }
+      ],
+      "addedAt": "2026-12-08T21:01:51.151Z"
+    },
+    {
+      "title": "SVS",
+      "status": "matched",
+      "appIds": {
+        "android": "com.tofunsoft.svs.google",
+        "ios": 1148462104
+      },
+      "developer": "Lava Technology Limited",
+      "icon": "https://play-lh.googleusercontent.com/Ss13JAJBZKUN8BNF1l_3nbJvv5VoHW9VS9OOFXrLDSGN5QD-kFMQ_6PitkF8a4wdlyS-I5apPXRIFxwc1wNj",
+      "searchResults": [
+        {
+          "title": "SVS",
+          "appId": 1148462104
+        },
+        {
+          "title": "SVS:Fantasy Oasis",
+          "appId": 6757139662
+        },
+        {
+          "title": "SBS play",
+          "appId": 1020136055
+        }
+      ],
+      "addedAt": "2026-12-08T21:01:52.534Z"
     }
   ],
   "approved": [

@@ -76153,7 +76153,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "jp.co.mixi.monsterstrikeTW",
+        "android": "com.interserv.L3K",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -172220,8 +172220,83 @@
       "names": {
         "en": "Drunken Goddess Reflux SOUNDTRACK"
       }
+    },
+    "방 정리 퍼즐: 물건 분류하기": {
+      "appIds": {
+        "android": "com.room.puzzle.tidy.sort"
+      },
+      "aliases": [],
+      "developer": "Purple Monster Games",
+      "icon": "https://play-lh.googleusercontent.com/0FzAMobuWcTw_qxXlBaJmQ6gsh9Kpu3VIhgIm9XZoSt8mOWXCl-jObsCu2tySuiqxR1M9_allE68T6b07F_s",
+      "slug": "room-puzzle-tidy-sort",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "방 정리 퍼즐: 물건 분류하기",
+        "en": "Room Puzzle: Tidy Sort",
+        "ja": "お部屋パズル：すっきり仕分け",
+        "zh-tw": "房間整理：分類益智"
+      },
+      "legacySlugs": [
+        "방-정리-퍼즐-물건-분류하기"
+      ]
+    },
+    "Sort My Room": {
+      "appIds": {
+        "android": "com.hw.sort.my.room"
+      },
+      "aliases": [],
+      "developer": "Casual Games For Fun",
+      "icon": "https://play-lh.googleusercontent.com/csmSZ4s0O79Jq6lmSo_M0erFlc7HzusMMqgVKwX24P0cBD4RG87-Q5f32Cf4cgzpgCN5Ambo_284WsNw_T_tHQ",
+      "slug": "sort-my-room",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Sort My Room",
+        "en": "Sort My Room",
+        "ja": "Sort My Room",
+        "zh-tw": "Sort My Room"
+      }
+    },
+    "伍六七：暗影交锋": {
+      "appIds": {
+        "ios_cn": 6478156065
+      },
+      "aliases": [],
+      "developer": "AJEEYOO Games",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/02/be/5202be50-de62-96bb-d920-8e1b5cdeaca9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "伍六七暗影交锋",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-cn": "伍六七：暗影交锋"
+      }
+    },
+    "SVS": {
+      "appIds": {
+        "android": "com.tofunsoft.svs.google",
+        "ios": 1148462104
+      },
+      "aliases": [],
+      "developer": "Lava Technology Limited",
+      "icon": "https://play-lh.googleusercontent.com/Ss13JAJBZKUN8BNF1l_3nbJvv5VoHW9VS9OOFXrLDSGN5QD-kFMQ_6PitkF8a4wdlyS-I5apPXRIFxwc1wNj",
+      "slug": "svs",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "names": {
+        "ko": "SVS",
+        "en": "SVS",
+        "ja": "SVS",
+        "zh-cn": "SVS",
+        "zh-tw": "SVS"
+      }
     }
   },
   "lastUpdated": "2026-12-09",
-  "totalGames": 9526
+  "totalGames": 9530
 }
