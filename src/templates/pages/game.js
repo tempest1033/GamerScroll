@@ -10,9 +10,9 @@ const { wrapWithLayout, AD_SLOTS } = require('../layout');
 const { renderInPageAdSlot } = require('../components/ads');
 const { resizeIcon } = require('../../utils/resize-icon');
 const { interactiveRankChart } = require('../components/interactive-rank-chart');
-const { describeGame, trimDescription, cleanDescription } = require('../helpers/game-description');
+const { describeGame, describeGameMeta, trimDescription, cleanDescription } = require('../helpers/game-description');
 const { renderGameRankSummary, summaryDays, indexableEditionCodes, COUNTRY_KEYS, STORE_KEYS } = require('../helpers/game-rank-summary');
-const { fitSentences, fitTitle, nameAlone, width, MAX_WIDTH } = require('../helpers/fit-description');
+const { fitTitle, nameAlone, width, MAX_WIDTH } = require('../helpers/fit-description');
 const { renderRevenueSection } = require('../components/revenue-section');
 const { renderSteamRecord, steamPills, steamStoreLink, isSmallSteamCapsule } = require('../helpers/steam-game');
 const { renderGameBadge, embedSnippets } = require('../helpers/rank-badge');
@@ -73,7 +73,7 @@ const labelsOf = (q) => q && [q, ...(q.ds ? [{ ...q, d: q.ds }] : [])].map((labe
 // the label of a regional version (qualifier q).
 function gameTitle(plainName, platforms, q) {
   const mobile = platforms.some((p) => p === 'ios' || p === 'android');
-  return fitTitle(plainName, (name) => (mobile ? ['game.seo_title_mobile'] : ['game.seo_title_steam', 'game.seo_title_steam_short']).map((k) => t(k, { name })), labelsOf(q));
+  return fitTitle(plainName, (name) => (mobile ? ['game.seo_title_mobile', 'game.seo_title_mobile_short'] : ['game.seo_title_steam', 'game.seo_title_steam_short']).map((k) => t(k, { name })), labelsOf(q));
 }
 
 // The other pages of the edition under the same name (game.regional[<edition>].o), each with its market.
@@ -488,10 +488,8 @@ function generateGamePage(game, meta = { days: [], hourlyDate: '' }, preview = {
   // Short complete sentence used when the data-derived text does not fit the meta budget (a name-free site line if the name makes even this too long).
   const nameDescription = t(hasMobilePlatform ? 'game.seo_desc_mobile' : 'game.seo_desc_steam', { name: plainName });
   const fallbackDescription = width(nameDescription) <= MAX_WIDTH ? nameDescription : t('head.daily_records_and_analysis_of');
-  const seoDescription = overview.length
-    ? trimDescription(overview, t('game.desc_join'), fallbackDescription)
-    : summary && summary.text
-    ? fitSentences(summary.text, fallbackDescription)
+  const seoDescription = overview.length || rank || steam
+    ? describeGameMeta(game, meta, edition.country, overview, fallbackDescription)
     : fallbackDescription;
   const seoKeywords = t(hasMobilePlatform ? 'game.seo_keywords_mobile' : 'game.seo_keywords_steam', { name: plainName });
 
