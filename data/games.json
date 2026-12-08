@@ -171968,8 +171968,150 @@
       "names": {
         "en": "Scam With Your Friends"
       }
+    },
+    "我是大东家": {
+      "appIds": {
+        "ios_cn": "1561943092"
+      },
+      "aliases": [],
+      "developer": "GUANGZHOU YIWAN NETWORK TECHNOLOGY C O., LTD.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/64/0e/60/640e6046-cf18-c0a6-38e4-d506a97edf3f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "slug": "我是大东家",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-cn": "我是大东家"
+      }
+    },
+    "사막 폭풍 사격 사격  3d": {
+      "appIds": {
+        "ios": 1206838488
+      },
+      "aliases": [],
+      "developer": "Asad Ali",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple111/v4/50/35/4b/50354b91-22c7-1b51-5a77-2df68a1e51ab/pr_source.jpg/512x512bb.jpg",
+      "slug": "desert-storm-gunner-shooting-3d",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "사막 폭풍 사격 사격  3d",
+        "en": "Desert Storm Gunner Shooting 3d",
+        "ja": "砂漠の嵐の射手撮影 3D",
+        "zh-cn": "沙漠风暴枪手射击 3d",
+        "zh-tw": "沙漠风暴枪手射击 3d"
+      },
+      "legacySlugs": [
+        "사막-폭풍-사격-사격-3d"
+      ]
+    },
+    "빈티지 전투기": {
+      "appIds": {
+        "ios": 918949019
+      },
+      "aliases": [],
+      "developer": "国财 胡",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/6b/a4/026ba43f-2f31-7f6d-8110-7c96cbec0393/AppIcon-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-8.png/512x512bb.jpg",
+      "slug": "vintage-fighter",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "빈티지 전투기",
+        "en": "Vintage Fighter",
+        "ja": "ビンテージ戦闘機",
+        "zh-cn": "老式战机",
+        "zh-tw": "老式戰機"
+      },
+      "legacySlugs": [
+        "빈티지-전투기"
+      ]
+    },
+    "고고 해적단 키우기": {
+      "appIds": {
+        "ios": 6816883147
+      },
+      "aliases": [],
+      "developer": "CAIYUAN DIGITAL TECHNOLOGY Co., LIMITED",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/d8/06/fbd806e6-fa3a-2540-a684-a3edf7a7d4af/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "idle-pirate-haven",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "고고 해적단 키우기",
+        "en": "Idle Pirate Haven",
+        "zh-tw": "Idle Pirate Haven"
+      },
+      "legacySlugs": [
+        "고고-해적단-키우기"
+      ]
+    },
+    "Yamanote Run: Train Simulator": {
+      "appIds": {
+        "ios": 6832817375
+      },
+      "aliases": [],
+      "developer": "I Gede Agastya Darma Laksana",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/02/c3/a702c35c-fde2-cfe3-e814-52ab5d78797c/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+      "slug": "yamanote-run-train-simulator",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Yamanote Run: Train Simulator",
+        "en": "Yamanote Run: Train Simulator",
+        "ja": "Yamanote Run: Train Simulator",
+        "zh-tw": "Yamanote Run: Train Simulator"
+      }
+    },
+    "Drunken Goddess Reflux": {
+      "appIds": {
+        "steam": "4150720"
+      },
+      "aliases": [],
+      "developer": "Alliance Arts",
+      "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/91de414170ea29202f38dbd457daa8616b779518/capsule_231x87.jpg?t=1796731148",
+      "slug": "drunken-goddess-reflux",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Drunken Goddess Reflux"
+      }
+    },
+    "Jurassic World Evolution 3: Sanctuary Expansion": {
+      "appIds": {
+        "steam": "5354250"
+      },
+      "aliases": [],
+      "developer": "Frontier Developments",
+      "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5354250/352f94ca121999eb3a0d443b0b078b2c614c12cd/capsule_231x87.jpg?t=1796727649",
+      "slug": "jurassic-world-evolution-3-sanctuary-expansion",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Jurassic World Evolution 3: Sanctuary Expansion"
+      }
+    },
+    "ARC Raiders - The Shepherd Set": {
+      "appIds": {
+        "steam": "5590380"
+      },
+      "aliases": [],
+      "developer": "Embark Studios",
+      "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590380/4e352ca26ca0db8da47337ee38637e58d094b701/capsule_231x87.jpg?t=1796724731",
+      "slug": "arc-raiders-the-shepherd-set",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "ARC Raiders - The Shepherd Set"
+      }
     }
   },
   "lastUpdated": "2026-12-08",
-  "totalGames": 9511
+  "totalGames": 9519
 }
