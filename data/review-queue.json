@@ -56521,13 +56521,19 @@
     },
     {
       "title": "드래곤W: 금기의 마법",
-      "status": "single",
+      "status": "matched",
       "appIds": {
-        "ios": 6821798238
+        "ios": "6821798238",
+        "android": "com.krlqs.google"
       },
       "developer": "Efun Mobile Company Limited",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/48/1c/b0481c78-b4d5-a2f8-2b79-0a45adbc8018/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "searchResults": [],
+      "searchResults": [
+        {
+          "title": "드래곤W: 금기의 마법",
+          "appId": "6821798238"
+        }
+      ],
       "addedAt": "2026-12-08T03:54:03.569Z"
     },
     {
@@ -56653,6 +56659,30 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/02/c3/a702c35c-fde2-cfe3-e814-52ab5d78797c/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-12-08T13:01:58.323Z"
+    },
+    {
+      "title": "Got a Brain？",
+      "status": "single",
+      "appIds": {
+        "android": "com.gotabrain.gp"
+      },
+      "developer": "Crazy Axiu",
+      "icon": "https://play-lh.googleusercontent.com/E3szlIK7fDH6EEYHECIOifZrvws6XFv0B3qxN6UYLSiMv4mgWuozeiTdDHX5SlvZNEx11DVRTCBUo6D1gZ-bHg",
+      "searchResults": [
+        {
+          "title": "ChatGPT",
+          "appId": 6448311069
+        },
+        {
+          "title": "Photomath",
+          "appId": 919087726
+        },
+        {
+          "title": "두뇌 트레이닝 게임 - 누가 두뇌있어 무료",
+          "appId": 897878473
+        }
+      ],
+      "addedAt": "2026-12-08T17:02:02.763Z"
     }
   ],
   "approved": [

@@ -171784,14 +171784,16 @@
     },
     "드래곤W: 금기의 마법": {
       "appIds": {
-        "ios": 6821798238
+        "ios": "6821798238",
+        "android": "com.krlqs.google"
       },
       "aliases": [],
       "developer": "Efun Mobile Company Limited",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/48/1c/b0481c78-b4d5-a2f8-2b79-0a45adbc8018/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "slug": "드래곤w-금기의-마법",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ko": "드래곤W: 금기의 마법"
@@ -172110,8 +172112,116 @@
       "names": {
         "en": "ARC Raiders - The Shepherd Set"
       }
+    },
+    "東京リベンジャーズ ぱずりべ！全国制覇への道": {
+      "appIds": {
+        "ios_jp": "1628457619"
+      },
+      "aliases": [],
+      "developer": "GOODROID,Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/1e/d4/b21ed413-0956-3f4c-78a3-5bf7a431ae96/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+      "slug": "東京リベンジャーズ-ぱずりべ全国制覇への道",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ja": "東京リベンジャーズ ぱずりべ！全国制覇への道"
+      }
+    },
+    "ラグナロク：アドベンチャーズ": {
+      "appIds": {
+        "ios_jp": 6765637031
+      },
+      "aliases": [],
+      "developer": "GungHo Online Entertainment, INC.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/64/b6/0a64b6f3-7e33-2d94-be78-ff064a4e2622/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "ラグナロクアドベンチャーズ",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ja": "ラグナロク：アドベンチャーズ"
+      }
+    },
+    "無盡冒險：傳奇航路": {
+      "appIds": {
+        "ios_tw": 6827947115
+      },
+      "aliases": [],
+      "developer": "Lu'an Yuezheng Network Technique Co., Ltd.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/41/31/f94131d1-e295-1e53-e43b-a86d430d5c59/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "無盡冒險傳奇航路",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-tw": "無盡冒險：傳奇航路"
+      }
+    },
+    "露莫莉亞 Lumoria": {
+      "appIds": {
+        "ios_tw": 6827576523
+      },
+      "aliases": [],
+      "developer": "TSUNG-YU TSAI",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/aa/94/2eaa942a-8803-23f5-65f0-2f8ca9632d65/AppIcon-1x_U007ephone-0-11-0-85-220-0.png/512x512bb.jpg",
+      "slug": "露莫莉亞-lumoria",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-tw": "露莫莉亞 Lumoria"
+      }
+    },
+    "Got a Brain？": {
+      "appIds": {
+        "android": "com.gotabrain.gp"
+      },
+      "aliases": [],
+      "developer": "Crazy Axiu",
+      "icon": "https://play-lh.googleusercontent.com/E3szlIK7fDH6EEYHECIOifZrvws6XFv0B3qxN6UYLSiMv4mgWuozeiTdDHX5SlvZNEx11DVRTCBUo6D1gZ-bHg",
+      "slug": "got-a-brain",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Got a Brain？",
+        "en": "Got a Brain？",
+        "ja": "Got a Brain？",
+        "zh-tw": "Got a Brain？"
+      }
+    },
+    "Drunken Goddess Reflux - DIGITAL ARTWORKS": {
+      "appIds": {
+        "steam": "5614680"
+      },
+      "aliases": [],
+      "developer": "Alliance Arts",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5614680/14d9bd55caf61fb933055f285352dc7f9cd2cfde/capsule_231x87.jpg?t=1796730701",
+      "slug": "drunken-goddess-reflux-digital-artworks",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Drunken Goddess Reflux - DIGITAL ARTWORKS"
+      }
+    },
+    "Drunken Goddess Reflux SOUNDTRACK": {
+      "appIds": {
+        "steam": "5614660"
+      },
+      "aliases": [],
+      "developer": "Alliance Arts",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5614660/e8c5cfe39627a8d66764b407900398aa23975f9a/capsule_231x87.jpg?t=1796730657",
+      "slug": "drunken-goddess-reflux-soundtrack",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Drunken Goddess Reflux SOUNDTRACK"
+      }
     }
   },
-  "lastUpdated": "2026-12-08",
-  "totalGames": 9519
+  "lastUpdated": "2026-12-09",
+  "totalGames": 9526
 }
