@@ -36,6 +36,9 @@ function peakAndTrend(rank, meta, home) {
   const ios = expand(rank.s[baseCountry] && rank.s[baseCountry].ios, L), android = expand(rank.s[baseCountry] && rank.s[baseCountry].android, L);
   const useIos = baseCountry === 'cn' || present(ios).length >= present(android).length;
   const base = useIos ? ios : android, store = useIos ? 'ios' : 'android';
+  const basePresent = present(base);
+  const basePeakRank = basePresent.length ? Math.min(...basePresent) : null;
+  const baseBest = basePeakRank != null ? { rank: basePeakRank, date: days[base.indexOf(basePeakRank)] } : null;
   const cur = base[L - 1];
   const lastIdx = base.reduce((acc, x, i) => (x != null ? i : acc), -1);
   const week = present(base.slice(-7)), before = present(base.slice(-14, -7));
@@ -50,7 +53,15 @@ function peakAndTrend(rank, meta, home) {
     const e = rank.s[cc] && rank.s[cc][s];
     return e && expand(e, L)[L - 1] != null;
   }));
-  return { best, baseCountry, store, cur, trend, lastDate: lastIdx >= 0 ? days[lastIdx] : null, marketsNow };
+  return { best, baseBest, baseCountry, store, cur, trend, lastDate: lastIdx >= 0 ? days[lastIdx] : null, marketsNow };
+}
+
+function steamSummaryParts(steam = {}) {
+  const parts = [];
+  if (steam.rank > 0) parts.push(t('game.desc_steam_ccu', { rank: rankText(steam.rank) }));
+  if (steam.salesRank > 0) parts.push(t('game.desc_steam_sales', { rank: rankText(steam.salesRank) }));
+  if (steam.currentPlayers > 0) parts.push(t('game.desc_steam_players', { n: formatNumber(steam.currentPlayers) }));
+  return parts;
 }
 
 // Returns the sentences (array of plain strings), possibly empty.
@@ -87,15 +98,44 @@ function describeGame(game, meta, home) {
     const top = history.reduce((a, h) => (h.ccuRank < a.ccuRank ? h : a));
     out.push(t('game.desc_steam_peak', { rank: rankText(top.ccuRank), date: formatDay(top.date) }));
   }
-  const parts = [];
-  if (steam.rank > 0) parts.push(t('game.desc_steam_ccu', { rank: rankText(steam.rank) }));
-  if (steam.salesRank > 0) parts.push(t('game.desc_steam_sales', { rank: rankText(steam.salesRank) }));
-  if (steam.currentPlayers > 0) parts.push(t('game.desc_steam_players', { n: formatNumber(steam.currentPlayers) }));
+  const parts = steamSummaryParts(steam);
   if (parts.length) out.push(t('game.desc_steam', { list: parts.join(t('game.desc_sep')) }));
   else if (r.marketsNow && r.marketsNow.length > 1) out.push(t('game.desc_markets', { n: r.marketsNow.length, list: r.marketsNow.map((cc) => t(COUNTRY_KEYS[cc])).join(t('game.desc_sep')) }));
 
   // A data value (e.g. "Co., Ltd.") may already end with the sentence's full stop: never print it twice.
   return out.slice(0, 4).map((s) => s.replace(/([.。])[.。]+$/, '$1'));
+}
+
+// Meta description: keep leading overview sentences when they fit with at least one data sentence;
+// otherwise lead with compact rank/Steam data so SERP snippets never drop down to an identity-only stub.
+function describeGameMeta(game, meta, home, overview, fallback) {
+  const joiner = t('game.desc_join');
+  if (overview.length >= 2) {
+    const trimmed = trimDescription(overview, joiner, '');
+    if (trimmed.length > overview[0].length) return trimmed;
+  }
+
+  const name = (game.names && game.names[currentEdition().code]) || game.name;
+  const r = peakAndTrend(game.rank, meta, home);
+  if (r.best) {
+    const lead = r.cur != null && r.baseBest
+      ? t('game.meta_rank_cur', { name, c: t(COUNTRY_KEYS[r.baseCountry]), store: t(STORE_KEYS[r.store]), cur: rankText(r.cur), rank: rankText(r.baseBest.rank), date: formatDay(r.baseBest.date) })
+      : r.best.days > 1
+      ? t('game.meta_rank_peak', { name, c: t(COUNTRY_KEYS[r.best.country]), store: t(STORE_KEYS[r.best.store]), rank: rankText(r.best.rank), date: formatDay(r.best.date), days: r.best.days })
+      : t('game.meta_rank_peak_one', { name, c: t(COUNTRY_KEYS[r.best.country]), store: t(STORE_KEYS[r.best.store]), rank: rankText(r.best.rank), date: formatDay(r.best.date) });
+    return trimDescription([lead, t('game.meta_tail_mobile')], joiner, fallback);
+  }
+
+  const parts = steamSummaryParts(game.steam || {});
+  if (parts.length) {
+    const lead = t('game.meta_steam_now', { name, list: parts.join(t('game.desc_sep')) });
+    return trimDescription([lead, t('game.meta_tail_steam')], joiner, fallback);
+  }
+
+  const hasMobile = (game.platforms || []).some((p) => p === 'ios' || p === 'android');
+  const tail = t(hasMobile ? 'game.meta_tail_mobile' : 'game.meta_tail_steam');
+  if (overview.length) return trimDescription([overview[0], tail], joiner, fallback);
+  return fallback;
 }
 
 // Meta description: the leading sentences that fit the width budget (helpers/fit-description.js). If the first sentence alone is
@@ -123,4 +163,4 @@ function cleanDescription(text, sentences, joiner) {
   return cut ? cut[0] : body;
 }
 
-module.exports = { describeGame, trimDescription, cleanDescription };
+module.exports = { describeGame, describeGameMeta, trimDescription, cleanDescription };
