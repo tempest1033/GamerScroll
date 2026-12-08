@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T01:02:08.311Z",
+  "updatedAt": "2026-12-08T01:02:11.255Z",
   "period": "30days",
   "games": [
     {
@@ -11,6 +11,10 @@
       "views": 9
     },
     {
+      "slug": "sled-surfers",
+      "views": 9
+    },
+    {
       "slug": "stylish-room-decorating-games",
       "views": 9
     },
@@ -19,11 +23,11 @@
       "views": 8
     },
     {
-      "slug": "sled-surfers",
-      "views": 8
+      "slug": "blight-war-idle-rpg",
+      "views": 7
     },
     {
-      "slug": "blight-war-idle-rpg",
+      "slug": "lordrush",
       "views": 7
     },
     {
@@ -35,6 +39,10 @@
       "views": 7
     },
     {
+      "slug": "한게임-로얄홀덤",
+      "views": 7
+    },
+    {
       "slug": "3d-driving-class",
       "views": 6
     },
@@ -43,19 +51,15 @@
       "views": 6
     },
     {
-      "slug": "lordrush",
+      "slug": "go-go-pogo-cat",
       "views": 6
     },
     {
-      "slug": "한게임-로얄홀덤",
+      "slug": "match-factory",
       "views": 6
     },
     {
       "slug": "barotrauma",
-      "views": 5
-    },
-    {
-      "slug": "go-go-pogo-cat",
       "views": 5
     },
     {
@@ -64,10 +68,6 @@
     },
     {
       "slug": "jujutsu-kaisen-phantom-parade",
-      "views": 5
-    },
-    {
-      "slug": "match-factory",
       "views": 5
     },
     {
