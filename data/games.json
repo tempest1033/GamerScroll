@@ -54264,24 +54264,6 @@
         "갓갓갓-로그라이크-디펜스"
       ]
     },
-    "Money Sort: Merge Puzzle": {
-      "appIds": {
-        "ios": 6758149135
-      },
-      "aliases": [],
-      "developer": "Loop Games Oyun Teknolojileri Anonim Sirketi",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/50/78/6f5078c5-7873-5061-2425-8aa139cefb37/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "slug": "money-sort-merge-puzzle",
-      "platforms": [
-        "ios"
-      ],
-      "names": {
-        "ko": "Money Sort: Merge Puzzle",
-        "en": "Money Sort: Merge Puzzle",
-        "ja": "Money Sort: Merge Puzzle",
-        "zh-tw": "Money Sort: Merge Puzzle"
-      }
-    },
     "The Binding of Isaac: Afterbirth": {
       "appIds": {
         "steam": "401920"
@@ -169781,14 +169763,16 @@
     },
     "왕검 키우기 : 방치형 RPG": {
       "appIds": {
-        "ios": 6779879945
+        "ios": "6779879945",
+        "android": "com.zozicgames.kingswordidle"
       },
       "aliases": [],
       "developer": "Zozic Games Inc.",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/4d/01/f14d0169-b83e-444d-1307-00e936479903/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "slug": "왕검-키우기-방치형-rpg",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ko": "왕검 키우기 : 방치형 RPG"
@@ -171353,14 +171337,16 @@
     },
     "Chaos Crew: 타워 부수기": {
       "appIds": {
-        "ios": 6807448799
+        "ios": 6807448799,
+        "android": "games.trueloop.angrysmash"
       },
       "aliases": [],
       "developer": "Supercraft Oyun Teknolojileri Anonim Sirketi",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/ac/05/ecac05a8-7bc4-a0ce-bfcc-bb8ad23735b2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "slug": "chaos-crew-tower-smash",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ko": "Chaos Crew: 타워 부수기",
@@ -171626,14 +171612,16 @@
     },
     "敵人就在本能寺": {
       "appIds": {
-        "ios": 6832399612
+        "ios": 6832399612,
+        "android": "tw.welly.honnoji"
       },
       "aliases": [],
       "developer": "Solwen AI",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/1d/23/0c1d2363-fd49-6192-d942-dba941ab49b3/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
       "slug": "",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ko": "敵人就在本能寺",
@@ -172307,14 +172295,16 @@
     },
     "마천루 시뮬레이터 (Skyscraper)": {
       "appIds": {
-        "ios": 6836779550
+        "ios": 6836779550,
+        "android": "com.alexb.skyscraper"
       },
       "aliases": [],
       "developer": "SayGames LTD",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/d6/44/0ad64458-7fba-8e37-af19-9f84c12b54ad/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "slug": "skyscraper",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ko": "마천루 시뮬레이터 (Skyscraper)",
@@ -172635,8 +172625,156 @@
       "names": {
         "en": "MAR: Millions Are Rising"
       }
+    },
+    "무협의세계": {
+      "appIds": {
+        "android": "com.goldflowgames.wuxiaggl"
+      },
+      "aliases": [],
+      "developer": "GoldFlowGames",
+      "icon": "https://play-lh.googleusercontent.com/NANtgAXSASw3J99B1mCRiA9-0-AmdySswZNubnL9BSd36hc1QA_g-5GZBIuyhgsN3GBlKNbfAE7o7dXCrGagFW4",
+      "slug": "무협의세계",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "무협의세계"
+      }
+    },
+    "MANIFESTO Capitalism Roguelike": {
+      "appIds": {
+        "android": "com.breakpointgames.manifesto",
+        "ios": 6782006637
+      },
+      "aliases": [],
+      "developer": "No More Robots",
+      "icon": "https://play-lh.googleusercontent.com/Avagp4U6boyFug15gj4Sdy4ytTTWN9sOwoeMrv-Zh0xikyiRYNXtMycbTCLrhqvq6yK4OY4eDTyeg-XfcTUDKw",
+      "slug": "manifesto-capitalism-roguelike",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "names": {
+        "ko": "MANIFESTO Capitalism Roguelike",
+        "en": "MANIFESTO Capitalism Roguelike",
+        "ja": "MANIFESTO Capitalism Roguelike",
+        "zh-tw": "MANIFESTO Capitalism Roguelike"
+      }
+    },
+    "Talking John Dog: Funny Dog": {
+      "appIds": {
+        "android": "com.kauf.talking.baum.TalkingJohnDogandSoundboard"
+      },
+      "aliases": [],
+      "developer": "Kaufcom Games Apps Widgets",
+      "icon": "https://play-lh.googleusercontent.com/goJ5CXQ5zICuDl-crkxmcj4Dz4whqDPwfeH_jitdmmVYABOP_wqr5DTRUyoloaRxVsEFIQ-bkUMZEanVzVPpPHY",
+      "slug": "talking-john-dog-funny-dog",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Talking John Dog: Funny Dog",
+        "en": "Talking John Dog: Funny Dog",
+        "ja": "Talking John Dog: Funny Dog",
+        "zh-tw": "Talking John Dog: Funny Dog"
+      }
+    },
+    "Money Sort": {
+      "appIds": {
+        "android": "com.loop.moneysort",
+        "ios": 6758149135
+      },
+      "aliases": [
+        "Money Sort: Merge Puzzle"
+      ],
+      "developer": "Loop Games A.S.",
+      "icon": "https://play-lh.googleusercontent.com/Ssoa6qJIOdA83nsn7Nh8HAM7e6iikhof-K2-kN4mDrXk7gsIXG4YzhmBv1Wuf_jwrHbZzumhhHfwWkw-hlph",
+      "slug": "money-sort",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "names": {
+        "ko": "Money Sort",
+        "en": "Money Sort",
+        "ja": "Money Sort",
+        "zh-tw": "Money Sort"
+      },
+      "legacySlugs": [
+        "money-sort-merge-puzzle"
+      ]
+    },
+    "Echo Breakout": {
+      "appIds": {
+        "ios": 6831433761
+      },
+      "aliases": [],
+      "developer": "Wayne Ford Buckingham",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/b1/26/8eb12660-3c9c-df30-5c71-0e2b4c647298/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "echo-breakout",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Echo Breakout",
+        "en": "Echo Breakout",
+        "ja": "Echo Breakout",
+        "zh-cn": "Echo Breakout",
+        "zh-tw": "Echo Breakout"
+      }
+    },
+    "ASMR Clean Story": {
+      "appIds": {
+        "android": "com.asmr.cleanstory.gp"
+      },
+      "aliases": [],
+      "developer": "Crazy Axiu",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYExG7XNYi2rIk0thU0L0GIeD0QOtSsHttGLXiJLib2d6qkyQyj-dsP8czDGaT4eWQw9yuax7KHRh_7wRzI2hXCHIYlew7q",
+      "slug": "asmr-clean-story",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "ASMR Clean Story",
+        "en": "ASMR Clean Story",
+        "ja": "ASMR Clean Story",
+        "zh-tw": "ASMR Clean Story"
+      }
+    },
+    "Hotpot Sizzle Sort!": {
+      "appIds": {
+        "android": "puzzle.hotpot.sizzle.sort"
+      },
+      "aliases": [],
+      "developer": "Lumos Play",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaRP2whq8kDzMt_HRWCLY41y233sCHqLpbjxTCEdRpChT-vyoQtqUM5RPoKQUgpTQFeZlrn6YaKf9-yDSNrJQ7AqQyyFg",
+      "slug": "hotpot-sizzle-sort",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Hotpot Sizzle Sort!",
+        "en": "Hotpot Sizzle Sort!",
+        "ja": "Hotpot Sizzle Sort!",
+        "zh-tw": "Hotpot Sizzle Sort!"
+      }
+    },
+    "Warframe: Kullervo Prime Access - Accessories Pack": {
+      "appIds": {
+        "steam": "5487220"
+      },
+      "aliases": [],
+      "developer": "Digital Extremes",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5487220/54b7e952ce8d0592d5568632a97bfa009d84988e/capsule_231x87.jpg?t=1796832594",
+      "slug": "warframe-kullervo-prime-access-accessories-pack",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Warframe: Kullervo Prime Access - Accessories Pack"
+      }
     }
   },
   "lastUpdated": "2026-12-10",
-  "totalGames": 9549
+  "totalGames": 9556
 }

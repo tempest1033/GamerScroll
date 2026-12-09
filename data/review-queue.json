@@ -55468,13 +55468,19 @@
     },
     {
       "title": "왕검 키우기 : 방치형 RPG",
-      "status": "single",
+      "status": "matched",
       "appIds": {
-        "ios": 6779879945
+        "ios": "6779879945",
+        "android": "com.zozicgames.kingswordidle"
       },
       "developer": "Zozic Games Inc.",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/4d/01/f14d0169-b83e-444d-1307-00e936479903/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "searchResults": [],
+      "searchResults": [
+        {
+          "title": "왕검 키우기 : 방치형 RPG",
+          "appId": "6779879945"
+        }
+      ],
       "addedAt": "2026-12-02T13:01:48.255Z"
     },
     {
@@ -56267,13 +56273,27 @@
     },
     {
       "title": "Chaos Crew: 타워 부수기",
-      "status": "single",
+      "status": "matched",
       "appIds": {
-        "ios": 6807448799
+        "ios": 6807448799,
+        "android": "games.trueloop.angrysmash"
       },
       "developer": "Supercraft Oyun Teknolojileri Anonim Sirketi",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/ac/05/ecac05a8-7bc4-a0ce-bfcc-bb8ad23735b2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "searchResults": [],
+      "searchResults": [
+        {
+          "title": "Chaos Crew: 타워 부수기",
+          "appId": 6807448799
+        },
+        {
+          "title": "타워브레이커(Tower Breaker)-신의 탑 부수기",
+          "appId": 1457283231
+        },
+        {
+          "title": "Castle Busters",
+          "appId": 6746328263
+        }
+      ],
       "addedAt": "2026-12-06T05:01:53.737Z"
     },
     {
@@ -56407,13 +56427,19 @@
     },
     {
       "title": "敵人就在本能寺",
-      "status": "single",
+      "status": "matched",
       "appIds": {
-        "ios": 6832399612
+        "ios": 6832399612,
+        "android": "tw.welly.honnoji"
       },
       "developer": "Solwen AI",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/1d/23/0c1d2363-fd49-6192-d942-dba941ab49b3/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
-      "searchResults": [],
+      "searchResults": [
+        {
+          "title": "敵人就在本能寺",
+          "appId": 6832399612
+        }
+      ],
       "addedAt": "2026-12-07T17:02:07.462Z"
     },
     {
@@ -56784,13 +56810,23 @@
     },
     {
       "title": "마천루 시뮬레이터 (Skyscraper)",
-      "status": "single",
+      "status": "matched",
       "appIds": {
-        "ios": 6836779550
+        "ios": 6836779550,
+        "android": "com.alexb.skyscraper"
       },
       "developer": "SayGames LTD",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/d6/44/0ad64458-7fba-8e37-af19-9f84c12b54ad/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "searchResults": [],
+      "searchResults": [
+        {
+          "title": "마천루 시뮬레이터 (Skyscraper)",
+          "appId": 6836779550
+        },
+        {
+          "title": "마천루 4D",
+          "appId": 1356059529
+        }
+      ],
       "addedAt": "2026-12-09T05:01:55.656Z"
     },
     {
@@ -56899,6 +56935,154 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/77/dc/97/77dc970e-b9d2-4108-8bd8-af44cee179bc/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-12-09T17:02:14.660Z"
+    },
+    {
+      "title": "무협의세계",
+      "status": "single",
+      "appIds": {
+        "android": "com.goldflowgames.wuxiaggl"
+      },
+      "developer": "GoldFlowGames",
+      "icon": "https://play-lh.googleusercontent.com/NANtgAXSASw3J99B1mCRiA9-0-AmdySswZNubnL9BSd36hc1QA_g-5GZBIuyhgsN3GBlKNbfAE7o7dXCrGagFW4",
+      "searchResults": [
+        {
+          "title": "베이비챗(Babechat) - 한계 없는 AI 채팅",
+          "appId": 6740225767
+        },
+        {
+          "title": "쿼터풀 – 읽고 함께 쓰는 이야기",
+          "appId": 6469601198
+        },
+        {
+          "title": "창작물 빙의 시뮬레이션 - AI 2차 창작 소설",
+          "appId": 6814698219
+        }
+      ],
+      "addedAt": "2026-12-09T21:01:56.374Z"
+    },
+    {
+      "title": "MANIFESTO Capitalism Roguelike",
+      "status": "matched",
+      "appIds": {
+        "android": "com.breakpointgames.manifesto",
+        "ios": 6782006637
+      },
+      "developer": "No More Robots",
+      "icon": "https://play-lh.googleusercontent.com/Avagp4U6boyFug15gj4Sdy4ytTTWN9sOwoeMrv-Zh0xikyiRYNXtMycbTCLrhqvq6yK4OY4eDTyeg-XfcTUDKw",
+      "searchResults": [
+        {
+          "title": "MANIFESTO Capitalism Roguelike",
+          "appId": 6782006637
+        }
+      ],
+      "addedAt": "2026-12-09T21:01:56.697Z"
+    },
+    {
+      "title": "Talking John Dog: Funny Dog",
+      "status": "single",
+      "appIds": {
+        "android": "com.kauf.talking.baum.TalkingJohnDogandSoundboard"
+      },
+      "developer": "Kaufcom Games Apps Widgets",
+      "icon": "https://play-lh.googleusercontent.com/goJ5CXQ5zICuDl-crkxmcj4Dz4whqDPwfeH_jitdmmVYABOP_wqr5DTRUyoloaRxVsEFIQ-bkUMZEanVzVPpPHY",
+      "searchResults": [
+        {
+          "title": "말하는 개 토킹벤",
+          "appId": 416345319
+        },
+        {
+          "title": "말하는 고양이 토킹톰 2",
+          "appId": 421997825
+        },
+        {
+          "title": "말하는 존 도그",
+          "appId": 417356701
+        }
+      ],
+      "addedAt": "2026-12-09T21:01:57.345Z"
+    },
+    {
+      "title": "Money Sort",
+      "status": "single",
+      "appIds": {
+        "android": "com.loop.moneysort"
+      },
+      "developer": "Loop Games A.S.",
+      "icon": "https://play-lh.googleusercontent.com/Ssoa6qJIOdA83nsn7Nh8HAM7e6iikhof-K2-kN4mDrXk7gsIXG4YzhmBv1Wuf_jwrHbZzumhhHfwWkw-hlph",
+      "searchResults": [
+        {
+          "title": "Money Sort: Merge Puzzle",
+          "appId": 6758149135
+        },
+        {
+          "title": "포켓 정렬 (Pocket Sort): 동전 병합 퍼즐",
+          "appId": 6755425214
+        },
+        {
+          "title": "Coin Sort",
+          "appId": 6446354191
+        }
+      ],
+      "addedAt": "2026-12-09T21:01:58.635Z"
+    },
+    {
+      "title": "Echo Breakout",
+      "status": "single",
+      "appIds": {
+        "ios": 6831433761
+      },
+      "developer": "Wayne Ford Buckingham",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/b1/26/8eb12660-3c9c-df30-5c71-0e2b4c647298/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-09T21:01:59.110Z"
+    },
+    {
+      "title": "ASMR Clean Story",
+      "status": "single",
+      "appIds": {
+        "android": "com.asmr.cleanstory.gp"
+      },
+      "developer": "Crazy Axiu",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYExG7XNYi2rIk0thU0L0GIeD0QOtSsHttGLXiJLib2d6qkyQyj-dsP8czDGaT4eWQw9yuax7KHRh_7wRzI2hXCHIYlew7q",
+      "searchResults": [
+        {
+          "title": "플링 - 여성향 AI 채팅 & 오디오드라마",
+          "appId": 1497832962
+        },
+        {
+          "title": "Makeup ASMR: Makeover Story",
+          "appId": 6465175605
+        },
+        {
+          "title": "Handmade Story",
+          "appId": 6736933422
+        }
+      ],
+      "addedAt": "2026-12-09T21:01:59.593Z"
+    },
+    {
+      "title": "Hotpot Sizzle Sort!",
+      "status": "single",
+      "appIds": {
+        "android": "puzzle.hotpot.sizzle.sort"
+      },
+      "developer": "Lumos Play",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaRP2whq8kDzMt_HRWCLY41y233sCHqLpbjxTCEdRpChT-vyoQtqUM5RPoKQUgpTQFeZlrn6YaKf9-yDSNrJQ7AqQyyFg",
+      "searchResults": [
+        {
+          "title": "Grill Sort:꼬치게임 음식정렬 정리 매치3퍼즐앱",
+          "appId": 6742812903
+        },
+        {
+          "title": "Hotpot Loop: Food Sort",
+          "appId": 6757521372
+        },
+        {
+          "title": "그릴 매치 - 음식 분류 게임",
+          "appId": 6752890879
+        }
+      ],
+      "addedAt": "2026-12-09T21:02:00.848Z"
     }
   ],
   "approved": [
