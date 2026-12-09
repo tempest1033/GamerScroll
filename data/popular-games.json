@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T01:02:11.255Z",
+  "updatedAt": "2026-12-09T01:03:13.523Z",
   "period": "30days",
   "games": [
     {
@@ -59,11 +59,11 @@
       "views": 6
     },
     {
-      "slug": "barotrauma",
-      "views": 5
+      "slug": "top-lords",
+      "views": 6
     },
     {
-      "slug": "hero-siege",
+      "slug": "arrow-pro-3d",
       "views": 5
     },
     {
@@ -75,7 +75,7 @@
       "views": 5
     },
     {
-      "slug": "skate",
+      "slug": "snipers-duel",
       "views": 5
     }
   ]

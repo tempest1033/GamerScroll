@@ -76153,7 +76153,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "com.interserv.L3K",
+        "android": "jp.co.mixi.monsterstrikeTW",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -172295,8 +172295,31 @@
         "zh-cn": "SVS",
         "zh-tw": "SVS"
       }
+    },
+    "렙팅 - 게코 도마뱀 키우기": {
+      "appIds": {
+        "android": "io.modoo.games.repting",
+        "ios": 6821291201
+      },
+      "aliases": [],
+      "developer": "modoo.io",
+      "icon": "https://play-lh.googleusercontent.com/fTSvxC4n5TyX1CGv-4w5QtF4nmFmzcNZKeZHIWAqL2JOFiF9HES8LpH9L-5ZkSkCTYVbyfWe0cwhIsDkigiW",
+      "slug": "repting-leopard-gecko-pet-sim",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "names": {
+        "ko": "렙팅 - 게코 도마뱀 키우기",
+        "en": "Repting: Leopard Gecko Pet Sim",
+        "ja": "レプティング - レオパ・爬虫類飼育",
+        "zh-tw": "Repting：豹紋守宮·爬蟲寵物飼養"
+      },
+      "legacySlugs": [
+        "렙팅-게코-도마뱀-키우기"
+      ]
     }
   },
   "lastUpdated": "2026-12-09",
-  "totalGames": 9530
+  "totalGames": 9531
 }

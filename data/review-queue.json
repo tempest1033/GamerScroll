@@ -56756,6 +56756,31 @@
         }
       ],
       "addedAt": "2026-12-08T21:01:52.534Z"
+    },
+    {
+      "title": "렙팅 - 게코 도마뱀 키우기",
+      "status": "matched",
+      "appIds": {
+        "android": "io.modoo.games.repting",
+        "ios": 6821291201
+      },
+      "developer": "modoo.io",
+      "icon": "https://play-lh.googleusercontent.com/fTSvxC4n5TyX1CGv-4w5QtF4nmFmzcNZKeZHIWAqL2JOFiF9HES8LpH9L-5ZkSkCTYVbyfWe0cwhIsDkigiW",
+      "searchResults": [
+        {
+          "title": "렙팅 - 게코 도마뱀 키우기",
+          "appId": 6821291201
+        },
+        {
+          "title": "마배미: 테라리움 도마뱀 키우기",
+          "appId": 6827982032
+        },
+        {
+          "title": "게코 브리더: 꾸미고 키우는 내 폰 속 게코",
+          "appId": 6829836565
+        }
+      ],
+      "addedAt": "2026-12-09T01:01:53.260Z"
     }
   ],
   "approved": [
