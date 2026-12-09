@@ -76153,7 +76153,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "jp.co.mixi.monsterstrikeTW",
+        "android": "com.interserv.L3K",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -172378,8 +172378,97 @@
         "cratre-크레인-게임-연습",
         "game-ks2744"
       ]
+    },
+    "미니 시티 패션 살롱": {
+      "appIds": {
+        "ios": 1609593022
+      },
+      "aliases": [],
+      "developer": "Farrukh Ahmad",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/da/62/f0/da62f07b-0105-270d-91c9-289f63d3e77c/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
+      "slug": "dress-up-makeover-fashion-game",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "미니 시티 패션 살롱",
+        "en": "Dress Up Makeover Fashion Game",
+        "ja": "ミニシティファッションサロン",
+        "zh-cn": "迷你城市时尚沙龙",
+        "zh-tw": "迷你城市時尚沙龍"
+      },
+      "legacySlugs": [
+        "미니-시티-패션-살롱"
+      ]
+    },
+    "ShootGG": {
+      "appIds": {
+        "ios": 6780790248
+      },
+      "aliases": [],
+      "developer": "Queniva Ruenight Nightmare",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/e6/5a/bce65aed-6e8f-fdf0-0e2a-3f0ef3097f40/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "shootgg",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "ShootGG",
+        "en": "ShootGG",
+        "ja": "ShootGG",
+        "zh-cn": "ShootGG",
+        "zh-tw": "ShootGG"
+      }
+    },
+    "壽司轉珠：日文單字冒險": {
+      "appIds": {
+        "ios": 6829225447
+      },
+      "aliases": [],
+      "developer": "CHIAYU SUN",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bb/4f/d8/bb4fd8a4-d54c-29b5-f7b8-72732c65b264/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "slug": "",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "壽司轉珠：日文單字冒險",
+        "en": "壽司轉珠：日文單字冒險",
+        "ja": "壽司轉珠：日文單字冒險",
+        "zh-tw": "壽司轉珠：日文單字冒險"
+      }
+    },
+    "Assetto Corsa EVO": {
+      "appIds": {
+        "steam": "3058630"
+      },
+      "aliases": [],
+      "developer": "KUNOS Simulazioni",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3058630/d0101397e0b5139be9b2a43be5ce28981ee674c1/capsule_231x87_alt_assets_8.jpg?t=1796819011",
+      "slug": "assetto-corsa-evo",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Assetto Corsa EVO"
+      }
+    },
+    "The Planet Crafter - Magnetaris": {
+      "appIds": {
+        "steam": "5478920"
+      },
+      "aliases": [],
+      "developer": "Miju Games",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5478920/4685a6390c48d7d97a6d89ecbe5e261b4e234006/capsule_231x87.jpg?t=1796740030",
+      "slug": "the-planet-crafter-magnetaris",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "The Planet Crafter - Magnetaris"
+      }
     }
   },
   "lastUpdated": "2026-12-09",
-  "totalGames": 9534
+  "totalGames": 9539
 }

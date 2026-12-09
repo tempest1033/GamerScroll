@@ -56833,6 +56833,39 @@
         }
       ],
       "addedAt": "2026-12-09T05:01:57.126Z"
+    },
+    {
+      "title": "미니 시티 패션 살롱",
+      "status": "single",
+      "appIds": {
+        "ios": 1609593022
+      },
+      "developer": "Farrukh Ahmad",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/da/62/f0/da62f07b-0105-270d-91c9-289f63d3e77c/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-09T13:01:58.700Z"
+    },
+    {
+      "title": "ShootGG",
+      "status": "single",
+      "appIds": {
+        "ios": 6780790248
+      },
+      "developer": "Queniva Ruenight Nightmare",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/e6/5a/bce65aed-6e8f-fdf0-0e2a-3f0ef3097f40/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-09T13:01:59.015Z"
+    },
+    {
+      "title": "壽司轉珠：日文單字冒險",
+      "status": "single",
+      "appIds": {
+        "ios": 6829225447
+      },
+      "developer": "CHIAYU SUN",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bb/4f/d8/bb4fd8a4-d54c-29b5-f7b8-72732c65b264/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-09T13:01:59.338Z"
     }
   ],
   "approved": [
