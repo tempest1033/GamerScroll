@@ -64586,14 +64586,18 @@
     },
     "Beauty Foodie™: Sort & Stories": {
       "appIds": {
-        "android": "com.beauty.foodie.story.sort.skewer.grill.makeover.match.puzzle"
+        "android": "com.beauty.foodie.story.sort.skewer.grill.makeover.match.puzzle",
+        "ios": 6838151333
       },
-      "aliases": [],
+      "aliases": [
+        "Beauty Foodie: Sort & Stories"
+      ],
       "developer": "Pexix Inc.",
       "icon": "https://play-lh.googleusercontent.com/utc-jpxD7Jl221nIq4bHmDWTH1bvcKyQ5nCISxnbdf6hXdc9pPKOcy_ASUZDN3qlvMZgTLz3Up6sU7lhE9xbZQA",
       "slug": "beauty-foodie-sort-stories",
       "platforms": [
-        "android"
+        "android",
+        "ios"
       ],
       "names": {
         "ko": "Beauty Foodie™: Sort & Stories",
@@ -172467,8 +172471,172 @@
       "names": {
         "en": "The Planet Crafter - Magnetaris"
       }
+    },
+    "Grand Gangster War": {
+      "appIds": {
+        "ios": "6670165223"
+      },
+      "aliases": [],
+      "developer": "WGAME TECHNOLOGY LIMITED",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/4b/30/994b30bc-b707-5594-ff2d-33d455812b00/GameIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+      "slug": "grand-gangster-war",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Grand Gangster War",
+        "en": "Grand Gangster War",
+        "ja": "Grand Gangster War",
+        "zh-tw": "Grand Gangster War"
+      }
+    },
+    "混血のカレコレ ミラーラッシュ！": {
+      "appIds": {
+        "ios_jp": 6762262584
+      },
+      "aliases": [],
+      "developer": "Plott Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/6e/43/726e43ff-0fc8-a7c7-6f9d-ccc9c91b015c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "混血のカレコレ-ミラーラッシュ",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ja": "混血のカレコレ ミラーラッシュ！"
+      }
+    },
+    "間違い探し 海の生き物 - 水族館の脳トレパズル": {
+      "appIds": {
+        "ios": 6805425937
+      },
+      "aliases": [],
+      "developer": "Yuki Kodama",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c3/f0/4c/c3f04c66-311c-9921-433a-ffecabc1b481/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+      "slug": "",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "間違い探し 海の生き物 - 水族館の脳トレパズル",
+        "en": "間違い探し 海の生き物 - 水族館の脳トレパズル",
+        "ja": "間違い探し 海の生き物 - 水族館の脳トレパズル",
+        "zh-tw": "間違い探し 海の生き物 - 水族館の脳トレパズル"
+      }
+    },
+    "離職去旅行": {
+      "appIds": {
+        "ios": 6827395412
+      },
+      "aliases": [],
+      "developer": "Velox Data Consulting Limited",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/77/dc/97/77dc970e-b9d2-4108-8bd8-af44cee179bc/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "slug": "",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "離職去旅行",
+        "en": "離職去旅行",
+        "ja": "離職去旅行",
+        "zh-tw": "離職去旅行"
+      }
+    },
+    "The Strongest Swordswoman": {
+      "appIds": {
+        "ios_tw": 6833372580
+      },
+      "aliases": [
+        "我成了最強女劍豪"
+      ],
+      "developer": "紫萱 郭",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/71/1f/3b711fb7-272a-ffc5-8b1f-243975c71b19/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+      "slug": "the-strongest-swordswoman",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "en": "The Strongest Swordswoman",
+        "zh-tw": "我成了最強女劍豪"
+      }
+    },
+    "Board Quest": {
+      "appIds": {
+        "ios_tw": 6818073694
+      },
+      "aliases": [],
+      "developer": "KIKIBOX Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/1d/15/171d158f-e8cb-2619-e87d-79120af3eddd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "board-quest",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "en": "Board Quest",
+        "ja": "Board Quest",
+        "zh-tw": "Board Quest"
+      }
+    },
+    "Ninja Baseball League-Man: Bases Loaded": {
+      "appIds": {
+        "steam": "3418870"
+      },
+      "aliases": [],
+      "developer": "CITY CONNECTION",
+      "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3418870/02a24fb9e165ce34a5d6da72ce341da7264dbd21/capsule_231x87.jpg?t=1796828476",
+      "slug": "ninja-baseball-league-man-bases-loaded",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Ninja Baseball League-Man: Bases Loaded"
+      }
+    },
+    "Wartales - Expansion: Knights of Fardensa": {
+      "appIds": {
+        "steam": "5473430"
+      },
+      "aliases": [],
+      "developer": "Shiro Games",
+      "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5473430/6b3ad5755d5c92efe667609ecb507867cb993a7c/capsule_231x87.jpg?t=1796825246",
+      "slug": "wartales-expansion-knights-of-fardensa",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Wartales - Expansion: Knights of Fardensa"
+      }
+    },
+    "Chained Echoes": {
+      "appIds": {
+        "steam": "1229240"
+      },
+      "aliases": [],
+      "developer": "Umami Tiger (Matthias Linda)",
+      "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229240/capsule_231x87.jpg?t=1796652333",
+      "slug": "chained-echoes",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Chained Echoes"
+      }
+    },
+    "MAR: Millions Are Rising": {
+      "appIds": {
+        "steam": "5167550"
+      },
+      "aliases": [],
+      "developer": "Samharia Studios",
+      "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5167550/48e65b0349e967dba2f0d84cb2f25d9dd905b545/capsule_231x87.jpg?t=1796821134",
+      "slug": "mar-millions-are-rising",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "MAR: Millions Are Rising"
+      }
     }
   },
-  "lastUpdated": "2026-12-09",
-  "totalGames": 9539
+  "lastUpdated": "2026-12-10",
+  "totalGames": 9549
 }

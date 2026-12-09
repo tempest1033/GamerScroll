@@ -56866,6 +56866,39 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bb/4f/d8/bb4fd8a4-d54c-29b5-f7b8-72732c65b264/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-12-09T13:01:59.338Z"
+    },
+    {
+      "title": "Grand Gangster War",
+      "status": "single",
+      "appIds": {
+        "ios": "6670165223"
+      },
+      "developer": "WGAME TECHNOLOGY LIMITED",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/4b/30/994b30bc-b707-5594-ff2d-33d455812b00/GameIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-09T17:02:13.190Z"
+    },
+    {
+      "title": "間違い探し 海の生き物 - 水族館の脳トレパズル",
+      "status": "single",
+      "appIds": {
+        "ios": 6805425937
+      },
+      "developer": "Yuki Kodama",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c3/f0/4c/c3f04c66-311c-9921-433a-ffecabc1b481/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-09T17:02:14.374Z"
+    },
+    {
+      "title": "離職去旅行",
+      "status": "single",
+      "appIds": {
+        "ios": 6827395412
+      },
+      "developer": "Velox Data Consulting Limited",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/77/dc/97/77dc970e-b9d2-4108-8bd8-af44cee179bc/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-09T17:02:14.660Z"
     }
   ],
   "approved": [
