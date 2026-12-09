@@ -56781,6 +56781,58 @@
         }
       ],
       "addedAt": "2026-12-09T01:01:53.260Z"
+    },
+    {
+      "title": "마천루 시뮬레이터 (Skyscraper)",
+      "status": "single",
+      "appIds": {
+        "ios": 6836779550
+      },
+      "developer": "SayGames LTD",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/d6/44/0ad64458-7fba-8e37-af19-9f84c12b54ad/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-09T05:01:55.656Z"
+    },
+    {
+      "title": "Smash Party! - 3D Puzzle",
+      "status": "single",
+      "appIds": {
+        "android": "com.tripledot.blockflow"
+      },
+      "developer": "Tripledot Studios Limited",
+      "icon": "https://play-lh.googleusercontent.com/_5yqPeIc_nEatniga1EqItpnuFHoVRUzZx1OnbQJiaJTNljuRZbuaaJtv_MGmoXTyMgfq5DUAy4SgY5f5cz3kQ",
+      "searchResults": [
+        {
+          "title": "블록 블라스트 (Block Blast)",
+          "appId": 1617391485
+        },
+        {
+          "title": "마스터 카운트: 스틱맨 전투 및 달리기 게임",
+          "appId": 1568245971
+        },
+        {
+          "title": "로블록스(Roblox)",
+          "appId": 431946152
+        }
+      ],
+      "addedAt": "2026-12-09T05:01:56.691Z"
+    },
+    {
+      "title": "Cratre - 크레인 게임 연습",
+      "status": "matched",
+      "appIds": {
+        "android": "com.keellab.cratre",
+        "ios": 6819570474
+      },
+      "developer": "Keel Lab",
+      "icon": "https://play-lh.googleusercontent.com/rGnVAS3GIjmnlFIDBn5dtdJNE9Xg2SABYPIqSxQh73DthTnZVDz0YiiYQ5pKB1LpG75FAi_YkuOp8t-3Np8Q",
+      "searchResults": [
+        {
+          "title": "Cratre - 크레인 게임 연습",
+          "appId": 6819570474
+        }
+      ],
+      "addedAt": "2026-12-09T05:01:57.126Z"
     }
   ],
   "approved": [

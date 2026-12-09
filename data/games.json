@@ -76153,7 +76153,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "jp.co.mixi.monsterstrikeTW",
+        "android": "com.interserv.L3K",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -155717,24 +155717,6 @@
         "en": "Rise of the Tomb Raider"
       }
     },
-    "クレトレ - クレーンゲーム練習シミュレーター": {
-      "appIds": {
-        "ios": 6819570474
-      },
-      "aliases": [],
-      "developer": "Yuto Otani",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/35/3d/43/353d4314-2909-6233-b574-aa2f1be00713/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
-      "slug": "",
-      "platforms": [
-        "ios"
-      ],
-      "names": {
-        "ko": "クレトレ - クレーンゲーム練習シミュレーター",
-        "en": "Cratre - Crane Game Practice",
-        "ja": "クレトレ - クレーンゲーム練習シミュレーター",
-        "zh-tw": "クレトレ - クレーンゲーム練習シミュレーター"
-      }
-    },
     "Probably Stolen - Cyberpunk Shopkeeper Sim": {
       "appIds": {
         "steam": "4348910"
@@ -172318,8 +172300,86 @@
       "legacySlugs": [
         "렙팅-게코-도마뱀-키우기"
       ]
+    },
+    "마천루 시뮬레이터 (Skyscraper)": {
+      "appIds": {
+        "ios": 6836779550
+      },
+      "aliases": [],
+      "developer": "SayGames LTD",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/d6/44/0ad64458-7fba-8e37-af19-9f84c12b54ad/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "skyscraper",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "마천루 시뮬레이터 (Skyscraper)",
+        "en": "Skyscraper Simulator",
+        "ja": "Skyscraper: 摩天楼シミュレーター",
+        "zh-tw": "Skyscraper Simulator"
+      }
+    },
+    "LINE どうぶつ界隈：放置でポイ活": {
+      "appIds": {
+        "ios_jp": 6817607411
+      },
+      "aliases": [],
+      "developer": "LY Corporation",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/8d/a2/c98da27d-5c8a-0107-ab13-c036b5af9431/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "line-どうぶつ界隈放置でポイ活",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ja": "LINE どうぶつ界隈：放置でポイ活"
+      }
+    },
+    "Smash Party! - 3D Puzzle": {
+      "appIds": {
+        "android": "com.tripledot.blockflow"
+      },
+      "aliases": [],
+      "developer": "Tripledot Studios Limited",
+      "icon": "https://play-lh.googleusercontent.com/_5yqPeIc_nEatniga1EqItpnuFHoVRUzZx1OnbQJiaJTNljuRZbuaaJtv_MGmoXTyMgfq5DUAy4SgY5f5cz3kQ",
+      "slug": "smash-party-3d-puzzle",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Smash Party! - 3D Puzzle",
+        "en": "Smash Party! - 3D Puzzle",
+        "ja": "Smash Party! - 3D Puzzle",
+        "zh-tw": "Smash Party! - 3D Puzzle"
+      }
+    },
+    "Cratre - 크레인 게임 연습": {
+      "appIds": {
+        "android": "com.keellab.cratre",
+        "ios": 6819570474
+      },
+      "aliases": [
+        "Cratre: 크레인 게임 연습",
+        "クレトレ - クレーンゲーム練習シミュレーター"
+      ],
+      "developer": "Keel Lab",
+      "icon": "https://play-lh.googleusercontent.com/rGnVAS3GIjmnlFIDBn5dtdJNE9Xg2SABYPIqSxQh73DthTnZVDz0YiiYQ5pKB1LpG75FAi_YkuOp8t-3Np8Q",
+      "slug": "cratre-crane-game-practice",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "names": {
+        "ko": "Cratre: 크레인 게임 연습",
+        "en": "Cratre - Crane Game Practice",
+        "ja": "クレトレ - クレーンゲーム練習シミュレーター",
+        "zh-tw": "Cratre - 夾娃娃機練習模擬器"
+      },
+      "legacySlugs": [
+        "cratre-크레인-게임-연습",
+        "game-ks2744"
+      ]
     }
   },
   "lastUpdated": "2026-12-09",
-  "totalGames": 9531
+  "totalGames": 9534
 }
