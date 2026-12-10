@@ -172902,8 +172902,63 @@
       "names": {
         "ja": "[777Real] スマスロ 獣王"
       }
+    },
+    "镇魂街王者归来": {
+      "appIds": {
+        "ios_cn": 6805339748
+      },
+      "aliases": [],
+      "developer": "Shanghai Aurora Technology Co., Ltd.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/59/9a/84599a4e-fe6d-7768-0414-08843f983c35/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "镇魂街王者归来",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-cn": "镇魂街王者归来"
+      }
+    },
+    "FrameDrift": {
+      "appIds": {
+        "ios": 6831985800
+      },
+      "aliases": [],
+      "developer": "NOORHAIZAH BINTI SAHIBIN",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/24/18/46/241846fd-d314-5b55-de0e-e838b45ca1ee/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "slug": "framedrift",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "FrameDrift",
+        "en": "FrameDrift",
+        "ja": "FrameDrift",
+        "zh-cn": "FrameDrift",
+        "zh-tw": "FrameDrift"
+      }
+    },
+    "나의 첫번째 야구 이야기": {
+      "appIds": {
+        "ios": 6837535900
+      },
+      "aliases": [],
+      "developer": "DONGHYUN GO",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/11/f5/94/11f5942b-6820-4689-26ca-c502f82bfe0c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "slug": "first-baseball-life",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "나의 첫번째 야구 이야기",
+        "en": "First Baseball Life",
+        "ja": "はじめての野球人生",
+        "zh-tw": "我的棒球人生"
+      },
+      "legacySlugs": [
+        "나의-첫번째-야구-이야기"
+      ]
     }
   },
   "lastUpdated": "2026-12-10",
-  "totalGames": 9563
+  "totalGames": 9566
 }
