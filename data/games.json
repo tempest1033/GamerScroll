@@ -172957,8 +172957,97 @@
       "legacySlugs": [
         "나의-첫번째-야구-이야기"
       ]
+    },
+    "Arena Spy Mystery Game": {
+      "appIds": {
+        "ios": 6832936660
+      },
+      "aliases": [],
+      "developer": "TELESFOR BOGDANOWICZ",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d5/23/51/d5235130-bf62-fbe8-ccf0-e11f533055f0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "arena-spy-mystery-game",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Arena Spy Mystery Game",
+        "en": "Arena Spy Mystery Game",
+        "ja": "Arena Spy Mystery Game",
+        "zh-cn": "Arena Spy Mystery Game",
+        "zh-tw": "Arena Spy Mystery Game"
+      }
+    },
+    "Hold The Wall: Zombie Defense": {
+      "appIds": {
+        "ios": 6840026158
+      },
+      "aliases": [],
+      "developer": "Mamboo Entertainment",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/da/f3/78daf32e-9cbe-86e7-5070-604f198a837a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "slug": "hold-the-wall-zombie-defense",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Hold The Wall: Zombie Defense",
+        "en": "Hold The Wall: Zombie Defense",
+        "ja": "Hold The Wall: Zombie Defense",
+        "zh-tw": "Hold The Wall: Zombie Defense"
+      }
+    },
+    "[スロスピ]SLOT魔法少女まどかマギカ2": {
+      "appIds": {
+        "ios_jp": 6761404643
+      },
+      "aliases": [],
+      "developer": "SPIRIDGE INC.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/21/86/06218613-42c9-ec37-a377-280472c33330/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+      "slug": "スロスピslot魔法少女まどかマギカ2",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ja": "[スロスピ]SLOT魔法少女まどかマギカ2"
+      }
+    },
+    "테니스 클래시: 챔피언 게임": {
+      "appIds": {
+        "ios": 1346179411
+      },
+      "aliases": [],
+      "developer": "Wildlife Studios",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/5f/11/b85f1120-f7e6-4bb3-0180-b01ae0a1a948/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "tennis-clash-sports-stars-game",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "테니스 클래시: 챔피언 게임",
+        "en": "Tennis Clash：Sports Stars Game",
+        "ja": "プロテニス対戦：二人で遊べる人気ライブスポーツゲーム",
+        "zh-tw": "網球傳奇: 冠軍遊戲"
+      },
+      "legacySlugs": [
+        "테니스-클래시-챔피언-게임"
+      ]
+    },
+    "戰國X 天下布武 CBT": {
+      "appIds": {
+        "android": "com.rastargames.ztwotwcbt"
+      },
+      "aliases": [],
+      "developer": "RASTAR GAMES HK",
+      "icon": "https://play-lh.googleusercontent.com/PhUzbQG-baO22qVLDcwSxAVfF1gWFJiNhAU6ZkbXtf-BzTTrk8KdMMHkThOXb7Gks4gSjHH2tflI2sXYqwd3",
+      "slug": "x-cbt",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "戰國X 天下布武 CBT",
+        "zh-tw": "戰國X 天下布武 CBT"
+      }
     }
   },
-  "lastUpdated": "2026-12-10",
-  "totalGames": 9566
+  "lastUpdated": "2026-12-11",
+  "totalGames": 9571
 }

@@ -57149,6 +57149,50 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/11/f5/94/11f5942b-6820-4689-26ca-c502f82bfe0c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-12-10T13:01:52.963Z"
+    },
+    {
+      "title": "Arena Spy Mystery Game",
+      "status": "single",
+      "appIds": {
+        "ios": 6832936660
+      },
+      "developer": "TELESFOR BOGDANOWICZ",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d5/23/51/d5235130-bf62-fbe8-ccf0-e11f533055f0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-10T17:02:04.518Z"
+    },
+    {
+      "title": "Hold The Wall: Zombie Defense",
+      "status": "single",
+      "appIds": {
+        "ios": 6840026158
+      },
+      "developer": "Mamboo Entertainment",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/da/f3/78daf32e-9cbe-86e7-5070-604f198a837a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-10T17:02:04.909Z"
+    },
+    {
+      "title": "테니스 클래시: 챔피언 게임",
+      "status": "single",
+      "appIds": {
+        "ios": 1346179411
+      },
+      "developer": "Wildlife Studios",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/5f/11/b85f1120-f7e6-4bb3-0180-b01ae0a1a948/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-10T17:02:05.940Z"
+    },
+    {
+      "title": "戰國X 天下布武 CBT",
+      "status": "single",
+      "appIds": {
+        "android": "com.rastargames.ztwotwcbt"
+      },
+      "developer": "RASTAR GAMES HK",
+      "icon": "https://play-lh.googleusercontent.com/PhUzbQG-baO22qVLDcwSxAVfF1gWFJiNhAU6ZkbXtf-BzTTrk8KdMMHkThOXb7Gks4gSjHH2tflI2sXYqwd3",
+      "searchResults": [],
+      "addedAt": "2026-12-10T17:02:06.410Z"
     }
   ],
   "approved": [
