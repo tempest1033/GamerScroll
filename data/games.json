@@ -172773,8 +172773,44 @@
       "names": {
         "en": "Warframe: Kullervo Prime Access - Accessories Pack"
       }
+    },
+    "루트 헌터 : 방치형 RPG": {
+      "appIds": {
+        "android": "net.gameduo.jj"
+      },
+      "aliases": [],
+      "developer": "Gameduo",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZZ_5CoyByZj26xFYfa4gA4RvdzhwlN2C_3wyLjpWqVSh0J4LD2_-cDq2e8mlbNf3AaqmknMGFK1gNFyDmnE_9H16toJ4Y",
+      "slug": "loot-hunters-idle-rpg",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "루트 헌터 : 방치형 RPG",
+        "en": "Loot Hunters: Idle RPG",
+        "ja": "お宝ハンターズ：放置系RPG",
+        "zh-tw": "寶物獵人：放置型RPG"
+      },
+      "legacySlugs": [
+        "루트-헌터-방치형-rpg"
+      ]
+    },
+    "Warframe: Kullervo Prime Access - Weapons Pack": {
+      "appIds": {
+        "steam": "5487230"
+      },
+      "aliases": [],
+      "developer": "Digital Extremes",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5487230/cc16b2a4cfb7408aaf299a55cdcb085ad3f6732b/capsule_231x87.jpg?t=1796855002",
+      "slug": "warframe-kullervo-prime-access-weapons-pack",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Warframe: Kullervo Prime Access - Weapons Pack"
+      }
     }
   },
   "lastUpdated": "2026-12-10",
-  "totalGames": 9556
+  "totalGames": 9558
 }
