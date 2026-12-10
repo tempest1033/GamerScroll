@@ -9111,8 +9111,8 @@
         "Dispatch Mobile"
       ],
       "names": {
-        "en": "Dispatch",
         "ko": "Dispatch Mobile",
+        "en": "Dispatch",
         "zh-tw": "Dispatch"
       },
       "legacySlugs": [
@@ -172866,8 +172866,44 @@
       "names": {
         "en": "Abyssal Lapidary"
       }
+    },
+    "매드덕스: 로그라이크 디펜스": {
+      "appIds": {
+        "android": "com.cookapps.roaddefense"
+      },
+      "aliases": [],
+      "developer": "Purplecow games",
+      "icon": "https://play-lh.googleusercontent.com/3XxQB_4t6TyllvnRAv8Uzdze4pAIDQdEH1YP2xOwuCQhAWzWg-ApsbzNZkDSTfA6WG-L1M9UquY_8hGZiAEy8Q",
+      "slug": "mad-ducks-roguelike-defense",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "매드덕스: 로그라이크 디펜스",
+        "en": "Mad Ducks: Roguelike Defense",
+        "ja": "マッドダックス：ゾンビ防衛ローグライク",
+        "zh-tw": "Mad Ducks：瘋鴨公路防禦戰"
+      },
+      "legacySlugs": [
+        "매드덕스-로그라이크-디펜스"
+      ]
+    },
+    "[777Real] スマスロ 獣王": {
+      "appIds": {
+        "ios_jp": 6836667873
+      },
+      "aliases": [],
+      "developer": "Sammy Networks Co., Ltd.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3e/25/bd/3e25bdbd-5805-83ae-832a-8b998dcc200e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "slug": "777real-スマスロ-獣王",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ja": "[777Real] スマスロ 獣王"
+      }
     }
   },
   "lastUpdated": "2026-12-10",
-  "totalGames": 9561
+  "totalGames": 9563
 }
