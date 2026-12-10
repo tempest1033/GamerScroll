@@ -151406,14 +151406,16 @@
     },
     "仙醒九霄": {
       "appIds": {
-        "ios": 6802202841
+        "ios": 6802202841,
+        "android": "com.yao.light.fu"
       },
       "aliases": [],
       "developer": "AVCI AHMET ISKAN",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/32/86/f9/3286f9f7-161e-9ba3-50a2-b4182f9047c3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "slug": "",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ko": "仙醒九霄",
@@ -153827,14 +153829,16 @@
     },
     "Arrow Junction: Logic Puzzle": {
       "appIds": {
-        "ios": 6811773139
+        "ios": 6811773139,
+        "android": "fun.rgpd.qba.arrow"
       },
       "aliases": [],
       "developer": "QBA TECH LIMITED",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/04/89/0204892b-8d21-c0c2-a5fe-2f65b21f9c96/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "slug": "arrow-junction-logic-puzzle",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ko": "Arrow Junction: Logic Puzzle",
@@ -169426,14 +169430,16 @@
     },
     "Cozy Pets": {
       "appIds": {
-        "ios": 6768524389
+        "ios": 6768524389,
+        "android": "com.apponboard.cozypets"
       },
       "aliases": [],
       "developer": "App Onboard, Inc.",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/28/d3/aa28d323-b5f7-6bb8-b459-63bcd1af9608/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
       "slug": "cozy-pets",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ko": "Cozy Pets",
@@ -172113,16 +172119,19 @@
     },
     "ラグナロク：アドベンチャーズ": {
       "appIds": {
-        "ios_jp": 6765637031
+        "ios_jp": 6765637031,
+        "android": "jp.gungho.roia"
       },
       "aliases": [],
       "developer": "GungHo Online Entertainment, INC.",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/64/b6/0a64b6f3-7e33-2d94-be78-ff064a4e2622/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "slug": "ラグナロクアドベンチャーズ",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
+        "ko": "ラグナロク：アドベンチャーズ",
         "ja": "ラグナロク：アドベンチャーズ"
       }
     },
@@ -172491,16 +172500,19 @@
     },
     "混血のカレコレ ミラーラッシュ！": {
       "appIds": {
-        "ios_jp": 6762262584
+        "ios_jp": 6762262584,
+        "android": "com.plott.karemira"
       },
       "aliases": [],
       "developer": "Plott Inc.",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/6e/43/726e43ff-0fc8-a7c7-6f9d-ccc9c91b015c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "slug": "混血のカレコレ-ミラーラッシュ",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
+        "ko": "混血のカレコレ ミラーラッシュ！",
         "ja": "混血のカレコレ ミラーラッシュ！"
       }
     },
@@ -173046,8 +173058,85 @@
         "ko": "戰國X 天下布武 CBT",
         "zh-tw": "戰國X 天下布武 CBT"
       }
+    },
+    "Tidy Master Puzzle": {
+      "appIds": {
+        "android": "com.tidymasterpuzzle1.gp"
+      },
+      "aliases": [],
+      "developer": "YOUGUAN NETWORK TECHNOLOGY LIMITED",
+      "icon": "https://play-lh.googleusercontent.com/qAhBtQkpQijD92XbV90eGwVVtQATOEjOGhaKzAW_WYEKgY-lEXIJ0E9tfCxxvvPC0WqzQXQlBfm3ms03voKJCkE",
+      "slug": "tidy-master-puzzle",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Tidy Master Puzzle",
+        "en": "Tidy Master Puzzle",
+        "ja": "Tidy Master Puzzle",
+        "zh-tw": "Tidy Master Puzzle"
+      }
+    },
+    "Starlight Sort": {
+      "appIds": {
+        "android": "fun.rgpd.qba.water"
+      },
+      "aliases": [],
+      "developer": "Rogue Panda",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZDFbPkYep9AEyvHOWVIvy3kwq7I0iRSwCzbTZuvb_whjQEKohPTT8-6XMykCete1pLTN4N2JZzn3QpC6POS98aRRrJxg",
+      "slug": "starlight-sort",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Starlight Sort",
+        "en": "Starlight Sort",
+        "ja": "Starlight Sort",
+        "zh-tw": "Starlight Sort"
+      }
+    },
+    "미스틱페이지": {
+      "appIds": {
+        "android": "com.arkworks.merge",
+        "ios": 6775764665
+      },
+      "aliases": [],
+      "developer": "Arkworks Corp.",
+      "icon": "https://play-lh.googleusercontent.com/xh91IM04Fjqfgm7lOnXDdpy4-R8OpCeaoeroyWmqm96_bslAioRPZatBi4FJrJwtsx1UZeSMTRrNwGhHsKDsJA",
+      "slug": "mystic-pages",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "names": {
+        "ko": "미스틱페이지",
+        "en": "Mystic Pages",
+        "ja": "ミスティック・ページ",
+        "zh-tw": "神秘頁面"
+      },
+      "legacySlugs": [
+        "미스틱페이지"
+      ]
+    },
+    "Cooking Joy": {
+      "appIds": {
+        "android": "com.cookingjoy.chef.kitchen.restaurant.game"
+      },
+      "aliases": [],
+      "developer": "gameone",
+      "icon": "https://play-lh.googleusercontent.com/1LyXBLK1-99d0brBuXsUTkpC9RunhI4di17TUcQxxpW03ru5keLbUTa54mYoZNqZT6sEw4hBxw5619gFERmepw",
+      "slug": "cooking-joy",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Cooking Joy",
+        "en": "Cooking Joy",
+        "ja": "Cooking Joy",
+        "zh-tw": "Cooking Joy"
+      }
     }
   },
   "lastUpdated": "2026-12-11",
-  "totalGames": 9571
+  "totalGames": 9575
 }

@@ -44411,13 +44411,19 @@
     },
     {
       "title": "仙醒九霄",
-      "status": "single",
+      "status": "matched",
       "appIds": {
-        "ios": 6802202841
+        "ios": 6802202841,
+        "android": "com.yao.light.fu"
       },
       "developer": "AVCI AHMET ISKAN",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/32/86/f9/3286f9f7-161e-9ba3-50a2-b4182f9047c3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "searchResults": [],
+      "searchResults": [
+        {
+          "title": "仙醒九霄",
+          "appId": 6802202841
+        }
+      ],
       "addedAt": "2026-10-16T12:58:29.659Z"
     },
     {
@@ -45765,13 +45771,19 @@
     },
     {
       "title": "Arrow Junction: Logic Puzzle",
-      "status": "single",
+      "status": "matched",
       "appIds": {
-        "ios": 6811773139
+        "ios": 6811773139,
+        "android": "fun.rgpd.qba.arrow"
       },
       "developer": "QBA TECH LIMITED",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/04/89/0204892b-8d21-c0c2-a5fe-2f65b21f9c96/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "searchResults": [],
+      "searchResults": [
+        {
+          "title": "Arrow Junction: Logic Puzzle",
+          "appId": 6811773139
+        }
+      ],
       "addedAt": "2026-10-23T05:40:38.065Z"
     },
     {
@@ -55249,13 +55261,27 @@
     },
     {
       "title": "Cozy Pets",
-      "status": "single",
+      "status": "matched",
       "appIds": {
-        "ios": 6768524389
+        "ios": 6768524389,
+        "android": "com.apponboard.cozypets"
       },
       "developer": "App Onboard, Inc.",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/28/d3/aa28d323-b5f7-6bb8-b459-63bcd1af9608/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
-      "searchResults": [],
+      "searchResults": [
+        {
+          "title": "Cozy Pets",
+          "appId": 6768524389
+        },
+        {
+          "title": "기니피그 키우기 - 힐링 귀여운 동물 육성게임",
+          "appId": 6822014101
+        },
+        {
+          "title": "Cozy Pets",
+          "appId": 6801830728
+        }
+      ],
       "addedAt": "2026-12-01T11:01:52.400Z"
     },
     {
@@ -57193,6 +57219,95 @@
       "icon": "https://play-lh.googleusercontent.com/PhUzbQG-baO22qVLDcwSxAVfF1gWFJiNhAU6ZkbXtf-BzTTrk8KdMMHkThOXb7Gks4gSjHH2tflI2sXYqwd3",
       "searchResults": [],
       "addedAt": "2026-12-10T17:02:06.410Z"
+    },
+    {
+      "title": "Tidy Master Puzzle",
+      "status": "single",
+      "appIds": {
+        "android": "com.tidymasterpuzzle1.gp"
+      },
+      "developer": "YOUGUAN NETWORK TECHNOLOGY LIMITED",
+      "icon": "https://play-lh.googleusercontent.com/qAhBtQkpQijD92XbV90eGwVVtQATOEjOGhaKzAW_WYEKgY-lEXIJ0E9tfCxxvvPC0WqzQXQlBfm3ms03voKJCkE",
+      "searchResults": [
+        {
+          "title": "Tidy Master : 숨은 물건 찾기",
+          "appId": 6477343484
+        },
+        {
+          "title": "편의점 정리왕 3D",
+          "appId": 6741896964
+        },
+        {
+          "title": "Triple Master 3D: Tidy Goods",
+          "appId": 6448081136
+        }
+      ],
+      "addedAt": "2026-12-10T21:01:57.244Z"
+    },
+    {
+      "title": "Starlight Sort",
+      "status": "single",
+      "appIds": {
+        "android": "fun.rgpd.qba.water"
+      },
+      "developer": "Rogue Panda",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZDFbPkYep9AEyvHOWVIvy3kwq7I0iRSwCzbTZuvb_whjQEKohPTT8-6XMykCete1pLTN4N2JZzn3QpC6POS98aRRrJxg",
+      "searchResults": [
+        {
+          "title": "Booking.com 여행 특가",
+          "appId": 367003839
+        },
+        {
+          "title": "Picsart 픽스아트 AI 사진 & 동영상 편집",
+          "appId": 587366035
+        },
+        {
+          "title": "InShot - Vlog 동영상 편집 어플",
+          "appId": 997362197
+        }
+      ],
+      "addedAt": "2026-12-10T21:01:57.833Z"
+    },
+    {
+      "title": "미스틱페이지",
+      "status": "matched",
+      "appIds": {
+        "android": "com.arkworks.merge",
+        "ios": 6775764665
+      },
+      "developer": "Arkworks Corp.",
+      "icon": "https://play-lh.googleusercontent.com/xh91IM04Fjqfgm7lOnXDdpy4-R8OpCeaoeroyWmqm96_bslAioRPZatBi4FJrJwtsx1UZeSMTRrNwGhHsKDsJA",
+      "searchResults": [
+        {
+          "title": "미스틱페이지",
+          "appId": 6775764665
+        }
+      ],
+      "addedAt": "2026-12-10T21:01:58.183Z"
+    },
+    {
+      "title": "Cooking Joy",
+      "status": "single",
+      "appIds": {
+        "android": "com.cookingjoy.chef.kitchen.restaurant.game"
+      },
+      "developer": "gameone",
+      "icon": "https://play-lh.googleusercontent.com/1LyXBLK1-99d0brBuXsUTkpC9RunhI4di17TUcQxxpW03ru5keLbUTa54mYoZNqZT6sEw4hBxw5619gFERmepw",
+      "searchResults": [
+        {
+          "title": "Crazy Chef Cooking Game",
+          "appId": 1439301304
+        },
+        {
+          "title": "쿠킹 매드니스(Cooking Madness)",
+          "appId": 1323901884
+        },
+        {
+          "title": "맛집 셰프: 레스토랑 게임",
+          "appId": 714796093
+        }
+      ],
+      "addedAt": "2026-12-10T21:01:58.833Z"
     }
   ],
   "approved": [
