@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-09T01:03:13.523Z",
+  "updatedAt": "2026-12-10T05:02:18.520Z",
   "period": "30days",
   "games": [
     {
-      "slug": "pirate-legends-idle-rpg",
-      "views": 10
+      "slug": "epic-seven-smilegate-holdings",
+      "views": 11
     },
     {
-      "slug": "epic-seven-smilegate-holdings",
-      "views": 9
+      "slug": "pirate-legends-idle-rpg",
+      "views": 10
     },
     {
       "slug": "sled-surfers",
@@ -19,12 +19,12 @@
       "views": 9
     },
     {
-      "slug": "cell-survivor-shoot-defense",
+      "slug": "blight-war-idle-rpg",
       "views": 8
     },
     {
-      "slug": "blight-war-idle-rpg",
-      "views": 7
+      "slug": "cell-survivor-shoot-defense",
+      "views": 8
     },
     {
       "slug": "lordrush",
@@ -39,7 +39,7 @@
       "views": 7
     },
     {
-      "slug": "한게임-로얄홀덤",
+      "slug": "top-lords",
       "views": 7
     },
     {
@@ -59,7 +59,7 @@
       "views": 6
     },
     {
-      "slug": "top-lords",
+      "slug": "한게임-로얄홀덤",
       "views": 6
     },
     {
@@ -67,15 +67,15 @@
       "views": 5
     },
     {
+      "slug": "geometry-dash-lite",
+      "views": 5
+    },
+    {
       "slug": "jujutsu-kaisen-phantom-parade",
       "views": 5
     },
     {
-      "slug": "nonogram-jigsaw-number-game",
-      "views": 5
-    },
-    {
-      "slug": "snipers-duel",
+      "slug": "mistfall-hunter",
       "views": 5
     }
   ]

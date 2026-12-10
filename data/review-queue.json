@@ -57094,6 +57094,28 @@
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZZ_5CoyByZj26xFYfa4gA4RvdzhwlN2C_3wyLjpWqVSh0J4LD2_-cDq2e8mlbNf3AaqmknMGFK1gNFyDmnE_9H16toJ4Y",
       "searchResults": [],
       "addedAt": "2026-12-10T01:01:52.681Z"
+    },
+    {
+      "title": "Dispatch Mobile",
+      "status": "single",
+      "appIds": {
+        "ios": 6803199638
+      },
+      "developer": "AdHoc Studio",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/20/7f/2d/207f2d30-ba03-1a26-e28d-4f6d456774dd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-10T05:02:09.839Z"
+    },
+    {
+      "title": "Light Wars AR: Laser Tag Party",
+      "status": "single",
+      "appIds": {
+        "ios": 6508168951
+      },
+      "developer": "Sunbird Creative Labs LLC",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/de/d2/f7/ded2f732-7d9e-d9dc-ed8d-93f0029d8265/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-10T05:02:10.618Z"
     }
   ],
   "approved": [

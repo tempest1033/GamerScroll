@@ -9097,18 +9097,27 @@
     },
     "Dispatch": {
       "appIds": {
-        "steam": "2592160"
+        "steam": "2592160",
+        "ios": 6803199638
       },
       "developer": "AdHoc Studio",
       "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2592160/925ffa7e3699d5c9c1369be5d4c3369f0e907e00/capsule_231x87.jpg?t=1764278303",
       "slug": "dispatch",
       "platforms": [
-        "steam"
+        "steam",
+        "ios"
       ],
-      "aliases": [],
+      "aliases": [
+        "Dispatch Mobile"
+      ],
       "names": {
-        "en": "Dispatch"
-      }
+        "en": "Dispatch",
+        "ko": "Dispatch Mobile",
+        "zh-tw": "Dispatch"
+      },
+      "legacySlugs": [
+        "dispatch-mobile"
+      ]
     },
     "Euro Truck Simulator 2": {
       "appIds": {
@@ -172809,8 +172818,56 @@
       "names": {
         "en": "Warframe: Kullervo Prime Access - Weapons Pack"
       }
+    },
+    "新三国：荣耀再起": {
+      "appIds": {
+        "ios_cn": 6758138194
+      },
+      "aliases": [],
+      "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/75/42/fc/7542fc7e-3fea-f441-b676-5bc1daf25c0e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "新三国荣耀再起",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-cn": "新三国：荣耀再起"
+      }
+    },
+    "Light Wars AR: Laser Tag Party": {
+      "appIds": {
+        "ios": 6508168951
+      },
+      "aliases": [],
+      "developer": "Sunbird Creative Labs LLC",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/de/d2/f7/ded2f732-7d9e-d9dc-ed8d-93f0029d8265/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "light-wars-ar-laser-tag-party",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Light Wars AR: Laser Tag Party",
+        "en": "Light Wars AR: Laser Tag Party",
+        "ja": "Light Wars AR: Laser Tag Party",
+        "zh-tw": "Light Wars AR: Laser Tag Party"
+      }
+    },
+    "Abyssal Lapidary": {
+      "appIds": {
+        "steam": "3797790"
+      },
+      "aliases": [],
+      "developer": "Light Worm",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3797790/3ec43ca831cfadded8de061689747338c5055f57/capsule_231x87.jpg?t=1796870947",
+      "slug": "abyssal-lapidary",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Abyssal Lapidary"
+      }
     }
   },
   "lastUpdated": "2026-12-10",
-  "totalGames": 9558
+  "totalGames": 9561
 }
