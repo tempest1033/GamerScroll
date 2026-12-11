@@ -173625,8 +173625,157 @@
       "names": {
         "en": "Monster Hunter Wilds: Ascendance Beta test"
       }
+    },
+    "Word Eden: Relaxing Puzzles": {
+      "appIds": {
+        "ios": 6813771955
+      },
+      "aliases": [],
+      "developer": "GlimmerJoy Limited",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/57/de/b057de4b-6eef-3801-206e-54323905c60e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "word-eden-relaxing-puzzles",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Word Eden: Relaxing Puzzles",
+        "en": "Word Eden: Relaxing Puzzles",
+        "ja": "Word Eden: Relaxing Puzzles",
+        "zh-tw": "Word Eden: Relaxing Puzzles"
+      }
+    },
+    "A Button": {
+      "appIds": {
+        "ios": 6833645852
+      },
+      "aliases": [],
+      "developer": "Heseri Games Inc",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e1/ab/63/e1ab6376-0b63-499b-bc4e-901a8f6c9313/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "a-button",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "A Button",
+        "en": "A Button",
+        "ja": "A Button",
+        "zh-tw": "A Button"
+      }
+    },
+    "범인은 거짓말을 한다 - 진실은 모순 속에 있다": {
+      "appIds": {
+        "ios": 6822174534
+      },
+      "aliases": [],
+      "developer": "ONIGIRI GAMES",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/cb/5b/34cb5b96-511a-a4ab-5ad7-953140ae6d6a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "whos-lying-detective-games",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "범인은 거짓말을 한다 - 진실은 모순 속에 있다",
+        "en": "Who’s Lying? - Detective Games",
+        "ja": "取調室24時 - 証言から犯人を見抜く推理ゲーム"
+      },
+      "legacySlugs": [
+        "범인은-거짓말을-한다-진실은-모순-속에-있다"
+      ]
+    },
+    "开了个花": {
+      "appIds": {
+        "ios": 6828769811
+      },
+      "aliases": [],
+      "developer": "浩然 赵",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9f/f6/1e/9ff61e5d-07fc-2c80-9831-b2e16f4bc6db/AppIcon-1x_U007ephone-0-1-85-220-0.png/512x512bb.jpg",
+      "slug": "",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "开了个花",
+        "en": "开了个花",
+        "ja": "开了个花",
+        "zh-cn": "开了个花",
+        "zh-tw": "开了个花"
+      }
+    },
+    "Go Go Car": {
+      "appIds": {
+        "android": "com.mergecar.gogocar"
+      },
+      "aliases": [],
+      "developer": "Wom .Ltd",
+      "icon": "https://play-lh.googleusercontent.com/MSF6rolsM4c3BPrjqOAk_GXrMxDWuTAwBkLUjDsPqbC4zf4AB3yUjdDVd5bWCtEVrpT-qKERXbus4sv7xnNx",
+      "slug": "go-go-car",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Go Go Car",
+        "en": "Go Go Car",
+        "ja": "Go Go Car",
+        "zh-tw": "Go Go Car"
+      }
+    },
+    "오늘부터 문주님": {
+      "appIds": {
+        "android": "com.gianghotrongtay.gamesvn"
+      },
+      "aliases": [],
+      "developer": "Nexfun",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaZ-8I7g20SUnlVM63Q0s7XufsRBV6aJ_eUilk_n5Tk7iWhgv7Bc8ewxlLqobEZfH8ON0h3rF1D7vbQXT2IKpD0qoK61_0",
+      "slug": "little-sect-big-ambitions",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "오늘부터 문주님",
+        "en": "Little Sect Big Ambitions",
+        "ja": "仙門、はじめました",
+        "zh-tw": "仙門大小事"
+      },
+      "legacySlugs": [
+        "오늘부터-문주님"
+      ]
+    },
+    "Idol Live: Stream Idle Clicker": {
+      "appIds": {
+        "android": "com.fc.p.cp.idol.livestreamer.cliker.idle"
+      },
+      "aliases": [],
+      "developer": "Think Different FC.",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbr5znMyBe-ujRxIxkcSz2doOyd_oN-h3QXighRrli9l56Sj4_C2BAj3D3GmViqfNExOpTelR_k69j8WgVrEUou2VDr8S4",
+      "slug": "idol-live-stream-idle-clicker",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Idol Live: Stream Idle Clicker",
+        "en": "Idol Live: Stream Idle Clicker",
+        "ja": "Idol Live: Stream Idle Clicker",
+        "zh-tw": "Idol Live: Stream Idle Clicker"
+      }
+    },
+    "선유록: 조선 판타지 도트 RPG": {
+      "appIds": {
+        "android": "com.makersnoop.sunyurok"
+      },
+      "aliases": [],
+      "developer": "MakersNoop Studio",
+      "icon": "https://play-lh.googleusercontent.com/OR2TE_A5Dzry-6ikFcbElB7A0dC7OW_RWUHSjlD2exm32J8yDZK-wJa0xydZhQV2Hk5C9uQn07Cv2MFzaqKCyg",
+      "slug": "선유록-조선-판타지-도트-rpg",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "선유록: 조선 판타지 도트 RPG",
+        "en": "선유록: 조선 판타지 도트 RPG",
+        "zh-tw": "仙遊錄：朝鮮武俠像素 RPG"
+      }
     }
   },
   "lastUpdated": "2026-12-12",
-  "totalGames": 9602
+  "totalGames": 9610
 }

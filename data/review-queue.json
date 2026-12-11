@@ -57610,6 +57610,120 @@
         }
       ],
       "addedAt": "2026-12-11T19:01:57.420Z"
+    },
+    {
+      "title": "Word Eden: Relaxing Puzzles",
+      "status": "single",
+      "appIds": {
+        "ios": 6813771955
+      },
+      "developer": "GlimmerJoy Limited",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/57/de/b057de4b-6eef-3801-206e-54323905c60e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-11T23:02:12.431Z"
+    },
+    {
+      "title": "A Button",
+      "status": "single",
+      "appIds": {
+        "ios": 6833645852
+      },
+      "developer": "Heseri Games Inc",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e1/ab/63/e1ab6376-0b63-499b-bc4e-901a8f6c9313/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-11T23:02:12.704Z"
+    },
+    {
+      "title": "범인은 거짓말을 한다 - 진실은 모순 속에 있다",
+      "status": "single",
+      "appIds": {
+        "ios": 6822174534
+      },
+      "developer": "ONIGIRI GAMES",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/cb/5b/34cb5b96-511a-a4ab-5ad7-953140ae6d6a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-11T23:02:12.997Z"
+    },
+    {
+      "title": "开了个花",
+      "status": "single",
+      "appIds": {
+        "ios": 6828769811
+      },
+      "developer": "浩然 赵",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9f/f6/1e/9ff61e5d-07fc-2c80-9831-b2e16f4bc6db/AppIcon-1x_U007ephone-0-1-85-220-0.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-11T23:02:13.295Z"
+    },
+    {
+      "title": "Go Go Car",
+      "status": "single",
+      "appIds": {
+        "android": "com.mergecar.gogocar"
+      },
+      "developer": "Wom .Ltd",
+      "icon": "https://play-lh.googleusercontent.com/MSF6rolsM4c3BPrjqOAk_GXrMxDWuTAwBkLUjDsPqbC4zf4AB3yUjdDVd5bWCtEVrpT-qKERXbus4sv7xnNx",
+      "searchResults": [
+        {
+          "title": "롯데렌터카 G car - 그린카의 새 이름",
+          "appId": 457792991
+        },
+        {
+          "title": "Go Go Car Racing",
+          "appId": 1446918459
+        },
+        {
+          "title": "Bus Go - 자동차 정체, 버스 게임",
+          "appId": 6743202218
+        }
+      ],
+      "addedAt": "2026-12-11T23:02:13.870Z"
+    },
+    {
+      "title": "오늘부터 문주님",
+      "status": "single",
+      "appIds": {
+        "android": "com.gianghotrongtay.gamesvn"
+      },
+      "developer": "Nexfun",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaZ-8I7g20SUnlVM63Q0s7XufsRBV6aJ_eUilk_n5Tk7iWhgv7Bc8ewxlLqobEZfH8ON0h3rF1D7vbQXT2IKpD0qoK61_0",
+      "searchResults": [],
+      "addedAt": "2026-12-11T23:02:14.263Z"
+    },
+    {
+      "title": "Idol Live: Stream Idle Clicker",
+      "status": "single",
+      "appIds": {
+        "android": "com.fc.p.cp.idol.livestreamer.cliker.idle"
+      },
+      "developer": "Think Different FC.",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbr5znMyBe-ujRxIxkcSz2doOyd_oN-h3QXighRrli9l56Sj4_C2BAj3D3GmViqfNExOpTelR_k69j8WgVrEUou2VDr8S4",
+      "searchResults": [
+        {
+          "title": "Idle Miner Tycoon Games 광산 키우기",
+          "appId": 1116645064
+        },
+        {
+          "title": "Cash, Inc. Fame & Fortune Game",
+          "appId": 1270598321
+        },
+        {
+          "title": "Idle Theme Park - Tycoon Game",
+          "appId": 1460772578
+        }
+      ],
+      "addedAt": "2026-12-11T23:02:14.804Z"
+    },
+    {
+      "title": "선유록: 조선 판타지 도트 RPG",
+      "status": "single",
+      "appIds": {
+        "android": "com.makersnoop.sunyurok"
+      },
+      "developer": "MakersNoop Studio",
+      "icon": "https://play-lh.googleusercontent.com/OR2TE_A5Dzry-6ikFcbElB7A0dC7OW_RWUHSjlD2exm32J8yDZK-wJa0xydZhQV2Hk5C9uQn07Cv2MFzaqKCyg",
+      "searchResults": [],
+      "addedAt": "2026-12-11T23:02:15.211Z"
     }
   ],
   "approved": [
