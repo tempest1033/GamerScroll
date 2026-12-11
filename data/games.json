@@ -172518,14 +172518,16 @@
     },
     "間違い探し 海の生き物 - 水族館の脳トレパズル": {
       "appIds": {
-        "ios": 6805425937
+        "ios": 6805425937,
+        "android": "com.gmail.kodama1202.yuki.umimatigai"
       },
       "aliases": [],
       "developer": "Yuki Kodama",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c3/f0/4c/c3f04c66-311c-9921-433a-ffecabc1b481/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
       "slug": "",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ko": "間違い探し 海の生き物 - 水族館の脳トレパズル",
@@ -173135,8 +173137,102 @@
         "ja": "Cooking Joy",
         "zh-tw": "Cooking Joy"
       }
+    },
+    "실버 팰리스": {
+      "appIds": {
+        "ios": 6758292278
+      },
+      "aliases": [],
+      "developer": "ELEMENTA GAMES PTE. LTD.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/53/2d/ab532d4c-7950-9ce0-b6f6-2814953d8805/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/512x512bb.jpg",
+      "slug": "silver-palace",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "실버 팰리스",
+        "en": "Silver Palace",
+        "ja": "白銀の城",
+        "zh-tw": "白銀之城"
+      },
+      "legacySlugs": [
+        "실버-팰리스"
+      ]
+    },
+    "잔불의 기사 키우기: 방치형 RPG": {
+      "appIds": {
+        "android": "com.blackhammer.ember",
+        "ios": 6817170871
+      },
+      "aliases": [],
+      "developer": "Black Hammer",
+      "icon": "https://play-lh.googleusercontent.com/bbiM_Qe1iQD-qhQW0ZpalajAR_KSzdiWoJ_mmi0hvLn3uiy_KdSFrN0JUwGH9CGgEkE4THhJnEFAXIKqRW_idEg",
+      "slug": "잔불의-기사-키우기-방치형-rpg",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "names": {
+        "ko": "잔불의 기사 키우기: 방치형 RPG"
+      }
+    },
+    "Bus Buddies": {
+      "appIds": {
+        "android": "fun.rgpd.busbuddies"
+      },
+      "aliases": [],
+      "developer": "Rogue Panda",
+      "icon": "https://play-lh.googleusercontent.com/oMG8Ibz7RgvF3ejZp0IJ6gZOliQo3JLIIkTPe8lwyt1tFRuT4EQzcqPHv9QXXPxL061ZPO_qdghSNSQ2wHCq2A",
+      "slug": "bus-buddies",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Bus Buddies",
+        "en": "Bus Buddies",
+        "ja": "Bus Buddies",
+        "zh-tw": "Bus Buddies"
+      }
+    },
+    "Ghost & Found: 방 정리": {
+      "appIds": {
+        "android": "com.nmg.ghostfound",
+        "ios": 6836133112
+      },
+      "aliases": [],
+      "developer": "Sugarscone",
+      "icon": "https://play-lh.googleusercontent.com/B8l_HlTFwThPG6cPalZCgXmvlVG9GYUr_eZy3oCpa3Qbn0v2lWDSmNKcK2GNQFssH8UQV0Bq2Y2QpheSvyFrhA",
+      "slug": "ghost-found-room-sort",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "names": {
+        "ko": "Ghost & Found: 방 정리",
+        "en": "Ghost & Found: Room Sort",
+        "ja": "Ghost & Found: お片付け",
+        "zh-tw": "Ghost & Found：房間收納"
+      },
+      "legacySlugs": [
+        "ghost-found-방-정리"
+      ]
+    },
+    "Citystate Metropolis": {
+      "appIds": {
+        "steam": "2828020"
+      },
+      "aliases": [],
+      "developer": "Andy Sztark",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2828020/89db936966e2454dffea7b819a2f68c34e86d0ac/capsule_231x87.jpg?t=1796920160",
+      "slug": "citystate-metropolis",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Citystate Metropolis"
+      }
     }
   },
   "lastUpdated": "2026-12-11",
-  "totalGames": 9575
+  "totalGames": 9580
 }

@@ -56942,13 +56942,19 @@
     },
     {
       "title": "間違い探し 海の生き物 - 水族館の脳トレパズル",
-      "status": "single",
+      "status": "matched",
       "appIds": {
-        "ios": 6805425937
+        "ios": 6805425937,
+        "android": "com.gmail.kodama1202.yuki.umimatigai"
       },
       "developer": "Yuki Kodama",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c3/f0/4c/c3f04c66-311c-9921-433a-ffecabc1b481/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
-      "searchResults": [],
+      "searchResults": [
+        {
+          "title": "間違い探し 海の生き物 - 水族館の脳トレパズル",
+          "appId": 6805425937
+        }
+      ],
       "addedAt": "2026-12-09T17:02:14.374Z"
     },
     {
@@ -57308,6 +57314,91 @@
         }
       ],
       "addedAt": "2026-12-10T21:01:58.833Z"
+    },
+    {
+      "title": "실버 팰리스",
+      "status": "single",
+      "appIds": {
+        "ios": 6758292278
+      },
+      "developer": "ELEMENTA GAMES PTE. LTD.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/53/2d/ab532d4c-7950-9ce0-b6f6-2814953d8805/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-11T01:01:56.931Z"
+    },
+    {
+      "title": "잔불의 기사 키우기: 방치형 RPG",
+      "status": "matched",
+      "appIds": {
+        "android": "com.blackhammer.ember",
+        "ios": 6817170871
+      },
+      "developer": "Black Hammer",
+      "icon": "https://play-lh.googleusercontent.com/bbiM_Qe1iQD-qhQW0ZpalajAR_KSzdiWoJ_mmi0hvLn3uiy_KdSFrN0JUwGH9CGgEkE4THhJnEFAXIKqRW_idEg",
+      "searchResults": [
+        {
+          "title": "잔불의 기사 키우기: 방치형 RPG",
+          "appId": 6817170871
+        },
+        {
+          "title": "자취생키우기3",
+          "appId": 6746071792
+        },
+        {
+          "title": "억만장자 키우기",
+          "appId": 1609172151
+        }
+      ],
+      "addedAt": "2026-12-11T01:01:57.472Z"
+    },
+    {
+      "title": "Bus Buddies",
+      "status": "single",
+      "appIds": {
+        "android": "fun.rgpd.busbuddies"
+      },
+      "developer": "Rogue Panda",
+      "icon": "https://play-lh.googleusercontent.com/oMG8Ibz7RgvF3ejZp0IJ6gZOliQo3JLIIkTPe8lwyt1tFRuT4EQzcqPHv9QXXPxL061ZPO_qdghSNSQ2wHCq2A",
+      "searchResults": [
+        {
+          "title": "Bus Buddies: Town Routes",
+          "appId": 6834917933
+        },
+        {
+          "title": "Bus Buddies: Sorting Puzzle",
+          "appId": 6792015639
+        },
+        {
+          "title": "Bus Buddies: Color Jam",
+          "appId": 6821832967
+        }
+      ],
+      "addedAt": "2026-12-11T01:01:58.456Z"
+    },
+    {
+      "title": "Ghost & Found: 방 정리",
+      "status": "matched",
+      "appIds": {
+        "android": "com.nmg.ghostfound",
+        "ios": 6836133112
+      },
+      "developer": "Sugarscone",
+      "icon": "https://play-lh.googleusercontent.com/B8l_HlTFwThPG6cPalZCgXmvlVG9GYUr_eZy3oCpa3Qbn0v2lWDSmNKcK2GNQFssH8UQV0Bq2Y2QpheSvyFrhA",
+      "searchResults": [
+        {
+          "title": "Ghost & Found: 방 정리",
+          "appId": 6836133112
+        },
+        {
+          "title": "방 정리!",
+          "appId": 6831317859
+        },
+        {
+          "title": "Stylish Room - 완벽한 집꾸미기 정리방 게임",
+          "appId": 6745157147
+        }
+      ],
+      "addedAt": "2026-12-11T01:01:59.003Z"
     }
   ],
   "approved": [
