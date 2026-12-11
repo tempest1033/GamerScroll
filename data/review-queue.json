@@ -48170,9 +48170,10 @@
     },
     {
       "title": "Last Human: Final Stand",
-      "status": "single",
+      "status": "matched",
       "appIds": {
-        "android": "com.avenue.zombie.gp"
+        "android": "com.avenue.zombie.gp",
+        "ios": 6814372698
       },
       "developer": "Iterflor Pte Ltd",
       "icon": "https://play-lh.googleusercontent.com/6ioSpKK1U0GcD7gYceYRj4CvU_cYpXVcr48t0glzaSkVurM04wOPCLeqbfnVEJJbAV8Hnzh-JmLiIueOCtdXdno",
@@ -48180,6 +48181,10 @@
         {
           "title": "라스트 Z: 서바이벌 슈터",
           "appId": 6503272652
+        },
+        {
+          "title": "Last Human: Final Stand",
+          "appId": "com.avenue.zombie.gp"
         }
       ],
       "addedAt": "2026-11-01T21:03:01.533Z"
@@ -57432,6 +57437,39 @@
       "icon": "https://play-lh.googleusercontent.com/RrPtaD5mh3gKb7mxSuWlX4ie29PwMd1EwWFSSmcWYt2QTBrniNFLjiVzFPOwzyR6MDm1LZySnJyx5OKqsNfF",
       "searchResults": [],
       "addedAt": "2026-12-11T05:01:59.093Z"
+    },
+    {
+      "title": "TerraClaim 테라클레임: 방치형 세계 정복",
+      "status": "single",
+      "appIds": {
+        "ios": 6809353103
+      },
+      "developer": "WONCHUL YANG",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/d9/dc/09d9dc60-6e7d-6318-706a-643a9dd93f74/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-11T09:01:51.736Z"
+    },
+    {
+      "title": "財富之旅",
+      "status": "single",
+      "appIds": {
+        "ios": 6831013261
+      },
+      "developer": "Chien Yu Wang",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/66/e0/03/66e00367-00ea-4a86-78a2-3ec2015fed28/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-11T09:01:52.508Z"
+    },
+    {
+      "title": "워 팩토리 - 군대 합치기 전략 배틀",
+      "status": "single",
+      "appIds": {
+        "ios": 6826344584
+      },
+      "developer": "SayGames LTD",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/31/9d/c9319df0-b28b-0e5c-e720-57e104ff8717/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-11T09:01:53.131Z"
     }
   ],
   "approved": [

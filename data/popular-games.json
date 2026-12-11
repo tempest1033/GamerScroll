@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T05:02:18.520Z",
+  "updatedAt": "2026-12-11T09:01:59.410Z",
   "period": "30days",
   "games": [
     {
@@ -8,7 +8,11 @@
     },
     {
       "slug": "pirate-legends-idle-rpg",
-      "views": 10
+      "views": 11
+    },
+    {
+      "slug": "cell-survivor-shoot-defense",
+      "views": 9
     },
     {
       "slug": "sled-surfers",
@@ -23,7 +27,7 @@
       "views": 8
     },
     {
-      "slug": "cell-survivor-shoot-defense",
+      "slug": "tanghulu-master-mukbang-asmr",
       "views": 8
     },
     {
@@ -32,10 +36,6 @@
     },
     {
       "slug": "monopoly-go",
-      "views": 7
-    },
-    {
-      "slug": "tanghulu-master-mukbang-asmr",
       "views": 7
     },
     {
@@ -59,15 +59,15 @@
       "views": 6
     },
     {
+      "slug": "nonogram-jigsaw-number-game",
+      "views": 6
+    },
+    {
       "slug": "한게임-로얄홀덤",
       "views": 6
     },
     {
-      "slug": "arrow-pro-3d",
-      "views": 5
-    },
-    {
-      "slug": "geometry-dash-lite",
+      "slug": "cookierun-crumble-idle-rpg",
       "views": 5
     },
     {
@@ -75,7 +75,7 @@
       "views": 5
     },
     {
-      "slug": "mistfall-hunter",
+      "slug": "palworld",
       "views": 5
     }
   ]

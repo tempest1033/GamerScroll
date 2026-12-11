@@ -157600,14 +157600,16 @@
     },
     "Last Human: Final Stand": {
       "appIds": {
-        "android": "com.avenue.zombie.gp"
+        "android": "com.avenue.zombie.gp",
+        "ios": 6814372698
       },
       "aliases": [],
       "developer": "Iterflor Pte Ltd",
       "icon": "https://play-lh.googleusercontent.com/6ioSpKK1U0GcD7gYceYRj4CvU_cYpXVcr48t0glzaSkVurM04wOPCLeqbfnVEJJbAV8Hnzh-JmLiIueOCtdXdno",
       "slug": "last-human-final-stand",
       "platforms": [
-        "android"
+        "android",
+        "ios"
       ],
       "names": {
         "ko": "Last Human: Final Stand",
@@ -173287,8 +173289,113 @@
         "en": "仙風道骨：一折超俗版",
         "zh-tw": "仙風道骨：一折超俗版"
       }
+    },
+    "TerraClaim 테라클레임: 방치형 세계 정복": {
+      "appIds": {
+        "ios": 6809353103
+      },
+      "aliases": [],
+      "developer": "WONCHUL YANG",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/d9/dc/09d9dc60-6e7d-6318-706a-643a9dd93f74/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "terraclaim-idle-conquest",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "TerraClaim 테라클레임: 방치형 세계 정복",
+        "en": "TerraClaim: Idle Conquest",
+        "ja": "TerraClaim テラクレイム：放置で世界征服",
+        "zh-tw": "TerraClaim：放置征服世界"
+      },
+      "legacySlugs": [
+        "terraclaim-테라클레임-방치형-세계-정복"
+      ]
+    },
+    "白银之城": {
+      "appIds": {
+        "ios_cn": 6758292180
+      },
+      "aliases": [],
+      "developer": "Shanghai Happy Element World Technology Co., Ltd.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/82/50/2d/82502dad-2243-65cb-c7de-3e82806f658c/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/512x512bb.jpg",
+      "slug": "白银之城",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-cn": "白银之城"
+      }
+    },
+    "財富之旅": {
+      "appIds": {
+        "ios": 6831013261
+      },
+      "aliases": [],
+      "developer": "Chien Yu Wang",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/66/e0/03/66e00367-00ea-4a86-78a2-3ec2015fed28/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "財富之旅",
+        "en": "Wealth Quest: Money Journey",
+        "ja": "財富之旅：お金の冒険",
+        "zh-tw": "財富之旅"
+      }
+    },
+    "워 팩토리 - 군대 합치기 전략 배틀": {
+      "appIds": {
+        "ios": 6826344584
+      },
+      "aliases": [],
+      "developer": "SayGames LTD",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/31/9d/c9319df0-b28b-0e5c-e720-57e104ff8717/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "war-factory-merge-battle",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "워 팩토리 - 군대 합치기 전략 배틀",
+        "en": "War Factory - Merge & Battle",
+        "ja": "ウォーファクトリー - 戦略マージバトル",
+        "zh-tw": "War Factory - Merge & Battle"
+      },
+      "legacySlugs": [
+        "워-팩토리-군대-합치기-전략-배틀"
+      ]
+    },
+    "GGST Additional Character 20 - Ragna the Bloodedge": {
+      "appIds": {
+        "steam": "4413150"
+      },
+      "aliases": [],
+      "developer": "Arc System Works",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4413150/0fab85cfa70424ddf43cfe4ea47d96809767b5d5/capsule_231x87.jpg?t=1796968650",
+      "slug": "ggst-additional-character-20-ragna-the-bloodedge",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "GGST Additional Character 20 - Ragna the Bloodedge"
+      }
+    },
+    "NowLoading Forever": {
+      "appIds": {
+        "steam": "4731230"
+      },
+      "aliases": [],
+      "developer": "べすとまん",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4731230/31615d5ad347aa58ed55561913ffcdd19043a71f/capsule_231x87.jpg?t=1796918763",
+      "slug": "nowloading-forever",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "NowLoading Forever"
+      }
     }
   },
   "lastUpdated": "2026-12-11",
-  "totalGames": 9583
+  "totalGames": 9589
 }
