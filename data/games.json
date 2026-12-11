@@ -173231,8 +173231,64 @@
       "names": {
         "en": "Citystate Metropolis"
       }
+    },
+    "땅땅단조: 방치형 RPG": {
+      "appIds": {
+        "ios": 6823106038
+      },
+      "aliases": [],
+      "developer": "PurpleCow Games Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b2/c3/3b/b2c33b55-c94a-8f12-a3d6-583f98559453/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "forge-hero-idle-rpg",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "땅땅단조: 방치형 RPG",
+        "en": "Forge Hero: Idle RPG",
+        "ja": "땅땅단조: 방치형 RPG",
+        "zh-tw": "땅땅단조: 방치형 RPG"
+      },
+      "legacySlugs": [
+        "땅땅단조-방치형-rpg"
+      ]
+    },
+    "Base Demolish": {
+      "appIds": {
+        "ios": 6797715356
+      },
+      "aliases": [],
+      "developer": "Voodoo",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1f/c3/a8/1fc3a88c-5659-951c-a2ac-cd8470f88c37/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "base-demolish",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Base Demolish",
+        "en": "Base Demolish",
+        "ja": "Base Demolish",
+        "zh-tw": "Base Demolish"
+      }
+    },
+    "仙風道骨：一折超俗版": {
+      "appIds": {
+        "android": "com.ascendant.xxmmo.ft"
+      },
+      "aliases": [],
+      "developer": "ASCENDANT TECHNOLOGY",
+      "icon": "https://play-lh.googleusercontent.com/RrPtaD5mh3gKb7mxSuWlX4ie29PwMd1EwWFSSmcWYt2QTBrniNFLjiVzFPOwzyR6MDm1LZySnJyx5OKqsNfF",
+      "slug": "",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "仙風道骨：一折超俗版",
+        "en": "仙風道骨：一折超俗版",
+        "zh-tw": "仙風道骨：一折超俗版"
+      }
     }
   },
   "lastUpdated": "2026-12-11",
-  "totalGames": 9580
+  "totalGames": 9583
 }

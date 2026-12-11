@@ -57399,6 +57399,39 @@
         }
       ],
       "addedAt": "2026-12-11T01:01:59.003Z"
+    },
+    {
+      "title": "땅땅단조: 방치형 RPG",
+      "status": "single",
+      "appIds": {
+        "ios": 6823106038
+      },
+      "developer": "PurpleCow Games Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b2/c3/3b/b2c33b55-c94a-8f12-a3d6-583f98559453/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-11T05:01:58.068Z"
+    },
+    {
+      "title": "Base Demolish",
+      "status": "single",
+      "appIds": {
+        "ios": 6797715356
+      },
+      "developer": "Voodoo",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1f/c3/a8/1fc3a88c-5659-951c-a2ac-cd8470f88c37/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-11T05:01:58.503Z"
+    },
+    {
+      "title": "仙風道骨：一折超俗版",
+      "status": "single",
+      "appIds": {
+        "android": "com.ascendant.xxmmo.ft"
+      },
+      "developer": "ASCENDANT TECHNOLOGY",
+      "icon": "https://play-lh.googleusercontent.com/RrPtaD5mh3gKb7mxSuWlX4ie29PwMd1EwWFSSmcWYt2QTBrniNFLjiVzFPOwzyR6MDm1LZySnJyx5OKqsNfF",
+      "searchResults": [],
+      "addedAt": "2026-12-11T05:01:59.093Z"
     }
   ],
   "approved": [
