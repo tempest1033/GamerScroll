@@ -173394,8 +173394,86 @@
       "names": {
         "en": "NowLoading Forever"
       }
+    },
+    "搬砖小分队": {
+      "appIds": {
+        "ios_cn": 6842426667
+      },
+      "aliases": [],
+      "developer": "霄 金",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/0f/17/310f17e4-3320-d417-f6b5-51de5dfa9595/AppIcon-0-1x_U007ephone-0-1-85-220-0.png/512x512bb.jpg",
+      "slug": "搬砖小分队",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "en": "搬砖小分队",
+        "ja": "搬砖小分队",
+        "zh-cn": "搬砖小分队",
+        "zh-tw": "搬砖小分队"
+      }
+    },
+    "连线消消消 - 多彩线条消除 颜色匹配大作战": {
+      "appIds": {
+        "ios_cn": 6839032707
+      },
+      "aliases": [],
+      "developer": "AkerSun  Technology Co.,Ltd.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/85/25/b08525f3-15cc-a202-89f6-1a3d5930246a/AppIcon-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg",
+      "slug": "连线消消消-多彩线条消除-颜色匹配大作战",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-cn": "连线消消消 - 多彩线条消除 颜色匹配大作战"
+      }
+    },
+    "Put Out The Sun": {
+      "appIds": {
+        "steam": "5575420"
+      },
+      "aliases": [],
+      "developer": "BchaoStudio",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5575420/0ba65e3c462707e2e7abf83004f70fdafd279919/capsule_231x87.jpg?t=1796827157",
+      "slug": "put-out-the-sun",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Put Out The Sun"
+      }
+    },
+    "OUTLIER": {
+      "appIds": {
+        "steam": "5207980"
+      },
+      "aliases": [],
+      "developer": "PEPPERTUNA",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5207980/8b5ac0c9b2fc075aab81cea0a3a69d525708d966/capsule_231x87.jpg?t=1796845513",
+      "slug": "outlier",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "OUTLIER"
+      }
+    },
+    "BioShock Infinite: Legacy Edition": {
+      "appIds": {
+        "steam": "8870"
+      },
+      "aliases": [],
+      "developer": "Irrational Games",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8870/0131086c992c23a9750c4161ebf0cd4e8d785136/capsule_231x87_alt_assets_0.jpg?t=1796959413",
+      "slug": "bioshock-infinite-legacy-edition",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "BioShock Infinite: Legacy Edition"
+      }
     }
   },
-  "lastUpdated": "2026-12-11",
-  "totalGames": 9589
+  "lastUpdated": "2026-12-12",
+  "totalGames": 9594
 }
