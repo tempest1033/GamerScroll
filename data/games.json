@@ -172335,16 +172335,19 @@
     },
     "LINE どうぶつ界隈：放置でポイ活": {
       "appIds": {
-        "ios_jp": 6817607411
+        "ios_jp": 6817607411,
+        "android": "com.linecorp.LGSDK24"
       },
       "aliases": [],
       "developer": "LY Corporation",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/8d/a2/c98da27d-5c8a-0107-ab13-c036b5af9431/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "slug": "line-どうぶつ界隈放置でポイ活",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
+        "ko": "LINE どうぶつ界隈：放置でポイ活",
         "ja": "LINE どうぶつ界隈：放置でポイ活"
       }
     },
@@ -172993,24 +172996,6 @@
         "zh-tw": "Arena Spy Mystery Game"
       }
     },
-    "Hold The Wall: Zombie Defense": {
-      "appIds": {
-        "ios": 6840026158
-      },
-      "aliases": [],
-      "developer": "Mamboo Entertainment",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/da/f3/78daf32e-9cbe-86e7-5070-604f198a837a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
-      "slug": "hold-the-wall-zombie-defense",
-      "platforms": [
-        "ios"
-      ],
-      "names": {
-        "ko": "Hold The Wall: Zombie Defense",
-        "en": "Hold The Wall: Zombie Defense",
-        "ja": "Hold The Wall: Zombie Defense",
-        "zh-tw": "Hold The Wall: Zombie Defense"
-      }
-    },
     "[スロスピ]SLOT魔法少女まどかマギカ2": {
       "appIds": {
         "ios_jp": 6761404643
@@ -173142,14 +173127,16 @@
     },
     "실버 팰리스": {
       "appIds": {
-        "ios": 6758292278
+        "ios": 6758292278,
+        "android": "com.elementagames.silverpalace.google"
       },
       "aliases": [],
       "developer": "ELEMENTA GAMES PTE. LTD.",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/53/2d/ab532d4c-7950-9ce0-b6f6-2814953d8805/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/512x512bb.jpg",
       "slug": "silver-palace",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ko": "실버 팰리스",
@@ -173472,8 +173459,174 @@
       "names": {
         "en": "BioShock Infinite: Legacy Edition"
       }
+    },
+    "Maze Escape": {
+      "appIds": {
+        "android": "com.maze.escape.puzzle"
+      },
+      "aliases": [],
+      "developer": "Mindful Daily Puzzles",
+      "icon": "https://play-lh.googleusercontent.com/kgSOuN9ljWhFdUB4WjEepDk5BduW-t96BeAnSMCWvCkcjenMGaGaIhST8A5g_I19LF_wivIGNmsEcLTq-pfgqw",
+      "slug": "maze-escape",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Maze Escape",
+        "en": "Maze Escape: Tap Away Puzzle",
+        "ja": "Maze Escape",
+        "zh-tw": "Maze Escape: Tap Away Puzzle"
+      }
+    },
+    "Hold The Wall: Zombie Siege": {
+      "appIds": {
+        "android": "com.studioadept.holdthewall",
+        "ios": 6840026158
+      },
+      "aliases": [
+        "Hold The Wall: Zombie Defense"
+      ],
+      "developer": "Mamboo Entertainment",
+      "icon": "https://play-lh.googleusercontent.com/cFdzzoU8jbcIH3WC6zRBx8Gtv-8b3eO1SEvTAttwlZSZUylSKShmX_8CXjqWFEUMAmBRP8RDflDwroWtkHjE3w",
+      "slug": "hold-the-wall-zombie-siege",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "names": {
+        "ko": "Hold The Wall: Zombie Siege",
+        "en": "Hold The Wall: Zombie Siege",
+        "ja": "Hold The Wall: Zombie Siege",
+        "zh-tw": "Hold The Wall: Zombie Siege"
+      },
+      "legacySlugs": [
+        "hold-the-wall-zombie-defense"
+      ]
+    },
+    "Car Simulator: Driving Game": {
+      "appIds": {
+        "android": "com.uchiha.demolition.car"
+      },
+      "aliases": [],
+      "developer": "Uchiha Global",
+      "icon": "https://play-lh.googleusercontent.com/ljFxW3gmuk5zuo_m78asyF1WekMcPM7LUhmrCvAIJXgPpt9WvIKk_GTmTtFfJ80jUu2UqbjFI35jwvoyE3i7",
+      "slug": "car-simulator-driving-game",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Car Simulator: Driving Game",
+        "en": "Car Simulator: Driving Game",
+        "ja": "Car Simulator: Driving Game",
+        "zh-tw": "Car Simulator: Driving Game"
+      }
+    },
+    "[777Real] スマスロ 獣王 (JP)": {
+      "appIds": {
+        "android_jp": "jp.sammynet.next.ort.a0213"
+      },
+      "aliases": [
+        "[777Real] スマスロ 獣王"
+      ],
+      "developer": "Sammy Networks Co.,Ltd.",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbpBC6nscyuAFe5400a9Zlhxv8mt29VH-lDfPI6hBjAUfQY_U4ZPFUp9HAgE-JugJ-t7-kWTzgVVb24rcwxn3H4NobgnQ",
+      "slug": "777real-スマスロ-獣王-jp",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ja": "[777Real] スマスロ 獣王"
+      }
+    },
+    "KTM MX Dirt Bikes Unleashed 3D": {
+      "appIds": {
+        "ios": 1628095016
+      },
+      "aliases": [],
+      "developer": "Hossein Kazemi",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/b2/8b/51b28b63-f6f1-9c33-3f83-f88f823efa09/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+      "slug": "ktm-mx-dirt-bikes-unleashed-3d",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "KTM MX Dirt Bikes Unleashed 3D",
+        "en": "KTM MX Dirt Bikes Unleashed 3D",
+        "ja": "KTM MX Dirt Bikes Unleashed 3D",
+        "zh-cn": "KTM MX Dirt Bikes Unleashed 3D",
+        "zh-tw": "KTM MX Dirt Bikes Unleashed 3D"
+      }
+    },
+    "洗毯職人": {
+      "appIds": {
+        "ios": 6831088558
+      },
+      "aliases": [],
+      "developer": "ETERNAL SMART TECHNOLOGY LTD.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/98/d4/b9/98d4b9ad-c7a0-0d4a-fa53-6fd4e9096009/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "slug": "",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "洗毯職人",
+        "en": "洗毯職人",
+        "ja": "洗毯職人",
+        "zh-tw": "洗毯職人"
+      }
+    },
+    "怨樓 - 港式恐怖懸疑劇情解謎遊戲": {
+      "appIds": {
+        "android": "com.tyou.yuanlou.en"
+      },
+      "aliases": [],
+      "developer": "99key",
+      "icon": "https://play-lh.googleusercontent.com/_FwcZnA3eHHo5H33ck43gB39favkvz7_oVoaXcEB5DLQtTfux_-g_G-kg0YdOY1xyG53UrP9ppQ48q-ggpbPBg",
+      "slug": "",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "怨樓 - 港式恐怖懸疑劇情解謎遊戲",
+        "en": "怨樓 - 港式恐怖懸疑劇情解謎遊戲",
+        "ja": "怨樓 - 港式恐怖懸疑劇情解謎遊戲",
+        "zh-tw": "怨樓 - 港式恐怖懸疑劇情解謎遊戲"
+      }
+    },
+    "Heart Match Jigsaw Date": {
+      "appIds": {
+        "android": "com.heartmatch.jigsawdate"
+      },
+      "aliases": [],
+      "developer": "juyi",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphb54dQnxB6SKeIVl32z-83axMs-dC5_S1DRROH4rhGGEgTcENNCR_dLunVcxBKHMnuboLO7hP3YVOuyaqWxNu2GC53U2g8",
+      "slug": "heart-match-jigsaw-date",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Heart Match Jigsaw Date",
+        "en": "Heart Match Jigsaw Date",
+        "ja": "Heart Match Jigsaw Date",
+        "zh-tw": "Heart Match Jigsaw Date"
+      }
+    },
+    "Monster Hunter Wilds Beta test": {
+      "appIds": {
+        "steam": "3065170"
+      },
+      "aliases": [],
+      "developer": "",
+      "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065170/c0f7738c6f6b7ddc26d3ac0de78bbec69eba2020/capsule_231x87.jpg?t=1796956105",
+      "slug": "monster-hunter-wilds-beta-test",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Monster Hunter Wilds: Ascendance Beta test"
+      }
     }
   },
   "lastUpdated": "2026-12-12",
-  "totalGames": 9594
+  "totalGames": 9602
 }

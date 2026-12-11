@@ -57322,13 +57322,19 @@
     },
     {
       "title": "실버 팰리스",
-      "status": "single",
+      "status": "matched",
       "appIds": {
-        "ios": 6758292278
+        "ios": 6758292278,
+        "android": "com.elementagames.silverpalace.google"
       },
       "developer": "ELEMENTA GAMES PTE. LTD.",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/53/2d/ab532d4c-7950-9ce0-b6f6-2814953d8805/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/512x512bb.jpg",
-      "searchResults": [],
+      "searchResults": [
+        {
+          "title": "실버 팰리스",
+          "appId": 6758292278
+        }
+      ],
       "addedAt": "2026-12-11T01:01:56.931Z"
     },
     {
@@ -57470,6 +57476,140 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/31/9d/c9319df0-b28b-0e5c-e720-57e104ff8717/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-12-11T09:01:53.131Z"
+    },
+    {
+      "title": "Maze Escape",
+      "status": "single",
+      "appIds": {
+        "android": "com.maze.escape.puzzle"
+      },
+      "developer": "Mindful Daily Puzzles",
+      "icon": "https://play-lh.googleusercontent.com/kgSOuN9ljWhFdUB4WjEepDk5BduW-t96BeAnSMCWvCkcjenMGaGaIhST8A5g_I19LF_wivIGNmsEcLTq-pfgqw",
+      "searchResults": [
+        {
+          "title": "Maze Escape: Rolling ball game",
+          "appId": 6744240478
+        },
+        {
+          "title": "Maze Escape - Arrow Puzzle",
+          "appId": 6828245103
+        },
+        {
+          "title": "Arrows – Puzzle Escape",
+          "appId": 6748397500
+        }
+      ],
+      "addedAt": "2026-12-11T19:01:52.987Z"
+    },
+    {
+      "title": "Hold The Wall: Zombie Siege",
+      "status": "single",
+      "appIds": {
+        "android": "com.studioadept.holdthewall"
+      },
+      "developer": "Mamboo Entertainment",
+      "icon": "https://play-lh.googleusercontent.com/cFdzzoU8jbcIH3WC6zRBx8Gtv-8b3eO1SEvTAttwlZSZUylSKShmX_8CXjqWFEUMAmBRP8RDflDwroWtkHjE3w",
+      "searchResults": [
+        {
+          "title": "Hold The Wall: Zombie Defense",
+          "appId": 6840026158
+        },
+        {
+          "title": "Horde Rush",
+          "appId": 6826324220
+        },
+        {
+          "title": "나이트 바리케이드:좀비 디펜스",
+          "appId": 6825681051
+        }
+      ],
+      "addedAt": "2026-12-11T19:01:53.540Z"
+    },
+    {
+      "title": "Car Simulator: Driving Game",
+      "status": "single",
+      "appIds": {
+        "android": "com.uchiha.demolition.car"
+      },
+      "developer": "Uchiha Global",
+      "icon": "https://play-lh.googleusercontent.com/ljFxW3gmuk5zuo_m78asyF1WekMcPM7LUhmrCvAIJXgPpt9WvIKk_GTmTtFfJ80jUu2UqbjFI35jwvoyE3i7",
+      "searchResults": [
+        {
+          "title": "아스팔트 레전드",
+          "appId": 805603214
+        },
+        {
+          "title": "Drive Zone Online",
+          "appId": 6458189799
+        },
+        {
+          "title": "자동차 게임 2025: 레이싱",
+          "appId": 1580304919
+        }
+      ],
+      "addedAt": "2026-12-11T19:01:54.084Z"
+    },
+    {
+      "title": "KTM MX Dirt Bikes Unleashed 3D",
+      "status": "single",
+      "appIds": {
+        "ios": 1628095016
+      },
+      "developer": "Hossein Kazemi",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/b2/8b/51b28b63-f6f1-9c33-3f83-f88f823efa09/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-11T19:01:56.044Z"
+    },
+    {
+      "title": "洗毯職人",
+      "status": "single",
+      "appIds": {
+        "ios": 6831088558
+      },
+      "developer": "ETERNAL SMART TECHNOLOGY LTD.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/98/d4/b9/98d4b9ad-c7a0-0d4a-fa53-6fd4e9096009/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-11T19:01:56.386Z"
+    },
+    {
+      "title": "怨樓 - 港式恐怖懸疑劇情解謎遊戲",
+      "status": "single",
+      "appIds": {
+        "android": "com.tyou.yuanlou.en"
+      },
+      "developer": "99key",
+      "icon": "https://play-lh.googleusercontent.com/_FwcZnA3eHHo5H33ck43gB39favkvz7_oVoaXcEB5DLQtTfux_-g_G-kg0YdOY1xyG53UrP9ppQ48q-ggpbPBg",
+      "searchResults": [
+        {
+          "title": "鬼樓回魂 - 密室逃脫類恐怖解謎遊戲",
+          "appId": 6502672605
+        },
+        {
+          "title": "點燈2叩門怨 - 密室逃脫類恐怖解密遊戲",
+          "appId": 6463614370
+        },
+        {
+          "title": "招魂棺 - 密室逃脫類恐怖解謎遊戲",
+          "appId": 6742172255
+        }
+      ],
+      "addedAt": "2026-12-11T19:01:56.880Z"
+    },
+    {
+      "title": "Heart Match Jigsaw Date",
+      "status": "single",
+      "appIds": {
+        "android": "com.heartmatch.jigsawdate"
+      },
+      "developer": "juyi",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphb54dQnxB6SKeIVl32z-83axMs-dC5_S1DRROH4rhGGEgTcENNCR_dLunVcxBKHMnuboLO7hP3YVOuyaqWxNu2GC53U2g8",
+      "searchResults": [
+        {
+          "title": "I Love Hue",
+          "appId": 1081075274
+        }
+      ],
+      "addedAt": "2026-12-11T19:01:57.420Z"
     }
   ],
   "approved": [
