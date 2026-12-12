@@ -1,0 +1,7 @@
+# GamerScroll robots.txt
+User-agent: *
+Allow: /
+Disallow: /rankings-data/
+
+# Sitemap
+Sitemap: https://gamerscroll.com/sitemap.xml
