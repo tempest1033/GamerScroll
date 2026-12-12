@@ -76149,7 +76149,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "com.interserv.L3K",
+        "android": "jp.co.mixi.monsterstrikeTW",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -170166,14 +170166,18 @@
     },
     "Rummy – Classic Card Game": {
       "appIds": {
-        "ios": 6636495643
+        "ios": 6636495643,
+        "android": "com.mobilityware.Rummy"
       },
-      "aliases": [],
+      "aliases": [
+        "Rummy - Classic Card Game"
+      ],
       "developer": "MobilityWare",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/4f/11/3d4f1144-51ff-a204-e8eb-ce27f6d0315d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "slug": "rummy-classic-card-game",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ko": "Rummy – Classic Card Game",
@@ -173000,14 +173004,18 @@
     },
     "[スロスピ]SLOT魔法少女まどかマギカ2": {
       "appIds": {
-        "ios_jp": 6761404643
+        "ios_jp": 6761404643,
+        "android_jp": "com.spiridge.ss.uni0032"
       },
-      "aliases": [],
+      "aliases": [
+        "[スロスピ]SLOT魔法少女まどか☆マギカ2"
+      ],
       "developer": "SPIRIDGE INC.",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/21/86/06218613-42c9-ec37-a377-280472c33330/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
       "slug": "スロスピslot魔法少女まどかマギカ2",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ja": "[スロスピ]SLOT魔法少女まどかマギカ2"
@@ -173915,8 +173923,69 @@
       "names": {
         "zh-cn": "房东模拟器"
       }
+    },
+    "8 Ball Legend": {
+      "appIds": {
+        "android": "com.allxborder.spark.legend8ball.global",
+        "ios": 6812746492
+      },
+      "aliases": [],
+      "developer": "XBORDER PTE. LTD.",
+      "icon": "https://play-lh.googleusercontent.com/hHzcT-0xvJ1hQD-UPSJT62IIT1bhYp96AQniRs_W0AgxbeOVdZ8x99PAxQlpJqusTjPMf3HplEUvJgRl0hU6OQ",
+      "slug": "8-ball-legend",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "names": {
+        "ko": "8 Ball Legend",
+        "en": "8 Ball Legend",
+        "ja": "8 Ball Legend"
+      }
+    },
+    "에어 디펜스: 대공 슈팅": {
+      "appIds": {
+        "android": "com.superatom.airdefenseidledefense"
+      },
+      "aliases": [],
+      "developer": "MOBIBRAIN TECHNOLOGY PTE. LTD.",
+      "icon": "https://play-lh.googleusercontent.com/WFcutkDZBTdPChHNvqwnnNclS0PRfd7sevFsnvQvl0mo9f-x-UUNj_TmiOHc5gAm2b8Dt4kMIzE-VamDPs1hp5Q",
+      "slug": "air-defense-sky-shooter",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "에어 디펜스: 대공 슈팅",
+        "en": "Air Defense: Sky Shooter",
+        "ja": "エアディフェンス：対空シューティング",
+        "zh-tw": "空中防禦：戰線"
+      },
+      "legacySlugs": [
+        "에어-디펜스-대공-슈팅"
+      ]
+    },
+    "금붕어 소트: 축제 퍼즐": {
+      "appIds": {
+        "android": "ai.nbtstudio.goldfishsort"
+      },
+      "aliases": [],
+      "developer": "NBT Studio",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZyb3VqygvLnPAJBnwi-65L4nqq77jdFOz_XavdVYBcpX-45_KlUYWRd6qZltSxzGKUhLIhmG6Dfi7un112HOK9SOzUDWdG",
+      "slug": "goldfish-sort-festival-puzzle",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "금붕어 소트: 축제 퍼즐",
+        "en": "Goldfish Sort: Festival Puzzle",
+        "ja": "金魚ソート：夏祭りパズル",
+        "zh-tw": "金魚排序：祭典拼圖"
+      },
+      "legacySlugs": [
+        "금붕어-소트-축제-퍼즐"
+      ]
     }
   },
   "lastUpdated": "2026-12-13",
-  "totalGames": 9618
+  "totalGames": 9621
 }
