@@ -49717,7 +49717,8 @@
         "ios"
       ],
       "names": {
-        "ko": "테이밍마스터 X 헤비&이샤 소환수 키우기2"
+        "ko": "테이밍마스터 X 헤비&이샤 소환수 키우기2",
+        "zh-tw": "看臉時代 X 馴獸大師2"
       }
     },
     "Ale & Tale Tavern": {
@@ -76148,7 +76149,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "com.interserv.L3K",
+        "android": "jp.co.mixi.monsterstrikeTW",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -173877,8 +173878,44 @@
       "names": {
         "zh-tw": "派對狂歡: 淘金"
       }
+    },
+    "광산원정대 - 도트 채굴 RPG": {
+      "appIds": {
+        "android": "com.mineexpedition.game"
+      },
+      "aliases": [],
+      "developer": "MINE KIM",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYBBBmgN_mzIGFWkBfzh7o2viBuNr_0SrsuB1ViKnBwiciDhBJ6p7oM_Pq11cl7ukY6FjFDkTujZVJ6a3lRP-LAkn4muJw",
+      "slug": "mine-expedition-pixel-mining",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "광산원정대 - 도트 채굴 RPG",
+        "en": "Mine Expedition - Pixel Mining",
+        "ja": "鉱山遠征隊 - ドット採掘RPG",
+        "zh-tw": "礦山遠征隊 - 像素挖礦RPG"
+      },
+      "legacySlugs": [
+        "광산원정대-도트-채굴-rpg"
+      ]
+    },
+    "房东模拟器": {
+      "appIds": {
+        "ios_cn": 6443746197
+      },
+      "aliases": [],
+      "developer": "Shimmer Games Co., Ltd.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d8/50/1a/d8501a03-65c5-56a1-b941-35f39af97cce/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+      "slug": "房东模拟器",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-cn": "房东模拟器"
+      }
     }
   },
   "lastUpdated": "2026-12-12",
-  "totalGames": 9616
+  "totalGames": 9618
 }
