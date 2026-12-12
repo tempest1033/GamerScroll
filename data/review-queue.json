@@ -57468,13 +57468,19 @@
     },
     {
       "title": "워 팩토리 - 군대 합치기 전략 배틀",
-      "status": "single",
+      "status": "matched",
       "appIds": {
-        "ios": 6826344584
+        "ios": 6826344584,
+        "android": "games.war.factory"
       },
       "developer": "SayGames LTD",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/31/9d/c9319df0-b28b-0e5c-e720-57e104ff8717/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "searchResults": [],
+      "searchResults": [
+        {
+          "title": "워 팩토리 - 군대 합치기 전략 배틀",
+          "appId": 6826344584
+        }
+      ],
       "addedAt": "2026-12-11T09:01:53.131Z"
     },
     {
@@ -57724,6 +57730,17 @@
       "icon": "https://play-lh.googleusercontent.com/OR2TE_A5Dzry-6ikFcbElB7A0dC7OW_RWUHSjlD2exm32J8yDZK-wJa0xydZhQV2Hk5C9uQn07Cv2MFzaqKCyg",
       "searchResults": [],
       "addedAt": "2026-12-11T23:02:15.211Z"
+    },
+    {
+      "title": "女神帝國：天使降臨",
+      "status": "single",
+      "appIds": {
+        "android": "com.yhcx.wjhjhsm.gp"
+      },
+      "developer": "Jerash Municipality",
+      "icon": "https://play-lh.googleusercontent.com/yVdXm-1zkezfC9ihvlgyQRNbtyI83-BMm9EoapvO8QkR9MDzv6Z-PY9Ze814_dh8OF_LfxwO0f3OOQohHacl",
+      "searchResults": [],
+      "addedAt": "2026-12-12T03:01:56.796Z"
     }
   ],
   "approved": [

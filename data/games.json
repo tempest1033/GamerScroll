@@ -76148,7 +76148,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "com.interserv.L3K",
+        "android": "jp.co.mixi.monsterstrikeTW",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -173333,14 +173333,16 @@
     },
     "워 팩토리 - 군대 합치기 전략 배틀": {
       "appIds": {
-        "ios": 6826344584
+        "ios": 6826344584,
+        "android": "games.war.factory"
       },
       "aliases": [],
       "developer": "SayGames LTD",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/31/9d/c9319df0-b28b-0e5c-e720-57e104ff8717/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "slug": "war-factory-merge-battle",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ko": "워 팩토리 - 군대 합치기 전략 배틀",
@@ -173774,8 +173776,39 @@
         "en": "선유록: 조선 판타지 도트 RPG",
         "zh-tw": "仙遊錄：朝鮮武俠像素 RPG"
       }
+    },
+    "宅配シミュレーター": {
+      "appIds": {
+        "ios_jp": 6826962338
+      },
+      "aliases": [],
+      "developer": "Takeshi Himeno",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2c/e2/fd/2ce2fdfd-9731-77b7-235e-648a0e6205f9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "宅配シミュレーター",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ja": "宅配シミュレーター"
+      }
+    },
+    "女神帝國：天使降臨": {
+      "appIds": {
+        "android": "com.yhcx.wjhjhsm.gp"
+      },
+      "aliases": [],
+      "developer": "Jerash Municipality",
+      "icon": "https://play-lh.googleusercontent.com/yVdXm-1zkezfC9ihvlgyQRNbtyI83-BMm9EoapvO8QkR9MDzv6Z-PY9Ze814_dh8OF_LfxwO0f3OOQohHacl",
+      "slug": "",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "女神帝國：天使降臨",
+        "zh-tw": "女神帝國：天使降臨"
+      }
     }
   },
   "lastUpdated": "2026-12-12",
-  "totalGames": 9610
+  "totalGames": 9612
 }
