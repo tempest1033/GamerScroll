@@ -57741,6 +57741,39 @@
       "icon": "https://play-lh.googleusercontent.com/yVdXm-1zkezfC9ihvlgyQRNbtyI83-BMm9EoapvO8QkR9MDzv6Z-PY9Ze814_dh8OF_LfxwO0f3OOQohHacl",
       "searchResults": [],
       "addedAt": "2026-12-12T03:01:56.796Z"
+    },
+    {
+      "title": "Injustice 모바일",
+      "status": "single",
+      "appIds": {
+        "ios": "1109008423"
+      },
+      "developer": "Warner Bros.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c3/97/c8/c397c8df-2e69-c91f-af38-ee27642b945a/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-12T07:02:02.695Z"
+    },
+    {
+      "title": "이 용병단 머지: 디펜스",
+      "status": "single",
+      "appIds": {
+        "ios": 6800986372
+      },
+      "developer": "DREAM CASTLE LIMITED",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/5a/0e/7c5a0e0d-0a1b-222c-69c0-5c2255f1e6b8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-12T07:02:02.890Z"
+    },
+    {
+      "title": "灯籠畑守り",
+      "status": "single",
+      "appIds": {
+        "ios": 6812684994
+      },
+      "developer": "Anne Coleman Powell",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/67/dc/0b67dcf3-a27d-8f67-1d9e-214106487c33/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-12T07:02:03.159Z"
     }
   ],
   "approved": [

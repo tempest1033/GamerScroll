@@ -76148,7 +76148,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "jp.co.mixi.monsterstrikeTW",
+        "android": "com.interserv.L3K",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -173807,8 +173807,78 @@
         "ko": "女神帝國：天使降臨",
         "zh-tw": "女神帝國：天使降臨"
       }
+    },
+    "Injustice 모바일": {
+      "appIds": {
+        "ios": "1109008423"
+      },
+      "aliases": [],
+      "developer": "Warner Bros.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c3/97/c8/c397c8df-2e69-c91f-af38-ee27642b945a/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+      "slug": "injustice-mobile",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Injustice 모바일",
+        "en": "Injustice Mobile",
+        "ja": "Injustice Mobile",
+        "zh-tw": "不義聯盟手遊版"
+      },
+      "legacySlugs": [
+        "injustice-모바일"
+      ]
+    },
+    "이 용병단 머지: 디펜스": {
+      "appIds": {
+        "ios": 6800986372
+      },
+      "aliases": [],
+      "developer": "DREAM CASTLE LIMITED",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/5a/0e/7c5a0e0d-0a1b-222c-69c0-5c2255f1e6b8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "이-용병단-머지-디펜스",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "이 용병단 머지: 디펜스"
+      }
+    },
+    "灯籠畑守り": {
+      "appIds": {
+        "ios": 6812684994
+      },
+      "aliases": [],
+      "developer": "Anne Coleman Powell",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/67/dc/0b67dcf3-a27d-8f67-1d9e-214106487c33/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "灯籠畑守り",
+        "en": "灯籠畑守り",
+        "ja": "灯籠畑守り",
+        "zh-cn": "灯籠畑守り",
+        "zh-tw": "灯籠畑守り"
+      }
+    },
+    "派對狂歡: 淘金": {
+      "appIds": {
+        "ios_tw": 6838635152
+      },
+      "aliases": [],
+      "developer": "A. D'ANGELO GLASS & MIRRORS, INC.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/7d/87/ac7d875b-c3fb-b587-fb64-48e25775b56a/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+      "slug": "派對狂歡-淘金",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-tw": "派對狂歡: 淘金"
+      }
     }
   },
   "lastUpdated": "2026-12-12",
-  "totalGames": 9612
+  "totalGames": 9616
 }
