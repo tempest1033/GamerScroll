@@ -76149,7 +76149,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "jp.co.mixi.monsterstrikeTW",
+        "android": "com.interserv.L3K",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -173984,8 +173984,23 @@
       "legacySlugs": [
         "금붕어-소트-축제-퍼즐"
       ]
+    },
+    "幣須贏 Online｜開啟全新娛樂體驗": {
+      "appIds": {
+        "ios_tw": "6790655945"
+      },
+      "aliases": [],
+      "developer": "XIANGQUN ENTERPRISE CO., LTD.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/42/a4/db/42a4db07-9fb2-15f9-5f78-df714a4e46c6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "幣須贏-online開啟全新娛樂體驗",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-tw": "幣須贏 Online｜開啟全新娛樂體驗"
+      }
     }
   },
   "lastUpdated": "2026-12-13",
-  "totalGames": 9621
+  "totalGames": 9622
 }
