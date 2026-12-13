@@ -76149,7 +76149,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "com.interserv.L3K",
+        "android": "jp.co.mixi.monsterstrikeTW",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -174001,8 +174001,62 @@
       "names": {
         "zh-tw": "幣須贏 Online｜開啟全新娛樂體驗"
       }
+    },
+    "かめきちのフック道場 - クレーンゲーム練習": {
+      "appIds": {
+        "ios": 6839634916
+      },
+      "aliases": [],
+      "developer": "KAMEKICHI STUDIO",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/85/f5/f685f54a-01cb-d32d-d577-acbea5be7124/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+      "slug": "",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "かめきちのフック道場 - クレーンゲーム練習",
+        "en": "かめきちのフック道場 - クレーンゲーム練習",
+        "ja": "かめきちのフック道場 - クレーンゲーム練習",
+        "zh-tw": "かめきちのフック道場 - クレーンゲーム練習"
+      }
+    },
+    "숨은그림찾기: Find N Seek 숨바꼭질 개체 헌트": {
+      "appIds": {
+        "ios": 6470959844
+      },
+      "aliases": [],
+      "developer": "Longwind Studio",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1d/78/68/1d786871-9ca8-ed9c-c032-0a000f1f504b/AppIcon-0-0-1x_U007emarketing-0-5-85-220.png/512x512bb.jpg",
+      "slug": "find-n-seek-spy-hidden-object",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "숨은그림찾기: Find N Seek 숨바꼭질 개체 헌트",
+        "en": "Find N Seek: Spy Hidden Object",
+        "ja": "Find N Seek：隠されているオブジェクトを見つける",
+        "zh-tw": "尋寶小探：諜影之謎"
+      },
+      "legacySlugs": [
+        "숨은그림찾기-find-n-seek-숨바꼭질-개체-헌트"
+      ]
+    },
+    "GEARSMITH": {
+      "appIds": {
+        "steam": "5467120"
+      },
+      "aliases": [],
+      "developer": "Starwick Studio",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5467120/9fbc32987f6ef141cd0fc271dfb7ec942750a2d5/capsule_231x87.jpg?t=1797056592",
+      "slug": "gearsmith",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "GEARSMITH"
+      }
     }
   },
   "lastUpdated": "2026-12-13",
-  "totalGames": 9622
+  "totalGames": 9625
 }
