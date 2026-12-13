@@ -76149,7 +76149,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "jp.co.mixi.monsterstrikeTW",
+        "android": "com.interserv.L3K",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -174166,8 +174166,44 @@
         "ko": "奇獸大作戰",
         "zh-tw": "奇獸大作戰"
       }
+    },
+    "엔진 사운드 시뮬레이터: 스틱": {
+      "appIds": {
+        "ios": 6836197507
+      },
+      "aliases": [],
+      "developer": "Tae Hee Sohn",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/fb/d3/1bfbd34e-e3b3-2772-2725-451ba333408f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "slug": "engine-sound-sim-drive-stick",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "엔진 사운드 시뮬레이터: 스틱",
+        "en": "Engine Sound Sim: Drive Stick",
+        "ja": "Engine Sound Sim: Drive Stick",
+        "zh-tw": "Engine Sound Sim: Drive Stick"
+      },
+      "legacySlugs": [
+        "엔진-사운드-시뮬레이터-스틱"
+      ]
+    },
+    "无尽保卫战-合金弹头联动": {
+      "appIds": {
+        "ios_cn": 6780331733
+      },
+      "aliases": [],
+      "developer": "Guangzhou Kuyu Culture Communication Co., Ltd.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/e4/e8/cce4e87f-30c8-b440-d45a-7791d655b3c4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "无尽保卫战-合金弹头联动",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-cn": "无尽保卫战-合金弹头联动"
+      }
     }
   },
   "lastUpdated": "2026-12-14",
-  "totalGames": 9631
+  "totalGames": 9633
 }

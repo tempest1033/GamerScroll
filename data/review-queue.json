@@ -57965,6 +57965,17 @@
         }
       ],
       "addedAt": "2026-12-13T19:02:03.460Z"
+    },
+    {
+      "title": "엔진 사운드 시뮬레이터: 스틱",
+      "status": "single",
+      "appIds": {
+        "ios": 6836197507
+      },
+      "developer": "Tae Hee Sohn",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/fb/d3/1bfbd34e-e3b3-2772-2725-451ba333408f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-13T23:01:52.816Z"
     }
   ],
   "approved": [
