@@ -76149,7 +76149,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "jp.co.mixi.monsterstrikeTW",
+        "android": "com.interserv.L3K",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -168884,17 +168884,20 @@
       "aliases": [],
       "developer": "Sungki Bae",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/9d/3a/c29d3a6d-77f2-15ed-2a97-1a90aa2d269e/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
-      "slug": "오도짜세-돌격-상륙장갑차",
+      "slug": "odojjase-assault-amphibian",
       "platforms": [
         "ios",
         "android"
       ],
       "names": {
         "ko": "오도짜세! 돌격 상륙장갑차",
-        "en": "오도짜세! 돌격 상륙장갑차",
+        "en": "ODOJJASE! Assault Amphibian",
         "ja": "오도짜세! 돌격 상륙장갑차",
         "zh-tw": "오도짜세! 돌격 상륙장갑차"
-      }
+      },
+      "legacySlugs": [
+        "오도짜세-돌격-상륙장갑차"
+      ]
     },
     "마이 리틀 가디스: 방치형 미소녀 키우기 RPG": {
       "appIds": {
@@ -174055,8 +174058,42 @@
       "names": {
         "en": "GEARSMITH"
       }
+    },
+    "Monkey app": {
+      "appIds": {
+        "ios": 6833534976
+      },
+      "aliases": [],
+      "developer": "Omer Katz",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/3c/c3/4c3cc32d-532c-f382-54e5-5c47ca714e65/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+      "slug": "monkey-app",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Monkey app",
+        "en": "Monkey app",
+        "ja": "Monkey app",
+        "zh-cn": "Monkey app",
+        "zh-tw": "Monkey app"
+      }
+    },
+    "覆面パト24": {
+      "appIds": {
+        "ios_jp": 6834148980
+      },
+      "aliases": [],
+      "developer": "Yuya Hasegawa",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/d8/c3/58d8c326-cb5d-9c33-c52b-fddd6283983c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "slug": "覆面パト24",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ja": "覆面パト24"
+      }
     }
   },
-  "lastUpdated": "2026-12-13",
-  "totalGames": 9625
+  "lastUpdated": "2026-12-14",
+  "totalGames": 9627
 }

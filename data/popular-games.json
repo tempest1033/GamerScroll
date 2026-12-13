@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T11:02:16.512Z",
+  "updatedAt": "2026-12-13T15:02:49.665Z",
   "period": "30days",
   "games": [
     {
@@ -63,8 +63,8 @@
       "views": 6
     },
     {
-      "slug": "한게임-로얄홀덤",
-      "views": 6
+      "slug": "age-of-originstower-defense",
+      "views": 5
     },
     {
       "slug": "cookierun-crumble-idle-rpg",
@@ -75,7 +75,7 @@
       "views": 5
     },
     {
-      "slug": "palworld",
+      "slug": "loop-master-color-jam-sort",
       "views": 5
     }
   ]
