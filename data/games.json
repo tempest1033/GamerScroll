@@ -76149,7 +76149,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "com.interserv.L3K",
+        "android": "jp.co.mixi.monsterstrikeTW",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -173841,14 +173841,16 @@
     },
     "이 용병단 머지: 디펜스": {
       "appIds": {
-        "ios": 6800986372
+        "ios": "6800986372",
+        "android": "com.wlxq.kr.gp"
       },
       "aliases": [],
       "developer": "DREAM CASTLE LIMITED",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/5a/0e/7c5a0e0d-0a1b-222c-69c0-5c2255f1e6b8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "slug": "이-용병단-머지-디펜스",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ko": "이 용병단 머지: 디펜스"
