@@ -57890,6 +57890,81 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/3c/c3/4c3cc32d-532c-f382-54e5-5c47ca714e65/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-12-13T15:02:35.297Z"
+    },
+    {
+      "title": "스시 트레인: 방치형 회전초밥 머지",
+      "status": "single",
+      "appIds": {
+        "android": "com.sushi.gate.suge.aos"
+      },
+      "developer": "SUPERUP Inc.",
+      "icon": "https://play-lh.googleusercontent.com/Ay9ma5BgEcGsEap9CwWFvGxSUQ4C-L2SqwryaMY8BViDi-EIYOuES-YlLXFxfX8PTO4ljFqa8xWf_8hlakbBLg",
+      "searchResults": [
+        {
+          "title": "스시트레인: 회전초밥 머지 타이쿤",
+          "appId": 6838332084
+        },
+        {
+          "title": "Sushi Heaven: 회전초밥 퍼즐",
+          "appId": 6821949715
+        },
+        {
+          "title": "Sushi Flow: Sorting Game",
+          "appId": 6766227607
+        }
+      ],
+      "addedAt": "2026-12-13T19:02:01.895Z"
+    },
+    {
+      "title": "Digi Evolution Saga",
+      "status": "single",
+      "appIds": {
+        "android": "com.des.hkgame"
+      },
+      "developer": "Jar Stars",
+      "icon": "https://play-lh.googleusercontent.com/AtQt1wrRELdypaWujGlvUjZpxK3spHl6Gf-EbTXlEZAZdvZb1zqtqtvjbSHUAD06TC_x5_ZdzR_VhDQBZXZofw",
+      "searchResults": [
+        {
+          "title": "Instagram",
+          "appId": 389801252
+        }
+      ],
+      "addedAt": "2026-12-13T19:02:02.212Z"
+    },
+    {
+      "title": "どっちが運転!? - 2人乗り自転車",
+      "status": "single",
+      "appIds": {
+        "ios": 6842546042
+      },
+      "developer": "IBUKI YOSHIDA",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/96/d1/3896d194-3d59-ade9-ea47-38b23fc45e05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-13T19:02:02.699Z"
+    },
+    {
+      "title": "奇獸大作戰",
+      "status": "single",
+      "appIds": {
+        "android": "com.jingling.gp.tw2"
+      },
+      "developer": "CVAUSA Manage",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphY56AgqT6ntjGQnyIJwSoDZxcvZhW82Nt5aHbLnnUunOAI_LruRra6syUwWPV1Y2rPrdq2KVjksA71EppLO8-Ak6lFQqw",
+      "searchResults": [
+        {
+          "title": "泡泡龙经典消消乐单机泡泡大作战游戏",
+          "appId": 1032580324
+        },
+        {
+          "title": "I.M.신화",
+          "appId": 1661259216
+        },
+        {
+          "title": "看图找不同 - 找茬脑洞大冒险",
+          "appId": 1486114746
+        }
+      ],
+      "addedAt": "2026-12-13T19:02:03.460Z"
     }
   ],
   "approved": [

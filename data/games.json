@@ -76149,7 +76149,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "com.interserv.L3K",
+        "android": "jp.co.mixi.monsterstrikeTW",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -94761,14 +94761,16 @@
     },
     "SoPure Mahjong: Tile Match": {
       "appIds": {
-        "android": "com.sohi.mahjongtile.gp"
+        "android": "com.sohi.mahjongtile.gp",
+        "ios": 6762116641
       },
       "aliases": [],
       "developer": "SOHI GAMES",
       "icon": "https://play-lh.googleusercontent.com/2913rZ7BJwt4xrOzV5m4wAJDluYdlAQuBiBD2y05P14qU3XctC9q3PZYXi4YeoSydFiTfiom-UyZ8sgS8lBA",
       "slug": "sopure-mahjong-tile-match",
       "platforms": [
-        "android"
+        "android",
+        "ios"
       ],
       "names": {
         "ko": "SoPure Mahjong: 마작 3매치",
@@ -174092,8 +174094,80 @@
       "names": {
         "ja": "覆面パト24"
       }
+    },
+    "스시 트레인: 방치형 회전초밥 머지": {
+      "appIds": {
+        "android": "com.sushi.gate.suge.aos"
+      },
+      "aliases": [],
+      "developer": "SUPERUP Inc.",
+      "icon": "https://play-lh.googleusercontent.com/Ay9ma5BgEcGsEap9CwWFvGxSUQ4C-L2SqwryaMY8BViDi-EIYOuES-YlLXFxfX8PTO4ljFqa8xWf_8hlakbBLg",
+      "slug": "sushi-train",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "스시 트레인: 방치형 회전초밥 머지",
+        "en": "Sushi Train",
+        "ja": "Sushi Train",
+        "zh-tw": "Sushi Train: 迴轉壽司合成"
+      },
+      "legacySlugs": [
+        "스시-트레인-방치형-회전초밥-머지"
+      ]
+    },
+    "Digi Evolution Saga": {
+      "appIds": {
+        "android": "com.des.hkgame"
+      },
+      "aliases": [],
+      "developer": "Jar Stars",
+      "icon": "https://play-lh.googleusercontent.com/AtQt1wrRELdypaWujGlvUjZpxK3spHl6Gf-EbTXlEZAZdvZb1zqtqtvjbSHUAD06TC_x5_ZdzR_VhDQBZXZofw",
+      "slug": "digi-evolution-saga",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Digi Evolution Saga",
+        "en": "Digi Evolution Saga",
+        "zh-tw": "Digi Evolution Saga"
+      }
+    },
+    "どっちが運転!? - 2人乗り自転車": {
+      "appIds": {
+        "ios": 6842546042
+      },
+      "aliases": [],
+      "developer": "IBUKI YOSHIDA",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/96/d1/3896d194-3d59-ade9-ea47-38b23fc45e05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "2-ibuki-yoshida",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "どっちが運転!? - 2人乗り自転車",
+        "en": "どっちが運転!? - 2人乗り自転車",
+        "ja": "どっちが運転!? - 2人乗り自転車",
+        "zh-tw": "どっちが運転!? - 2人乗り自転車"
+      }
+    },
+    "奇獸大作戰": {
+      "appIds": {
+        "android": "com.jingling.gp.tw2"
+      },
+      "aliases": [],
+      "developer": "CVAUSA Manage",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphY56AgqT6ntjGQnyIJwSoDZxcvZhW82Nt5aHbLnnUunOAI_LruRra6syUwWPV1Y2rPrdq2KVjksA71EppLO8-Ak6lFQqw",
+      "slug": "",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "奇獸大作戰",
+        "zh-tw": "奇獸大作戰"
+      }
     }
   },
   "lastUpdated": "2026-12-14",
-  "totalGames": 9627
+  "totalGames": 9631
 }
