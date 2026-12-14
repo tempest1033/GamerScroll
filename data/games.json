@@ -76149,7 +76149,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "com.interserv.L3K",
+        "android": "jp.co.mixi.monsterstrikeTW",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -113138,7 +113138,8 @@
     },
     "바이킹 라이즈": {
       "appIds": {
-        "android": "com.igg.android.vikingriseglobal"
+        "android": "com.igg.android.vikingriseglobal",
+        "ios": 6443577184
       },
       "aliases": [
         "維京崛起 (Viking Rise)：馴龍高手聯動"
@@ -113147,7 +113148,8 @@
       "icon": "https://play-lh.googleusercontent.com/_7Te43ZvU8ghQr4m2VhGDswlVhjqwQ5484SkMMrK072FL0dt38M_yZlw1lYoxNHx9zSPLzWPFLXIxwNppsZrJQ",
       "slug": "viking-rise",
       "platforms": [
-        "android"
+        "android",
+        "ios"
       ],
       "names": {
         "ko": "바이킹 라이즈",
@@ -174271,8 +174273,73 @@
         "ja": "Arrow Puzzle-Logic Game",
         "zh-tw": "Arrow Puzzle-Logic Game"
       }
+    },
+    "PokePachi": {
+      "appIds": {
+        "ios_tw": "6748978816"
+      },
+      "aliases": [],
+      "developer": "OVERALL SKILL TECH. CO., LTD.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/78/96/eb78964b-876a-e7ab-4354-bfd8c6b553a9/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/512x512bb.jpg",
+      "slug": "pokepachi",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "en": "PokePachi",
+        "ja": "PokePachi",
+        "zh-tw": "PokePachi"
+      }
+    },
+    "桃源暗鬼 Crimson Inferno": {
+      "appIds": {
+        "ios_jp": 6476490037
+      },
+      "aliases": [],
+      "developer": "Com2uS Corp.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/6e/08/8d6e08a0-a3de-7a4b-6e0d-a8969d435663/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "桃源暗鬼-crimson-inferno",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ja": "桃源暗鬼 Crimson Inferno"
+      }
+    },
+    "Spirit Qi: Cultivation RPG": {
+      "appIds": {
+        "ios": 6824555469
+      },
+      "aliases": [],
+      "developer": "QUANTERA TECHNOLOGY COMPANY LIMITED",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/35/bf/ca/35bfca16-8fa6-4872-e416-5af1393104ab/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "spirit-qi-cultivation-rpg",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Spirit Qi: Cultivation RPG",
+        "en": "Spirit Qi: Cultivation RPG",
+        "ja": "Spirit Qi: Cultivation RPG",
+        "zh-tw": "Spirit Qi 靈氣仙路・修仙MMORPG"
+      }
+    },
+    "MELTY BLOOD: TYPE LUMINA": {
+      "appIds": {
+        "steam": "1372280"
+      },
+      "aliases": [],
+      "developer": "FRENCH-BREAD",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1372280/90b97096069131a7891b9855efd1d0bf144c72b2/capsule_231x87.jpg?t=1795762576",
+      "slug": "melty-blood-type-lumina",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "MELTY BLOOD: TYPE LUMINA"
+      }
     }
   },
   "lastUpdated": "2026-12-14",
-  "totalGames": 9637
+  "totalGames": 9641
 }
