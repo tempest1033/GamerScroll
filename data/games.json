@@ -76149,7 +76149,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "jp.co.fantag.frontline",
+        "android": "com.interserv.L3K",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -174099,14 +174099,18 @@
     },
     "스시 트레인: 방치형 회전초밥 머지": {
       "appIds": {
-        "android": "com.sushi.gate.suge.aos"
+        "android": "com.sushi.gate.suge.aos",
+        "ios": 6838332084
       },
-      "aliases": [],
+      "aliases": [
+        "스시트레인: 회전초밥 머지 타이쿤"
+      ],
       "developer": "SUPERUP Inc.",
       "icon": "https://play-lh.googleusercontent.com/Ay9ma5BgEcGsEap9CwWFvGxSUQ4C-L2SqwryaMY8BViDi-EIYOuES-YlLXFxfX8PTO4ljFqa8xWf_8hlakbBLg",
       "slug": "sushi-train",
       "platforms": [
-        "android"
+        "android",
+        "ios"
       ],
       "names": {
         "ko": "스시 트레인: 방치형 회전초밥 머지",
@@ -174115,7 +174119,8 @@
         "zh-tw": "Sushi Train: 迴轉壽司合成"
       },
       "legacySlugs": [
-        "스시-트레인-방치형-회전초밥-머지"
+        "스시-트레인-방치형-회전초밥-머지",
+        "스시트레인-회전초밥-머지-타이쿤"
       ]
     },
     "Digi Evolution Saga": {
@@ -174452,8 +174457,49 @@
         "ja": "Planet Land - 島ぐらしスローライフ",
         "zh-tw": "Planet Land - 島ぐらしスローライフ"
       }
+    },
+    "Bloom Sort": {
+      "appIds": {
+        "android": "com.pksw.bloomsort"
+      },
+      "aliases": [],
+      "developer": "Wind Games AS",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaboSiJEGfL0jd1Ko_6JEJTUosay5kl9NtuZSv2bweKycHKR3wQuekjZBwaXbtT-UIPdTreYN7JD27_29gxVXI5gUDYfuI",
+      "slug": "bloom-sort",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Bloom Sort",
+        "en": "Bloom Sort",
+        "ja": "Bloom Sort",
+        "zh-tw": "Bloom Sort"
+      }
+    },
+    "Detonate It - 파괴 시뮬레이터": {
+      "appIds": {
+        "android": "com.playstrom.detonateit",
+        "ios": 6824911394
+      },
+      "aliases": [],
+      "developer": "SayGames Ltd",
+      "icon": "https://play-lh.googleusercontent.com/3pX-sEu3RZRsusX5ZGaHMTvj-a7Gx4voX0u7WDtOuzoagvXxYW2NfLK2StClq0_oLd7cJB9WaWAX2pCFQefTQg",
+      "slug": "detonate-it-destroy-puzzle",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "names": {
+        "ko": "Detonate It - 파괴 시뮬레이터",
+        "en": "Detonate It - Destroy Puzzle",
+        "ja": "爆破せよ - 街を破壊する爆発脳トレ",
+        "zh-tw": "Detonate It - Destroy Puzzle"
+      },
+      "legacySlugs": [
+        "detonate-it-파괴-시뮬레이터"
+      ]
     }
   },
   "lastUpdated": "2026-12-15",
-  "totalGames": 9647
+  "totalGames": 9649
 }

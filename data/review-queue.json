@@ -58101,6 +58101,58 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e3/57/94/e3579422-a69a-3759-1148-3ea5e0e0818d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-12-14T19:02:00.261Z"
+    },
+    {
+      "title": "Bloom Sort",
+      "status": "single",
+      "appIds": {
+        "android": "com.pksw.bloomsort"
+      },
+      "developer": "Wind Games AS",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaboSiJEGfL0jd1Ko_6JEJTUosay5kl9NtuZSv2bweKycHKR3wQuekjZBwaXbtT-UIPdTreYN7JD27_29gxVXI5gUDYfuI",
+      "searchResults": [
+        {
+          "title": "Bloom Sort: Flower Match 3D",
+          "appId": 6825246443
+        },
+        {
+          "title": "Blossom Sort - Flower game",
+          "appId": 6738986499
+        },
+        {
+          "title": "블라썸 매치 - 트리플 꽃이피다 정렬퍼즐 및 케이크게임",
+          "appId": 6451460845
+        }
+      ],
+      "addedAt": "2026-12-14T23:01:59.095Z"
+    },
+    {
+      "title": "Detonate It - 파괴 시뮬레이터",
+      "status": "matched",
+      "appIds": {
+        "android": "com.playstrom.detonateit",
+        "ios": 6824911394
+      },
+      "developer": "SayGames Ltd",
+      "icon": "https://play-lh.googleusercontent.com/3pX-sEu3RZRsusX5ZGaHMTvj-a7Gx4voX0u7WDtOuzoagvXxYW2NfLK2StClq0_oLd7cJB9WaWAX2pCFQefTQg",
+      "searchResults": [
+        {
+          "title": "Detonate It - 파괴 시뮬레이터",
+          "appId": 6824911394
+        }
+      ],
+      "addedAt": "2026-12-14T23:01:59.497Z"
+    },
+    {
+      "title": "스시트레인: 회전초밥 머지 타이쿤",
+      "status": "single",
+      "appIds": {
+        "ios": 6838332084
+      },
+      "developer": "SUPERUP Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/68/2b/3d/682b3d2b-471c-8f56-57f6-55118ccd34c7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-14T23:02:00.002Z"
     }
   ],
   "approved": [
