@@ -76149,7 +76149,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "com.interserv.L3K",
+        "android": "jp.co.mixi.monsterstrikeTW",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -174202,8 +174202,59 @@
       "names": {
         "zh-cn": "无尽保卫战-合金弹头联动"
       }
+    },
+    "异人之下": {
+      "appIds": {
+        "ios_cn": 6754126913
+      },
+      "aliases": [],
+      "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/ca/66/b6ca6680-a2ae-5524-37ad-b0e8fb1053ff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "异人之下",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-cn": "异人之下"
+      }
+    },
+    "奇迹：新纪元": {
+      "appIds": {
+        "ios_cn": 6785404803
+      },
+      "aliases": [],
+      "developer": "Guangzhou Zhongxu Shuke Information Technology Co., Ltd",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/3b/7e/e83b7e18-b642-709d-3342-de43fe24d841/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "奇迹新纪元",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-cn": "奇迹：新纪元"
+      }
+    },
+    "Cozy Jam: 집정리 정리게임": {
+      "appIds": {
+        "android": "cozy.jam.house.tidy.puzzle"
+      },
+      "aliases": [],
+      "developer": "Shycheese",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphamAMin6v8uPr-8_n7orZhQJBugB6rucdA_V6NpaXr_e_mBEQYrnSZiZWaIn3mzGz8H675oCB7qDjdJ2qgRaQG-GgVtuTM",
+      "slug": "cozy-jam-tidy-house",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Cozy Jam: 집정리 정리게임",
+        "en": "Cozy Jam: Tidy House",
+        "ja": "Cozy Jam: アイテム探しと片付けゲーム",
+        "zh-tw": "Cozy Jam: Tidy House"
+      },
+      "legacySlugs": [
+        "cozy-jam-집정리-정리게임"
+      ]
     }
   },
   "lastUpdated": "2026-12-14",
-  "totalGames": 9633
+  "totalGames": 9636
 }

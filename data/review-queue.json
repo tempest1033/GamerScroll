@@ -57976,6 +57976,30 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/fb/d3/1bfbd34e-e3b3-2772-2725-451ba333408f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-12-13T23:01:52.816Z"
+    },
+    {
+      "title": "Cozy Jam: 집정리 정리게임",
+      "status": "single",
+      "appIds": {
+        "android": "cozy.jam.house.tidy.puzzle"
+      },
+      "developer": "Shycheese",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphamAMin6v8uPr-8_n7orZhQJBugB6rucdA_V6NpaXr_e_mBEQYrnSZiZWaIn3mzGz8H675oCB7qDjdJ2qgRaQG-GgVtuTM",
+      "searchResults": [
+        {
+          "title": "Tile Master 3D:트리플 정리게임",
+          "appId": 1562663583
+        },
+        {
+          "title": "Stylish Room - 완벽한 집꾸미기 정리방 게임",
+          "appId": 6745157147
+        },
+        {
+          "title": "Sticker Life - 스티커 방꾸미기 게임",
+          "appId": 6768258203
+        }
+      ],
+      "addedAt": "2026-12-14T03:01:57.534Z"
     }
   ],
   "approved": [
