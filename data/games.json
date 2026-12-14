@@ -76149,7 +76149,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "com.interserv.L3K",
+        "android": "jp.co.fantag.frontline",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -174416,8 +174416,44 @@
       "legacySlugs": [
         "낭인에서-쇼군으로-방치형-rpg"
       ]
+    },
+    "Snake Snack!": {
+      "appIds": {
+        "android": "com.gx.snake.snack"
+      },
+      "aliases": [],
+      "developer": "CozyTap Studio",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphamccPJl49AD_Sw-Z-zM3QG3JPCdjsOGocRc9ia8P4eoaB8Y1AxGwJXzv8ex3HTrQCWekDzemRa6tKxkwQceBexcg2PRXQ",
+      "slug": "snake-snack",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Snake Snack!",
+        "en": "Snake Snack!",
+        "ja": "Snake Snack!",
+        "zh-tw": "Snake Snack!"
+      }
+    },
+    "Planet Land - 島ぐらしスローライフ": {
+      "appIds": {
+        "ios": 6845123989
+      },
+      "aliases": [],
+      "developer": "IBUKI YOSHIDA",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e3/57/94/e3579422-a69a-3759-1148-3ea5e0e0818d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "planet-land",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Planet Land - 島ぐらしスローライフ",
+        "en": "Planet Land - 島ぐらしスローライフ",
+        "ja": "Planet Land - 島ぐらしスローライフ",
+        "zh-tw": "Planet Land - 島ぐらしスローライフ"
+      }
     }
   },
   "lastUpdated": "2026-12-15",
-  "totalGames": 9645
+  "totalGames": 9647
 }

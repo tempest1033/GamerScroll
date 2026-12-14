@@ -58066,6 +58066,41 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/d3/a5/06d3a569-359a-6998-0501-870b2eda3ab6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-12-14T15:02:41.643Z"
+    },
+    {
+      "title": "Snake Snack!",
+      "status": "single",
+      "appIds": {
+        "android": "com.gx.snake.snack"
+      },
+      "developer": "CozyTap Studio",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphamccPJl49AD_Sw-Z-zM3QG3JPCdjsOGocRc9ia8P4eoaB8Y1AxGwJXzv8ex3HTrQCWekDzemRa6tKxkwQceBexcg2PRXQ",
+      "searchResults": [
+        {
+          "title": "Snake Snack: Score Rush",
+          "appId": 6792662558
+        },
+        {
+          "title": "윔존.io - 헝그리 스네이크",
+          "appId": 1357967682
+        },
+        {
+          "title": "스네이크 아이오 - 재미있는 온라인 뱀 전투 게임",
+          "appId": 1104692136
+        }
+      ],
+      "addedAt": "2026-12-14T19:01:59.300Z"
+    },
+    {
+      "title": "Planet Land - 島ぐらしスローライフ",
+      "status": "single",
+      "appIds": {
+        "ios": 6845123989
+      },
+      "developer": "IBUKI YOSHIDA",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e3/57/94/e3579422-a69a-3759-1148-3ea5e0e0818d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-14T19:02:00.261Z"
     }
   ],
   "approved": [
