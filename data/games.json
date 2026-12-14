@@ -76149,7 +76149,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "jp.co.mixi.monsterstrikeTW",
+        "android": "com.interserv.L3K",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -174253,8 +174253,26 @@
       "legacySlugs": [
         "cozy-jam-집정리-정리게임"
       ]
+    },
+    "Arrow Puzzle-Logic Game": {
+      "appIds": {
+        "ios": 6825253907
+      },
+      "aliases": [],
+      "developer": "Conifer Limited",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/10/d7/a310d7f3-8ade-4c01-f429-d2a2fe8c03e6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "arrow-puzzle-logic-game",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Arrow Puzzle-Logic Game",
+        "en": "Arrow Puzzle-Logic Game",
+        "ja": "Arrow Puzzle-Logic Game",
+        "zh-tw": "Arrow Puzzle-Logic Game"
+      }
     }
   },
   "lastUpdated": "2026-12-14",
-  "totalGames": 9636
+  "totalGames": 9637
 }
