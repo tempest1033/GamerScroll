@@ -58022,6 +58022,50 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/35/bf/ca/35bfca16-8fa6-4872-e416-5af1393104ab/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-12-14T11:02:03.072Z"
+    },
+    {
+      "title": "포커 블레이드",
+      "status": "single",
+      "appIds": {
+        "ios": 6840861932
+      },
+      "developer": "POPZLE Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/11/22/7f112287-e820-0074-28c1-e9b8bfb0dcb3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-14T15:02:40.594Z"
+    },
+    {
+      "title": "Sausage Smash",
+      "status": "single",
+      "appIds": {
+        "ios": 6845876443
+      },
+      "developer": "Hiroto Koshida",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/c4/ff/51c4ffd2-f893-4c89-4f36-62cca816c435/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-14T15:02:40.997Z"
+    },
+    {
+      "title": "BLAZE CROWN（ブレクラ）",
+      "status": "single",
+      "appIds": {
+        "ios": 6811797329
+      },
+      "developer": "Studio Z,Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/46/9b/85469b97-be31-f265-2560-711f2da73cad/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-14T15:02:41.314Z"
+    },
+    {
+      "title": "낭인에서 쇼군으로: 방치형 RPG",
+      "status": "single",
+      "appIds": {
+        "ios": 6821806548
+      },
+      "developer": "DIGITAL CHOP",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/d3/a5/06d3a569-359a-6998-0501-870b2eda3ab6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-14T15:02:41.643Z"
     }
   ],
   "approved": [

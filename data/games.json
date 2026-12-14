@@ -76149,7 +76149,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "jp.co.mixi.monsterstrikeTW",
+        "android": "com.interserv.L3K",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -174338,8 +174338,86 @@
       "names": {
         "en": "MELTY BLOOD: TYPE LUMINA"
       }
+    },
+    "포커 블레이드": {
+      "appIds": {
+        "ios": 6840861932
+      },
+      "aliases": [],
+      "developer": "POPZLE Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/11/22/7f112287-e820-0074-28c1-e9b8bfb0dcb3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "poker-blade",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "포커 블레이드",
+        "en": "Poker Blade",
+        "ja": "ポーカーブレイド",
+        "zh-tw": "撲克之刃"
+      },
+      "legacySlugs": [
+        "포커-블레이드"
+      ]
+    },
+    "Sausage Smash": {
+      "appIds": {
+        "ios": 6845876443
+      },
+      "aliases": [],
+      "developer": "Hiroto Koshida",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/c4/ff/51c4ffd2-f893-4c89-4f36-62cca816c435/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "sausage-smash",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Sausage Smash",
+        "en": "Sausage Smash",
+        "ja": "Sausage Smash",
+        "zh-tw": "Sausage Smash"
+      }
+    },
+    "BLAZE CROWN（ブレクラ）": {
+      "appIds": {
+        "ios": 6811797329
+      },
+      "aliases": [],
+      "developer": "Studio Z,Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/46/9b/85469b97-be31-f265-2560-711f2da73cad/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "blaze-crown",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "BLAZE CROWN（ブレクラ）",
+        "en": "BLAZE CROWN（ブレクラ）",
+        "ja": "BLAZE CROWN（ブレクラ）",
+        "zh-tw": "BLAZE CROWN（ブレクラ）"
+      }
+    },
+    "낭인에서 쇼군으로: 방치형 RPG": {
+      "appIds": {
+        "ios": 6821806548
+      },
+      "aliases": [],
+      "developer": "DIGITAL CHOP",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/d3/a5/06d3a569-359a-6998-0501-870b2eda3ab6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "ronin-to-shogun-idle-rpg",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "낭인에서 쇼군으로: 방치형 RPG",
+        "en": "Ronin to Shogun: Idle RPG",
+        "ja": "信長・秀吉・家康の出世道伝説",
+        "zh-tw": "從浪人到將軍：戰國放置RPG"
+      },
+      "legacySlugs": [
+        "낭인에서-쇼군으로-방치형-rpg"
+      ]
     }
   },
-  "lastUpdated": "2026-12-14",
-  "totalGames": 9641
+  "lastUpdated": "2026-12-15",
+  "totalGames": 9645
 }

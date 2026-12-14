@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T15:02:49.665Z",
+  "updatedAt": "2026-12-14T15:02:52.002Z",
   "period": "30days",
   "games": [
     {
@@ -11,6 +11,10 @@
       "views": 11
     },
     {
+      "slug": "stylish-room-decorating-games",
+      "views": 10
+    },
+    {
       "slug": "cell-survivor-shoot-defense",
       "views": 9
     },
@@ -19,11 +23,11 @@
       "views": 9
     },
     {
-      "slug": "stylish-room-decorating-games",
-      "views": 9
+      "slug": "blight-war-idle-rpg",
+      "views": 8
     },
     {
-      "slug": "blight-war-idle-rpg",
+      "slug": "monopoly-go",
       "views": 8
     },
     {
@@ -31,15 +35,11 @@
       "views": 8
     },
     {
-      "slug": "lordrush",
-      "views": 7
-    },
-    {
-      "slug": "monopoly-go",
-      "views": 7
-    },
-    {
       "slug": "top-lords",
+      "views": 8
+    },
+    {
+      "slug": "lordrush",
       "views": 7
     },
     {
@@ -55,6 +55,10 @@
       "views": 6
     },
     {
+      "slug": "jujutsu-kaisen-phantom-parade",
+      "views": 6
+    },
+    {
       "slug": "match-factory",
       "views": 6
     },
@@ -63,19 +67,15 @@
       "views": 6
     },
     {
+      "slug": "whiteout-survival",
+      "views": 6
+    },
+    {
+      "slug": "wpl",
+      "views": 6
+    },
+    {
       "slug": "age-of-originstower-defense",
-      "views": 5
-    },
-    {
-      "slug": "cookierun-crumble-idle-rpg",
-      "views": 5
-    },
-    {
-      "slug": "jujutsu-kaisen-phantom-parade",
-      "views": 5
-    },
-    {
-      "slug": "loop-master-color-jam-sort",
       "views": 5
     }
   ]
