@@ -76153,7 +76153,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "jp.co.mixi.monsterstrikeTW",
+        "android": "com.interserv.L3K",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -174539,8 +174539,47 @@
       "names": {
         "en": "The Serena Villa Files"
       }
+    },
+    "버스풀: 색깔 버스 태우기 퍼즐": {
+      "appIds": {
+        "android": "ai.nbtstudio.busful"
+      },
+      "aliases": [],
+      "developer": "NBT Studio",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphb_q9vCR6KxAEgzwH_CV8rwKGA1jH6_y5sBrUb3k2uNvKL_6a-LYw5ogcB3bQIivFF3T3vqShyD5hE6umm_AGd0sDU_WYM",
+      "slug": "busful-color-bus-puzzle",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "버스풀: 색깔 버스 태우기 퍼즐",
+        "en": "Busful: Color Bus Puzzle",
+        "ja": "バスフル：カラーバスパズル",
+        "zh-tw": "滿員巴士：彩色巴士解謎"
+      },
+      "legacySlugs": [
+        "버스풀-색깔-버스-태우기-퍼즐"
+      ]
+    },
+    "Charades vs Alias: Word Play": {
+      "appIds": {
+        "ios": 6746690717
+      },
+      "aliases": [],
+      "developer": "Mkhytar Mkhoian",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/55/f6/8a55f686-d762-39e3-c24b-d76512d8870b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "slug": "charades-vs-alias-word-play",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Charades vs Alias: Word Play",
+        "en": "Charades vs Alias - Party Game",
+        "ja": "Charades vs Alias - Party Game",
+        "zh-tw": "Charades vs Alias: Family Game"
+      }
     }
   },
   "lastUpdated": "2026-12-15",
-  "totalGames": 9651
+  "totalGames": 9653
 }

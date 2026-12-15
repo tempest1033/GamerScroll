@@ -58197,6 +58197,41 @@
         }
       ],
       "addedAt": "2026-12-15T03:02:08.040Z"
+    },
+    {
+      "title": "버스풀: 색깔 버스 태우기 퍼즐",
+      "status": "single",
+      "appIds": {
+        "android": "ai.nbtstudio.busful"
+      },
+      "developer": "NBT Studio",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphb_q9vCR6KxAEgzwH_CV8rwKGA1jH6_y5sBrUb3k2uNvKL_6a-LYw5ogcB3bQIivFF3T3vqShyD5hE6umm_AGd0sDU_WYM",
+      "searchResults": [
+        {
+          "title": "Busy Bays: 버스 주차 퍼즐",
+          "appId": 6819312850
+        },
+        {
+          "title": "버스 소트: 교통정리 퍼즐",
+          "appId": 6787819807
+        },
+        {
+          "title": "Bus Stop Rush: 버스 교통체증 탈출",
+          "appId": 6824472912
+        }
+      ],
+      "addedAt": "2026-12-15T07:01:58.092Z"
+    },
+    {
+      "title": "Charades vs Alias: Word Play",
+      "status": "single",
+      "appIds": {
+        "ios": 6746690717
+      },
+      "developer": "Mkhytar Mkhoian",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/55/f6/8a55f686-d762-39e3-c24b-d76512d8870b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-15T07:01:58.810Z"
     }
   ],
   "approved": [
