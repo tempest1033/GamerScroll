@@ -58276,6 +58276,39 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5c/f0/3c/5cf03c21-df2c-6dd8-1c97-ae0153213276/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-12-15T11:02:11.807Z"
+    },
+    {
+      "title": "Yorozuya RPG",
+      "status": "single",
+      "appIds": {
+        "ios": 1203649456
+      },
+      "developer": "Yutaka Aoki",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d8/ed/4d/d8ed4dc3-23a2-e699-3d14-88766db88484/AppIcon-1x_U007emarketing-0-7-0-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-15T15:02:32.471Z"
+    },
+    {
+      "title": "고속도로 도로 경주자 2021",
+      "status": "single",
+      "appIds": {
+        "ios": 1550584137
+      },
+      "developer": "Max Games Production",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/da/c1/5d/dac15d0e-ff83-dcb8-6cd9-50853780f7ff/AppIcon-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-15T15:02:33.007Z"
+    },
+    {
+      "title": "Albus Bakery",
+      "status": "single",
+      "appIds": {
+        "ios": 6816501172
+      },
+      "developer": "Ibrahim SAHIN",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/85/5e/fe/855efe21-33fa-4c1a-ea83-14d10cb8b7d5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-15T15:02:33.398Z"
     }
   ],
   "approved": [

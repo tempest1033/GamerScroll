@@ -76153,7 +76153,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "jp.co.mixi.monsterstrikeTW",
+        "android": "com.interserv.L3K",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -174665,8 +174665,97 @@
         "ja": "Idle Jump Ball",
         "zh-tw": "Idle Jump Ball"
       }
+    },
+    "初音ミク ぐらふぃコレクション": {
+      "appIds": {
+        "ios_jp": 6756639889
+      },
+      "aliases": [],
+      "developer": "Crypton Future Media, Inc. Apps",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/9e/f9/ed9ef979-1709-b4ae-f102-081a38497fcf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "初音ミク-ぐらふぃコレクション",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ja": "初音ミク ぐらふぃコレクション"
+      }
+    },
+    "Yorozuya RPG": {
+      "appIds": {
+        "ios": 1203649456
+      },
+      "aliases": [],
+      "developer": "Yutaka Aoki",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d8/ed/4d/d8ed4dc3-23a2-e699-3d14-88766db88484/AppIcon-1x_U007emarketing-0-7-0-0-85-220.png/512x512bb.jpg",
+      "slug": "yorozuya-rpg",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Yorozuya RPG",
+        "en": "Yorozuya RPG",
+        "ja": "よろずやRPG",
+        "zh-cn": "百货店RPG",
+        "zh-tw": "百貨店RPG"
+      }
+    },
+    "고속도로 도로 경주자 2021": {
+      "appIds": {
+        "ios": 1550584137
+      },
+      "aliases": [],
+      "developer": "Max Games Production",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/da/c1/5d/dac15d0e-ff83-dcb8-6cd9-50853780f7ff/AppIcon-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+      "slug": "highway-roads-racer-2021",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "고속도로 도로 경주자 2021",
+        "en": "Highway Roads Racer 2021",
+        "ja": "ハイウェイロードレーサー2021",
+        "zh-cn": "公路赛车2021",
+        "zh-tw": "公路賽車2021"
+      },
+      "legacySlugs": [
+        "고속도로-도로-경주자-2021"
+      ]
+    },
+    "Albus Bakery": {
+      "appIds": {
+        "ios": 6816501172
+      },
+      "aliases": [],
+      "developer": "Ibrahim SAHIN",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/85/5e/fe/855efe21-33fa-4c1a-ea83-14d10cb8b7d5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "albus-bakery",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Albus Bakery",
+        "en": "Albus Bakery",
+        "ja": "Albus Bakery: 猫のパン屋さん",
+        "zh-tw": "Albus Bakery"
+      }
+    },
+    "Defilade": {
+      "appIds": {
+        "steam": "5246700"
+      },
+      "aliases": [],
+      "developer": "RBGames",
+      "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/f458f42ddd411d9afcea778648d79fbbeff4a6b2/capsule_231x87.jpg?t=1797346593",
+      "slug": "defilade",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Defilade"
+      }
     }
   },
-  "lastUpdated": "2026-12-15",
-  "totalGames": 9658
+  "lastUpdated": "2026-12-16",
+  "totalGames": 9663
 }
