@@ -28728,13 +28728,19 @@
     },
     {
       "title": "Slap And Run",
-      "status": "single",
+      "status": "matched",
       "appIds": {
-        "ios": 1591587100
+        "ios": 1591587100,
+        "android": "com.stoneaxe.slapandrun"
       },
       "developer": "Voodoo",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/bb/a9/9ebba928-fc68-d003-f4a6-e413f81047a9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "searchResults": [],
+      "searchResults": [
+        {
+          "title": "Slap And Run",
+          "appId": 1591587100
+        }
+      ],
       "addedAt": "2026-07-17T11:03:29.134Z"
     },
     {
@@ -58153,6 +58159,44 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/68/2b/3d/682b3d2b-471c-8f56-57f6-55118ccd34c7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-12-14T23:02:00.002Z"
+    },
+    {
+      "title": "Arrow Maze：Lucky Cash",
+      "status": "single",
+      "appIds": {
+        "android": "com.armaze.lkcash"
+      },
+      "developer": "Bhaiya Ji",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYRGiXGpdu8O9LLiXV-F6WZGYa-oTPZtzRCxnSu-x_pMg0Fda75gyxUak8k2PEInVj17vvtLjbFannURpumNJx4Igv4eg",
+      "searchResults": [
+        {
+          "title": "Arrow Rush: 화살표 탈출 퍼즐",
+          "appId": 6760890218
+        },
+        {
+          "title": "ArrowPuzzle3D4",
+          "appId": 6770496348
+        }
+      ],
+      "addedAt": "2026-12-15T03:02:07.796Z"
+    },
+    {
+      "title": "桃源暗鬼 Crimson Inferno",
+      "status": "matched",
+      "appIds": {
+        "ios_jp": 6476490037,
+        "android": "com.com2us.tougenanki.android.google.global.normal",
+        "ios": 6476490037
+      },
+      "developer": "Com2uS Corp.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/6e/08/8d6e08a0-a3de-7a4b-6e0d-a8969d435663/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [
+        {
+          "title": "桃源暗鬼 Crimson Inferno",
+          "appId": 6476490037
+        }
+      ],
+      "addedAt": "2026-12-15T03:02:08.040Z"
     }
   ],
   "approved": [

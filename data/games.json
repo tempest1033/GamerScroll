@@ -57682,14 +57682,18 @@
     },
     "Slap And Run": {
       "appIds": {
-        "ios": 1591587100
+        "ios": 1591587100,
+        "android": "com.stoneaxe.slapandrun"
       },
-      "aliases": [],
+      "aliases": [
+        "Slap and Run"
+      ],
       "developer": "Voodoo",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/bb/a9/9ebba928-fc68-d003-f4a6-e413f81047a9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "slug": "slap-and-run",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ko": "Slap And Run",
@@ -76149,7 +76153,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "com.interserv.L3K",
+        "android": "jp.co.mixi.monsterstrikeTW",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -174298,16 +174302,20 @@
     },
     "桃源暗鬼 Crimson Inferno": {
       "appIds": {
-        "ios_jp": 6476490037
+        "ios_jp": 6476490037,
+        "android": "com.com2us.tougenanki.android.google.global.normal",
+        "ios": 6476490037
       },
       "aliases": [],
       "developer": "Com2uS Corp.",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/6e/08/8d6e08a0-a3de-7a4b-6e0d-a8969d435663/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "slug": "桃源暗鬼-crimson-inferno",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
+        "ko": "桃源暗鬼 Crimson Inferno",
         "ja": "桃源暗鬼 Crimson Inferno"
       }
     },
@@ -174498,8 +174506,41 @@
       "legacySlugs": [
         "detonate-it-파괴-시뮬레이터"
       ]
+    },
+    "Arrow Maze：Lucky Cash": {
+      "appIds": {
+        "android": "com.armaze.lkcash"
+      },
+      "aliases": [],
+      "developer": "Bhaiya Ji",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYRGiXGpdu8O9LLiXV-F6WZGYa-oTPZtzRCxnSu-x_pMg0Fda75gyxUak8k2PEInVj17vvtLjbFannURpumNJx4Igv4eg",
+      "slug": "arrow-maze-lucky-cash",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Arrow Maze：Lucky Cash",
+        "en": "Arrow Maze：Lucky Cash",
+        "ja": "Arrow Maze：Lucky Cash",
+        "zh-tw": "Arrow Maze：Lucky Cash"
+      }
+    },
+    "The Serena Villa Files": {
+      "appIds": {
+        "steam": "4893850"
+      },
+      "aliases": [],
+      "developer": "Storytaco",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4893850/ac448f7b8542b28815d724203ecf498873e07024/capsule_231x87_alt_assets_0.jpg?t=1797293275",
+      "slug": "the-serena-villa-files",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "The Serena Villa Files"
+      }
     }
   },
   "lastUpdated": "2026-12-15",
-  "totalGames": 9649
+  "totalGames": 9651
 }
