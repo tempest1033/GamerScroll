@@ -58232,6 +58232,50 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/55/f6/8a55f686-d762-39e3-c24b-d76512d8870b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-12-15T07:01:58.810Z"
+    },
+    {
+      "title": "Block Reveal!",
+      "status": "single",
+      "appIds": {
+        "ios": "6788638134"
+      },
+      "developer": "Rollic Games",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/03/fa/c8/03fac867-9f44-a055-a81f-5e586d4a1820/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-15T11:02:08.915Z"
+    },
+    {
+      "title": "Mahjong Master: Match Puzzle",
+      "status": "single",
+      "appIds": {
+        "ios": 6825264351
+      },
+      "developer": "Greyfun Games",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c2/04/3f/c2043f0b-0ce4-9ff8-d93f-e7b4e51f2107/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-15T11:02:10.793Z"
+    },
+    {
+      "title": "Zero4Racer Drive",
+      "status": "single",
+      "appIds": {
+        "ios": 6812499414
+      },
+      "developer": "J-Tech Creations, Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f7/59/40/f7594017-c6a9-7e07-d275-1c54eee1d710/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-15T11:02:11.094Z"
+    },
+    {
+      "title": "Idle Jump Ball",
+      "status": "single",
+      "appIds": {
+        "ios": 6832826910
+      },
+      "developer": "HORUS ENTERTAINMENT LIMITED",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5c/f0/3c/5cf03c21-df2c-6dd8-1c97-ae0153213276/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-15T11:02:11.807Z"
     }
   ],
   "approved": [

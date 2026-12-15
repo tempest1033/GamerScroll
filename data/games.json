@@ -76153,7 +76153,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "com.interserv.L3K",
+        "android": "jp.co.mixi.monsterstrikeTW",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -174578,8 +174578,95 @@
         "ja": "Charades vs Alias - Party Game",
         "zh-tw": "Charades vs Alias: Family Game"
       }
+    },
+    "Block Reveal!": {
+      "appIds": {
+        "ios": "6788638134"
+      },
+      "aliases": [],
+      "developer": "Rollic Games",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/03/fa/c8/03fac867-9f44-a055-a81f-5e586d4a1820/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "block-reveal",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Block Reveal!",
+        "en": "Block Reveal!",
+        "ja": "Block Reveal!",
+        "zh-tw": "Block Reveal!"
+      }
+    },
+    "Mahjong Master: Match Puzzle": {
+      "appIds": {
+        "ios": 6825264351
+      },
+      "aliases": [],
+      "developer": "Greyfun Games",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c2/04/3f/c2043f0b-0ce4-9ff8-d93f-e7b4e51f2107/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "mahjong-master-match-puzzle",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Mahjong Master: Match Puzzle",
+        "en": "Mahjong Master: Match Puzzle",
+        "ja": "Mahjong Master: Match Puzzle",
+        "zh-tw": "Mahjong Master: Match Puzzle"
+      }
+    },
+    "Zero4Racer Drive": {
+      "appIds": {
+        "ios": 6812499414
+      },
+      "aliases": [],
+      "developer": "J-Tech Creations, Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f7/59/40/f7594017-c6a9-7e07-d275-1c54eee1d710/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+      "slug": "zero4racer-drive",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Zero4Racer Drive",
+        "en": "Zero4Racer Drive",
+        "ja": "Zero4Racer Drive",
+        "zh-tw": "Zero4Racer Drive"
+      }
+    },
+    "杯杯啵啵 Cup Cup Pop": {
+      "appIds": {
+        "ios_tw": 6836149553
+      },
+      "aliases": [],
+      "developer": "Yun-Tsai Lung",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/c3/96/84c39659-3955-80f6-5736-372aae4d9573/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "杯杯啵啵-cup-cup-pop",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-tw": "杯杯啵啵 Cup Cup Pop"
+      }
+    },
+    "Idle Jump Ball": {
+      "appIds": {
+        "ios": 6832826910
+      },
+      "aliases": [],
+      "developer": "HORUS ENTERTAINMENT LIMITED",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5c/f0/3c/5cf03c21-df2c-6dd8-1c97-ae0153213276/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "idle-jump-ball",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Idle Jump Ball",
+        "en": "Idle Jump Ball",
+        "ja": "Idle Jump Ball",
+        "zh-tw": "Idle Jump Ball"
+      }
     }
   },
   "lastUpdated": "2026-12-15",
-  "totalGames": 9653
+  "totalGames": 9658
 }
