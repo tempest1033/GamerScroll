@@ -58309,6 +58309,112 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/85/5e/fe/855efe21-33fa-4c1a-ea83-14d10cb8b7d5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-12-15T15:02:33.398Z"
+    },
+    {
+      "title": "스노우 랜드 서바이벌",
+      "status": "single",
+      "appIds": {
+        "ios": 6845875231
+      },
+      "developer": "SANGSANGLYEOG",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/82/ed/0982edef-78f5-a1cf-3ada-137fc68e3ac6/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-15T19:02:00.893Z"
+    },
+    {
+      "title": "두근두근 경비 일기!",
+      "status": "single",
+      "appIds": {
+        "android": "com.storytaco.pc14mclient"
+      },
+      "developer": "StoryTaco.Inc",
+      "icon": "https://play-lh.googleusercontent.com/jO8inMts1_e8-5ifQxsMivQkmBHGcrFOHQHGSgnNWibVPtsh69_gwoUPPuM0MxV4tdr-0GyFVdu0SE8P98ztLg",
+      "searchResults": [],
+      "addedAt": "2026-12-15T19:02:01.233Z"
+    },
+    {
+      "title": "Slice Out: Cut & Drop",
+      "status": "single",
+      "appIds": {
+        "ios": 6837265736
+      },
+      "developer": "Deniz Sevincli",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/68/51/a06851a7-3f37-9e5c-3d0e-41db05132cf7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-15T19:02:01.609Z"
+    },
+    {
+      "title": "Cash Knot: Untie Puzzle",
+      "status": "single",
+      "appIds": {
+        "android": "com.cashknotuntiepuzzlezl.game"
+      },
+      "developer": "Boston House Condominium Association",
+      "icon": "https://play-lh.googleusercontent.com/ClI7WbRsZrRvneOPp2rq9jbYybchc9ik2M8j9Q9bBxyO-fhrvcaHtozmT_aWI5RN14flB7gwtVqkb_Z3qvWE-A",
+      "searchResults": [
+        {
+          "title": "Tangled Rope: Solve Puzzles!",
+          "appId": 6599838025
+        },
+        {
+          "title": "Tangle Master 3D",
+          "appId": 1512799121
+        },
+        {
+          "title": "얽힌 마스터 - 꼬인 밧줄 매듭 풀기 게임",
+          "appId": 6475159809
+        }
+      ],
+      "addedAt": "2026-12-15T19:02:02.137Z"
+    },
+    {
+      "title": "Quiet Lands: 마을 건설 서바이벌",
+      "status": "single",
+      "appIds": {
+        "android": "tech.angrypebble.quietlands"
+      },
+      "developer": "Angry Pebble",
+      "icon": "https://play-lh.googleusercontent.com/bxHCj8_DajH6VMkAJWysoAhxVbfoitpzQX2HHIuQSN4KjvyEwmGr4IDtPf2yikKg_qle8px-zDp9oRP6ORjffA",
+      "searchResults": [
+        {
+          "title": "검투사 키우기: 역사 서바이벌 액션 RPG",
+          "appId": 1559909807
+        },
+        {
+          "title": "Pocket Tales: 서바이벌 게임",
+          "appId": 6738091256
+        },
+        {
+          "title": "서바이벌 아일랜드: 건설 제작, 무인도 게임 Game",
+          "appId": 1585122037
+        }
+      ],
+      "addedAt": "2026-12-15T19:02:05.390Z"
+    },
+    {
+      "title": "Brain Who? 까다로운 수수께끼 테스트",
+      "status": "matched",
+      "appIds": {
+        "android": "com.braindom2riddle",
+        "ios": 1526842079
+      },
+      "developer": "Teos Oyun",
+      "icon": "https://play-lh.googleusercontent.com/xA54hhxp2JrFseAu9Rpm73kcjTlQCxN8iosfd_0hb968WDPbvi6lQf4LRrn3BPqsoXmZgxUj1oOR_JVIJlX1sbw",
+      "searchResults": [
+        {
+          "title": "Brain Who? 까다로운 수수께끼 테스트",
+          "appId": 1526842079
+        },
+        {
+          "title": "Flashback: 까다로운 재미있는 수수께끼",
+          "appId": 1630338576
+        },
+        {
+          "title": "브레인 테스트 (Brain Test): 까다로운 퍼즐",
+          "appId": 1486214495
+        }
+      ],
+      "addedAt": "2026-12-15T19:02:06.459Z"
     }
   ],
   "approved": [

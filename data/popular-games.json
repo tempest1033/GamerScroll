@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T15:02:52.002Z",
+  "updatedAt": "2026-12-15T19:02:14.370Z",
   "period": "30days",
   "games": [
     {
@@ -7,8 +7,16 @@
       "views": 12
     },
     {
+      "slug": "silver-palace",
+      "views": 12
+    },
+    {
       "slug": "pirate-legends-idle-rpg",
       "views": 11
+    },
+    {
+      "slug": "sled-surfers",
+      "views": 10
     },
     {
       "slug": "stylish-room-decorating-games",
@@ -19,7 +27,19 @@
       "views": 9
     },
     {
-      "slug": "sled-surfers",
+      "slug": "lordrush",
+      "views": 9
+    },
+    {
+      "slug": "match-factory",
+      "views": 9
+    },
+    {
+      "slug": "monopoly-go",
+      "views": 9
+    },
+    {
+      "slug": "top-lords",
       "views": 9
     },
     {
@@ -27,7 +47,7 @@
       "views": 8
     },
     {
-      "slug": "monopoly-go",
+      "slug": "roblox",
       "views": 8
     },
     {
@@ -35,31 +55,19 @@
       "views": 8
     },
     {
-      "slug": "top-lords",
-      "views": 8
-    },
-    {
-      "slug": "lordrush",
+      "slug": "3d-driving-class",
       "views": 7
     },
     {
-      "slug": "3d-driving-class",
-      "views": 6
+      "slug": "go-go-pogo-cat",
+      "views": 7
     },
     {
       "slug": "age-of-origins",
       "views": 6
     },
     {
-      "slug": "go-go-pogo-cat",
-      "views": 6
-    },
-    {
       "slug": "jujutsu-kaisen-phantom-parade",
-      "views": 6
-    },
-    {
-      "slug": "match-factory",
       "views": 6
     },
     {
@@ -69,14 +77,6 @@
     {
       "slug": "whiteout-survival",
       "views": 6
-    },
-    {
-      "slug": "wpl",
-      "views": 6
-    },
-    {
-      "slug": "age-of-originstower-defense",
-      "views": 5
     }
   ]
 }

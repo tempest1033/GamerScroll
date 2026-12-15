@@ -76153,7 +76153,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "com.interserv.L3K",
+        "android": "jp.co.fantag.frontline",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -174754,8 +174754,148 @@
       "names": {
         "en": "Defilade"
       }
+    },
+    "스노우 랜드 서바이벌": {
+      "appIds": {
+        "ios": 6845875231
+      },
+      "aliases": [],
+      "developer": "SANGSANGLYEOG",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/82/ed/0982edef-78f5-a1cf-3ada-137fc68e3ac6/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+      "slug": "snow-land-survival",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "스노우 랜드 서바이벌",
+        "en": "Snow Land Survival",
+        "ja": "スノーランド サバイバル",
+        "zh-tw": "雪境生存"
+      },
+      "legacySlugs": [
+        "스노우-랜드-서바이벌"
+      ]
+    },
+    "두근두근 경비 일기!": {
+      "appIds": {
+        "android": "com.storytaco.pc14mclient"
+      },
+      "aliases": [],
+      "developer": "StoryTaco.Inc",
+      "icon": "https://play-lh.googleusercontent.com/jO8inMts1_e8-5ifQxsMivQkmBHGcrFOHQHGSgnNWibVPtsh69_gwoUPPuM0MxV4tdr-0GyFVdu0SE8P98ztLg",
+      "slug": "the-serena-villa-files-storytacoinc",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "두근두근 경비 일기!",
+        "en": "The Serena Villa Files",
+        "ja": "男子禁制！ハウスセレナ",
+        "zh-tw": "男性止步！美女公寓的秘密"
+      },
+      "legacySlugs": [
+        "두근두근-경비-일기"
+      ]
+    },
+    "Slice Out: Cut & Drop": {
+      "appIds": {
+        "ios": 6837265736
+      },
+      "aliases": [],
+      "developer": "Deniz Sevincli",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/68/51/a06851a7-3f37-9e5c-3d0e-41db05132cf7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "slice-out-cut-drop",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Slice Out: Cut & Drop",
+        "en": "Slice Out: Cut & Drop",
+        "ja": "Slice Out: Cut & Drop",
+        "zh-tw": "Slice Out: Cut & Drop"
+      }
+    },
+    "Cash Knot: Untie Puzzle": {
+      "appIds": {
+        "android": "com.cashknotuntiepuzzlezl.game"
+      },
+      "aliases": [],
+      "developer": "Boston House Condominium Association",
+      "icon": "https://play-lh.googleusercontent.com/ClI7WbRsZrRvneOPp2rq9jbYybchc9ik2M8j9Q9bBxyO-fhrvcaHtozmT_aWI5RN14flB7gwtVqkb_Z3qvWE-A",
+      "slug": "cash-knot-untie-puzzle",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Cash Knot: Untie Puzzle",
+        "en": "Cash Knot: Untie Puzzle",
+        "ja": "Cash Knot: Untie Puzzle",
+        "zh-tw": "Cash Knot: Untie Puzzle"
+      }
+    },
+    "一扫而空": {
+      "appIds": {
+        "ios_cn": 6841434944
+      },
+      "aliases": [],
+      "developer": "栋 刘",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/35/de/6f35deaa-ac6d-2afd-98e6-55b5607290b7/AppIcon-0-1x_U007ephone-0-1-85-220-0.png/512x512bb.jpg",
+      "slug": "一扫而空",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "en": "一扫而空",
+        "ja": "一扫而空",
+        "zh-cn": "一扫而空",
+        "zh-tw": "一扫而空"
+      }
+    },
+    "Quiet Lands: 마을 건설 서바이벌": {
+      "appIds": {
+        "android": "tech.angrypebble.quietlands"
+      },
+      "aliases": [],
+      "developer": "Angry Pebble",
+      "icon": "https://play-lh.googleusercontent.com/bxHCj8_DajH6VMkAJWysoAhxVbfoitpzQX2HHIuQSN4KjvyEwmGr4IDtPf2yikKg_qle8px-zDp9oRP6ORjffA",
+      "slug": "quiet-lands-colony-survival",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Quiet Lands: 마을 건설 서바이벌",
+        "en": "Quiet Lands: Colony Survival",
+        "ja": "Quiet Lands: 村づくりサバイバル",
+        "zh-tw": "Quiet Lands：殖民地生存"
+      },
+      "legacySlugs": [
+        "quiet-lands-마을-건설-서바이벌"
+      ]
+    },
+    "Brain Who? 까다로운 수수께끼 테스트": {
+      "appIds": {
+        "android": "com.braindom2riddle",
+        "ios": 1526842079
+      },
+      "aliases": [],
+      "developer": "Teos Oyun",
+      "icon": "https://play-lh.googleusercontent.com/xA54hhxp2JrFseAu9Rpm73kcjTlQCxN8iosfd_0hb968WDPbvi6lQf4LRrn3BPqsoXmZgxUj1oOR_JVIJlX1sbw",
+      "slug": "brain-who-tricky-riddle-tests",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "names": {
+        "ko": "Brain Who? 까다로운 수수께끼 테스트",
+        "en": "Brain Who? Tricky Riddle Tests",
+        "ja": "Brain Who? 難解な謎テスト",
+        "zh-tw": "Brain Who？棘手謎題測試"
+      },
+      "legacySlugs": [
+        "brain-who-까다로운-수수께끼-테스트"
+      ]
     }
   },
   "lastUpdated": "2026-12-16",
-  "totalGames": 9663
+  "totalGames": 9670
 }
