@@ -76153,7 +76153,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "jp.co.fantag.frontline",
+        "android": "com.interserv.L3K",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -113380,21 +113380,28 @@
     },
     "Rogue Defense: Hybrid Tower TD": {
       "appIds": {
-        "ios": "6749408222"
+        "ios": "6749408222",
+        "android": "com.cyberjoy.x3"
       },
-      "aliases": [],
+      "aliases": [
+        "로그라이크 디펜스 (Rogue Defense)"
+      ],
       "developer": "CYBERJOY LIMITED",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/2a/9b/b52a9bcb-440a-ee63-eeb4-9e6f30debc91/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "slug": "rogue-defense-hybrid-tower-td",
+      "slug": "rogue-defense",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ko": "Rogue Defense: Hybrid Tower TD",
         "en": "Rogue Defense: Hybrid Tower TD",
         "ja": "Rogue Defense: Hybrid Tower TD",
         "zh-tw": "Rogue Defense: Hybrid Tower TD"
-      }
+      },
+      "legacySlugs": [
+        "rogue-defense-hybrid-tower-td"
+      ]
     },
     "시계 제조공-놀라운 매치3": {
       "appIds": {
@@ -167833,14 +167840,16 @@
     },
     "파칭코 롤플레잉 — 디펜스": {
       "appIds": {
-        "android": "com.game.pachinkorpg"
+        "android": "com.game.pachinkorpg",
+        "ios": 6831693385
       },
       "aliases": [],
       "developer": "SayGames Ltd",
       "icon": "https://play-lh.googleusercontent.com/camkpSEmg95woU_iFPqLpSM2zREEiL0m2S9CF39MIG9i3kyDv8AIXvePc3_aYAj-V4nSJhyNTGo43m6VF6NIMnk",
       "slug": "pachinko-rpg-tower-defense",
       "platforms": [
-        "android"
+        "android",
+        "ios"
       ],
       "names": {
         "ko": "파칭코 롤플레잉 — 디펜스",
@@ -173265,14 +173274,16 @@
     },
     "Base Demolish": {
       "appIds": {
-        "ios": 6797715356
+        "ios": 6797715356,
+        "android": "com.puffer.basedemolish"
       },
       "aliases": [],
       "developer": "Voodoo",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1f/c3/a8/1fc3a88c-5659-951c-a2ac-cd8470f88c37/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "slug": "base-demolish",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ko": "Base Demolish",
@@ -174894,8 +174905,45 @@
       "legacySlugs": [
         "brain-who-까다로운-수수께끼-테스트"
       ]
+    },
+    "壁ごし｜2人で協力する脱出ゲーム": {
+      "appIds": {
+        "ios": 6832818981
+      },
+      "aliases": [],
+      "developer": "JUNYA TOGA",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cb/04/8b/cb048b4b-6e3c-6a7e-7487-9ca547fd90ce/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "2-junya-toga",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "壁ごし｜2人で協力する脱出ゲーム",
+        "en": "Kabegoshi: Two-Player Escape",
+        "ja": "壁ごし｜2人で協力する脱出ゲーム",
+        "zh-tw": "壁ごし｜2人で協力する脱出ゲーム"
+      }
+    },
+    "Super Racing GT : Drag Pro": {
+      "appIds": {
+        "ios": 1228573105
+      },
+      "aliases": [],
+      "developer": "PLAYTOUCH",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/b7/4a/1bb74a47-7eee-d0c1-4566-fac640a54fe9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "super-racing-gt-drag-pro",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Super Racing GT : Drag Pro",
+        "en": "Super Racing GT : Drag Pro",
+        "ja": "Super Racing GT : Drag Pro",
+        "zh-cn": "Super Racing GT : Drag Pro !",
+        "zh-tw": "Super Racing GT : Drag Pro !"
+      }
     }
   },
   "lastUpdated": "2026-12-16",
-  "totalGames": 9670
+  "totalGames": 9672
 }

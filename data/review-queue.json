@@ -57436,13 +57436,27 @@
     },
     {
       "title": "Base Demolish",
-      "status": "single",
+      "status": "matched",
       "appIds": {
-        "ios": 6797715356
+        "ios": 6797715356,
+        "android": "com.puffer.basedemolish"
       },
       "developer": "Voodoo",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1f/c3/a8/1fc3a88c-5659-951c-a2ac-cd8470f88c37/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "searchResults": [],
+      "searchResults": [
+        {
+          "title": "Base Demolish",
+          "appId": 6797715356
+        },
+        {
+          "title": "Magic Attack - Destruct Lab",
+          "appId": 6477367017
+        },
+        {
+          "title": "Pixel Attack",
+          "appId": 6450583939
+        }
+      ],
       "addedAt": "2026-12-11T05:01:58.503Z"
     },
     {
@@ -58415,6 +58429,52 @@
         }
       ],
       "addedAt": "2026-12-15T19:02:06.459Z"
+    },
+    {
+      "title": "壁ごし｜2人で協力する脱出ゲーム",
+      "status": "single",
+      "appIds": {
+        "ios": 6832818981
+      },
+      "developer": "JUNYA TOGA",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cb/04/8b/cb048b4b-6e3c-6a7e-7487-9ca547fd90ce/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-15T23:02:11.242Z"
+    },
+    {
+      "title": "Super Racing GT : Drag Pro",
+      "status": "single",
+      "appIds": {
+        "ios": 1228573105
+      },
+      "developer": "PLAYTOUCH",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/b7/4a/1bb74a47-7eee-d0c1-4566-fac640a54fe9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-15T23:02:11.468Z"
+    },
+    {
+      "title": "로그라이크 디펜스 (Rogue Defense)",
+      "status": "single",
+      "appIds": {
+        "android": "com.cyberjoy.x3"
+      },
+      "developer": "CyberJoy Games",
+      "icon": "https://play-lh.googleusercontent.com/V2YaUxoJiw1GKnKh7cR9eN5SL0x2lLJXBiiXjpSXNCq2ZFLvs7zyeqZP2RMsXIFO_yklvPIG5BzS5SEHmKBG",
+      "searchResults": [
+        {
+          "title": "세포 특공대 - 전략형 타워 디펜스",
+          "appId": 6746465127
+        },
+        {
+          "title": "벙커디펜스: 빠른 무한 물량 막기",
+          "appId": 6753645951
+        },
+        {
+          "title": "좀비 웨이브스",
+          "appId": 6443760593
+        }
+      ],
+      "addedAt": "2026-12-15T23:02:12.775Z"
     }
   ],
   "approved": [
