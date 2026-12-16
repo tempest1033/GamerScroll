@@ -1,18 +1,26 @@
 {
-  "updatedAt": "2026-12-15T19:02:14.370Z",
+  "updatedAt": "2026-12-16T19:02:19.732Z",
   "period": "30days",
   "games": [
+    {
+      "slug": "silver-palace",
+      "views": 15
+    },
     {
       "slug": "epic-seven-smilegate-holdings",
       "views": 12
     },
     {
-      "slug": "silver-palace",
-      "views": 12
+      "slug": "lordrush",
+      "views": 11
     },
     {
       "slug": "pirate-legends-idle-rpg",
       "views": 11
+    },
+    {
+      "slug": "monopoly-go",
+      "views": 10
     },
     {
       "slug": "sled-surfers",
@@ -27,15 +35,7 @@
       "views": 9
     },
     {
-      "slug": "lordrush",
-      "views": 9
-    },
-    {
       "slug": "match-factory",
-      "views": 9
-    },
-    {
-      "slug": "monopoly-go",
       "views": 9
     },
     {
@@ -59,6 +59,10 @@
       "views": 7
     },
     {
+      "slug": "7rビッグドリーム-the-golden-pusher",
+      "views": 7
+    },
+    {
       "slug": "go-go-pogo-cat",
       "views": 7
     },
@@ -67,15 +71,11 @@
       "views": 6
     },
     {
+      "slug": "apex-hunter-animal-shooting",
+      "views": 6
+    },
+    {
       "slug": "jujutsu-kaisen-phantom-parade",
-      "views": 6
-    },
-    {
-      "slug": "nonogram-jigsaw-number-game",
-      "views": 6
-    },
-    {
-      "slug": "whiteout-survival",
       "views": 6
     }
   ]

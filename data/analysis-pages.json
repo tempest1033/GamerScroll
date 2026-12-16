@@ -496,6 +496,13 @@
   "zh-cn",
   "zh-tw"
  ],
+ "blaze-crown": [
+  "en",
+  "ja",
+  "ko",
+  "zh-cn",
+  "zh-tw"
+ ],
  "bleach-brave-souls": [
   "en",
   "ja",
@@ -4948,7 +4955,7 @@
   "zh-cn",
   "zh-tw"
  ],
- "rogue-defense-hybrid-tower-td": [
+ "rogue-defense": [
   "en",
   "ja",
   "ko",
@@ -5529,7 +5536,7 @@
   "zh-cn",
   "zh-tw"
  ],
- "suck-it-up-tm-hole-them-all": [
+ "suck-it-up": [
   "en",
   "ja",
   "ko",
@@ -8231,13 +8238,6 @@
   "zh-cn",
   "zh-tw"
  ],
- "丞相請出山破局": [
-  "en",
-  "ja",
-  "ko",
-  "zh-cn",
-  "zh-tw"
- ],
  "主公快逃歡樂擰螺絲": [
   "en",
   "ja",
@@ -10604,6 +10604,13 @@
   "zh-cn",
   "zh-tw"
  ],
+ "无尽保卫战-合金弹头联动": [
+  "en",
+  "ja",
+  "ko",
+  "zh-cn",
+  "zh-tw"
+ ],
  "无尽冬日": [
   "en",
   "ja",
@@ -12039,13 +12046,6 @@
   "zh-cn",
   "zh-tw"
  ],
- "织梦森林-种一朵花织一场梦": [
-  "en",
-  "ja",
-  "ko",
-  "zh-cn",
-  "zh-tw"
- ],
  "绝区零": [
   "en",
   "ja",
@@ -13432,13 +13432,6 @@
   "zh-cn",
   "zh-tw"
  ],
- "궁3d": [
-  "en",
-  "ja",
-  "ko",
-  "zh-cn",
-  "zh-tw"
- ],
  "궁영롱몽": [
   "en",
   "ja",
@@ -13796,6 +13789,13 @@
   "zh-cn",
   "zh-tw"
  ],
+ "묵청대도-깨어난-사북성": [
+  "en",
+  "ja",
+  "ko",
+  "zh-cn",
+  "zh-tw"
+ ],
  "묵청대도-바운티": [
   "en",
   "ja",
@@ -14035,13 +14035,6 @@
   "zh-tw"
  ],
  "실크로드-어게인": [
-  "en",
-  "ja",
-  "ko",
-  "zh-cn",
-  "zh-tw"
- ],
- "심쿵신궁-연대기": [
   "en",
   "ja",
   "ko",

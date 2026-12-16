@@ -76160,7 +76160,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "com.interserv.L3K",
+        "android": "jp.co.mixi.monsterstrikeTW",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -174688,21 +174688,6 @@
         "zh-tw": "Idle Jump Ball"
       }
     },
-    "初音ミク ぐらふぃコレクション": {
-      "appIds": {
-        "ios_jp": 6756639889
-      },
-      "aliases": [],
-      "developer": "Crypton Future Media, Inc. Apps",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/9e/f9/ed9ef979-1709-b4ae-f102-081a38497fcf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "slug": "初音ミク-ぐらふぃコレクション",
-      "platforms": [
-        "ios"
-      ],
-      "names": {
-        "ja": "初音ミク ぐらふぃコレクション"
-      }
-    },
     "Yorozuya RPG": {
       "appIds": {
         "ios": 1203649456
@@ -175194,8 +175179,258 @@
         "zh-cn": "GoGoMk",
         "zh-tw": "GoGoMk"
       }
+    },
+    "Tidy Room Buster: Clean Puzzle": {
+      "appIds": {
+        "ios": 6835926109
+      },
+      "aliases": [],
+      "developer": "UNICO STUDIO",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2b/a8/28/2ba82844-a514-992c-1076-876734278534/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "tidy-room-buster-clean-puzzle",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Tidy Room Buster: Clean Puzzle",
+        "en": "Tidy Room Buster: Clean Puzzle",
+        "ja": "Tidy Room Buster: Clean Puzzle",
+        "zh-tw": "Tidy Room Buster: Clean Puzzle"
+      }
+    },
+    "Rotate Prism Ring": {
+      "appIds": {
+        "android": "com.rprismhaj.ringajka.csajhbnc"
+      },
+      "aliases": [],
+      "developer": "Xapzdev",
+      "icon": "https://play-lh.googleusercontent.com/B4BIAxxTRqV26naDcGOTvQAuptC1TbRkReI2V4sHZ1Tgs9QDMaLVLjCzxWolvjF9X1sKROz59YCO9jmY8pO-D08",
+      "slug": "rotate-prism-ring",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Rotate Prism Ring",
+        "en": "Rotate Prism Ring",
+        "ja": "Rotate Prism Ring",
+        "zh-tw": "Rotate Prism Ring"
+      }
+    },
+    "Midnight Highway": {
+      "appIds": {
+        "ios": 6813281946
+      },
+      "aliases": [],
+      "developer": "project MEARI",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/55/60/9e556063-aa75-4147-2bd8-24c94faca7ca/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "midnight-highway",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Midnight Highway",
+        "en": "Midnight Highway",
+        "ja": "Midnight Highway",
+        "zh-tw": "Midnight Highway"
+      }
+    },
+    "初音ミクぐらふぃコレクションなぞの音楽すい星Re:Merge": {
+      "appIds": {
+        "android": "jp.co.crypton.pzmk",
+        "ios_jp": 6756639889
+      },
+      "aliases": [
+        "初音ミク ぐらふぃコレクション"
+      ],
+      "developer": "クリプトン・フューチャー・メディア株式会社",
+      "icon": "https://play-lh.googleusercontent.com/pwbmMlV5qjel7fWUhwDUkaNY5H83eN4vU2negjNQAbnSZU37i9jUz_hWVFH5OQ01on0euI5WNhTq-jQEeMJogw",
+      "slug": "remerge",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "names": {
+        "ko": "初音ミクぐらふぃコレクションなぞの音楽すい星Re:Merge",
+        "ja": "初音ミクぐらふぃコレクションなぞの音楽すい星Re:Merge"
+      },
+      "legacySlugs": [
+        "初音ミク-ぐらふぃコレクション"
+      ]
+    },
+    "キミイロアカデミア：女性向けキャラクリ×AIチャット": {
+      "appIds": {
+        "android": "jp.corocrea.kimiiroacademia"
+      },
+      "aliases": [],
+      "developer": "COROCREA",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYtMxlDTwPSp2lbWz9fV-1GR1IIbo0hXuDw7TtuGcGsA8QHAQLgm-lxoT2OSV6tfjAsZdJQyyx1Wrdcvymc-yrk3fZcNp8",
+      "slug": "ai-corocrea",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "キミイロアカデミア：女性向けキャラクリ×AIチャット",
+        "ja": "キミイロアカデミア：女性向けキャラクリ×AIチャット"
+      }
+    },
+    "Prank House Escape - 고양이 시뮬레이터": {
+      "appIds": {
+        "android": "com.uc.animal.hide.seek"
+      },
+      "aliases": [],
+      "developer": "Meow Potato Games",
+      "icon": "https://play-lh.googleusercontent.com/PQhzuefdTZYoz0oJbF5LC0ssP2b6cywsmyLA7NRh2TNrvy_t1LnTBvQtD0MqWbUH1Nqpsws2NREheHh2pqnJTA",
+      "slug": "prank-house-escape",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Prank House Escape - 고양이 시뮬레이터",
+        "en": "Prank House Escape",
+        "ja": "Prank House Escape - 猫シミュレーター",
+        "zh-tw": "Prank House Escape"
+      },
+      "legacySlugs": [
+        "prank-house-escape-고양이-시뮬레이터"
+      ]
+    },
+    "탈출 게임: 마음이 힐링되는 욕실": {
+      "appIds": {
+        "android": "com.libertyplant.playPLANT.BATHROOM",
+        "ios": 6820873007
+      },
+      "aliases": [],
+      "developer": "playPLANT",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaH8TQXN2kXH6f4BsOw6432BwjSNzGeg3nQoTjSkSGHBKD_vH5tMdirhCU54NjAGq74LzAj8ryKYZZNTMGNFV8cuZmEtw",
+      "slug": "escape-game-cozy-bathroom",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "names": {
+        "ko": "탈출 게임: 마음이 힐링되는 욕실",
+        "en": "escape game: Cozy BATHROOM",
+        "ja": "脱出ゲーム：心を癒すバスルーム",
+        "zh-tw": "逃脫遊戲：療癒心靈的浴室"
+      },
+      "legacySlugs": [
+        "탈출-게임-마음이-힐링되는-욕실"
+      ]
+    },
+    "Postcard Cats: Hidden Object": {
+      "appIds": {
+        "android": "com.doubleugames.ng.grp1.ftc"
+      },
+      "aliases": [],
+      "developer": "DoubleUGames",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZ9J_mmHPLD9sAnZKunOjfXcCCW5vqvokXXW-HcT8Qc8Noho69--rn70ICzR1X4pLXIlBUpqW9NLTApklqkOh3PMsbbVS0",
+      "slug": "postcard-cats-hidden-object",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Postcard Cats: Hidden Object",
+        "en": "Postcard Cats: Hidden Object",
+        "ja": "Postcard Cats：ねこ探し・隠し絵パズル",
+        "zh-tw": "Postcard Cats: Hidden Object"
+      }
+    },
+    "Search My Room": {
+      "appIds": {
+        "android": "cozy.tidy.room.find.sort.match.puzzle.goods.spot",
+        "ios": 6838615941
+      },
+      "aliases": [],
+      "developer": "AIM TOP GAME TECHNOLOGY LIMITED",
+      "icon": "https://play-lh.googleusercontent.com/yChAqKBBYtX16v2-loaro_LjiAnmg87JFtJesUgjzTOeSygqWlDRS77H1EPSjQ7rzyP2GnNeTdrwRrod6JIK",
+      "slug": "search-my-room",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "names": {
+        "ko": "Search My Room",
+        "en": "Search My Room",
+        "ja": "Search My Room",
+        "zh-tw": "Search My Room"
+      }
+    },
+    "Rhythm Drum: Beat Game": {
+      "appIds": {
+        "android": "com.bbt.drumtube.android"
+      },
+      "aliases": [],
+      "developer": "BeatBitTech",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZblrH0m3J4HkSm4XoUYlbrRs-nNXWFypYW2PGgz2GLlD3_AssdN8Ysbf_CcHVPDNU8jKo1ka4CzSy09ReAcMbNbgig8Ljj",
+      "slug": "rhythm-drum-beat-game",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Rhythm Drum: Beat Game",
+        "en": "Rhythm Drum: Beat Game",
+        "ja": "Rhythm Drum: Beat Game",
+        "zh-tw": "Rhythm Drum: Beat Game"
+      }
+    },
+    "打寶大作戰": {
+      "appIds": {
+        "android": "com.cwjoy.lootbattle"
+      },
+      "aliases": [],
+      "developer": "CwGames",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZnwvXddY6Y0GcTIRtaoBuZEbgjPsElhdNremAUsdYbCaXOWOzeevFg-deOZN8glcOp9hclhCcHBkhbAKDU-mf6lbZ6vQ",
+      "slug": "",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "打寶大作戰",
+        "zh-tw": "打寶大作戰"
+      }
+    },
+    "Start over rise": {
+      "appIds": {
+        "android": "com.startover.rise.gp"
+      },
+      "aliases": [],
+      "developer": "Crazy Axiu",
+      "icon": "https://play-lh.googleusercontent.com/wjCgPPKVKnvjNntIsYymflKdvtwR-Ij99LRkPIvnp3Loi3ut62IS9LcxJ9uYWR73QbnqOMTxEF19KZlGgnk-jw",
+      "slug": "start-over-rise",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Start over rise",
+        "en": "Start over rise",
+        "ja": "Start over rise",
+        "zh-tw": "Start over rise"
+      }
+    },
+    "여행하는 용사 RPG: 턴제 모험": {
+      "appIds": {
+        "android": "com.kidapp.yusharpg",
+        "ios": 6820932283
+      },
+      "aliases": [],
+      "developer": "KidsAppGames",
+      "icon": "https://play-lh.googleusercontent.com/4f2SxuGvkznCAyUlo0FpzUh0CKWQrHGFiOFav0n-I8KwdD66riFGXoyfp7BlD1sPQ7kp_r_0gOCTegwh0eWOlA",
+      "slug": "the-traveling-hero-rpg",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "names": {
+        "ko": "여행하는 용사 RPG: 턴제 모험",
+        "en": "The Traveling Hero RPG",
+        "ja": "RPG 勇者の旅日記",
+        "zh-tw": "旅途勇者RPG：回合制冒險"
+      },
+      "legacySlugs": [
+        "여행하는-용사-rpg-턴제-모험"
+      ]
     }
   },
   "lastUpdated": "2026-12-17",
-  "totalGames": 9686
+  "totalGames": 9698
 }
