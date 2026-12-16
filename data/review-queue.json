@@ -58475,6 +58475,30 @@
         }
       ],
       "addedAt": "2026-12-15T23:02:12.775Z"
+    },
+    {
+      "title": "Animal Makeover: ASMR Cleaning",
+      "status": "single",
+      "appIds": {
+        "android": "com.animal.makeover.asmr.cleaning.pet"
+      },
+      "developer": "CAT Studio",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYG4Ua9vCdTh9yAj_veqHlevTaEsjTOMX7dCeVfKCciEXRt0lmt2AsrhAJvL3RtUaNwLXXn1HsjaCui6yAskHSoL884iA",
+      "searchResults": [
+        {
+          "title": "Animal Makeover ASMR MiniGames",
+          "appId": 6810219724
+        },
+        {
+          "title": "Perfect Makeover Cleaning ASMR",
+          "appId": 6754549880
+        },
+        {
+          "title": "스킨케어 타임: 메이크오버 ASMR",
+          "appId": 6738948332
+        }
+      ],
+      "addedAt": "2026-12-16T03:01:53.452Z"
     }
   ],
   "approved": [

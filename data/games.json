@@ -76153,7 +76153,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "com.interserv.L3K",
+        "android": "jp.co.mixi.monsterstrikeTW",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -174942,8 +174942,41 @@
         "zh-cn": "Super Racing GT : Drag Pro !",
         "zh-tw": "Super Racing GT : Drag Pro !"
       }
+    },
+    "Animal Makeover: ASMR Cleaning": {
+      "appIds": {
+        "android": "com.animal.makeover.asmr.cleaning.pet"
+      },
+      "aliases": [],
+      "developer": "CAT Studio",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYG4Ua9vCdTh9yAj_veqHlevTaEsjTOMX7dCeVfKCciEXRt0lmt2AsrhAJvL3RtUaNwLXXn1HsjaCui6yAskHSoL884iA",
+      "slug": "animal-makeover-asmr-cleaning",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Animal Makeover: ASMR Cleaning",
+        "en": "Animal Makeover: ASMR Cleaning",
+        "ja": "Animal Makeover: ASMR Cleaning",
+        "zh-tw": "Animal Makeover: ASMR Cleaning"
+      }
+    },
+    "American Truck Simulator - Road Trip: RAM & Dodge": {
+      "appIds": {
+        "steam": "3793190"
+      },
+      "aliases": [],
+      "developer": "SCS Software",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3793190/240ecab2751c61c78091c91db4b9974fb448b1b0/capsule_231x87.jpg?t=1797357168",
+      "slug": "american-truck-simulator-road-trip-ram-dodge",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "American Truck Simulator - Road Trip: RAM & Dodge"
+      }
     }
   },
   "lastUpdated": "2026-12-16",
-  "totalGames": 9672
+  "totalGames": 9674
 }
