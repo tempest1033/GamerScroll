@@ -58602,6 +58602,17 @@
         }
       ],
       "addedAt": "2026-12-16T11:02:01.442Z"
+    },
+    {
+      "title": "GoGoMk",
+      "status": "single",
+      "appIds": {
+        "ios": 6842377670
+      },
+      "developer": "Chelsea Clark Robinson",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ef/c9/70/efc97000-a7bb-fd3b-a7fb-a8c22c2e79f1/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-16T15:02:39.477Z"
     }
   ],
   "approved": [
