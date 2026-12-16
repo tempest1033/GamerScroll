@@ -76153,7 +76153,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "jp.co.mixi.monsterstrikeTW",
+        "android": "com.interserv.L3K",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -174975,8 +174975,59 @@
       "names": {
         "en": "American Truck Simulator - Road Trip: RAM & Dodge"
       }
+    },
+    "언데드 워: 쫄병팡팡": {
+      "appIds": {
+        "ios": 6806163682
+      },
+      "aliases": [],
+      "developer": "Hainan Sanqingmen Technology Co., Ltd.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/5a/1d/a85a1d45-0930-0a7f-ec03-80efe0f32fb7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "언데드-워-쫄병팡팡",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "언데드 워: 쫄병팡팡"
+      }
+    },
+    "시티 아일랜드 4 심 라이프 타이쿤 City Build": {
+      "appIds": {
+        "ios": 1042336481
+      },
+      "aliases": [],
+      "developer": "Sparkling Society Games B.V.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/a9/a8/aba9a8a7-8be6-e228-69fb-5d2376f35c7e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "city-island-4-simulation-town",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "시티 아일랜드 4 심 라이프 타이쿤 City Build",
+        "en": "City Island 4 Simulation Town",
+        "ja": "City Island 4 HD: シムライフ・タイクーン",
+        "zh-tw": "島嶼城市 4：模擬人生大亨 City Island 4"
+      },
+      "legacySlugs": [
+        "시티-아일랜드-4-심-라이프-타이쿤-city-build"
+      ]
+    },
+    "Sandcastle": {
+      "appIds": {
+        "steam": "3216520"
+      },
+      "aliases": [],
+      "developer": "Bubblebird Studio",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3216520/f79efaa7df72512532f4cb89c976a7cefd5ed172/capsule_231x87.jpg?t=1797358769",
+      "slug": "sandcastle",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Sandcastle"
+      }
     }
   },
   "lastUpdated": "2026-12-16",
-  "totalGames": 9674
+  "totalGames": 9677
 }

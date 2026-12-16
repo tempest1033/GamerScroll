@@ -58499,6 +58499,28 @@
         }
       ],
       "addedAt": "2026-12-16T03:01:53.452Z"
+    },
+    {
+      "title": "언데드 워: 쫄병팡팡",
+      "status": "single",
+      "appIds": {
+        "ios": 6806163682
+      },
+      "developer": "Hainan Sanqingmen Technology Co., Ltd.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/5a/1d/a85a1d45-0930-0a7f-ec03-80efe0f32fb7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-16T07:01:54.405Z"
+    },
+    {
+      "title": "시티 아일랜드 4 심 라이프 타이쿤 City Build",
+      "status": "single",
+      "appIds": {
+        "ios": 1042336481
+      },
+      "developer": "Sparkling Society Games B.V.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/a9/a8/aba9a8a7-8be6-e228-69fb-5d2376f35c7e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-16T07:01:54.601Z"
     }
   ],
   "approved": [
