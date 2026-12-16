@@ -75882,21 +75882,28 @@
     },
     "Suck it Up ™ - Hole Them All": {
       "appIds": {
-        "android": "dk.tactile.holegame"
+        "android": "dk.tactile.holegame",
+        "ios": "6749577557"
       },
-      "aliases": [],
+      "aliases": [
+        "Suck it Up™"
+      ],
       "developer": "Tactile Games",
       "icon": "https://play-lh.googleusercontent.com/gxWqAt7k2kPqCX4qiOPuJ-UTrO8Whjf8HXYXpMRr-A8UsnE6ZuPK6yHaCOlL2em8QOB7UCOBHC9oEQ-k7ZYmKY0",
-      "slug": "suck-it-up-tm-hole-them-all",
+      "slug": "suck-it-up",
       "platforms": [
-        "android"
+        "android",
+        "ios"
       ],
       "names": {
         "ko": "Suck it Up ™ - Hole Them All",
         "en": "Suck it Up - Hole Them All",
         "ja": "Suck it Up ™",
         "zh-tw": "Suck it Up ™ - Hole Them All"
-      }
+      },
+      "legacySlugs": [
+        "suck-it-up-tm-hole-them-all"
+      ]
     },
     "ホロライブドリームス": {
       "appIds": {
@@ -76153,7 +76160,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "com.interserv.L3K",
+        "android": "jp.co.mixi.monsterstrikeTW",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -174404,18 +174411,22 @@
     },
     "BLAZE CROWN（ブレクラ）": {
       "appIds": {
-        "ios": 6811797329
+        "ios": "6811797329",
+        "android": "jp.co.studioz.blcr"
       },
-      "aliases": [],
+      "aliases": [
+        "BLAZE CROWN"
+      ],
       "developer": "Studio Z,Inc.",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/46/9b/85469b97-be31-f265-2560-711f2da73cad/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "slug": "blaze-crown",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ko": "BLAZE CROWN（ブレクラ）",
-        "en": "BLAZE CROWN（ブレクラ）",
+        "en": "BLAZE CROWN",
         "ja": "BLAZE CROWN（ブレクラ）",
         "zh-tw": "BLAZE CROWN（ブレクラ）"
       }
@@ -175026,8 +175037,116 @@
       "names": {
         "en": "Sandcastle"
       }
+    },
+    "랜덤 영웅 대전 포에버": {
+      "appIds": {
+        "ios": "6813801508"
+      },
+      "aliases": [],
+      "developer": "Mate Corp.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/db/8b/19db8b3f-003d-a37a-d626-9b46b99eabbc/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+      "slug": "랜덤-영웅-대전-포에버",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "랜덤 영웅 대전 포에버"
+      }
+    },
+    "Neat World: Sort Puzzle": {
+      "appIds": {
+        "ios": 6829641285
+      },
+      "aliases": [],
+      "developer": "凤禄 金",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d4/fd/c9/d4fdc9d3-003b-62a5-c6b8-3aaa00664e9f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "neat-world-sort-puzzle",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Neat World: Sort Puzzle",
+        "en": "Neat World: Sort Puzzle",
+        "ja": "Neat World: Sort Puzzle",
+        "zh-tw": "Neat World: Sort Puzzle"
+      }
+    },
+    "듀얼엔백 두뇌 트레이닝 게임 (Dual N-Back)": {
+      "appIds": {
+        "ios": 1578693948
+      },
+      "aliases": [],
+      "developer": "GOKAKU SUPPLI, LIMITED LIABILITY CO.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/12/81/f8128158-4df0-df65-d4e4-8a4e5bd299cb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "dual-n-back",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "듀얼엔백 두뇌 트레이닝 게임 (Dual N-Back)",
+        "en": "Dual N-Back: Brain-Training",
+        "ja": "Dual n-back 記憶力を鍛える脳トレゲーム",
+        "zh-tw": "Dual N-Back 透過腦力訓練遊戲提升記憶力"
+      }
+    },
+    "泡泡餐廳營業中": {
+      "appIds": {
+        "ios_tw": 6817713550
+      },
+      "aliases": [],
+      "developer": "POSEIDON NET LIMITED",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/d5/0b/fed50b92-da9a-95e0-ebd8-57bfd4f89538/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "泡泡餐廳營業中",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-tw": "泡泡餐廳營業中"
+      }
+    },
+    "보바 스토리: 나만의 카페": {
+      "appIds": {
+        "ios": 6819298201
+      },
+      "aliases": [],
+      "developer": "Long Phan",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ca/b8/82/cab88232-55bb-79f7-8237-d84396f352e2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "cozy-boba-bubble-tea-cafe",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "보바 스토리: 나만의 카페",
+        "en": "Cozy Boba: Bubble Tea Cafe",
+        "ja": "ボバ物語：私のタピオカ店",
+        "zh-cn": "奶茶物语：温馨咖啡店",
+        "zh-tw": "奶茶物語：溫馨咖啡店"
+      },
+      "legacySlugs": [
+        "보바-스토리-나만의-카페"
+      ]
+    },
+    "만검: 수묵 무협 방치형": {
+      "appIds": {
+        "android": "com.siwonhi.mangeom"
+      },
+      "aliases": [],
+      "developer": "MadBuffalo",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYdON0VHhlDs_Wx1xxYPzcDBbIwKRyErSC8ZyG12QfJIoAGHfQzqNRm_ObZ3_cPkgnZmwFDrsku4OTAjPdQnkl4P9nb7Q",
+      "slug": "myriad-swords-ink-wuxia-idle",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "만검: 수묵 무협 방치형",
+        "en": "Myriad Swords: Ink Wuxia Idle",
+        "zh-tw": "萬劍：水墨武俠放置"
+      },
+      "legacySlugs": [
+        "만검-수묵-무협-방치형"
+      ]
     }
   },
   "lastUpdated": "2026-12-16",
-  "totalGames": 9677
+  "totalGames": 9683
 }

@@ -58067,13 +58067,19 @@
     },
     {
       "title": "BLAZE CROWN（ブレクラ）",
-      "status": "single",
+      "status": "matched",
       "appIds": {
-        "ios": 6811797329
+        "ios": "6811797329",
+        "android": "jp.co.studioz.blcr"
       },
       "developer": "Studio Z,Inc.",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/46/9b/85469b97-be31-f265-2560-711f2da73cad/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "searchResults": [],
+      "searchResults": [
+        {
+          "title": "BLAZE CROWN（ブレクラ）",
+          "appId": "6811797329"
+        }
+      ],
       "addedAt": "2026-12-14T15:02:41.314Z"
     },
     {
@@ -58521,6 +58527,81 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/a9/a8/aba9a8a7-8be6-e228-69fb-5d2376f35c7e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-12-16T07:01:54.601Z"
+    },
+    {
+      "title": "랜덤 영웅 대전 포에버",
+      "status": "single",
+      "appIds": {
+        "ios": "6813801508"
+      },
+      "developer": "Mate Corp.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/db/8b/19db8b3f-003d-a37a-d626-9b46b99eabbc/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-16T11:01:58.771Z"
+    },
+    {
+      "title": "Suck it Up™",
+      "status": "single",
+      "appIds": {
+        "ios": "6749577557"
+      },
+      "developer": "Tactile Games ApS",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/af/ed/cb/afedcb60-879b-3ca3-f2df-25669adb426a/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-16T11:01:59.230Z"
+    },
+    {
+      "title": "Neat World: Sort Puzzle",
+      "status": "single",
+      "appIds": {
+        "ios": 6829641285
+      },
+      "developer": "凤禄 金",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d4/fd/c9/d4fdc9d3-003b-62a5-c6b8-3aaa00664e9f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-16T11:02:00.076Z"
+    },
+    {
+      "title": "듀얼엔백 두뇌 트레이닝 게임 (Dual N-Back)",
+      "status": "single",
+      "appIds": {
+        "ios": 1578693948
+      },
+      "developer": "GOKAKU SUPPLI, LIMITED LIABILITY CO.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/12/81/f8128158-4df0-df65-d4e4-8a4e5bd299cb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-16T11:02:00.327Z"
+    },
+    {
+      "title": "보바 스토리: 나만의 카페",
+      "status": "single",
+      "appIds": {
+        "ios": 6819298201
+      },
+      "developer": "Long Phan",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ca/b8/82/cab88232-55bb-79f7-8237-d84396f352e2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-16T11:02:01.096Z"
+    },
+    {
+      "title": "만검: 수묵 무협 방치형",
+      "status": "single",
+      "appIds": {
+        "android": "com.siwonhi.mangeom"
+      },
+      "developer": "MadBuffalo",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYdON0VHhlDs_Wx1xxYPzcDBbIwKRyErSC8ZyG12QfJIoAGHfQzqNRm_ObZ3_cPkgnZmwFDrsku4OTAjPdQnkl4P9nb7Q",
+      "searchResults": [
+        {
+          "title": "맥굴 - 방치형 무협 RPG",
+          "appId": 6834004608
+        },
+        {
+          "title": "묵맥: 백지강호 - 무협 방치형 RPG",
+          "appId": 6842277112
+        }
+      ],
+      "addedAt": "2026-12-16T11:02:01.442Z"
     }
   ],
   "approved": [
