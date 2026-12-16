@@ -76160,7 +76160,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "jp.co.mixi.monsterstrikeTW",
+        "android": "com.interserv.L3K",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -175429,8 +175429,77 @@
       "legacySlugs": [
         "여행하는-용사-rpg-턴제-모험"
       ]
+    },
+    "Payback 3": {
+      "appIds": {
+        "android": "net.apex_designs.pb3"
+      },
+      "aliases": [],
+      "developer": "Apex Designs Games LLP",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbHgDfJdrPIIgLoY5rOzSqES6KBUABsUMbew-82Fq0Ld9I9Tmx9JRS7UuCzFnEmuo50OXnS-t3kAs0qocCVOpee9vUWtg",
+      "slug": "payback-3",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Payback 3",
+        "en": "Payback 3",
+        "ja": "Payback 3",
+        "zh-tw": "Payback 3"
+      }
+    },
+    "ブラッドオース -宿命の刃-": {
+      "appIds": {
+        "ios_jp": 6805408668
+      },
+      "aliases": [],
+      "developer": "SPIRIT FOX NETWORK TECHNOLOGY CO.,LIMITED",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/91/e3/e691e3d0-0952-35f9-3061-8ee7b877ae25/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "ブラッドオース-宿命の刃",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ja": "ブラッドオース -宿命の刃-"
+      }
+    },
+    "절대색감: 물감 섞기 퍼즐": {
+      "appIds": {
+        "ios": 6841359504
+      },
+      "aliases": [],
+      "developer": "SUNGHUN LIM",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/36/3a/5a/363a5a4d-0970-c1f6-e0a6-ec7da2be6634/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "perfect-hue-color-mixing-game",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "절대색감: 물감 섞기 퍼즐",
+        "en": "Perfect Hue: Color Mixing Game",
+        "ja": "Perfect Hue: 絵の具を混ぜるパズル",
+        "zh-tw": "Perfect Hue: Color Mixing Game"
+      },
+      "legacySlugs": [
+        "절대색감-물감-섞기-퍼즐"
+      ]
+    },
+    "PROJECT SENA": {
+      "appIds": {
+        "steam": "5172630"
+      },
+      "aliases": [],
+      "developer": "HUuuUGe",
+      "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5172630/be9d101f88a9ef8861250195b662a62b637c4e6a/capsule_231x87.jpg?t=1797402602",
+      "slug": "project-sena",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "PROJECT SENA"
+      }
     }
   },
   "lastUpdated": "2026-12-17",
-  "totalGames": 9698
+  "totalGames": 9702
 }
