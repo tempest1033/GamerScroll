@@ -76162,7 +76162,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "jp.co.mixi.monsterstrikeTW",
+        "android": "com.interserv.L3K",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -159220,6 +159220,7 @@
       ],
       "names": {
         "ko": "我的小世界",
+        "en": "My Little World",
         "ja": "我的小世界",
         "zh-tw": "我的小世界"
       }
@@ -160173,13 +160174,17 @@
       "aliases": [],
       "developer": "MainQuest",
       "icon": "https://play-lh.googleusercontent.com/P8geBsI2xJ5Vbz4cdxba9kZyrw2Rv3WsEZXA_ASy4r6GuICNtD1ZxpY98ddVHqvwv2-0C91bpBombQxi0xC0sg",
-      "slug": "타워-디펜스-온라인",
+      "slug": "tower-defense-online-co-op",
       "platforms": [
         "android"
       ],
       "names": {
-        "ko": "타워 디펜스 온라인"
-      }
+        "ko": "타워 디펜스 온라인",
+        "en": "Tower Defense Online: Co-op"
+      },
+      "legacySlugs": [
+        "타워-디펜스-온라인"
+      ]
     },
     "Figure Rush: Arrow Crush": {
       "appIds": {
@@ -175736,8 +175741,44 @@
       "names": {
         "en": "FreeStyle Football 2 : World Class Fours - Player pass"
       }
+    },
+    "SUMI SUMI : Matching Puzzle": {
+      "appIds": {
+        "ios": 1276081078
+      },
+      "aliases": [],
+      "developer": "Imagineer Co.,Ltd.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/e6/fa/72e6faad-32a4-abd9-b238-e76290503b47/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
+      "slug": "sumi-sumi-matching-puzzle",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "SUMI SUMI : Matching Puzzle",
+        "en": "SUMI SUMI : Matching Puzzle",
+        "ja": "すみすみ すみっコぐらしやリラックマが登場するパズルゲーム",
+        "zh-tw": "SUMI SUMI : Matching Puzzle"
+      }
+    },
+    "Rilakkuma Farm": {
+      "appIds": {
+        "ios": 1460208042
+      },
+      "aliases": [],
+      "developer": "Imagineer Co.,Ltd.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e7/70/cd/e770cd01-02e1-66c1-86d1-6fbe723d7c06/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "rilakkuma-farm",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Rilakkuma Farm",
+        "en": "Rilakkuma Farm farming game",
+        "ja": "リラックマ農園 ゆるっとだららんファーム 農園ゲーム",
+        "zh-tw": "拉拉熊 牧場 (Rilakkuma Farm)"
+      }
     }
   },
-  "lastUpdated": "2026-12-17",
-  "totalGames": 9715
+  "lastUpdated": "2026-12-18",
+  "totalGames": 9717
 }
