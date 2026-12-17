@@ -70569,14 +70569,16 @@
     },
     "ShotZombie": {
       "appIds": {
-        "ios": "639640880"
+        "ios": "639640880",
+        "android_tw": "net.capsuleplus.ShotZombie"
       },
       "aliases": [],
       "developer": "OMOSHIRO KAKUMEI CAPSULE PLUS, K.K.",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ee/ed/df/eeeddf51-58e3-5348-25d2-d08ed722ef46/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "slug": "shotzombie",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ko": "ShotZombie",
@@ -76160,7 +76162,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "com.interserv.L3K",
+        "android": "jp.co.mixi.monsterstrikeTW",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -175613,8 +175615,129 @@
       "names": {
         "en": "DJMAX RESPECT V - V STAGE Original Soundtrack"
       }
+    },
+    "鬥破蒼穹：無雙": {
+      "appIds": {
+        "ios_tw": "6736637080"
+      },
+      "aliases": [],
+      "developer": "SUPERNOVA OVERSEAS LIMITED",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/32/38/f6/3238f650-8ac0-fc22-9e6f-fcf24fca6296/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "鬥破蒼穹無雙",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-tw": "鬥破蒼穹：無雙"
+      }
+    },
+    "Xmas Solitaire: Festival Word": {
+      "appIds": {
+        "ios": 6756617015
+      },
+      "aliases": [],
+      "developer": "雯娟 王",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/1f/e3/a71fe3f9-7c0b-0636-f04a-84667e467cc2/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+      "slug": "xmas-solitaire-festival-word",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Xmas Solitaire: Festival Word",
+        "en": "Xmas Solitaire: Festival Word",
+        "ja": "Xmas Solitaire: Festival Word",
+        "zh-tw": "Xmas Solitaire: Festival Word"
+      }
+    },
+    "PicFall Go: Pics Blast": {
+      "appIds": {
+        "ios": 6806900879
+      },
+      "aliases": [],
+      "developer": "Oakever Games",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/28/2a/a6/282aa6a0-ccfb-aa52-21b1-378cfb365822/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "picfall-go-pics-blast",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "PicFall Go: Pics Blast",
+        "en": "PicFall Go: Pics Blast",
+        "ja": "PicFall Go: Pics Blast",
+        "zh-tw": "PicFall Go: Pics Blast"
+      }
+    },
+    "脱出ゲーム 憑依": {
+      "appIds": {
+        "ios": 6794965827
+      },
+      "aliases": [],
+      "developer": "Tatsuki Nomura",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/56/24/fc56243e-d0b1-0fef-0b1b-29ca0ea24c99/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "脱出ゲーム 憑依",
+        "en": "脱出ゲーム 憑依",
+        "ja": "脱出ゲーム 憑依",
+        "zh-cn": "脱出ゲーム 憑依",
+        "zh-tw": "脱出ゲーム 憑依"
+      }
+    },
+    "DynoRacer: Racing & Car Tuning": {
+      "appIds": {
+        "ios": 6837690327
+      },
+      "aliases": [],
+      "developer": "Szymon Nytko",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/d3/25/0ed32524-8ca0-1425-db29-631e5cbd399f/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+      "slug": "dynoracer-racing-car-tuning",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "DynoRacer: Racing & Car Tuning",
+        "en": "DynoRacer: Racing & Car Tuning",
+        "ja": "DynoRacer: Racing & Car Tuning",
+        "zh-tw": "DynoRacer: Racing & Car Tuning"
+      }
+    },
+    "Extreme Parking: 3D Cartoon": {
+      "appIds": {
+        "ios": 6835706902
+      },
+      "aliases": [],
+      "developer": "HUNG-CHE LAI",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/82/08/0a8208f8-6c23-20b7-40a4-a282de980a8e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "extreme-parking-3d-cartoon",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Extreme Parking: 3D Cartoon",
+        "en": "Extreme Parking: 3D Cartoon",
+        "ja": "Extreme Parking: 3D Cartoon",
+        "zh-tw": "極限停車"
+      }
+    },
+    "FreeStyle Football 2 : World Class Fours - Player pass": {
+      "appIds": {
+        "steam": "5533390"
+      },
+      "aliases": [],
+      "developer": "WOORE",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5533390/4ff89572d1bca556e15493901555809f88ba4c1a/capsule_231x87.jpg?t=1797494638",
+      "slug": "freestyle-football-2-world-class-fours-player-pass",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "FreeStyle Football 2 : World Class Fours - Player pass"
+      }
     }
   },
   "lastUpdated": "2026-12-17",
-  "totalGames": 9708
+  "totalGames": 9715
 }
