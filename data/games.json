@@ -76162,7 +76162,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "jp.co.mixi.monsterstrikeTW",
+        "android": "com.interserv.L3K",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -175460,16 +175460,19 @@
     },
     "ブラッドオース -宿命の刃-": {
       "appIds": {
-        "ios_jp": 6805408668
+        "ios_jp": 6805408668,
+        "android": "com.perfect.jp.gp"
       },
       "aliases": [],
       "developer": "SPIRIT FOX NETWORK TECHNOLOGY CO.,LIMITED",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/91/e3/e691e3d0-0952-35f9-3061-8ee7b877ae25/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "slug": "ブラッドオース-宿命の刃",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
+        "ko": "ブラッドオース -宿命の刃-",
         "ja": "ブラッドオース -宿命の刃-"
       }
     },
@@ -175881,8 +175884,108 @@
         "en": "忍眾列傳：爭雄",
         "zh-tw": "忍眾列傳：爭雄"
       }
+    },
+    "숨바꼭질 온라인 : 리마스터": {
+      "appIds": {
+        "android": "com.igenesoft.hideio",
+        "ios": 6837899125
+      },
+      "aliases": [],
+      "developer": "iGene",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYDu38DLX5NvtwhCyaxCdqmb5eTp0FErax3cDnqQm85H7_6W2ZOgcZB8acNqYJoY1FYb1yq_C351bCFS0bX5TlbkyQrVco",
+      "slug": "hideio-remastered",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "names": {
+        "ko": "숨바꼭질 온라인 : 리마스터",
+        "en": "Hide.io: Remastered",
+        "zh-tw": "Hide.io: Remastered"
+      },
+      "legacySlugs": [
+        "숨바꼭질-온라인-리마스터"
+      ]
+    },
+    "괴물은 죽어야 해!": {
+      "appIds": {
+        "ios": 6742404452
+      },
+      "aliases": [],
+      "developer": "HABBY",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9f/30/7f/9f307f0b-89be-10d3-77f4-ecf71347ef59/xgw_icon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "monster-must-die",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "괴물은 죽어야 해!",
+        "en": "Monster Must Die",
+        "ja": "パージパニック",
+        "zh-tw": "怪物必須死"
+      },
+      "legacySlugs": [
+        "괴물은-죽어야-해"
+      ]
+    },
+    "Pixel Car Racer": {
+      "appIds": {
+        "ios": 1068808996
+      },
+      "aliases": [],
+      "developer": "STUDIO FURUKAWA, LLC",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/1c/40/9b/1c409b75-9903-8569-adce-5753a778ec3a/AppIcon-0-1x_U007emarketing-0-85-220-7.png/512x512bb.jpg",
+      "slug": "pixel-car-racer",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Pixel Car Racer",
+        "en": "Pixel Car Racer",
+        "ja": "Pixel Car Racer",
+        "zh-tw": "Pixel Car Racer"
+      }
+    },
+    "트레이너실은 정신없어! Sideline Rush": {
+      "appIds": {
+        "ios": 6843364849
+      },
+      "aliases": [],
+      "developer": "Yi-Fu Chen",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8c/ec/16/8cec16f8-e636-a6ef-2860-15daa7d49dd0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "sideline-rush-care-room",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "트레이너실은 정신없어! Sideline Rush",
+        "en": "Sideline Rush: Care Room",
+        "ja": "トレーナー室は大忙し！Sideline Rush",
+        "zh-tw": "防護室忙過頭！Sideline Rush"
+      },
+      "legacySlugs": [
+        "트레이너실은-정신없어-sideline-rush"
+      ]
+    },
+    "星墟妖錄": {
+      "appIds": {
+        "android": "com.jtdps.hhzcpyxxy"
+      },
+      "aliases": [],
+      "developer": "Jiuba Interactive Entertainment",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpharYF91wQCkPKeMeLW7wUTdhxdVg28PN35jS7CAmdbGpZbVDWco53e5RMGLAkJq3N7eqenxIsEA80pQg1TdrMqpZ4-JJ_HP",
+      "slug": "",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "星墟妖錄",
+        "en": "星墟妖錄",
+        "ja": "星墟妖錄",
+        "zh-tw": "星墟妖錄"
+      }
     }
   },
   "lastUpdated": "2026-12-18",
-  "totalGames": 9722
+  "totalGames": 9727
 }

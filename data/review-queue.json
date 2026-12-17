@@ -59140,6 +59140,84 @@
         }
       ],
       "addedAt": "2026-12-17T19:01:58.878Z"
+    },
+    {
+      "title": "숨바꼭질 온라인 : 리마스터",
+      "status": "matched",
+      "appIds": {
+        "android": "com.igenesoft.hideio",
+        "ios": 6837899125
+      },
+      "developer": "iGene",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYDu38DLX5NvtwhCyaxCdqmb5eTp0FErax3cDnqQm85H7_6W2ZOgcZB8acNqYJoY1FYb1yq_C351bCFS0bX5TlbkyQrVco",
+      "searchResults": [
+        {
+          "title": "숨바꼭질 온라인 : 리마스터",
+          "appId": 6837899125
+        },
+        {
+          "title": "숨바꼭질 온라인 - 실시간 숨바꼭질",
+          "appId": 1177590613
+        },
+        {
+          "title": "GOTCHA CAMO: 색칠 숨바꼭질",
+          "appId": 6787615992
+        }
+      ],
+      "addedAt": "2026-12-17T23:02:16.854Z"
+    },
+    {
+      "title": "괴물은 죽어야 해!",
+      "status": "single",
+      "appIds": {
+        "ios": 6742404452
+      },
+      "developer": "HABBY",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9f/30/7f/9f307f0b-89be-10d3-77f4-ecf71347ef59/xgw_icon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-17T23:02:18.319Z"
+    },
+    {
+      "title": "Pixel Car Racer",
+      "status": "single",
+      "appIds": {
+        "ios": 1068808996
+      },
+      "developer": "STUDIO FURUKAWA, LLC",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/1c/40/9b/1c409b75-9903-8569-adce-5753a778ec3a/AppIcon-0-1x_U007emarketing-0-85-220-7.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-17T23:02:18.741Z"
+    },
+    {
+      "title": "트레이너실은 정신없어! Sideline Rush",
+      "status": "single",
+      "appIds": {
+        "ios": 6843364849
+      },
+      "developer": "Yi-Fu Chen",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8c/ec/16/8cec16f8-e636-a6ef-2860-15daa7d49dd0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-17T23:02:19.171Z"
+    },
+    {
+      "title": "星墟妖錄",
+      "status": "single",
+      "appIds": {
+        "android": "com.jtdps.hhzcpyxxy"
+      },
+      "developer": "Jiuba Interactive Entertainment",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpharYF91wQCkPKeMeLW7wUTdhxdVg28PN35jS7CAmdbGpZbVDWco53e5RMGLAkJq3N7eqenxIsEA80pQg1TdrMqpZ4-JJ_HP",
+      "searchResults": [
+        {
+          "title": "百妖卷之山海异动",
+          "appId": 1289683623
+        },
+        {
+          "title": "倚天逍遥录：御剑天墟",
+          "appId": 6758200331
+        }
+      ],
+      "addedAt": "2026-12-17T23:02:19.756Z"
     }
   ],
   "approved": [

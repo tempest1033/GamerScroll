@@ -1,13 +1,17 @@
 {
-  "updatedAt": "2026-12-16T19:02:19.732Z",
+  "updatedAt": "2026-12-17T23:02:30.396Z",
   "period": "30days",
   "games": [
     {
       "slug": "silver-palace",
-      "views": 15
+      "views": 20
     },
     {
       "slug": "epic-seven-smilegate-holdings",
+      "views": 13
+    },
+    {
+      "slug": "pirate-legends-idle-rpg",
       "views": 12
     },
     {
@@ -15,8 +19,8 @@
       "views": 11
     },
     {
-      "slug": "pirate-legends-idle-rpg",
-      "views": 11
+      "slug": "cell-survivor-shoot-defense",
+      "views": 10
     },
     {
       "slug": "monopoly-go",
@@ -31,7 +35,7 @@
       "views": 10
     },
     {
-      "slug": "cell-survivor-shoot-defense",
+      "slug": "blight-war-idle-rpg",
       "views": 9
     },
     {
@@ -43,7 +47,7 @@
       "views": 9
     },
     {
-      "slug": "blight-war-idle-rpg",
+      "slug": "kof-legend",
       "views": 8
     },
     {
@@ -67,15 +71,11 @@
       "views": 7
     },
     {
+      "slug": "whiteout-survival",
+      "views": 7
+    },
+    {
       "slug": "age-of-origins",
-      "views": 6
-    },
-    {
-      "slug": "apex-hunter-animal-shooting",
-      "views": 6
-    },
-    {
-      "slug": "jujutsu-kaisen-phantom-parade",
       "views": 6
     }
   ]
