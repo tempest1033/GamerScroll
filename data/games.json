@@ -76160,7 +76160,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "com.interserv.L3K",
+        "android": "jp.co.mixi.monsterstrikeTW",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -172888,14 +172888,16 @@
     },
     "Light Wars AR: Laser Tag Party": {
       "appIds": {
-        "ios": 6508168951
+        "ios": 6508168951,
+        "android": "com.lasertag.lightwars"
       },
       "aliases": [],
       "developer": "Sunbird Creative Labs LLC",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/de/d2/f7/ded2f732-7d9e-d9dc-ed8d-93f0029d8265/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "slug": "light-wars-ar-laser-tag-party",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ko": "Light Wars AR: Laser Tag Party",
@@ -175076,18 +175078,26 @@
     },
     "泡泡餐廳營業中": {
       "appIds": {
-        "ios_tw": 6817713550
+        "ios_tw": 6817713550,
+        "android": "com.poseidongame.bubbletw"
       },
-      "aliases": [],
+      "aliases": [
+        "泡泡餐廳營業中：休閒模擬經營養成"
+      ],
       "developer": "POSEIDON NET LIMITED",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/d5/0b/fed50b92-da9a-95e0-ebd8-57bfd4f89538/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "slug": "泡泡餐廳營業中",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
-        "zh-tw": "泡泡餐廳營業中"
-      }
+        "zh-tw": "泡泡餐廳營業中",
+        "ko": "泡泡餐廳營業中：休閒模擬經營養成"
+      },
+      "legacySlugs": [
+        "com-poseidongame-bubbletw"
+      ]
     },
     "보바 스토리: 나만의 카페": {
       "appIds": {
@@ -175133,16 +175143,19 @@
     },
     "雨のちハレ女": {
       "appIds": {
-        "ios_jp": 6760698900
+        "ios_jp": 6760698900,
+        "android": "jp.co.gamefreak.hareonna"
       },
       "aliases": [],
       "developer": "GAME FREAK Inc.",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/13/e1/3d13e168-c8b5-e16f-6981-e3386922e352/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "slug": "雨のちハレ女",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
+        "ko": "雨のちハレ女",
         "ja": "雨のちハレ女"
       }
     },
@@ -175498,8 +175511,59 @@
       "names": {
         "en": "PROJECT SENA"
       }
+    },
+    "Merge Inn - 카페 머지 게임": {
+      "appIds": {
+        "android": "com.mergegame.merge"
+      },
+      "aliases": [],
+      "developer": "Original Games Pte. Ltd.",
+      "icon": "https://play-lh.googleusercontent.com/dHse_0j_YzX-kiUgchomH5R31bwO4L9G7yh-vA0kuJAnNj15q3C_rFybamrJbaCUTeEz9Me0qphQxS9PoJ_qiw",
+      "slug": "merge-inn-cafe-merge-game",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Merge Inn - 카페 머지 게임",
+        "en": "Merge Inn - Cafe Merge Game",
+        "ja": "Merge Inn - カフェ・マージゲーム",
+        "zh-tw": "Merge Inn - 咖啡廳合併遊戲"
+      },
+      "legacySlugs": [
+        "merge-inn-카페-머지-게임"
+      ]
+    },
+    "Kaiju Princess: Super Survivor Showdown": {
+      "appIds": {
+        "steam": "4234750"
+      },
+      "aliases": [],
+      "developer": "硬猿団 O.U.E.N. Apes",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4234750/b7bab5934c0feb2d2cc49eb92b9e90da73c474bb/capsule_231x87.jpg?t=1797474517",
+      "slug": "kaiju-princess-super-survivor-showdown",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Kaiju Princess: Super Survivor Showdown"
+      }
+    },
+    "Mega Man: Dual Override": {
+      "appIds": {
+        "steam": "4223290"
+      },
+      "aliases": [],
+      "developer": "CAPCOM Co., Ltd.",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4223290/9272150644a010fded6f64f22e8398d7abc7458d/capsule_231x87.jpg?t=1797466971",
+      "slug": "mega-man-dual-override",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Mega Man: Dual Override"
+      }
     }
   },
   "lastUpdated": "2026-12-17",
-  "totalGames": 9702
+  "totalGames": 9705
 }

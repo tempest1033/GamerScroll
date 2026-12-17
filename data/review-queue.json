@@ -57157,13 +57157,19 @@
     },
     {
       "title": "Light Wars AR: Laser Tag Party",
-      "status": "single",
+      "status": "matched",
       "appIds": {
-        "ios": 6508168951
+        "ios": 6508168951,
+        "android": "com.lasertag.lightwars"
       },
       "developer": "Sunbird Creative Labs LLC",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/de/d2/f7/ded2f732-7d9e-d9dc-ed8d-93f0029d8265/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "searchResults": [],
+      "searchResults": [
+        {
+          "title": "Light Wars AR: Laser Tag Party",
+          "appId": 6508168951
+        }
+      ],
       "addedAt": "2026-12-10T05:02:10.618Z"
     },
     {
@@ -58891,6 +58897,54 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/36/3a/5a/363a5a4d-0970-c1f6-e0a6-ec7da2be6634/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-12-16T23:01:54.312Z"
+    },
+    {
+      "title": "Merge Inn - 카페 머지 게임",
+      "status": "single",
+      "appIds": {
+        "android": "com.mergegame.merge"
+      },
+      "developer": "Original Games Pte. Ltd.",
+      "icon": "https://play-lh.googleusercontent.com/dHse_0j_YzX-kiUgchomH5R31bwO4L9G7yh-vA0kuJAnNj15q3C_rFybamrJbaCUTeEz9Me0qphQxS9PoJ_qiw",
+      "searchResults": [
+        {
+          "title": "Merge Inn - 음식 맞추기 퍼즐",
+          "appId": 1541160673
+        },
+        {
+          "title": "머지 냥카페 : 고양이 머지 게임",
+          "appId": 6502603453
+        },
+        {
+          "title": "머지 편의점 : 쪼그만 귀여운 머지게임",
+          "appId": 6599609546
+        }
+      ],
+      "addedAt": "2026-12-17T03:01:59.632Z"
+    },
+    {
+      "title": "泡泡餐廳營業中：休閒模擬經營養成",
+      "status": "single",
+      "appIds": {
+        "android": "com.poseidongame.bubbletw"
+      },
+      "developer": "海淯股份有限公司",
+      "icon": "https://play-lh.googleusercontent.com/Vbv8l3G3ZXx1L8K1iAVF5y59s-Yj6VWUIJ49nf-wFTEyG7H2QF1owxFJG5XhER_aBkkXxD0Jb_tsS2Ui3nL5lA",
+      "searchResults": [
+        {
+          "title": "模拟宠物养成 - 宠物游戏之照顾小狗狗",
+          "appId": 1425461193
+        },
+        {
+          "title": "멍취 병원 시뮬레이터",
+          "appId": 1658250585
+        },
+        {
+          "title": "糖果果冻大作战",
+          "appId": 6444196970
+        }
+      ],
+      "addedAt": "2026-12-17T03:02:00.191Z"
     }
   ],
   "approved": [
