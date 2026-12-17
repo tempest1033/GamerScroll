@@ -76160,7 +76160,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "jp.co.mixi.monsterstrikeTW",
+        "android": "com.interserv.L3K",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -175092,8 +175092,8 @@
         "android"
       ],
       "names": {
-        "zh-tw": "泡泡餐廳營業中",
-        "ko": "泡泡餐廳營業中：休閒模擬經營養成"
+        "ko": "泡泡餐廳營業中：休閒模擬經營養成",
+        "zh-tw": "泡泡餐廳營業中"
       },
       "legacySlugs": [
         "com-poseidongame-bubbletw"
@@ -175562,8 +175562,59 @@
       "names": {
         "en": "Mega Man: Dual Override"
       }
+    },
+    "Pigment: 색 맞추기 퍼즐": {
+      "appIds": {
+        "ios": 6811632116
+      },
+      "aliases": [],
+      "developer": "Artem Khizhnyak",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/93/0d/f6930d6b-f39a-c9a8-7885-edf8f4abe8ba/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "pigment-color-mix-puzzle",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Pigment: 색 맞추기 퍼즐",
+        "en": "Pigment: Color Mix Puzzle",
+        "ja": "Pigment 色合わせパズル 暇つぶし",
+        "zh-tw": "Pigment 色彩配對拼圖"
+      },
+      "legacySlugs": [
+        "pigment-색-맞추기-퍼즐"
+      ]
+    },
+    "DJMAX RESPECT V - V STAGE PACK": {
+      "appIds": {
+        "steam": "5684650"
+      },
+      "aliases": [],
+      "developer": "NEOWIZ",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5684650/d47fe9ced319966c8518c639444754e435bad92d/capsule_231x87.jpg?t=1797476423",
+      "slug": "djmax-respect-v-v-stage-pack",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "DJMAX RESPECT V - V STAGE PACK"
+      }
+    },
+    "DJMAX RESPECT V - V STAGE Original Soundtrack": {
+      "appIds": {
+        "steam": "5684780"
+      },
+      "aliases": [],
+      "developer": "NEOWIZ",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5684780/f1c0b000cb21d7707e03bc7986b48eef5f79eb67/capsule_231x87.jpg?t=1797482578",
+      "slug": "djmax-respect-v-v-stage-original-soundtrack",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "DJMAX RESPECT V - V STAGE Original Soundtrack"
+      }
     }
   },
   "lastUpdated": "2026-12-17",
-  "totalGames": 9705
+  "totalGames": 9708
 }
