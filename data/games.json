@@ -76162,7 +76162,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "com.interserv.L3K",
+        "android": "jp.co.mixi.monsterstrikeTW",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -173712,26 +173712,6 @@
         "zh-tw": "A Button"
       }
     },
-    "범인은 거짓말을 한다 - 진실은 모순 속에 있다": {
-      "appIds": {
-        "ios": 6822174534
-      },
-      "aliases": [],
-      "developer": "ONIGIRI GAMES",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/cb/5b/34cb5b96-511a-a4ab-5ad7-953140ae6d6a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "slug": "whos-lying-detective-games",
-      "platforms": [
-        "ios"
-      ],
-      "names": {
-        "ko": "범인은 거짓말을 한다 - 진실은 모순 속에 있다",
-        "en": "Who’s Lying? - Detective Games",
-        "ja": "取調室24時 - 証言から犯人を見抜く推理ゲーム"
-      },
-      "legacySlugs": [
-        "범인은-거짓말을-한다-진실은-모순-속에-있다"
-      ]
-    },
     "开了个花": {
       "appIds": {
         "ios": 6828769811
@@ -174666,18 +174646,26 @@
     },
     "杯杯啵啵 Cup Cup Pop": {
       "appIds": {
-        "ios_tw": 6836149553
+        "ios_tw": 6836149553,
+        "android": "com.cupcuppop.game",
+        "ios": 6836149553
       },
       "aliases": [],
       "developer": "Yun-Tsai Lung",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/c3/96/84c39659-3955-80f6-5736-372aae4d9573/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "slug": "杯杯啵啵-cup-cup-pop",
+      "slug": "cup-cup-pop-cozy-boba-shop",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
+        "ko": "杯杯啵啵 Cup Cup Pop",
+        "en": "Cup Cup Pop: Cozy Boba Shop",
         "zh-tw": "杯杯啵啵 Cup Cup Pop"
-      }
+      },
+      "legacySlugs": [
+        "杯杯啵啵-cup-cup-pop"
+      ]
     },
     "Idle Jump Ball": {
       "appIds": {
@@ -174983,14 +174971,16 @@
     },
     "언데드 워: 쫄병팡팡": {
       "appIds": {
-        "ios": 6806163682
+        "ios": 6806163682,
+        "android": "com.krwl.gp"
       },
       "aliases": [],
       "developer": "Hainan Sanqingmen Technology Co., Ltd.",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/5a/1d/a85a1d45-0930-0a7f-ec03-80efe0f32fb7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "slug": "언데드-워-쫄병팡팡",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ko": "언데드 워: 쫄병팡팡"
@@ -175777,8 +175767,122 @@
         "ja": "リラックマ農園 ゆるっとだららんファーム 農園ゲーム",
         "zh-tw": "拉拉熊 牧場 (Rilakkuma Farm)"
       }
+    },
+    "Twofold: 2048 Merge Puzzle": {
+      "appIds": {
+        "android": "com.mtg.twofold2048",
+        "ios": 6812486267
+      },
+      "aliases": [],
+      "developer": "Playcus Limited",
+      "icon": "https://play-lh.googleusercontent.com/462vZadPn74nggKOIV0lMMSNfjn8_OoumUm_bI_oOt5bgioTCt53u-J7St7Cj6Y3ag2sVIKrA9ofyXW4oaJyDQ",
+      "slug": "twofold-2048-merge-puzzle",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "names": {
+        "ko": "Twofold: 2048 Merge Puzzle",
+        "en": "Twofold: 2048 Merge Puzzle",
+        "ja": "Twofold: 2048 Merge Puzzle",
+        "zh-tw": "Twofold: 2048 Merge Puzzle"
+      }
+    },
+    "OMG:여신키우기": {
+      "appIds": {
+        "android": "com.myxznskr.gp"
+      },
+      "aliases": [],
+      "developer": "Miaowu Culture",
+      "icon": "https://play-lh.googleusercontent.com/NFutI0LIEjbSnZE3c492-e4E83LVPofzG4eiW--Ci0Wfrm2X89qOrfYxuRk8h3MKxyItDrn9Tx6sDA6zThA1LQ",
+      "slug": "omg-goddess",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "OMG:여신키우기",
+        "en": "OMG Goddess"
+      },
+      "legacySlugs": [
+        "omg여신키우기"
+      ]
+    },
+    "PLAYFIELD - 7競技のスポーツゲーム": {
+      "appIds": {
+        "ios": 6847426938
+      },
+      "aliases": [],
+      "developer": "IBUKI YOSHIDA",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/cc/a0/62cca01a-9a66-7fd9-9c4d-5d122222454c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "playfield-7",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "PLAYFIELD - 7競技のスポーツゲーム",
+        "en": "PLAYFIELD - 7競技のスポーツゲーム",
+        "ja": "PLAYFIELD - 7競技のスポーツゲーム",
+        "zh-tw": "PLAYFIELD - 7競技のスポーツゲーム"
+      }
+    },
+    "범인은 거짓말을 한다": {
+      "appIds": {
+        "android": "pics.onigiri.torishirabe24",
+        "ios": 6822174534
+      },
+      "aliases": [
+        "범인은 거짓말을 한다 - 진실은 모순 속에 있다"
+      ],
+      "developer": "ONIGIRI GAMES",
+      "icon": "https://play-lh.googleusercontent.com/J9NRm2DXVRVvt8vQPMiNXM_b22RKn2PBb88JDUR9zsFkCbbN_QV8f9VlTS2FNV3KqVG9p0nnFD8OvMTXrumccA",
+      "slug": "whos-lying-detective-games",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "names": {
+        "ko": "범인은 거짓말을 한다",
+        "en": "Who’s Lying? - Detective Game",
+        "ja": "取調室24時 - 証言から犯人を見抜く推理ゲーム"
+      },
+      "legacySlugs": [
+        "범인은-거짓말을-한다-진실은-모순-속에-있다",
+        "범인은-거짓말을-한다"
+      ]
+    },
+    "开心丛林冒险": {
+      "appIds": {
+        "ios_cn": 6798096336
+      },
+      "aliases": [],
+      "developer": "Shenzhen Weichuangxiang Technology Co.,Ltd.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/08/a2/37/08a2373b-fe16-15a4-4bdc-0d26a1436ea5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "开心丛林冒险",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-cn": "开心丛林冒险"
+      }
+    },
+    "忍眾列傳：爭雄": {
+      "appIds": {
+        "android": "com.renzhongzx.liezh"
+      },
+      "aliases": [],
+      "developer": "Guangzhou Senle Information Technology Co., Ltd.",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbDCf2oIHbFh6gRNSgxoWUptkFCFrYbhQH-ut_sJtLtLJNJUYuKTRyDMQ41viaonPElm5MeP4uv0bxzx4G8f7zu-FjHTW0K",
+      "slug": "",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "忍眾列傳：爭雄",
+        "en": "忍眾列傳：爭雄",
+        "zh-tw": "忍眾列傳：爭雄"
+      }
     }
   },
   "lastUpdated": "2026-12-18",
-  "totalGames": 9717
+  "totalGames": 9722
 }
