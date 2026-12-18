@@ -59004,13 +59004,19 @@
     },
     {
       "title": "DynoRacer: Racing & Car Tuning",
-      "status": "single",
+      "status": "matched",
       "appIds": {
-        "ios": 6837690327
+        "ios": "6837690327",
+        "android": "com.dynoracer.game"
       },
       "developer": "Szymon Nytko",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/d3/25/0ed32524-8ca0-1425-db29-631e5cbd399f/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
-      "searchResults": [],
+      "searchResults": [
+        {
+          "title": "DynoRacer: Racing & Car Tuning",
+          "appId": "6837690327"
+        }
+      ],
       "addedAt": "2026-12-17T11:01:59.606Z"
     },
     {
@@ -59527,6 +59533,81 @@
         }
       ],
       "addedAt": "2026-12-18T19:02:16.675Z"
+    },
+    {
+      "title": "Tile Chime: Mahjong Time",
+      "status": "single",
+      "appIds": {
+        "android": "com.tilechime.mahjongtime"
+      },
+      "developer": "NETWORK WARAOS",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZlJ0xV3dMKJJ4kCPGiemyc0if8dgIkhey2Y8_jBaBZzmnID7_HufFYLxV4egnOqkPn4oD9MGrXhZTPAGb5YrDfvpQJL16h",
+      "searchResults": [],
+      "addedAt": "2026-12-18T23:02:05.004Z"
+    },
+    {
+      "title": "Color Block Fill!",
+      "status": "single",
+      "appIds": {
+        "android": "com.dino.color.block.fill"
+      },
+      "developer": "Rex Games Studio",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphas26rfTZhMhQlzxVTLLVd_t5HH6hMZFUzEM_chM6pZOcwIEMQNsZ4oeuIv0j1er7Ktl-FSAhcA8AIWr1YR_SN63FsPhkEu",
+      "searchResults": [
+        {
+          "title": "Color Fill 3D",
+          "appId": 1473024868
+        },
+        {
+          "title": "Fill Sand: Block Puzzle",
+          "appId": 6797907221
+        },
+        {
+          "title": "Bead Fill: Color Block",
+          "appId": 6811727757
+        }
+      ],
+      "addedAt": "2026-12-18T23:02:07.928Z"
+    },
+    {
+      "title": "Sand Tap!",
+      "status": "single",
+      "appIds": {
+        "android": "puzzle.sand.art.drop"
+      },
+      "developer": "kiwilab",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZuZIc5n3CKOPLYezSDONPxirLrrIxwvlLWiiEfqk4skXERZwr8n4t0__INjtDikDIDYJU2FPLPlCVbIRPKPsyypE0b-A",
+      "searchResults": [
+        {
+          "title": "Bus Sand: Sort Puzzle Game",
+          "appId": 6817239610
+        },
+        {
+          "title": "Sand Blocks: Drop Puzzle",
+          "appId": 6757140488
+        },
+        {
+          "title": "Sand Sorting Challenge",
+          "appId": 6752254727
+        }
+      ],
+      "addedAt": "2026-12-18T23:02:08.857Z"
+    },
+    {
+      "title": "포근한 머지 하우스",
+      "status": "single",
+      "appIds": {
+        "android": "com.cozymergehome.cxx"
+      },
+      "developer": "WANSNA INTERACTIVE ENTERTAINMENT – FZCO",
+      "icon": "https://play-lh.googleusercontent.com/aJovqXBTksCKobsjvAO5rv0Zmo0XhXAPxbNwRqwvShJEqBkysdG942cwifkbFxXyuTWnLyGMKNHVGdLeseGk",
+      "searchResults": [
+        {
+          "title": "Christmas Merge: House Design",
+          "appId": 1645277424
+        }
+      ],
+      "addedAt": "2026-12-18T23:02:09.515Z"
     }
   ],
   "approved": [

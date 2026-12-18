@@ -76163,7 +76163,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "com.interserv.L3K",
+        "android": "jp.co.mixi.monsterstrikeTW",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -175691,14 +175691,16 @@
     },
     "DynoRacer: Racing & Car Tuning": {
       "appIds": {
-        "ios": 6837690327
+        "ios": "6837690327",
+        "android": "com.dynoracer.game"
       },
       "aliases": [],
       "developer": "Szymon Nytko",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/d3/25/0ed32524-8ca0-1425-db29-631e5cbd399f/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
       "slug": "dynoracer-racing-car-tuning",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ko": "DynoRacer: Racing & Car Tuning",
@@ -176517,8 +176519,83 @@
       "names": {
         "en": "Yakuza Kiwami"
       }
+    },
+    "Tile Chime: Mahjong Time": {
+      "appIds": {
+        "android": "com.tilechime.mahjongtime"
+      },
+      "aliases": [],
+      "developer": "NETWORK WARAOS",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZlJ0xV3dMKJJ4kCPGiemyc0if8dgIkhey2Y8_jBaBZzmnID7_HufFYLxV4egnOqkPn4oD9MGrXhZTPAGb5YrDfvpQJL16h",
+      "slug": "tile-chime-mahjong-time",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Tile Chime: Mahjong Time",
+        "en": "Tile Chime: Mahjong Time",
+        "ja": "Tile Chime: Mahjong Time",
+        "zh-tw": "Tile Chime: Mahjong Time"
+      }
+    },
+    "Color Block Fill!": {
+      "appIds": {
+        "android": "com.dino.color.block.fill"
+      },
+      "aliases": [],
+      "developer": "Rex Games Studio",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphas26rfTZhMhQlzxVTLLVd_t5HH6hMZFUzEM_chM6pZOcwIEMQNsZ4oeuIv0j1er7Ktl-FSAhcA8AIWr1YR_SN63FsPhkEu",
+      "slug": "color-block-fill",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Color Block Fill!",
+        "en": "Color Block Fill!",
+        "ja": "Color Block Fill!",
+        "zh-tw": "Color Block Fill!"
+      }
+    },
+    "Sand Tap!": {
+      "appIds": {
+        "android": "puzzle.sand.art.drop"
+      },
+      "aliases": [],
+      "developer": "kiwilab",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZuZIc5n3CKOPLYezSDONPxirLrrIxwvlLWiiEfqk4skXERZwr8n4t0__INjtDikDIDYJU2FPLPlCVbIRPKPsyypE0b-A",
+      "slug": "sand-tap",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Sand Tap!",
+        "en": "Sand Tap!",
+        "ja": "Sand Tap!",
+        "zh-tw": "Sand Tap!"
+      }
+    },
+    "포근한 머지 하우스": {
+      "appIds": {
+        "android": "com.cozymergehome.cxx"
+      },
+      "aliases": [],
+      "developer": "WANSNA INTERACTIVE ENTERTAINMENT – FZCO",
+      "icon": "https://play-lh.googleusercontent.com/aJovqXBTksCKobsjvAO5rv0Zmo0XhXAPxbNwRqwvShJEqBkysdG942cwifkbFxXyuTWnLyGMKNHVGdLeseGk",
+      "slug": "cozy-merge-home",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "포근한 머지 하우스",
+        "en": "Cozy Merge Home",
+        "ja": "暖心合合屋",
+        "zh-tw": "暖心合合屋"
+      },
+      "legacySlugs": [
+        "포근한-머지-하우스"
+      ]
     }
   },
   "lastUpdated": "2026-12-19",
-  "totalGames": 9756
+  "totalGames": 9760
 }
