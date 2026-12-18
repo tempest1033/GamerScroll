@@ -76162,7 +76162,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "com.interserv.L3K",
+        "android": "jp.co.mixi.monsterstrikeTW",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -176164,8 +176164,187 @@
       "names": {
         "en": "Crab Game"
       }
+    },
+    "하이큐!! FLY HIGH": {
+      "appIds": {
+        "ios": "6446965944"
+      },
+      "aliases": [],
+      "developer": "",
+      "icon": "",
+      "slug": "하이큐-fly-high",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "하이큐!! FLY HIGH"
+      }
+    },
+    "Bolt Out: Screw Match": {
+      "appIds": {
+        "ios": 6830115738
+      },
+      "aliases": [],
+      "developer": "TesterMAX",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/96/03/cd960362-8a4b-7319-9214-7ac96f468b2e/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+      "slug": "bolt-out-screw-match",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Bolt Out: Screw Match",
+        "en": "Bolt Out: Screw Match",
+        "ja": "Bolt Out: Screw Match",
+        "zh-cn": "Bolt Out: Screw Match",
+        "zh-tw": "Bolt Out: Screw Match"
+      }
+    },
+    "S Echo Pulse": {
+      "appIds": {
+        "ios": 6827397125
+      },
+      "aliases": [],
+      "developer": "Ultraviolet Euphemia Ashworth",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/76/11/ea76117d-e912-cda2-cfbb-0f3093803ec3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "s-echo-pulse",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "S Echo Pulse",
+        "en": "S Echo Pulse",
+        "ja": "S Echo Pulse",
+        "zh-cn": "S Echo Pulse",
+        "zh-tw": "S Echo Pulse"
+      }
+    },
+    "搬砖大战 - 方块搬运分类 像素匹配趣味消除": {
+      "appIds": {
+        "ios_cn": 6821275649
+      },
+      "aliases": [],
+      "developer": "AkerSun  Technology Co.,Ltd.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/f1/04/90f10445-f08d-8bab-82e4-bd82212b3b3a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "搬砖大战-方块搬运分类-像素匹配趣味消除",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-cn": "搬砖大战 - 方块搬运分类 像素匹配趣味消除"
+      }
+    },
+    "Badminton 27: 배드민턴 게임": {
+      "appIds": {
+        "ios": 6846850233
+      },
+      "aliases": [],
+      "developer": "I Gede Agastya Darma Laksana",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/14/97/8e/14978eb1-f5f1-ce69-29fb-585ea6fd03e5/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+      "slug": "badminton-27",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Badminton 27: 배드민턴 게임",
+        "en": "Badminton 27",
+        "ja": "Badminton 27: バドミントンゲーム",
+        "zh-tw": "Badminton 27: 羽球遊戲"
+      },
+      "legacySlugs": [
+        "badminton-27-배드민턴-게임"
+      ]
+    },
+    "XXL WOOFIA": {
+      "appIds": {
+        "ios": 6748681831
+      },
+      "aliases": [],
+      "developer": "Mega Games TRY",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/49/a1/48/49a14811-b444-2bf1-6aa6-12b8c3869dee/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "xxl-woofia",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "XXL WOOFIA",
+        "en": "XXL WOOFIA",
+        "ja": "XXL漢気二丁目",
+        "zh-tw": "XXL 猛漢町"
+      }
+    },
+    "逃課三國：萌萌武將征戰三國": {
+      "appIds": {
+        "ios": 6807333251
+      },
+      "aliases": [],
+      "developer": "启航 孙",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/fd/2c/56fd2cd5-af4a-40e7-c1bb-f04973863e03/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "slug": "",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "逃課三國：萌萌武將征戰三國",
+        "en": "逃課三國：萌萌武將征戰三國",
+        "ja": "逃課三國：萌萌武將征戰三國",
+        "zh-tw": "逃課三國：萌萌武將征戰三國"
+      }
+    },
+    "紙嫁衣8千子樹": {
+      "appIds": {
+        "ios": 6812993878
+      },
+      "aliases": [],
+      "developer": "FUNNY GAME CO.,LTD",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/72/2b/8d722beb-f27a-5de2-9b4a-1cf9579b20ee/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "8",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "紙嫁衣8千子樹",
+        "en": "紙嫁衣8千子樹",
+        "ja": "紙嫁衣8千子樹",
+        "zh-tw": "紙嫁衣8千子樹"
+      }
+    },
+    "廢土大戰": {
+      "appIds": {
+        "ios_tw": 6835387306
+      },
+      "aliases": [],
+      "developer": "ANT-RE, TOO",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/f3/7a/e5f37af5-169f-2196-ff61-57d27d16ad62/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+      "slug": "廢土大戰",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-tw": "廢土大戰"
+      }
+    },
+    "마왕은 피곤해: 갑옷 깨기 방치형": {
+      "appIds": {
+        "android": "io.unfinish.beyondthequest"
+      },
+      "aliases": [],
+      "developer": "Crewbound",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZTfa7SlH_L9hHGtAsOQXegyw6ULeaJZjSzHhGvL1Rl03wknXOYttilIzSiLztOCZXOC2FEME0lqXXpt3fFAl0Qe2VTQg4",
+      "slug": "demon-lord-needs-a-break-idle",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "마왕은 피곤해: 갑옷 깨기 방치형",
+        "en": "Demon Lord Needs a Break: Idle",
+        "ja": "魔王様は休みたい 女騎士の鎧ブレイク放置",
+        "zh-tw": "魔王只想放個假：女騎士破甲放置"
+      },
+      "legacySlugs": [
+        "마왕은-피곤해-갑옷-깨기-방치형"
+      ]
     }
   },
   "lastUpdated": "2026-12-18",
-  "totalGames": 9737
+  "totalGames": 9747
 }
