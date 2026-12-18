@@ -76162,7 +76162,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "jp.co.mixi.monsterstrikeTW",
+        "android": "com.interserv.L3K",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -151845,14 +151845,16 @@
     },
     "Neon Fill": {
       "appIds": {
-        "android": "com.kayac.NeonFill"
+        "android": "com.kayac.NeonFill",
+        "ios": 6778631480
       },
       "aliases": [],
       "developer": "KAYAC Inc.",
       "icon": "https://play-lh.googleusercontent.com/IvcMgZVjzo8ksw_Oso7qkTk2qw86LpmIAO_roR7yn1BvXP5J8adLPAsrmXLVXt9f1EUDMpRK9zgMUNIF3zV8",
       "slug": "neon-fill",
       "platforms": [
-        "android"
+        "android",
+        "ios"
       ],
       "names": {
         "ko": "Neon Fill",
@@ -176056,8 +176058,114 @@
         "ja": "Simulation Moteur",
         "zh-tw": "Simulation Moteur"
       }
+    },
+    "고양이 스낵바: 힐링 시뮬레이션 게임": {
+      "appIds": {
+        "ios": 6443895159
+      },
+      "aliases": [],
+      "developer": "Neptune Company",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d8/4f/b7/d84fb736-4521-baa9-73b5-32df72aa02e8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "cat-snack-bar-food-games",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "고양이 스낵바: 힐링 시뮬레이션 게임",
+        "en": "Cat Snack Bar: Food Games",
+        "ja": "ねこのキッチン: かわいい料理ゲーム",
+        "zh-tw": "Cat Snack Bar : Cat Food Games"
+      },
+      "legacySlugs": [
+        "고양이-스낵바-힐링-시뮬레이션-게임"
+      ]
+    },
+    "Social Gamebox: Impostor Game": {
+      "appIds": {
+        "ios_us": 6503262430
+      },
+      "aliases": [],
+      "developer": "Madami UG (haftungsbeschraenkt)",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/f7/d9/7ff7d90e-f099-dde9-7a30-50fb1ee4bba1/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "slug": "social-gamebox-impostor-game",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "en": "Social Gamebox: Impostor Game",
+        "ja": "Social Gamebox: インポスター",
+        "zh-tw": "Social Gamebox: 誰是臥底"
+      }
+    },
+    "Fumikiris - Railroad Crossings": {
+      "appIds": {
+        "ios": 6760018984
+      },
+      "aliases": [],
+      "developer": "Seiko Aoki",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a4/63/dc/a463dc76-9bcc-eeb6-1da9-6e56f63464de/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "fumikiris-railroad-crossings",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Fumikiris - Railroad Crossings",
+        "en": "Fumikiris - Railroad Crossings",
+        "ja": "ふみきりず",
+        "zh-tw": "Fumikiris - Railroad Crossings"
+      }
+    },
+    "Stuck On Me": {
+      "appIds": {
+        "ios": 6848109192
+      },
+      "aliases": [],
+      "developer": "Ilham Moumna",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5a/5a/48/5a5a48c6-d8da-6c4d-8af0-dcf1c8539e4c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "stuck-on-me",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Stuck On Me",
+        "en": "Stuck On Me",
+        "ja": "Stuck On Me",
+        "zh-cn": "Stuck On Me",
+        "zh-tw": "Stuck On Me"
+      }
+    },
+    "다크 플로우: 애쉬": {
+      "appIds": {
+        "ios": 6798099326
+      },
+      "aliases": [],
+      "developer": "文熙 李",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f4/01/27/f4012796-1dc0-bd75-59bf-15e558bf559f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "다크-플로우-애쉬",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "다크 플로우: 애쉬",
+        "zh-tw": "暗之流：燼恪"
+      }
+    },
+    "Crab Game": {
+      "appIds": {
+        "steam": "1782210"
+      },
+      "aliases": [],
+      "developer": "Dani",
+      "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782210/capsule_231x87.jpg?t=1638221608",
+      "slug": "crab-game",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Crab Game"
+      }
     }
   },
   "lastUpdated": "2026-12-18",
-  "totalGames": 9731
+  "totalGames": 9737
 }

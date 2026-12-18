@@ -59264,6 +59264,50 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c3/a6/02/c3a60241-9521-582b-bd69-07ec8e0aa71e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-12-18T03:01:58.031Z"
+    },
+    {
+      "title": "고양이 스낵바: 힐링 시뮬레이션 게임",
+      "status": "single",
+      "appIds": {
+        "ios": 6443895159
+      },
+      "developer": "Neptune Company",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d8/4f/b7/d84fb736-4521-baa9-73b5-32df72aa02e8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-18T07:01:58.759Z"
+    },
+    {
+      "title": "Fumikiris - Railroad Crossings",
+      "status": "single",
+      "appIds": {
+        "ios": 6760018984
+      },
+      "developer": "Seiko Aoki",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a4/63/dc/a463dc76-9bcc-eeb6-1da9-6e56f63464de/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-18T07:01:59.991Z"
+    },
+    {
+      "title": "Stuck On Me",
+      "status": "single",
+      "appIds": {
+        "ios": 6848109192
+      },
+      "developer": "Ilham Moumna",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5a/5a/48/5a5a48c6-d8da-6c4d-8af0-dcf1c8539e4c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-18T07:02:00.301Z"
+    },
+    {
+      "title": "다크 플로우: 애쉬",
+      "status": "single",
+      "appIds": {
+        "ios": 6798099326
+      },
+      "developer": "文熙 李",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f4/01/27/f4012796-1dc0-bd75-59bf-15e558bf559f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-18T07:02:00.608Z"
     }
   ],
   "approved": [
