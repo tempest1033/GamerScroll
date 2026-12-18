@@ -56643,13 +56643,19 @@
     },
     {
       "title": "BlockVerse: ColorBlast",
-      "status": "single",
+      "status": "matched",
       "appIds": {
-        "ios": 6829641290
+        "ios": "6829641290",
+        "android": "ball.voxel.color.blast.cube.stacking.spatial"
       },
       "developer": "EASY PLAY GAME TECHNOLOGY LIMITED",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/c8/7c/30c87c85-967f-cbc2-c101-8b240d8c0f9f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "searchResults": [],
+      "searchResults": [
+        {
+          "title": "BlockVerse: ColorBlast",
+          "appId": "6829641290"
+        }
+      ],
       "addedAt": "2026-12-08T09:01:58.011Z"
     },
     {
@@ -59168,13 +59174,27 @@
     },
     {
       "title": "괴물은 죽어야 해!",
-      "status": "single",
+      "status": "matched",
       "appIds": {
-        "ios": 6742404452
+        "ios": 6742404452,
+        "android": "com.openew.monster"
       },
       "developer": "HABBY",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9f/30/7f/9f307f0b-89be-10d3-77f4-ecf71347ef59/xgw_icon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "searchResults": [],
+      "searchResults": [
+        {
+          "title": "괴물은 죽어야 해!",
+          "appId": 6742404452
+        },
+        {
+          "title": "땡땡 마법사",
+          "appId": 6467103305
+        },
+        {
+          "title": "도미네이션즈",
+          "appId": 1012778321
+        }
+      ],
       "addedAt": "2026-12-17T23:02:18.319Z"
     },
     {
@@ -59429,6 +59449,84 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/c5/a1/dac5a12a-7f8d-7fc3-8347-be969bc530eb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-12-18T15:02:40.777Z"
+    },
+    {
+      "title": "Enchanted Inn: Merge & Mystery",
+      "status": "single",
+      "appIds": {
+        "android": "dk.tactile.mergetavern"
+      },
+      "developer": "Tactile Games",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbdyniuGd1-dkkj82Q1_dc3r1SQz2kWv0h2T-Unp_7CiOMRFfvMuq7SeGVEfBTKjtODSge1XmKoANx3gh1l1FkoCXri2BU",
+      "searchResults": [
+        {
+          "title": "Enchanted Inn",
+          "appId": 6749690403
+        },
+        {
+          "title": "Αρχαίος Mystic Merge",
+          "appId": 6740200107
+        },
+        {
+          "title": "Match 3 Puzzle: Magic Library",
+          "appId": 6504866196
+        }
+      ],
+      "addedAt": "2026-12-18T19:02:10.790Z"
+    },
+    {
+      "title": "算鸟算鸟-小鸟四季",
+      "status": "single",
+      "appIds": {
+        "ios": 6844936087
+      },
+      "developer": "峻辰 狄",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6a/d9/ce/6ad9ce9d-cd9a-3f07-0d15-b39a831648a1/AppIcon-1x_U007ephone-0-1-85-220-0.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-18T19:02:11.725Z"
+    },
+    {
+      "title": "Pixel X Racer: Drag Racing",
+      "status": "single",
+      "appIds": {
+        "ios": 6468572363
+      },
+      "developer": "Praveen Babu Mathew",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/83/10/0f/83100f4f-f873-04c5-d2c8-62d8c030c3f0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-18T19:02:12.147Z"
+    },
+    {
+      "title": "포식왕 키우기 : 왕국 재건 RPG",
+      "status": "single",
+      "appIds": {
+        "android": "net.gameduo.ks"
+      },
+      "developer": "Gameduo",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaajbhDq3yfQHN3AJywrB8fjqDSFAh0xnVZNFiVsuUqxLBCWUrOCTs4xhGsNLC89z4bbk1vXxqqscgf8RXPedbIPEo78aE",
+      "searchResults": [],
+      "addedAt": "2026-12-18T19:02:15.159Z"
+    },
+    {
+      "title": "Spec Ops: Pocket Shooter",
+      "status": "matched",
+      "appIds": {
+        "android": "com.specops.shooter",
+        "ios": 6825528123
+      },
+      "developer": "FuryLion",
+      "icon": "https://play-lh.googleusercontent.com/B1lC5gumEP1lmUKENl6b4lr_HXaAZO6mdqvM0B2UNCpGhUM0lmYZyEPLtx1qPdx-VDuF69E-lwVifubXbW6qeQ",
+      "searchResults": [
+        {
+          "title": "Spec Ops: Pocket Shooter",
+          "appId": 6825528123
+        },
+        {
+          "title": "Spec Ops: Zombie Hunt",
+          "appId": 6743317464
+        }
+      ],
+      "addedAt": "2026-12-18T19:02:16.675Z"
     }
   ],
   "approved": [

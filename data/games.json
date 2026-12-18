@@ -76163,7 +76163,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "jp.co.mixi.monsterstrikeTW",
+        "android": "com.interserv.L3K",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -171868,14 +171868,16 @@
     },
     "BlockVerse: ColorBlast": {
       "appIds": {
-        "ios": 6829641290
+        "ios": "6829641290",
+        "android": "ball.voxel.color.blast.cube.stacking.spatial"
       },
       "aliases": [],
       "developer": "EASY PLAY GAME TECHNOLOGY LIMITED",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/c8/7c/30c87c85-967f-cbc2-c101-8b240d8c0f9f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "slug": "blockverse-colorblast",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ko": "BlockVerse: ColorBlast",
@@ -175912,14 +175914,16 @@
     },
     "괴물은 죽어야 해!": {
       "appIds": {
-        "ios": 6742404452
+        "ios": 6742404452,
+        "android": "com.openew.monster"
       },
       "aliases": [],
       "developer": "HABBY",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9f/30/7f/9f307f0b-89be-10d3-77f4-ecf71347ef59/xgw_icon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "slug": "monster-must-die",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ko": "괴물은 죽어야 해!",
@@ -176402,8 +176406,119 @@
         "ja": "Pixel Car: Redline Racing",
         "zh-tw": "Pixel Car: Redline Racing"
       }
+    },
+    "Enchanted Inn: Merge & Mystery": {
+      "appIds": {
+        "android": "dk.tactile.mergetavern"
+      },
+      "aliases": [],
+      "developer": "Tactile Games",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbdyniuGd1-dkkj82Q1_dc3r1SQz2kWv0h2T-Unp_7CiOMRFfvMuq7SeGVEfBTKjtODSge1XmKoANx3gh1l1FkoCXri2BU",
+      "slug": "enchanted-inn-merge-mystery",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Enchanted Inn: Merge & Mystery",
+        "en": "Enchanted Inn: Merge & Mystery",
+        "ja": "Enchanted Inn: Merge & Mystery",
+        "zh-tw": "Enchanted Inn: Merge & Mystery"
+      }
+    },
+    "算鸟算鸟-小鸟四季": {
+      "appIds": {
+        "ios": 6844936087
+      },
+      "aliases": [],
+      "developer": "峻辰 狄",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6a/d9/ce/6ad9ce9d-cd9a-3f07-0d15-b39a831648a1/AppIcon-1x_U007ephone-0-1-85-220-0.png/512x512bb.jpg",
+      "slug": "",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "算鸟算鸟-小鸟四季",
+        "en": "算鸟算鸟-小鸟四季",
+        "ja": "算鸟算鸟-小鸟四季",
+        "zh-cn": "算鸟算鸟-小鸟四季",
+        "zh-tw": "算鸟算鸟-小鸟四季"
+      }
+    },
+    "Pixel X Racer: Drag Racing": {
+      "appIds": {
+        "ios": 6468572363
+      },
+      "aliases": [],
+      "developer": "Praveen Babu Mathew",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/83/10/0f/83100f4f-f873-04c5-d2c8-62d8c030c3f0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "pixel-x-racer-drag-racing",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Pixel X Racer: Drag Racing",
+        "en": "Pixel X Racer: Drag Racing",
+        "ja": "Pixel X Racer: Drag Racing",
+        "zh-tw": "Pixel X Racer: Drag Racing"
+      }
+    },
+    "포식왕 키우기 : 왕국 재건 RPG": {
+      "appIds": {
+        "android": "net.gameduo.ks"
+      },
+      "aliases": [],
+      "developer": "Gameduo",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaajbhDq3yfQHN3AJywrB8fjqDSFAh0xnVZNFiVsuUqxLBCWUrOCTs4xhGsNLC89z4bbk1vXxqqscgf8RXPedbIPEo78aE",
+      "slug": "devouring-king-action-rpg",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "포식왕 키우기 : 왕국 재건 RPG",
+        "en": "Devouring King: Action RPG",
+        "ja": "捕食王育成：王国再建RPG",
+        "zh-tw": "吞噬王養成：王國重建RPG"
+      },
+      "legacySlugs": [
+        "포식왕-키우기-왕국-재건-rpg"
+      ]
+    },
+    "Spec Ops: Pocket Shooter": {
+      "appIds": {
+        "android": "com.specops.shooter",
+        "ios": 6825528123
+      },
+      "aliases": [],
+      "developer": "FuryLion",
+      "icon": "https://play-lh.googleusercontent.com/B1lC5gumEP1lmUKENl6b4lr_HXaAZO6mdqvM0B2UNCpGhUM0lmYZyEPLtx1qPdx-VDuF69E-lwVifubXbW6qeQ",
+      "slug": "spec-ops-pocket-shooter",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "names": {
+        "ko": "Spec Ops: Pocket Shooter",
+        "en": "Spec Ops: Pocket Shooter",
+        "ja": "Spec Ops: Pocket Shooter",
+        "zh-tw": "Spec Ops: Pocket Shooter"
+      }
+    },
+    "Yakuza Kiwami": {
+      "appIds": {
+        "steam": "3717330"
+      },
+      "aliases": [],
+      "developer": "RGG Studio",
+      "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3717330/435c187b30f2adac3e6565d3c927910c0587c4de/capsule_231x87.jpg?t=1796997636",
+      "slug": "yakuza-kiwami",
+      "platforms": [
+        "steam"
+      ],
+      "names": {
+        "en": "Yakuza Kiwami"
+      }
     }
   },
   "lastUpdated": "2026-12-19",
-  "totalGames": 9750
+  "totalGames": 9756
 }
