@@ -59218,6 +59218,52 @@
         }
       ],
       "addedAt": "2026-12-17T23:02:19.756Z"
+    },
+    {
+      "title": "테니스 클래시: 멀티플레이어 게임",
+      "status": "single",
+      "appIds": {
+        "android": "com.tfgco.games.sports.free.tennis.clash"
+      },
+      "developer": "Wildlife Studios",
+      "icon": "https://play-lh.googleusercontent.com/b3yRWP2AEJEKVLUxbL7FIW-bzmI9Nnw3I0CGFehV2VMLoacEzFpRwbYzNOxsvk4gTRdMRj90GPuDZ6nEczSR",
+      "searchResults": [
+        {
+          "title": "테니스 클래시: 챔피언 게임",
+          "appId": 1346179411
+        },
+        {
+          "title": "Ping Pong Fury: Table Tennis",
+          "appId": 1484641433
+        },
+        {
+          "title": "Tennis Arena",
+          "appId": 1551093164
+        }
+      ],
+      "addedAt": "2026-12-18T03:01:56.739Z"
+    },
+    {
+      "title": "Spawn Worlds",
+      "status": "single",
+      "appIds": {
+        "ios": 6800863020
+      },
+      "developer": "Spawn",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/61/55/76/6155769f-7f50-ff52-5e9c-24860b50d0d3/SpawnPixelmark-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-18T03:01:57.431Z"
+    },
+    {
+      "title": "Simulation Moteur",
+      "status": "single",
+      "appIds": {
+        "ios": 6817470371
+      },
+      "developer": "Louis-Frederic Hazebrouck",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c3/a6/02/c3a60241-9521-582b-bd69-07ec8e0aa71e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-18T03:01:58.031Z"
     }
   ],
   "approved": [

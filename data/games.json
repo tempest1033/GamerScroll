@@ -76162,7 +76162,7 @@
     },
     "怪物彈珠 - RPG手機遊戲": {
       "appIds": {
-        "android": "com.interserv.L3K",
+        "android": "jp.co.mixi.monsterstrikeTW",
         "ios_tw": "850251209",
         "ios_jp": 6792681102
       },
@@ -175984,8 +175984,80 @@
         "ja": "星墟妖錄",
         "zh-tw": "星墟妖錄"
       }
+    },
+    "테니스 클래시: 멀티플레이어 게임": {
+      "appIds": {
+        "android": "com.tfgco.games.sports.free.tennis.clash"
+      },
+      "aliases": [],
+      "developer": "Wildlife Studios",
+      "icon": "https://play-lh.googleusercontent.com/b3yRWP2AEJEKVLUxbL7FIW-bzmI9Nnw3I0CGFehV2VMLoacEzFpRwbYzNOxsvk4gTRdMRj90GPuDZ6nEczSR",
+      "slug": "tennis-clash-multiplayer-game",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "테니스 클래시: 멀티플레이어 게임",
+        "en": "Tennis Clash: Multiplayer Game",
+        "ja": "プロテニス対戦：マルチプレイヤーゲーム",
+        "zh-tw": "網球傳奇：多人遊戲"
+      },
+      "legacySlugs": [
+        "테니스-클래시-멀티플레이어-게임"
+      ]
+    },
+    "Spawn Worlds": {
+      "appIds": {
+        "ios": 6800863020
+      },
+      "aliases": [],
+      "developer": "Spawn",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/61/55/76/6155769f-7f50-ff52-5e9c-24860b50d0d3/SpawnPixelmark-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "spawn-worlds",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Spawn Worlds",
+        "en": "Spawn Worlds",
+        "ja": "Spawn Worlds",
+        "zh-tw": "Spawn Worlds"
+      }
+    },
+    "Last Throne": {
+      "appIds": {
+        "ios_us": 6803845748
+      },
+      "aliases": [],
+      "developer": "Tuyoo Games HK Limited",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/23/ee/f323ee03-1af5-5a04-d4e7-258f6efb1fec/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "last-throne",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "en": "Last Throne"
+      }
+    },
+    "Simulation Moteur": {
+      "appIds": {
+        "ios": 6817470371
+      },
+      "aliases": [],
+      "developer": "Louis-Frederic Hazebrouck",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c3/a6/02/c3a60241-9521-582b-bd69-07ec8e0aa71e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "slug": "simulation-moteur",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Simulation Moteur",
+        "en": "Simulation Moteur",
+        "ja": "Simulation Moteur",
+        "zh-tw": "Simulation Moteur"
+      }
     }
   },
   "lastUpdated": "2026-12-18",
-  "totalGames": 9727
+  "totalGames": 9731
 }
