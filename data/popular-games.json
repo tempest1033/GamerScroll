@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-17T23:02:30.396Z",
+  "updatedAt": "2026-12-19T03:02:36.204Z",
   "period": "30days",
   "games": [
     {
       "slug": "silver-palace",
-      "views": 20
+      "views": 33
     },
     {
       "slug": "epic-seven-smilegate-holdings",
       "views": 13
     },
     {
-      "slug": "pirate-legends-idle-rpg",
-      "views": 12
+      "slug": "lordrush",
+      "views": 13
     },
     {
-      "slug": "lordrush",
-      "views": 11
+      "slug": "pirate-legends-idle-rpg",
+      "views": 12
     },
     {
       "slug": "cell-survivor-shoot-defense",
@@ -43,6 +43,10 @@
       "views": 9
     },
     {
+      "slug": "tanghulu-master-mukbang-asmr",
+      "views": 9
+    },
+    {
       "slug": "top-lords",
       "views": 9
     },
@@ -55,10 +59,6 @@
       "views": 8
     },
     {
-      "slug": "tanghulu-master-mukbang-asmr",
-      "views": 8
-    },
-    {
       "slug": "3d-driving-class",
       "views": 7
     },
@@ -67,16 +67,16 @@
       "views": 7
     },
     {
+      "slug": "cash-cleaner-simulator",
+      "views": 7
+    },
+    {
+      "slug": "genshin-impact-6th-anniversary",
+      "views": 7
+    },
+    {
       "slug": "go-go-pogo-cat",
       "views": 7
-    },
-    {
-      "slug": "whiteout-survival",
-      "views": 7
-    },
-    {
-      "slug": "age-of-origins",
-      "views": 6
     }
   ]
 }

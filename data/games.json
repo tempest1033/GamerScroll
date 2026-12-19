@@ -164807,14 +164807,17 @@
     },
     "Slice Away! - Physics Puzzle": {
       "appIds": {
-        "ios_us": 6818054527
+        "ios_us": 6818054527,
+        "android": "com.pg.slice",
+        "ios": 6818054527
       },
       "aliases": [],
       "developer": "PICKCEL GAMES OYUN VE YAZILIM ANONIM SIRKETI",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/6d/18/7f6d1873-d0a8-6741-2d6b-1016cb88117f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "slug": "slice-away-physics-puzzle",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "names": {
         "ko": "Slice Away! - Physics Puzzle",
@@ -176594,8 +176597,44 @@
       "legacySlugs": [
         "포근한-머지-하우스"
       ]
+    },
+    "Tidy UP: Find & Sort": {
+      "appIds": {
+        "android": "com.tidy.up.find.sort.puzzle.free.games"
+      },
+      "aliases": [],
+      "developer": "Art Coloring Group",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZTM-WoMQeamB2VEcGtRdblINjzBxI4Ebpmcf0M3CSTP6FtBnyvOWwe_ajbLNxEHPB5z-mayHYIPxTYPcA3SMMdyJHmLsQ",
+      "slug": "tidy-up-find-sort",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Tidy UP: Find & Sort",
+        "en": "Tidy UP: Find & Sort",
+        "ja": "Tidy UP: Find & Sort",
+        "zh-tw": "Tidy UP: Find & Sort"
+      }
+    },
+    "Wall Punch 3D: Prison Escape": {
+      "appIds": {
+        "android": "com.h.punch.wall.escape"
+      },
+      "aliases": [],
+      "developer": "Unicorn Studio Official",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYKmWv6c5fRi5I6oQJ35JgV7lWkz36pBWBbBckXfbkhcKbaEbHjNwrIR3dQEKNSfLMuxo1RIJSWj3XnMCdBqpooQ3Ja6sc",
+      "slug": "wall-punch-3d-prison-escape",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Wall Punch 3D: Prison Escape",
+        "en": "Wall Punch 3D: Prison Escape",
+        "ja": "Wall Punch 3D: Prison Escape",
+        "zh-tw": "Wall Punch 3D: Prison Escape"
+      }
     }
   },
   "lastUpdated": "2026-12-19",
-  "totalGames": 9760
+  "totalGames": 9762
 }
