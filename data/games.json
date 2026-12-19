@@ -171316,14 +171316,16 @@
     },
     "フック設定攻略アプリ - クレーンゲーム": {
       "appIds": {
-        "android": "jp.harucolorapp.hookSettings"
+        "android": "jp.harucolorapp.hookSettings",
+        "ios_jp": 6820799932
       },
       "aliases": [],
       "developer": "HarucolorApp",
       "icon": "https://play-lh.googleusercontent.com/lgocA1Wn9py_TkPTvBKfGKJFzrfQlBlX_qu_7QGi8jh5Zrm5CtnLtiwilCEX2J0Fmus5-nibjUm_ua0octyEOw",
       "slug": "",
       "platforms": [
-        "android"
+        "android",
+        "ios"
       ],
       "names": {
         "ko": "フック設定攻略アプリ - クレーンゲーム",
@@ -176633,8 +176635,90 @@
         "ja": "Wall Punch 3D: Prison Escape",
         "zh-tw": "Wall Punch 3D: Prison Escape"
       }
+    },
+    "Skyblade: Idle Immortal": {
+      "appIds": {
+        "android": "com.wjcsen.android"
+      },
+      "aliases": [],
+      "developer": "BOLTRAY GAMES",
+      "icon": "https://play-lh.googleusercontent.com/Dmj_2pAtppWGvKF4BZ0IxxY-IGpdxNNjL7pUg7lH2ENLWvbwhaUaaO7g3td2TGXx0KrBBtwIxEjT_Bo0tGfa",
+      "slug": "skyblade-idle-immortal",
+      "platforms": [
+        "android"
+      ],
+      "names": {
+        "ko": "Skyblade: Idle Immortal",
+        "en": "Skyblade: Idle Immortal"
+      }
+    },
+    "Magic Pieces Rush": {
+      "appIds": {
+        "ios": 6813030433
+      },
+      "aliases": [],
+      "developer": "VicApp Game",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3e/1f/08/3e1f08f8-79f8-1c25-44e5-0803a14198f2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "magic-pieces-rush",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Magic Pieces Rush",
+        "en": "Magic Pieces Rush",
+        "ja": "Magic Pieces Rush",
+        "zh-tw": "Magic Pieces Rush"
+      }
+    },
+    "Fishing Dude": {
+      "appIds": {
+        "ios": 6829740578
+      },
+      "aliases": [],
+      "developer": "Honoululu Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/44/20/fc/4420fc94-2c0c-d843-ebc1-ba58084f34e8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "fishing-dude",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Fishing Dude",
+        "en": "Fishing Dude",
+        "ja": "Fishing Dude",
+        "zh-tw": "Fishing Dude"
+      }
+    },
+    "冒险战争：逐梦": {
+      "appIds": {
+        "ios_cn": 6757784625
+      },
+      "aliases": [],
+      "developer": "Shenyang Qinghui Network Technology Co., Ltd",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/9c/fb/a59cfbe4-229d-9362-8077-210f2c67a80f/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
+      "slug": "冒险战争逐梦",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-cn": "冒险战争：逐梦"
+      }
+    },
+    "喵居 Meow Home": {
+      "appIds": {
+        "ios_tw": 6837940283
+      },
+      "aliases": [],
+      "developer": "WEI CHENG LEE",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/67/49/6d/67496d65-65d0-1681-eb82-15b3afa298f4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "喵居-meow-home",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "zh-tw": "喵居 Meow Home"
+      }
     }
   },
   "lastUpdated": "2026-12-19",
-  "totalGames": 9762
+  "totalGames": 9767
 }

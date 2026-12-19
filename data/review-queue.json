@@ -59661,6 +59661,44 @@
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYKmWv6c5fRi5I6oQJ35JgV7lWkz36pBWBbBckXfbkhcKbaEbHjNwrIR3dQEKNSfLMuxo1RIJSWj3XnMCdBqpooQ3Ja6sc",
       "searchResults": [],
       "addedAt": "2026-12-19T03:02:26.412Z"
+    },
+    {
+      "title": "Skyblade: Idle Immortal",
+      "status": "single",
+      "appIds": {
+        "android": "com.wjcsen.android"
+      },
+      "developer": "BOLTRAY GAMES",
+      "icon": "https://play-lh.googleusercontent.com/Dmj_2pAtppWGvKF4BZ0IxxY-IGpdxNNjL7pUg7lH2ENLWvbwhaUaaO7g3td2TGXx0KrBBtwIxEjT_Bo0tGfa",
+      "searchResults": [
+        {
+          "title": "검선귀환-아시아 서버",
+          "appId": 6744726523
+        }
+      ],
+      "addedAt": "2026-12-19T07:01:50.677Z"
+    },
+    {
+      "title": "Magic Pieces Rush",
+      "status": "single",
+      "appIds": {
+        "ios": 6813030433
+      },
+      "developer": "VicApp Game",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3e/1f/08/3e1f08f8-79f8-1c25-44e5-0803a14198f2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-19T07:01:51.319Z"
+    },
+    {
+      "title": "Fishing Dude",
+      "status": "single",
+      "appIds": {
+        "ios": 6829740578
+      },
+      "developer": "Honoululu Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/44/20/fc/4420fc94-2c0c-d843-ebc1-ba58084f34e8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-19T07:01:51.634Z"
     }
   ],
   "approved": [
