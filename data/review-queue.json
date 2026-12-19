@@ -59754,6 +59754,28 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/80/76/91/80769166-1211-e95a-4add-657361033dba/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-12-19T11:02:00.661Z"
+    },
+    {
+      "title": "야구 인생 - 프로야구 육성 시뮬레이션",
+      "status": "single",
+      "appIds": {
+        "ios": 6807748356
+      },
+      "developer": "MASAKI KUBOTA",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/77/20/6b7720bf-b8d4-11f1-4ec1-3617a2b7d7e5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-19T15:02:36.555Z"
+    },
+    {
+      "title": "LegitLaser: AR Laser Tag",
+      "status": "single",
+      "appIds": {
+        "ios": 6756782953
+      },
+      "developer": "NoMail",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/75/db/2a/75db2aa2-2176-2256-7211-b290dd0e0134/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-19T15:02:36.805Z"
     }
   ],
   "approved": [

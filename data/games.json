@@ -169798,6 +169798,7 @@
         "ios"
       ],
       "names": {
+        "en": "iRetroPacket",
         "zh-tw": "iRetroPacket"
       }
     },
@@ -176810,8 +176811,47 @@
         "ja": "Karma Rogue:道長請出牌‌",
         "zh-tw": "Karma Rogue:道長請出牌‌"
       }
+    },
+    "야구 인생 - 프로야구 육성 시뮬레이션": {
+      "appIds": {
+        "ios": 6807748356
+      },
+      "aliases": [],
+      "developer": "MASAKI KUBOTA",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/77/20/6b7720bf-b8d4-11f1-4ec1-3617a2b7d7e5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "baseball-life-career-sim",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "야구 인생 - 프로야구 육성 시뮬레이션",
+        "en": "Baseball Life - Career Sim",
+        "ja": "野球人生 -プロ野球選手育成シミュレーション-",
+        "zh-tw": "棒球人生 -職業棒球選手養成模擬-"
+      },
+      "legacySlugs": [
+        "야구-인생-프로야구-육성-시뮬레이션"
+      ]
+    },
+    "LegitLaser: AR Laser Tag": {
+      "appIds": {
+        "ios": 6756782953
+      },
+      "aliases": [],
+      "developer": "NoMail",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/75/db/2a/75db2aa2-2176-2256-7211-b290dd0e0134/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "slug": "legitlaser-ar-laser-tag",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "LegitLaser: AR Laser Tag",
+        "en": "LegitLaser: AR Laser Tag",
+        "ja": "LegitLaser: AR Laser Tag",
+        "zh-tw": "LegitLaser: AR Laser Tag"
+      }
     }
   },
-  "lastUpdated": "2026-12-19",
-  "totalGames": 9772
+  "lastUpdated": "2026-12-20",
+  "totalGames": 9774
 }
