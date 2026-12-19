@@ -59699,6 +59699,61 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/44/20/fc/4420fc94-2c0c-d843-ebc1-ba58084f34e8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "searchResults": [],
       "addedAt": "2026-12-19T07:01:51.634Z"
+    },
+    {
+      "title": "야구 인생 게임",
+      "status": "single",
+      "appIds": {
+        "ios": 6844051130
+      },
+      "developer": "GUNWOO KIM",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/87/2c/b7872c77-c857-c22f-040f-953127c4016c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-19T11:01:58.763Z"
+    },
+    {
+      "title": "Word Spot!",
+      "status": "single",
+      "appIds": {
+        "ios": 6829762228
+      },
+      "developer": "Agave Plus",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/d8/a0/0bd8a047-6a1b-5aa2-dd21-75ca5d8c5a18/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-19T11:01:59.259Z"
+    },
+    {
+      "title": "Tiny Movers: 개미 퍼즐",
+      "status": "single",
+      "appIds": {
+        "ios": 6798250219
+      },
+      "developer": "Kiwi Fun HK Limited",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f5/65/31/f56531f3-855a-5522-a308-bf00dbddb81b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-19T11:01:59.940Z"
+    },
+    {
+      "title": "魔界大地",
+      "status": "single",
+      "appIds": {
+        "ios": 6844427500
+      },
+      "developer": "宇杭 白",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/2e/29/ab2e29d1-0074-c4a8-3347-2b7c881c3583/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-19T11:02:00.311Z"
+    },
+    {
+      "title": "Karma Rogue:道長請出牌‌",
+      "status": "single",
+      "appIds": {
+        "ios": 6815582221
+      },
+      "developer": "ORIGINAL ASPIRATION TECHNOLOGY LIMITED",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/80/76/91/80769166-1211-e95a-4add-657361033dba/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "searchResults": [],
+      "addedAt": "2026-12-19T11:02:00.661Z"
     }
   ],
   "approved": [

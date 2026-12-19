@@ -176638,14 +176638,16 @@
     },
     "Skyblade: Idle Immortal": {
       "appIds": {
-        "android": "com.wjcsen.android"
+        "android": "com.wjcsen.android",
+        "ios_us": 6761033889
       },
       "aliases": [],
       "developer": "BOLTRAY GAMES",
       "icon": "https://play-lh.googleusercontent.com/Dmj_2pAtppWGvKF4BZ0IxxY-IGpdxNNjL7pUg7lH2ENLWvbwhaUaaO7g3td2TGXx0KrBBtwIxEjT_Bo0tGfa",
       "slug": "skyblade-idle-immortal",
       "platforms": [
-        "android"
+        "android",
+        "ios"
       ],
       "names": {
         "ko": "Skyblade: Idle Immortal",
@@ -176717,8 +176719,99 @@
       "names": {
         "zh-tw": "喵居 Meow Home"
       }
+    },
+    "야구 인생 게임": {
+      "appIds": {
+        "ios": 6844051130
+      },
+      "aliases": [],
+      "developer": "GUNWOO KIM",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/87/2c/b7872c77-c857-c22f-040f-953127c4016c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "slug": "야구-인생-게임",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "야구 인생 게임"
+      }
+    },
+    "Word Spot!": {
+      "appIds": {
+        "ios": 6829762228
+      },
+      "aliases": [],
+      "developer": "Agave Plus",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/d8/a0/0bd8a047-6a1b-5aa2-dd21-75ca5d8c5a18/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "word-spot",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Word Spot!",
+        "en": "Word Spot!",
+        "ja": "Word Spot!",
+        "zh-tw": "Word Spot!"
+      }
+    },
+    "Tiny Movers: 개미 퍼즐": {
+      "appIds": {
+        "ios": 6798250219
+      },
+      "aliases": [],
+      "developer": "Kiwi Fun HK Limited",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f5/65/31/f56531f3-855a-5522-a308-bf00dbddb81b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "slug": "tiny-movers-ant-puzzle",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Tiny Movers: 개미 퍼즐",
+        "en": "Tiny Movers: Ant Puzzle",
+        "ja": "Tiny Movers: アリのパズル色分け",
+        "zh-tw": "Tiny Movers: 螞蟻益智遊戲"
+      },
+      "legacySlugs": [
+        "tiny-movers-개미-퍼즐"
+      ]
+    },
+    "魔界大地": {
+      "appIds": {
+        "ios": 6844427500
+      },
+      "aliases": [],
+      "developer": "宇杭 白",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/2e/29/ab2e29d1-0074-c4a8-3347-2b7c881c3583/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "slug": "",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "魔界大地",
+        "en": "魔界大地",
+        "ja": "魔界大地",
+        "zh-cn": "魔界大地",
+        "zh-tw": "魔界大地"
+      }
+    },
+    "Karma Rogue:道長請出牌‌": {
+      "appIds": {
+        "ios": 6815582221
+      },
+      "aliases": [],
+      "developer": "ORIGINAL ASPIRATION TECHNOLOGY LIMITED",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/80/76/91/80769166-1211-e95a-4add-657361033dba/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "slug": "karma-rogue",
+      "platforms": [
+        "ios"
+      ],
+      "names": {
+        "ko": "Karma Rogue:道長請出牌‌",
+        "en": "Karma Rogue:道長請出牌‌",
+        "ja": "Karma Rogue:道長請出牌‌",
+        "zh-tw": "Karma Rogue:道長請出牌‌"
+      }
     }
   },
   "lastUpdated": "2026-12-19",
-  "totalGames": 9767
+  "totalGames": 9772
 }
