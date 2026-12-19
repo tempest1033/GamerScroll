@@ -1,0 +1,72 @@
+/* ========== 홈(/) 월간 분석(.rk-home-sec)과 여러 페이지가 함께 쓰는 섹션·카드 ========== */
+.rk .rk-home-sec > h2 { font-size: 19px; font-weight: 800; border-bottom: 2px solid var(--rk-text); }
+.rk .rk-home-sec > h2 small { font-weight: 500; }
+.rk .rk-home-sec > h2 .more { font-weight: 600; }
+.rk .rk-home-sec .rk-card h2 { font-size: 16px; font-weight: 700; border-bottom-width: 1px; border-color: var(--rk-line); }
+.rk .rk-home-sec td.v { text-align: right; font-weight: 700; white-space: nowrap; }
+.rk .rk-home-sec td.v small { display: block; font-weight: 500; font-size: 11px; color: var(--rk-dim); }
+.rk .rk-home-sec .rk-table td { height: 52px; }
+.rk .rk-home-sec .rk-app img { width: 36px; height: 36px; border-radius: 9px; }
+
+/* 이달의 데이터 */
+.rk .rk-hmonth { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 0 40px; margin-top: 4px; }
+.rk .rk-hmonth .rk-card { margin-top: 20px; }
+.rk .rk-podium { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; padding: 8px 0 4px; }
+.rk .rk-podium a { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px; padding: 12px 6px 10px; border-radius: 12px; background: var(--rk-bg2); min-width: 0; }
+.rk .rk-podium img { width: 60px; height: 60px; border-radius: 15px; background: var(--rk-bg); box-shadow: 0 0 0 .5px rgba(0, 0, 0, .08); }
+.rk .rk-podium .p1 img { width: 72px; height: 72px; border-radius: 18px; }
+.rk .rk-podium b { font-size: 12px; font-weight: 800; color: var(--rk-muted); }
+.rk .rk-podium .p1 b { color: var(--rk-accent); }
+.rk .rk-podium .n { font-size: 13px; font-weight: 700; letter-spacing: -.02em; width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rk .rk-podium .s { font-size: 11.5px; color: var(--rk-muted); }
+
+@media (max-width: 1024px) {
+  .rk .rk-hmonth { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 768px) {
+  .rk .rk-hmonth { grid-template-columns: 1fr; }
+  .rk .rk-home-sec > h2 { font-size: 17px; }
+}
+.rk .rk-section { margin: 44px 0 0; min-width: 0; }
+.rk .rk-section > h2 { font-size: 17px; font-weight: 700; letter-spacing: -.02em; margin: 0; padding-bottom: 12px; border-bottom: 1px solid var(--rk-line); display: flex; align-items: baseline; gap: 10px; color: var(--rk-text); }
+.rk .rk-section > h2 small { font-size: 12px; color: var(--rk-muted); font-weight: 500; }
+.rk .rk-section > h2 .more, .rk .rk-card h2 .more { margin-left: auto; font-size: 13px; color: var(--rk-muted); font-weight: 500; }
+.rk .rk-section > h2 .more:hover, .rk .rk-card h2 .more:hover { color: var(--rk-text); }
+.rk .rk-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin: 18px 0 0; }
+.rk .rk-cardl { display: block; border: 1px solid var(--rk-line); border-radius: 10px; overflow: hidden; min-width: 0; }
+.rk .rk-cardl:hover { border-color: #cfcfcf; }
+.rk .rk-cardl img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--rk-bg2); }
+.rk .rk-cardl .b { padding: 14px 16px 16px; }
+.rk .rk-cardl .k { font-size: 12px; color: var(--rk-accent); font-weight: 700; }
+.rk .rk-cardl .k span { color: var(--rk-dim); font-weight: 500; margin-left: 6px; }
+.rk .rk-cardl .t { font-size: 15px; font-weight: 700; line-height: 1.4; margin-top: 6px; letter-spacing: -.02em; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; color: var(--rk-text); }
+.rk .rk-cardl .s { font-size: 13px; color: var(--rk-muted); margin-top: 6px; line-height: 1.5; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.rk .rk-grid2.home { margin-top: 44px; }
+.rk .rk-grid2.home .rk-card { margin-top: 0; }
+.rk .rk-grid2.home .rk-card h2 { font-size: 17px; font-weight: 700; border-bottom-width: 1px; border-color: var(--rk-line); }
+.rk .rk-grid2.home .rk-table td { height: 52px; }
+.rk .rk-grid2.home .rk-app img { width: 36px; height: 36px; border-radius: 9px; }
+.rk .rk-grid2.home td.v { text-align: right; font-weight: 700; white-space: nowrap; }
+.rk .rk-grid2.home td.v small { display: block; font-weight: 500; font-size: 11px; color: var(--rk-dim); }
+
+/* 리포트 허브 */
+.rk .rk-feat { display: grid; grid-template-columns: 1.4fr 1fr; gap: 24px; margin: 24px 0 0; }
+.rk .rk-feat .rk-cardl .t { font-size: 22px; -webkit-line-clamp: 3; }
+.rk .rk-feat .side { border-top: 1px solid var(--rk-line); min-width: 0; }
+.rk .rk-feat .side a { display: block; padding: 14px 0; border-bottom: 1px solid var(--rk-line); }
+.rk .rk-feat .side .k { font-size: 12px; color: var(--rk-accent); font-weight: 700; }
+.rk .rk-feat .side .k span { color: var(--rk-dim); font-weight: 500; margin-left: 6px; }
+.rk .rk-feat .side .t { font-size: 15px; font-weight: 700; margin-top: 4px; line-height: 1.4; letter-spacing: -.02em; color: var(--rk-text); }
+.rk .rk-rep { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 20px; padding: 20px 0; border-top: 1px solid var(--rk-line); align-items: start; }
+.rk .rk-rep img { width: 200px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; background: var(--rk-bg2); }
+.rk .rk-rep .k { font-size: 12.5px; color: var(--rk-accent); font-weight: 700; }
+.rk .rk-rep .k span { color: var(--rk-dim); font-weight: 500; margin-left: 8px; }
+.rk .rk-rep .t { font-size: 18px; font-weight: 700; letter-spacing: -.02em; line-height: 1.35; margin-top: 6px; color: var(--rk-text); }
+.rk .rk-rep .s { font-size: 14px; color: var(--rk-muted); margin-top: 8px; line-height: 1.55; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.rk .rk-replist { margin-top: 0; }
+
+@media (max-width: 768px) {
+  .rk .rk-cards, .rk .rk-feat, .rk .rk-rep { grid-template-columns: 1fr; }
+  .rk .rk-rep img { width: 100%; }
+  .rk .rk-feat .rk-cardl .t { font-size: 18px; }
+}
